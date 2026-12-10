@@ -1,12 +1,27 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Project-wide instructions for any AI agent working in this repository.
 
 ## Project
 
 A solution to the case "Classificação de tópicos": classify 659 Brazilian public-exam questions (criminal law) into a topic tree. Data, docs and identifiers are in Portuguese.
 
 `data/raw/LEIA-ME.md` is the spec for inputs, scoring and deliverables. Read it before working on classification or output. It refers to a case PDF (section 4, regeneration) that is not in this repository. Treat `data/raw/` as read-only input.
+
+## Attribution & accepted agent suggestions
+
+- **Do not attribute agent suggestions to the user.** Never write an agent's suggestion in the first person (e.g., `"Minha proposta..."`) in `docs/decisoes.md` or elsewhere, and never present an unchosen suggestion as a decision Rafael made. Label each suggestion with the agent that proposed it and keep unaccepted options marked as open.
+- **Log every accepted suggestion.** Whenever an agent makes a suggestion and Rafael accepts/takes it, document it in [`docs/sugestoes-aceitas.md`](docs/sugestoes-aceitas.md) with the date, the agent, what was suggested, and the scope Rafael adopted.
+
+## Plans are specs
+
+Work is spec-driven: every plan is saved as a Markdown spec before it is carried out, not kept only in chat or inline in `docs/decisoes.md`.
+
+- **Where:** `docs/specs/NNN-slug.md`, numbered in sequence (e.g., [`docs/specs/001-modelos-simples.md`](docs/specs/001-modelos-simples.md)). Write specs in Portuguese (pt-BR), like the other docs.
+- **Sections:** a header table (status, date, origin, related docs), Contexto, Objetivo, Fora do escopo, Requisitos, the planned work, Tarefas (checklist), Critérios de conclusão, Perguntas em aberto and Resultados. Copy the structure of the latest spec.
+- **Status:** `Proposta` → `Aprovada, aguardando início` → `Em andamento` → `Concluída` (or `Descartada`, with the reason). Only Rafael approves a spec or tells you to start it.
+- **Keep it current:** tick tasks and add measured results to the spec as the work goes. Record the choices Rafael makes from those results in `docs/decisoes.md`, which links to the spec instead of repeating it.
+- The attribution rules above apply: a spec that an agent proposed names that agent, and an accepted one is also logged in `docs/sugestoes-aceitas.md`.
 
 ## Commands
 

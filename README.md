@@ -30,7 +30,7 @@ make help
 │   ├── interim        <- Intermediate data that has been transformed
 │   ├── processed      <- Final, canonical datasets for modeling
 │   └── raw            <- Original, immutable case inputs (mapped as `RAW_DATA_DIR` in config.py)
-├── docs               <- Project notes and decision log (`docs/decisoes.md`)
+├── docs               <- Project notes, decision log (`docs/decisoes.md`), and accepted agent suggestions (`docs/sugestoes-aceitas.md`)
 ├── models             <- Trained and serialized models, model predictions, or model summaries
 ├── notebooks          <- Jupyter notebooks
 ├── pyproject.toml     <- Project metadata, dependencies (`uv`), and `ruff` configuration

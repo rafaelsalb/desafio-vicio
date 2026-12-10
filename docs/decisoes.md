@@ -59,21 +59,25 @@ uv run python scripts/baselines.py
 
 ## Alternativas e trade-offs
 
-Minha proposta é começar por recuperação seguida de reordenação, apoiada em descrições melhores dos temas. A escolha ainda não está fechada.
+Em conversa anterior, o **Claude sugeriu** começar por recuperação seguida de reordenação, apoiada em descrições melhores dos temas. **Essa foi uma sugestão do agente, não uma decisão tomada por Rafael** — a abordagem do classificador continua em aberto.
 
 | Alternativa | Ganho esperado | Custo ou risco | Situação |
 | --- | --- | --- | --- |
-| Recuperar e reordenar: TF-IDF ou BM25 sugere 15 temas, um modelo simples escolhe | Reproduzível, barato e explicável | Só 92 exemplos para treinar; o que ficar fora dos 15 se perde | Proposta como ponto de partida |
-| Descrições dos temas e regras escritas à mão (palavras-chave, números de lei) | Regras como “Lei 11.340” → Maria da Penha podem ser muito precisas | Trabalho manual; risco de ajustar demais à folha-verdade | Proposta como complemento |
+| Recuperar e reordenar: TF-IDF ou BM25 sugere 15 temas, um modelo simples escolhe | Reproduzível, barato e explicável | Só 92 exemplos para treinar; o que ficar fora dos 15 se perde | Sugestão do Claude (não adotada) |
+| Descrições dos temas e regras escritas à mão (palavras-chave, números de lei) | Regras como “Lei 11.340” → Maria da Penha podem ser muito precisas | Trabalho manual; risco de ajustar demais à folha-verdade | Sugestão em aberto |
 | Embeddings locais (BGE-M3, multilingual-e5), combinados com TF-IDF | Aproxima textos com o mesmo sentido e palavras diferentes | Dependência pesada; pode contar como “modelo de linguagem” | Depende da regra de regeneração |
 | LLM fora do pipeline: classifica uma vez e as respostas são versionadas | Provavelmente a maior precisão (hipótese, não medida) | Pode contrariar a intenção da regra; a regeneração só repete respostas | Depende da regra de regeneração |
 
-Na proposta inicial, o reordenador usaria:
+Na sugestão do Claude, o reordenador usaria:
 
 1. a similaridade entre o texto da questão e o tema;
 2. a correspondência com `assunto_origem`;
 3. a concordância de disciplina;
 4. a similaridade com as questões já rotuladas.
+
+## Plano de experimentos
+
+Os planos ficam em specs, em [`docs/specs/`](specs/). Em 10/12/2026, o **Claude sugeriu** um plano de experimentos com modelos simples, e Rafael o aceitou com a ordem de execução: [Spec 001](specs/001-modelos-simples.md). Nada foi executado ainda.
 
 ## Decisão de publicação e previsão
 
@@ -86,11 +90,12 @@ Qualquer alternativa precisa estimar a chance de acerto de cada questão. É ess
 
 ## Situação atual e próximos passos
 
-Ainda não há pipeline de classificação. Tenho a análise exploratória, o experimento com os nomes das disciplinas e o teste rápido acima.
+Ainda não há pipeline de classificação. Tenho a análise exploratória, o experimento com os nomes das disciplinas e o teste rápido acima. Sugestões de agentes que forem de fato aceitas por mim passam a ser registradas em [`docs/sugestoes-aceitas.md`](sugestoes-aceitas.md).
 
 - [x] Levar o script das linhas de base para o repositório, para que os números sejam reproduzíveis.
 - [ ] Confirmar na seção 4 do PDF do case se a regeneração pode ler respostas de LLM ou usar embeddings locais.
-- [ ] Escrever descrições e regras para os temas.
-- [ ] Construir a recuperação com reordenação e avaliá-la nas 92 questões.
+- [ ] Escolher a abordagem de classificação (a sugestão do Claude de recuperação com reordenação é apenas uma das opções em análise).
+- [ ] Executar a [Spec 001](specs/001-modelos-simples.md), na ordem combinada (aguarda o início indicado por Rafael).
+- [ ] Avaliar se vale escrever descrições e regras para os temas.
 - [ ] Rotular de 30 a 50 questões recentes.
 - [ ] Definir o limiar de publicação e a regra de `fora`.
