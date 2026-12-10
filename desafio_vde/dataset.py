@@ -1,13 +1,13 @@
-"""Loaders for the case files in ``anexos/`` (format described in its LEIA-ME.md)."""
+"""Loaders for the case files in ``data/raw/`` (format described in its LEIA-ME.md)."""
 
 from pathlib import Path
 
 import pandas as pd
 
-ANEXOS_DIR = Path(__file__).resolve().parents[2] / "anexos"
+from desafio_vde.config import RAW_DATA_DIR
 
 
-def load_questoes(path: Path = ANEXOS_DIR / "questoes.jsonl") -> pd.DataFrame:
+def load_questoes(path: Path = RAW_DATA_DIR / "questoes.jsonl") -> pd.DataFrame:
     """Questions indexed by ``id``.
 
     ``enunciado_html`` stays raw and ``alternativas`` stays a ``{letter: text}``
@@ -17,7 +17,7 @@ def load_questoes(path: Path = ANEXOS_DIR / "questoes.jsonl") -> pd.DataFrame:
 
 
 def load_temas(
-    path: Path = ANEXOS_DIR / "temas.csv", *, include_inactive: bool = False
+    path: Path = RAW_DATA_DIR / "temas.csv", *, include_inactive: bool = False
 ) -> pd.DataFrame:
     """Topic tree indexed by ``tema_id``, without inactive topics by default.
 
@@ -30,7 +30,7 @@ def load_temas(
     return temas
 
 
-def load_folha_verdade(path: Path = ANEXOS_DIR / "folha_verdade.csv") -> pd.DataFrame:
+def load_folha_verdade(path: Path = RAW_DATA_DIR / "folha_verdade.csv") -> pd.DataFrame:
     """Team-labelled questions indexed by ``id``.
 
     ``tema_central_id`` is a nullable integer, missing when

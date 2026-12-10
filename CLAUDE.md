@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A solution to the case "Classificação de tópicos": classify 659 Brazilian public-exam questions (criminal law) into a topic tree. Data, docs and identifiers are in Portuguese.
 
-`anexos/LEIA-ME.md` is the spec for inputs, scoring and deliverables. Read it before working on classification or output. It refers to a case PDF (section 4, regeneration) that is not in this repository. Treat `anexos/` as read-only input.
+`data/raw/LEIA-ME.md` is the spec for inputs, scoring and deliverables. Read it before working on classification or output. It refers to a case PDF (section 4, regeneration) that is not in this repository. Treat `data/raw/` as read-only input.
 
 ## Commands
 
@@ -16,28 +16,42 @@ Dependencies are managed with `uv` (Python 3.13).
 uv sync
 ```
 
-`uv sync` also installs the project itself in editable mode (setuptools, src layout), so modules under `src/` import without a `src.` prefix.
+`uv sync` also installs the `desafio_vde` package in editable mode (flit_core, CCDS v2 layout), so modules import under `desafio_vde.*`.
 
 ```bash
 uv run jupyter notebook
 ```
 
-Run a notebook headless to check that it still executes (notebooks read data through `../anexos/`, relative to `notebooks/`):
+Run a notebook headless to check that it still executes (notebooks import `desafio_vde.dataset` or read from `../data/raw/`, relative to `notebooks/`):
 
 ```bash
 uv run jupyter nbconvert --to notebook --execute --stdout notebooks/01-eda.ipynb > /dev/null
 ```
 
-No test suite, linter or build step is configured.
+Lint and format with `ruff` via `Makefile` (or `uv run ruff`):
+
+```bash
+make lint
+make format
+```
+
+No test suite is configured yet.
 
 ## State of the code
 
-Exploration is in `notebooks/01-eda.ipynb`, and there is no classification pipeline yet. Load the case files through `src/data/load.py` (it handles inactive topics, nullable ids and the `;`-separated extras). Import it as `data.load` (never `src.data.load`), from the repository root or from `notebooks/`.
+Exploration is in `notebooks/01-eda.ipynb` and `notebooks/02-tfidf-knn.ipynb`. The repository follows the Cookiecutter Data Science (CCDS v2) layout with `desafio_vde/` as the source package and `RAW_DATA_DIR` pointing to `data/raw/`. Code reused across notebooks and scripts lives in the package, not in notebooks:
+
+- `dataset.py`: loaders for the case files (inactive topics, nullable ids, `;`-separated extras).
+- `features.py`: text cleaning (`normaliza`, `texto_da_questao`).
+- `avaliacao.py`: the scoring rule (`acertou`, `mapa_de_pais`, `temas_validos`).
+- `modeling/predict.py`: the regeneration command (`make publicacao`). It loads `data/raw/`, calls `classifica`, validates the format against the LEIA-ME and writes `publicacao.csv` at the repository root. `classifica` still raises `NotImplementedError`: there is no classifier yet.
+
+`modeling/train.py` and `plots.py` are still CCDS placeholders. `scripts/linhas_de_base.py` measures the baselines cited in `docs/decisoes.md`.
 
 ## Requirements that constrain the design
 
 - **Deliverables:** `publicacao.csv` (one row for each of the 659 questions, `decisao` = `publicar` | `revisar` | `fora`) and `previsao.txt` (predicted precision and coverage with intervals, then the reasoning).
-- **Regeneration:** the repository must have a command that generates `publicacao.csv` from `anexos/` **without calling a language model**.
+- **Regeneration:** the repository must have a command that generates `publicacao.csv` from `data/raw/` **without calling a language model**.
 - **Scoring:** a published theme counts as correct if it is the central theme, an extra theme, or a parent or child of one of them. A sibling subtheme is wrong.
 - **Evaluation set:** the 100 questions in `folha_verdade.csv` are excluded from evaluation. The sample is random and stratified by discipline, so it has the same mix as the evaluated questions, including out-of-taxonomy ones.
 

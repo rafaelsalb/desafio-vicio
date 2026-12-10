@@ -6,7 +6,7 @@
 
 Preciso classificar 659 questões de concurso de Direito Penal em uma árvore de temas e decidir, para cada uma, entre `publicar`, `revisar` ou `fora`.
 
-- **Regeneração:** um comando do repositório precisa gerar o `publicacao.csv` a partir de `anexos/` sem chamar modelo de linguagem.
+- **Regeneração:** um comando do repositório precisa gerar o `publicacao.csv` a partir de `data/raw/` sem chamar modelo de linguagem.
 - **Pontuação:** o tema publicado conta como certo se for o tema central, um extra, ou o pai ou filho de um deles. Um subtema irmão conta como erro.
 - **Previsão:** além das decisões, entrego a precisão e a cobertura esperadas, com intervalos.
 - **Avaliação:** as 100 questões da folha-verdade ficam fora da nota.

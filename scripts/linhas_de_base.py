@@ -6,28 +6,12 @@ acerto do case (tema central, extra, ou pai/filho de um deles).
 Uso: ``uv run python scripts/linhas_de_base.py``
 """
 
-import html
-import re
-import unicodedata
-
 import numpy as np
-import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-from data.load import load_folha_verdade, load_questoes, load_temas
-
-
-def normaliza(texto: str) -> str:
-    """Minúsculas, sem acentos, pontuação ou marcações de "Parte N"."""
-    texto = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode()
-    texto = re.sub(r"\(?parte\s*\d+\)?", " ", texto.lower())
-    return " ".join(re.sub(r"[^a-z0-9]+", " ", texto).split())
-
-
-def texto_da_questao(questao) -> str:
-    """Enunciado, comando e alternativas, sem HTML."""
-    partes = [questao.enunciado_html, questao.comando, *questao.alternativas.values()]
-    return html.unescape(re.sub(r"<[^>]+>", " ", " ".join(partes)))
+from desafio_vde import avaliacao
+from desafio_vde.dataset import load_folha_verdade, load_questoes, load_temas
+from desafio_vde.features import normaliza, texto_da_questao
 
 
 def main() -> None:
@@ -35,14 +19,10 @@ def main() -> None:
     rotuladas = folha[~folha.fora_da_taxonomia]
     candidatos = temas[temas.nivel > 0]
     total = len(rotuladas)
-    pais = {tema: int(pai) for tema, pai in temas.parent_id.items() if pd.notna(pai)}
+    pais = avaliacao.mapa_de_pais(temas)
 
     def acertou(previsto: int, linha) -> bool:
-        validos = [int(linha.tema_central_id), *linha.extras_ids]
-        return any(
-            previsto == tema or pais.get(previsto) == tema or pais.get(tema) == previsto
-            for tema in validos
-        )
+        return avaliacao.acertou(previsto, avaliacao.temas_validos(linha), pais)
 
     # 1) assunto_origem idêntico a um título de tema
     titulos: dict[str, list[int]] = {}
