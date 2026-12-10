@@ -1,0 +1,96 @@
+# Classificação de tópicos: decisões e trade-offs
+
+10/12/2026 · Rafael Albuquerque
+
+## Problema e restrições
+
+Preciso classificar 659 questões de concurso de Direito Penal em uma árvore de temas e decidir, para cada uma, entre `publicar`, `revisar` ou `fora`.
+
+- **Regeneração:** um comando do repositório precisa gerar o `publicacao.csv` a partir de `anexos/` sem chamar modelo de linguagem.
+- **Pontuação:** o tema publicado conta como certo se for o tema central, um extra, ou o pai ou filho de um deles. Um subtema irmão conta como erro.
+- **Previsão:** além das decisões, entrego a precisão e a cobertura esperadas, com intervalos.
+- **Avaliação:** as 100 questões da folha-verdade ficam fora da nota.
+
+## O que observei nos dados
+
+Os metadados de origem não bastam para classificar, e a folha-verdade talvez não represente o conjunto todo.
+
+| Observação | Consequência |
+| --- | --- |
+| `disciplina_origem` tem 14 valores diferentes; a taxonomia tem 4 disciplinas | É preciso mapear ou detectar disciplinas de fora |
+| `assunto_origem` pode estar errado e juntar vários assuntos, alguns em “Parte N” | Serve como pista, não como resposta |
+| A `descricao` dos temas é em geral texto automático, e às vezes falta | O título e o caminho são quase o único texto de cada tema |
+| 8 das 100 questões rotuladas estão fora da taxonomia | Preciso de uma regra específica para `fora` |
+| As 100 rotuladas vêm todas de Q0001–Q0359 (banco próprio) | Não há medida direta sobre as 300 questões recentes |
+
+A especificação diz que a folha-verdade é uma seleção aleatória, estratificada por disciplina. A ausência total de questões recentes não combina com isso, então trato o ponto como risco para a previsão.
+
+## Primeira tentativa: TF-IDF + KNN
+
+Meu primeiro experimento ([`02-tfidf-knn.ipynb`](../notebooks/02-tfidf-knn.ipynb)) não resolveu, mas também não testou a classificação em si. Ele comparou apenas os nomes das disciplinas entre si, com n-gramas de 3 a 5 caracteres, sem usar o texto das questões.
+
+O que aprendi: nomes parecidos podem ter significados bem diferentes. Em relação a Direito Penal, “Direito Processual Penal” e “Direito Penal Militar” receberam similaridades próximas: 0,55 e 0,57. O método ainda colocou o Penal Militar na frente.
+
+Portanto, descartei a similaridade entre nomes como forma de unir disciplinas. Não descartei o TF-IDF aplicado ao texto das questões. Para só 14 valores de origem, uma tabela de mapeamento escrita à mão tende a ser mais simples e auditável.
+
+## Linhas de base medidas
+
+O TF-IDF erra muito ao escolher o tema, mas é bom para reduzir 371 candidatos a cerca de 15. Medi sobre as 92 questões rotuladas que têm tema, com a regra de acerto do case.
+
+| Linha de base | Acertos | Taxa |
+| --- | --- | --- |
+| Texto da questão × caminho do tema, 1º colocado | 49/92 | 53% |
+| O mesmo, algum acerto entre os 5 primeiros | 71/92 | 77% |
+| O mesmo, algum acerto entre os 15 primeiros | 84/92 | 91% |
+| Questão rotulada mais próxima (deixando uma de fora) | 40/92 | 43% |
+| `assunto_origem` idêntico a um título de tema | 28/70 | 40% |
+
+Na última linha, o denominador são as 70 questões em que houve correspondência. Acrescentar o `assunto_origem` ao texto piorou o 1º colocado (46/92) e os 5 primeiros (66/92).
+
+**Como medi:** enunciado sem HTML, comando e alternativas. Nas três primeiras linhas, n-gramas de 3 a 5 caracteres. Na quarta, palavras e pares de palavras.
+
+**Limites:** é um teste rápido, sem ajuste de parâmetros, em poucas questões e todas do banco próprio. As taxas servem para comparar caminhos, não como previsão de precisão.
+
+**Para reproduzir** ([`linhas_de_base.py`](../scripts/linhas_de_base.py)):
+
+```bash
+uv run python scripts/linhas_de_base.py
+```
+
+## Alternativas e trade-offs
+
+Minha proposta é começar por recuperação seguida de reordenação, apoiada em descrições melhores dos temas. A escolha ainda não está fechada.
+
+| Alternativa | Ganho esperado | Custo ou risco | Situação |
+| --- | --- | --- | --- |
+| Recuperar e reordenar: TF-IDF ou BM25 sugere 15 temas, um modelo simples escolhe | Reproduzível, barato e explicável | Só 92 exemplos para treinar; o que ficar fora dos 15 se perde | Proposta como ponto de partida |
+| Descrições dos temas e regras escritas à mão (palavras-chave, números de lei) | Regras como “Lei 11.340” → Maria da Penha podem ser muito precisas | Trabalho manual; risco de ajustar demais à folha-verdade | Proposta como complemento |
+| Embeddings locais (BGE-M3, multilingual-e5), combinados com TF-IDF | Aproxima textos com o mesmo sentido e palavras diferentes | Dependência pesada; pode contar como “modelo de linguagem” | Depende da regra de regeneração |
+| LLM fora do pipeline: classifica uma vez e as respostas são versionadas | Provavelmente a maior precisão (hipótese, não medida) | Pode contrariar a intenção da regra; a regeneração só repete respostas | Depende da regra de regeneração |
+
+Na proposta inicial, o reordenador usaria:
+
+1. a similaridade entre o texto da questão e o tema;
+2. a correspondência com `assunto_origem`;
+3. a concordância de disciplina;
+4. a similaridade com as questões já rotuladas.
+
+## Decisão de publicação e previsão
+
+Qualquer alternativa precisa estimar a chance de acerto de cada questão. É essa estimativa que separa `publicar` de `revisar`.
+
+- **Limiar:** publicar só acima de um valor de confiança. Subir o limiar tende a aumentar a precisão e reduzir a cobertura. O valor ainda não foi definido.
+- **Fora da taxonomia:** precisa de um sinal próprio, como pontuação máxima baixa ou disciplina de origem estranha à árvore.
+- **Previsão:** a mesma estimativa de confiança alimenta o `previsao.txt`.
+- **Questões recentes:** proponho rotular à mão de 30 a 50 delas, para conferir se as taxas do banco próprio se mantêm.
+
+## Situação atual e próximos passos
+
+Ainda não há pipeline de classificação. Tenho a análise exploratória, o experimento com os nomes das disciplinas e o teste rápido acima.
+
+- [x] Levar o script das linhas de base para o repositório, para que os números sejam reproduzíveis.
+- [ ] Confirmar na seção 4 do PDF do case se a regeneração pode ler respostas de LLM ou usar embeddings locais.
+- [ ] Escrever descrições e regras para os temas.
+- [ ] Construir a recuperação com reordenação e avaliá-la nas 92 questões.
+- [ ] Rotular de 30 a 50 questões recentes.
+- [ ] Definir o limiar de publicação e a regra de `fora`.
