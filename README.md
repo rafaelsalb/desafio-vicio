@@ -37,10 +37,9 @@ make help
 ├── references         <- Data dictionaries, manuals, and explanatory materials
 ├── reports            <- Generated analysis as HTML, PDF, LaTeX, etc.
 │   └── figures        <- Generated graphics and figures to be used in reporting
-├── scripts            <- Standalone experiment scripts (e.g., `scripts/linhas_de_base.py`)
+├── scripts            <- Standalone experiment scripts (e.g., `scripts/baselines.py`)
 └── desafio_vde        <- Source code for use in this project
     ├── __init__.py             <- Makes desafio_vde a Python module
-    ├── avaliacao.py            <- The case's scoring rule (central, extra, parent or child)
     ├── config.py               <- Store useful variables and configuration
     ├── dataset.py              <- Case data loaders
     ├── features.py             <- Text cleaning for questions and topics
@@ -48,5 +47,6 @@ make help
     │   ├── __init__.py
     │   ├── predict.py          <- Generates publicacao.csv (`make publicacao`)
     │   └── train.py            <- Code to train models
-    └── plots.py                <- Code to create visualizations
+    ├── plots.py                <- Code to create visualizations
+    └── scoring.py              <- The case's scoring rule (central, extra, parent or child)
 ```

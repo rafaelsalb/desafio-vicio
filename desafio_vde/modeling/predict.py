@@ -1,6 +1,6 @@
-"""Gera ``publicacao.csv`` a partir de ``data/raw/``, sem chamar modelo de linguagem.
+"""Generates ``publicacao.csv`` from ``data/raw/`` without calling a language model.
 
-Uso: ``make publicacao`` (ou ``uv run python -m desafio_vde.modeling.predict``).
+Usage: ``make publicacao`` (or ``uv run python -m desafio_vde.modeling.predict``).
 """
 
 from pathlib import Path
@@ -14,66 +14,67 @@ from desafio_vde.dataset import load_folha_verdade, load_questoes, load_temas
 
 app = typer.Typer()
 
-COLUNAS = ["decisao", "tema_central_id", "extras_ids", "confianca", "motivo"]
-DECISOES = {"publicar", "revisar", "fora"}
+COLUMNS = ["decisao", "tema_central_id", "extras_ids", "confianca", "motivo"]
+DECISIONS = {"publicar", "revisar", "fora"}
 
 
-def classifica(questoes: pd.DataFrame, temas: pd.DataFrame, folha: pd.DataFrame) -> pd.DataFrame:
-    """Uma linha por questão, indexada por ``id``, com as ``COLUNAS``.
+def classify(questions: pd.DataFrame, topics: pd.DataFrame, truth: pd.DataFrame) -> pd.DataFrame:
+    """One row per question, indexed by ``id``, with the ``COLUMNS``.
 
-    ``tema_central_id`` é inteiro anulável e ``extras_ids`` é lista de inteiros,
-    como em ``load_folha_verdade()``.
+    ``tema_central_id`` is a nullable integer and ``extras_ids`` a list of ints,
+    as in ``load_folha_verdade()``.
     """
-    raise NotImplementedError("o classificador ainda não foi implementado")
+    raise NotImplementedError("the classifier is not implemented yet")
 
 
-def valida_publicacao(
-    publicacao: pd.DataFrame, questoes: pd.DataFrame, temas: pd.DataFrame
+def validate_publicacao(
+    publicacao: pd.DataFrame, questions: pd.DataFrame, topics: pd.DataFrame
 ) -> None:
-    """Falha se ``publicacao`` não segue o formato de ``data/raw/LEIA-ME.md``."""
-    problemas = []
-    if sorted(publicacao.index) != sorted(questoes.index):
-        problemas.append("precisa ter exatamente uma linha por questão de questoes.jsonl")
-    if faltam := set(COLUNAS) - set(publicacao.columns):
-        problemas.append(f"faltam as colunas {sorted(faltam)}")
-        raise ValueError("; ".join(problemas))
+    """Raises if ``publicacao`` doesn't follow the format in ``data/raw/LEIA-ME.md``."""
+    problems = []
+    if sorted(publicacao.index) != sorted(questions.index):
+        problems.append("must have exactly one row per question in questoes.jsonl")
+    if missing := set(COLUMNS) - set(publicacao.columns):
+        problems.append(f"missing columns {sorted(missing)}")
+        raise ValueError("; ".join(problems))
 
-    decisao = publicacao.decisao
-    tem_tema = publicacao.tema_central_id.notna()
-    sem_motivo = publicacao.motivo.fillna("").str.strip() == ""
-    citados = {t for t in publicacao.tema_central_id.dropna()}
-    citados |= {t for extras in publicacao.extras_ids for t in extras}
-    verificacoes = {
-        "decisão fora de publicar/revisar/fora": ~decisao.isin(DECISOES),
-        "publicar/revisar sem tema_central_id": decisao.isin({"publicar", "revisar"}) & ~tem_tema,
-        "fora com tema_central_id": (decisao == "fora") & tem_tema,
-        "revisar/fora sem motivo": decisao.isin({"revisar", "fora"}) & sem_motivo,
-        "confianca fora de [0, 1]": ~publicacao.confianca.between(0, 1),
+    decision = publicacao.decisao
+    has_topic = publicacao.tema_central_id.notna()
+    no_reason = publicacao.motivo.fillna("").str.strip() == ""
+    cited = set(publicacao.tema_central_id.dropna())
+    cited |= {topic for extras in publicacao.extras_ids for topic in extras}
+    checks = {
+        "decision not in publicar/revisar/fora": ~decision.isin(DECISIONS),
+        "publicar/revisar without tema_central_id": decision.isin({"publicar", "revisar"})
+        & ~has_topic,
+        "fora with tema_central_id": (decision == "fora") & has_topic,
+        "revisar/fora without motivo": decision.isin({"revisar", "fora"}) & no_reason,
+        "confianca outside [0, 1]": ~publicacao.confianca.between(0, 1),
     }
-    for descricao, linhas in verificacoes.items():
-        if linhas.any():
-            problemas.append(f"{descricao}: {', '.join(publicacao.index[linhas][:5])}")
-    if inexistentes := citados - set(temas.index):
-        problemas.append(f"temas inexistentes ou inativos: {sorted(inexistentes)[:5]}")
-    if problemas:
-        raise ValueError("; ".join(problemas))
+    for description, rows in checks.items():
+        if rows.any():
+            problems.append(f"{description}: {', '.join(publicacao.index[rows][:5])}")
+    if unknown := cited - set(topics.index):
+        problems.append(f"unknown or inactive topics: {sorted(unknown)[:5]}")
+    if problems:
+        raise ValueError("; ".join(problems))
 
 
-def escreve_publicacao(publicacao: pd.DataFrame, path: Path) -> None:
-    """Grava no formato de entrega, com ``extras_ids`` separados por ``;``."""
-    saida = publicacao[COLUNAS].sort_index().rename_axis("id").copy()
-    saida["tema_central_id"] = saida.tema_central_id.astype("Int64")
-    saida["extras_ids"] = saida.extras_ids.map(lambda ids: ";".join(map(str, ids)))
-    saida.to_csv(path)
+def write_publicacao(publicacao: pd.DataFrame, path: Path) -> None:
+    """Writes the deliverable format, with ``extras_ids`` separated by ``;``."""
+    output = publicacao[COLUMNS].sort_index().rename_axis("id").copy()
+    output["tema_central_id"] = output.tema_central_id.astype("Int64")
+    output["extras_ids"] = output.extras_ids.map(lambda ids: ";".join(map(str, ids)))
+    output.to_csv(path)
 
 
 @app.command()
 def main(output_path: Path = PROJ_ROOT / "publicacao.csv"):
-    questoes, temas, folha = load_questoes(), load_temas(), load_folha_verdade()
-    publicacao = classifica(questoes, temas, folha)
-    valida_publicacao(publicacao, questoes, temas)
-    escreve_publicacao(publicacao, output_path)
-    logger.success(f"{len(publicacao)} questões gravadas em {output_path}")
+    questions, topics, truth = load_questoes(), load_temas(), load_folha_verdade()
+    publicacao = classify(questions, topics, truth)
+    validate_publicacao(publicacao, questions, topics)
+    write_publicacao(publicacao, output_path)
+    logger.success(f"{len(publicacao)} questions written to {output_path}")
 
 
 if __name__ == "__main__":

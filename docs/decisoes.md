@@ -51,10 +51,10 @@ Na última linha, o denominador são as 70 questões em que houve correspondênc
 
 **Limites:** é um teste rápido, sem ajuste de parâmetros, em poucas questões e todas do banco próprio. As taxas servem para comparar caminhos, não como previsão de precisão.
 
-**Para reproduzir** ([`linhas_de_base.py`](../scripts/linhas_de_base.py)):
+**Para reproduzir** ([`baselines.py`](../scripts/baselines.py)):
 
 ```bash
-uv run python scripts/linhas_de_base.py
+uv run python scripts/baselines.py
 ```
 
 ## Alternativas e trade-offs

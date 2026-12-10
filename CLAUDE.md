@@ -42,11 +42,11 @@ No test suite is configured yet.
 Exploration is in `notebooks/01-eda.ipynb` and `notebooks/02-tfidf-knn.ipynb`. The repository follows the Cookiecutter Data Science (CCDS v2) layout with `desafio_vde/` as the source package and `RAW_DATA_DIR` pointing to `data/raw/`. Code reused across notebooks and scripts lives in the package, not in notebooks:
 
 - `dataset.py`: loaders for the case files (inactive topics, nullable ids, `;`-separated extras).
-- `features.py`: text cleaning (`normaliza`, `texto_da_questao`).
-- `avaliacao.py`: the scoring rule (`acertou`, `mapa_de_pais`, `temas_validos`).
-- `modeling/predict.py`: the regeneration command (`make publicacao`). It loads `data/raw/`, calls `classifica`, validates the format against the LEIA-ME and writes `publicacao.csv` at the repository root. `classifica` still raises `NotImplementedError`: there is no classifier yet.
+- `features.py`: text cleaning (`normalize`, `question_text`).
+- `scoring.py`: the scoring rule (`is_correct`, `parent_map`, `valid_topics`).
+- `modeling/predict.py`: the regeneration command (`make publicacao`). It loads `data/raw/`, calls `classify`, validates the format against the LEIA-ME and writes `publicacao.csv` at the repository root. `classify` still raises `NotImplementedError`: there is no classifier yet.
 
-`modeling/train.py` and `plots.py` are still CCDS placeholders. `scripts/linhas_de_base.py` measures the baselines cited in `docs/decisoes.md`.
+`modeling/train.py` and `plots.py` are still CCDS placeholders. `scripts/baselines.py` measures the baselines cited in `docs/decisoes.md`.
 
 ## Requirements that constrain the design
 
