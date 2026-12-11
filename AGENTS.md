@@ -23,6 +23,17 @@ Work is spec-driven: every plan is saved as a Markdown spec before it is carried
 - **Keep it current:** tick tasks and add measured results to the spec as the work goes. Record the choices Rafael makes from those results in `docs/decisoes.md`, which links to the spec instead of repeating it.
 - The attribution rules above apply: a spec that an agent proposed names that agent, and an accepted one is also logged in `docs/sugestoes-aceitas.md`.
 
+## Notebook first, package after approval
+
+A spec is carried out in a notebook that Rafael runs and edits. Code moves to the `desafio_vde/` package only after Rafael has run the notebook and approved it.
+
+- **One notebook per spec**, named in the CCDS pattern (`notebooks/<number>-ra-<description>.ipynb`), with a section per stage of the spec. Text cells in Portuguese, code in English.
+- **The notebook may import only approved code:** what is already in `desafio_vde/`. Experiment code is written in the notebook itself until it is approved.
+- **One stage at a time:** write the stage's section, check that the notebook runs headless with its output discarded (`... --stdout > /dev/null`), then stop. Do not read or report the stage's numbers before Rafael has run it.
+- **Self-documenting:** every value you choose (parameter grids, thresholds, targets, regexes, mappings) comes with the method that produced it and why, next to it in the notebook. Say plainly whether it was fixed a priori, derived without labels (tree shape, score distributions), or tuned on the labels, and add a cell that recomputes any number the explanation cites. A bare value with no reason is not acceptable.
+- **Every measurement ends in a conclusion.** A factual claim in a text cell is checked by code: the cell lists each claim with the cited value, the measured value and whether it holds, and `assert`s so that stale text stops the notebook. Every experiment ends in an automatic conclusion written by code from its own table (against the baseline, stability across the grid, a paired test with the number of grid points expected to pass by chance), so the conclusion can't say what the numbers don't show and needs no one to read the numbers first. Rafael's interpretation is added when he approves the stage.
+- **After Rafael approves a stage:** move its approved code into the package, make the notebook import it, record the results in the spec and Rafael's choices in `docs/decisoes.md`.
+
 ## Commands
 
 Dependencies are managed with `uv` (Python 3.13).
@@ -54,10 +65,10 @@ No test suite is configured yet.
 
 ## State of the code
 
-Exploration is in `notebooks/01-eda.ipynb` and `notebooks/02-tfidf-knn.ipynb`. The repository follows the Cookiecutter Data Science (CCDS v2) layout with `desafio_vde/` as the source package and `RAW_DATA_DIR` pointing to `data/raw/`. Code reused across notebooks and scripts lives in the package, not in notebooks:
+Exploration is in `notebooks/01-eda.ipynb` and `notebooks/02-tfidf-knn.ipynb`. Spec 001 runs in `notebooks/1.0-ra-spec001-modelos-simples.ipynb`, Spec 002 (text cleaning) in `notebooks/1.1-ra-spec002-limpeza-texto.ipynb`. The repository follows the Cookiecutter Data Science (CCDS v2) layout with `desafio_vde/` as the source package and `RAW_DATA_DIR` pointing to `data/raw/`. Approved code reused across notebooks and scripts lives in the package, not in notebooks (see "Notebook first, package after approval"):
 
 - `dataset.py`: loaders for the case files (inactive topics, nullable ids, `;`-separated extras).
-- `features.py`: text cleaning (`normalize`, `question_text`).
+- `features.py`: text cleaning approved in Spec 002 (variant L5b). `question_text` cleans HTML, literal `\n`/`\t` and PDF/OCR artifacts by default (`clean=False` gives the pre-Spec 002 text, only to reproduce its L0); `clean_topic_text` and `topic_path` fix topic titles and paths, and `clean_topic_text` is also applied to `assunto_origem`. `normalize` lowercases and strips accents and punctuation.
 - `scoring.py`: the scoring rule (`is_correct`, `parent_map`, `valid_topics`).
 - `modeling/predict.py`: the regeneration command (`make publicacao`). It loads `data/raw/`, calls `classify`, validates the format against the LEIA-ME and writes `publicacao.csv` at the repository root. `classify` still raises `NotImplementedError`: there is no classifier yet.
 

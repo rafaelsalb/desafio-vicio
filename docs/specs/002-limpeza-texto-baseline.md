@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 | --- | --- |
-| Status | Em andamento (etapa 1) |
+| Status | Em andamento (etapa 1 aprovada na variação L5b; etapa 2 aguarda Rafael) |
 | Criada em | 10/12/2026 |
 | Origem | Pedido de Rafael Albuquerque, a partir dos artefatos documentados em `notebooks/0.01-ra-eda-text-quality.ipynb` |
 | Notebook | [`notebooks/1.1-ra-spec002-limpeza-texto.ipynb`](../../notebooks/1.1-ra-spec002-limpeza-texto.ipynb) |
@@ -58,7 +58,7 @@ Medir, de forma isolada (ablação) e acumulada, quanto a limpeza determinístic
 
 Uma etapa por vez. Rafael roda o notebook, decide o que aprova e indica se passa à etapa 2.
 
-- [ ] Etapa 1: L0 (referência) e ablação + combinação de L1 a L5 sobre as linhas de base.
+- [x] Etapa 1: L0 (referência) e ablação + combinação de L1 a L5 sobre as linhas de base. Aprovada por Rafael em 10/12/2026 na variação L5b; o código está em `desafio_vde/features.py`.
 - [ ] Etapa 2: L6 e L7 (prosa real de `descricao` e boilerplate/campos), se Rafael aprovar seguir.
 
 ## Critérios de conclusão
@@ -75,4 +75,15 @@ Uma etapa por vez. Rafael roda o notebook, decide o que aprova e indica se passa
 
 | ID | Data | TF-IDF texto (top1 / top5 / top15) | TF-IDF texto+assunto (top1 / top5 / top15) | 1-NN (LOO) | `assunto_origem` = título | Observação |
 | --- | --- | --- | --- | --- | --- | --- |
-| L0 (linha de base) | 10/12/2026 | 49/92 · 71/92 · 84/92 | 46/92 · 66/92 · — | 40/92 | 28/70 | Referência de `uv run python scripts/baselines.py` |
+| L0 (linha de base) | 10/12/2026 | 49/92 · 71/92 · 84/92 | 46/92 · 66/92 · 84/92 | 40/92 | 28/70 | Referência de `uv run python scripts/baselines.py` antes da limpeza; casamentos em 316/659 questões |
+| L1 | 10/12/2026 | 49/92 · 71/92 · 84/92 | 46/92 · 66/92 · 84/92 | 40/92 | 28/70 | Muda o texto de 39 questões (Q0099: de 8.905 para 1.524 caracteres) |
+| L2 | 10/12/2026 | 49/92 · 72/92 · 84/92 | 46/92 · 66/92 · 84/92 | 40/92 | 28/70 | Muda o texto de 106 questões |
+| L3 | 10/12/2026 | 49/92 · 71/92 · 84/92 | 46/92 · 66/92 · 84/92 | 40/92 | 28/70 | Muda o texto de 6 questões |
+| L4a | 10/12/2026 | 49/92 · 71/92 · 84/92 | 46/92 · 68/92 · 84/92 | 40/92 | 26/65 | Muda 12 títulos; casamentos caem para 306/659 questões |
+| L4b | 10/12/2026 | 49/92 · 71/92 · 84/92 | 46/92 · 68/92 · 84/92 | 40/92 | 28/70 | Casamentos voltam a 316/659 |
+| L5 | 10/12/2026 | 49/92 · 72/92 · 84/92 | 46/92 · 68/92 · 84/92 | 40/92 | 26/65 | L1 + L2 + L3 + L4a |
+| **L5b** | 10/12/2026 | **49/92 · 72/92 · 84/92** | **46/92 · 68/92 · 84/92** | **40/92** | **28/70** | L1 + L2 + L3 + L4b. **Aprovada por Rafael**; é a nova linha de base de `scripts/baselines.py` |
+
+Entre L0 e L5, só duas questões mudam de 1º colocado (Q0124 e Q0216), e as duas estão erradas antes e depois.
+
+**Decisão (10/12/2026):** Rafael aprovou a L5b. As regras foram para `desafio_vde/features.py` (`question_text`, `clean_topic_text`, `topic_path`); o notebook passou a importá-las, com uma célula que confere que o texto do notebook e o do pacote são idênticos; `scripts/baselines.py` e o notebook da Spec 001 passaram a usar o texto limpo. `question_text(..., clean=False)` mantém o texto antigo só para reproduzir `L0`.

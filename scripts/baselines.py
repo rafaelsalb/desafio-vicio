@@ -3,6 +3,10 @@
 Measures each approach on the labelled questions that have a topic, with the
 case's scoring rule (central topic, extra, or parent/child of one of them).
 
+Text is cleaned as approved in Spec 002 (variant L5b): questions with
+``question_text``, topic titles and paths with ``clean_topic_text`` and
+``topic_path``, and ``assunto_origem`` with ``clean_topic_text``.
+
 Usage: ``uv run python scripts/baselines.py``
 """
 
@@ -11,7 +15,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 
 from desafio_vde import scoring
 from desafio_vde.dataset import load_folha_verdade, load_questoes, load_temas
-from desafio_vde.features import normalize, question_text
+from desafio_vde.features import clean_topic_text, normalize, question_text, topic_path
 
 
 def main() -> None:
@@ -20,6 +24,7 @@ def main() -> None:
     candidates = topics[topics.nivel > 0]
     total = len(labelled)
     parents = scoring.parent_map(topics)
+    subjects_of = questions.assunto_origem.map(clean_topic_text)
 
     def is_correct(predicted: int, row) -> bool:
         return scoring.is_correct(predicted, scoring.valid_topics(row), parents)
@@ -27,10 +32,10 @@ def main() -> None:
     # 1) assunto_origem identical to a topic title
     titles: dict[str, list[int]] = {}
     for topic_id, topic in candidates.iterrows():
-        titles.setdefault(normalize(topic.titulo), []).append(topic_id)
+        titles.setdefault(normalize(clean_topic_text(topic.titulo)), []).append(topic_id)
 
     def topics_by_subject(question_id: str) -> list[int]:
-        subjects = questions.assunto_origem[question_id].split(",")
+        subjects = subjects_of[question_id].split(",")
         return [t for s in subjects for t in titles.get(normalize(s), [])]
 
     matched = hits = 0
@@ -45,12 +50,12 @@ def main() -> None:
 
     # 2) TF-IDF of the question text against the topic path
     texts = [question_text(q) for q in questions.itertuples()]
-    paths = [p.replace(">", " ") for p in candidates.caminho]
+    paths = [topic_path(p) for p in candidates.caminho]
     position = {question_id: n for n, question_id in enumerate(questions.index)}
     variants = {
         "text": texts,
         "text + assunto_origem": [
-            text + f" {subject}" * 5 for text, subject in zip(texts, questions.assunto_origem)
+            text + f" {subject}" * 5 for text, subject in zip(texts, subjects_of)
         ],
     }
     for name, documents in variants.items():

@@ -40,14 +40,14 @@ O TF-IDF erra muito ao escolher o tema, mas é bom para reduzir 371 candidatos a
 | Linha de base | Acertos | Taxa |
 | --- | --- | --- |
 | Texto da questão × caminho do tema, 1º colocado | 49/92 | 53% |
-| O mesmo, algum acerto entre os 5 primeiros | 71/92 | 77% |
+| O mesmo, algum acerto entre os 5 primeiros | 72/92 | 78% |
 | O mesmo, algum acerto entre os 15 primeiros | 84/92 | 91% |
 | Questão rotulada mais próxima (deixando uma de fora) | 40/92 | 43% |
 | `assunto_origem` idêntico a um título de tema | 28/70 | 40% |
 
-Na última linha, o denominador são as 70 questões em que houve correspondência. Acrescentar o `assunto_origem` ao texto piorou o 1º colocado (46/92) e os 5 primeiros (66/92).
+Na última linha, o denominador são as 70 questões em que houve correspondência. Acrescentar o `assunto_origem` ao texto piorou o 1º colocado (46/92) e os 5 primeiros (68/92).
 
-**Como medi:** enunciado sem HTML, comando e alternativas. Nas três primeiras linhas, n-gramas de 3 a 5 caracteres. Na quarta, palavras e pares de palavras.
+**Como medi:** enunciado sem HTML, comando e alternativas. Nas três primeiras linhas, n-gramas de 3 a 5 caracteres. Na quarta, palavras e pares de palavras. Desde 10/12/2026, o texto passa pela limpeza aprovada na [Spec 002](specs/002-limpeza-texto-baseline.md) (ver [Limpeza de texto](#limpeza-de-texto)). Antes dela, os 5 primeiros eram 71/92 (66/92 com `assunto_origem`); as outras linhas não mudaram.
 
 **Limites:** é um teste rápido, sem ajuste de parâmetros, em poucas questões e todas do banco próprio. As taxas servem para comparar caminhos, não como previsão de precisão.
 
@@ -75,9 +75,20 @@ Na sugestão do Claude, o reordenador usaria:
 3. a concordância de disciplina;
 4. a similaridade com as questões já rotuladas.
 
+## Limpeza de texto
+
+A pedido de Rafael, a [Spec 002](specs/002-limpeza-texto-baseline.md) mediu a limpeza dos artefatos encontrados na auditoria de texto, uma regra por vez e todas juntas. Em 10/12/2026, **Rafael aprovou a variação L5b**:
+
+- HTML lido com um parser que ignora `<style>`, `<script>` e `<xml>` (L1);
+- `\n`, `\t` e `\r` literais trocados por espaço (L2);
+- artefatos de PDF e OCR corrigidos (L3);
+- prefixos numéricos e os 10 erros de grafia de `temas.csv` corrigidos nos títulos, nos caminhos e também em `assunto_origem` (L4b).
+
+Efeito medido nas 92 questões: o 1º colocado não muda (49/92); os 5 primeiros passam de 71 para 72/92, e de 66 para 68/92 com `assunto_origem`. A correção dos erros de grafia só nos temas (L4a) teria reduzido as correspondências exatas de `assunto_origem` de 28/70 para 26/65; aplicá-la também a `assunto_origem` (L4b) as mantém em 28/70. O código está em `desafio_vde/features.py`, e as linhas de base acima já usam o texto limpo.
+
 ## Plano de experimentos
 
-Os planos ficam em specs, em [`docs/specs/`](specs/). Em 10/12/2026, o **Claude sugeriu** um plano de experimentos com modelos simples, e Rafael o aceitou com a ordem de execução: [Spec 001](specs/001-modelos-simples.md). Nada foi executado ainda.
+Os planos ficam em specs, em [`docs/specs/`](specs/). Em 10/12/2026, o **Claude sugeriu** um plano de experimentos com modelos simples, e Rafael o aceitou com a ordem de execução: [Spec 001](specs/001-modelos-simples.md). A etapa 1 está escrita no notebook da spec e aguarda a execução de Rafael; ela já usa o texto limpo da Spec 002.
 
 ## Decisão de publicação e previsão
 

@@ -2,9 +2,11 @@
 
 | Campo | Valor |
 | --- | --- |
-| Status | Aprovada, aguardando início |
+| Status | Em andamento (etapa 1) |
 | Criada em | 10/12/2026 |
 | Origem | Sugestão do Claude (Claude Code), aceita por Rafael com a ordem de execução ([registro](../sugestoes-aceitas.md)) |
+| Notebook | [`notebooks/1.0-ra-spec001-modelos-simples.ipynb`](../../notebooks/1.0-ra-spec001-modelos-simples.ipynb) |
+| Depende de | Texto limpo aprovado na [Spec 002](002-limpeza-texto-baseline.md) (L5b) |
 | Relacionada a | Opção A em [`sugestoes-aceitas.md`](../sugestoes-aceitas.md); linhas de base em [`decisoes.md`](../decisoes.md#linhas-de-base-medidas) |
 
 ## Contexto
@@ -27,9 +29,9 @@ Medir quanto cada variação simples melhora a escolha do tema e a estimativa de
 2. Medir nas 92 questões rotuladas que têm tema, com `desafio_vde.scoring.is_correct`, e informar pelo menos os acertos do 1º colocado e dos 5 primeiros.
 3. Comparar com a linha de base (49/92 no 1º colocado) nas mesmas condições.
 4. Medir deixando uma de fora sempre que o experimento usar os rótulos.
-5. Pôr o código reaproveitável em `desafio_vde/`, não em notebooks.
+5. Escrever cada experimento no notebook da spec, que Rafael roda e edita. O código só passa para `desafio_vde/` depois que Rafael roda a etapa e a aprova; até lá, o notebook importa apenas o que já está no pacote.
 6. Manter poucos parâmetros livres: cada ajuste é escolhido sobre as mesmas 92 questões, todas do banco próprio.
-7. Registrar cada resultado na seção [Resultados](#resultados) desta spec.
+7. Registrar na seção [Resultados](#resultados) os números da execução de Rafael, depois que ele aprovar a etapa. O agente confere que o notebook roda sem erros, descartando a saída, e não lê nem relata os números antes de Rafael.
 
 ## Experimentos
 
@@ -78,4 +80,4 @@ Na ordem combinada. Rafael indica quando começar e se passa de uma etapa para a
 
 | ID | Data | 1º colocado | 5 primeiros | Comando | Observação |
 | --- | --- | --- | --- | --- | --- |
-| Linha de base | 10/12/2026 | 49/92 | 71/92 | `uv run python scripts/baselines.py` | TF-IDF de n-gramas de caracteres (3 a 5), texto da questão × caminho do tema |
+| Linha de base | 10/12/2026 | 49/92 | 72/92 | `uv run python scripts/baselines.py` | TF-IDF de n-gramas de caracteres (3 a 5), texto da questão × caminho do tema, com o texto limpo da [Spec 002](002-limpeza-texto-baseline.md) (L5b). Antes da limpeza: 49/92 e 71/92 |
