@@ -12,12 +12,10 @@ import typer
 
 from desafio_vde.config import PROJ_ROOT
 from desafio_vde.dataset import load_folha_verdade, load_questoes, load_temas
-from desafio_vde.modeling.train import (
-    build_reranker_pool,
-    fit_reranker,
-    has_discipline_conflict,
-    score_reranker,
-)
+from desafio_vde.modeling.base import CaseData, Model, Predictions
+from desafio_vde.modeling.models import E12Reranker
+from desafio_vde.modeling.train import TARGET_PRECISION
+from desafio_vde.modeling.validation import calibrate_threshold, grouped_loo
 
 app = typer.Typer()
 
@@ -25,60 +23,65 @@ COLUMNS = ["decisao", "tema_central_id", "extras_ids", "confianca", "motivo"]
 DECISIONS = {"publicar", "revisar", "fora"}
 
 
-def classify(questions: pd.DataFrame, topics: pd.DataFrame, truth: pd.DataFrame) -> pd.DataFrame:
-    """One row per question, indexed by ``id``, with the ``COLUMNS``.
+def decide(predictions: Predictions, threshold: float) -> pd.DataFrame:
+    """``publicacao.csv`` columns for every question in ``predictions``.
 
-    ``tema_central_id`` is a nullable integer and ``extras_ids`` a list of ints,
-    as in ``load_folha_verdade()``. Implements the approved Spec 001 Stage 5 pipeline:
-    ``E8 RRF (k = 60, subárvore) + E1a`` top-15 pool -> ``E12`` 5-feature L2 reranker
-    (``C = 1.0``) -> LOO-calibrated 95% threshold with ``revisar`` guardrails and zero
-    automatic ``fora`` predictions.
+    Guardrails first (``revisar`` with their ``motivo``), then the threshold (``publicar``, or
+    ``revisar`` with the confidence, the threshold and the runner-up). Never ``fora``: the rule
+    approved in Spec 001 has zero automatic ``fora`` predictions.
     """
-    pool = build_reranker_pool(questions, topics)
-    reranker = fit_reranker(pool, questions, topics, truth)
-    _, top1_col, top2_col, p_top1 = score_reranker(reranker, pool)
-    cand_disc = pool.candidates["disciplina"].astype(str).to_numpy()
-
     rows = []
-    for i in range(len(questions)):
-        tema_id = int(pool.candidate_ids[top1_col[i]])
-        runner_up_id = int(pool.candidate_ids[top2_col[i]])
-        conf = round(float(np.clip(p_top1[i], 0.0, 1.0)), 4)
-        pred_disc = cand_disc[top1_col[i]]
-        disc_src = pool.disc_clean[i]
-
-        if pool.has_img[i]:
-            decisao = "revisar"
-            motivo = "enunciado contém imagem (<img>)"
-        elif pool.unknown_disc[i]:
-            decisao = "revisar"
-            motivo = f"disciplina_origem fora da taxonomia ({disc_src or 'vazia'})"
-        elif has_discipline_conflict(disc_src, pred_disc):
-            decisao = "revisar"
-            motivo = f"conflito entre disciplina_origem ({disc_src}) e tema previsto ({pred_disc})"
-        elif p_top1[i] >= reranker.threshold:
-            decisao = "publicar"
-            motivo = ""
+    for ids, confidence, blocked, reason in zip(
+        predictions.candidate_ids,
+        predictions.confidence,
+        predictions.blocked,
+        predictions.reasons,
+        strict=True,
+    ):
+        if blocked:
+            decision, motivo = "revisar", reason
+        elif confidence >= threshold:
+            decision, motivo = "publicar", ""
         else:
-            decisao = "revisar"
-            motivo = (
-                f"confiança {p_top1[i]:.2f} abaixo do limiar {reranker.threshold:.2f} "
-                f"(2º candidato: {runner_up_id})"
-            )
-
+            runner_up = f" (2º candidato: {int(ids[1])})" if len(ids) > 1 else ""
+            decision = "revisar"
+            motivo = f"confiança {confidence:.2f} abaixo do limiar {threshold:.2f}{runner_up}"
         rows.append(
             {
-                "decisao": decisao,
-                "tema_central_id": tema_id,
+                "decisao": decision,
+                "tema_central_id": int(ids[0]),
                 "extras_ids": [],
-                "confianca": conf,
+                "confianca": round(float(np.clip(confidence, 0.0, 1.0)), 4),
                 "motivo": motivo,
             }
         )
-
-    result = pd.DataFrame(rows, index=questions.index)[COLUMNS]
+    result = pd.DataFrame(rows, index=predictions.question_ids)[COLUMNS]
     result["tema_central_id"] = result["tema_central_id"].astype("Int64")
     return result
+
+
+def classify_with(
+    model: Model, data: CaseData, *, target: float = TARGET_PRECISION
+) -> tuple[pd.DataFrame, float]:
+    """Decisions for every question and the threshold used.
+
+    The threshold is calibrated on the grouped LOO of ``model``; the model is then refitted on
+    all labels and ``decide`` applies the guardrails and the threshold.
+    """
+    threshold = calibrate_threshold(grouped_loo(model, data), data, target=target)
+    return decide(model.fit(data, data.truth.index).predict(data), threshold), threshold
+
+
+def classify(questions: pd.DataFrame, topics: pd.DataFrame, truth: pd.DataFrame) -> pd.DataFrame:
+    """One row per question, indexed by ``id``, with the ``COLUMNS``.
+
+    ``tema_central_id`` is a nullable integer and ``extras_ids`` a list of ints, as in
+    ``load_folha_verdade()``. Runs the approved pipeline (Spec 001, Stage 5) through the model
+    interface of Spec 003: ``E12Reranker`` over the ``E8 RRF + E1a`` top-15 pool, the
+    LOO-calibrated 95% threshold, ``revisar`` guardrails and zero automatic ``fora``.
+    """
+    publicacao, _ = classify_with(E12Reranker(), CaseData(questions, topics, truth))
+    return publicacao
 
 
 def validate_publicacao(

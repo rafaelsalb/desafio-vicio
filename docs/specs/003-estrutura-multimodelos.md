@@ -2,10 +2,10 @@
 
 | Campo | Valor |
 | --- | --- |
-| Status | Aprovada, aguardando início (aprovada por Rafael em 16/12/2026, com as perguntas em aberto decididas) |
+| Status | Em andamento (etapas 1 e 2 aprovadas em 16/12/2026; etapa 3 aguarda a ordem de início) |
 | Criada em | 16/12/2026 |
 | Origem | Sugestão do Claude (Claude Code), feita ao revisar a estrutura de `desafio_vde/` em 16/12/2026. Rafael pediu que ela fosse redigida como spec e a aprovou em 16/12/2026 ([registro](../sugestoes-aceitas.md)) |
-| Notebook | `notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb` (a criar quando Rafael mandar começar a etapa 1) |
+| Notebook | [`notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb`](../../notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb) |
 | Depende de | Pipeline aprovado na [Spec 001](001-modelos-simples.md) (`E8 RRF + E1a` → `E12` → guardrails de `revisar`) |
 | Relacionada a | [`decisoes.md`](../decisoes.md#situação-atual-e-próximos-passos); [`sugestoes-aceitas.md`](../sugestoes-aceitas.md) |
 
@@ -115,11 +115,16 @@ A parte sem rótulos (IDF do corpus conjunto, matrizes BM25/TF-IDF) é calculada
 
 Uma etapa por vez. Spec aprovada por Rafael em 16/12/2026; ele indica quando começar e se passa de uma etapa para a próxima.
 
-- [ ] Etapa 1: avaliação. No notebook, generalizar `ExperimentEvaluator` (referência por nome, `compare(a, b)`, entrada `Predictions`) e trazer a avaliação seletiva (precisão/cobertura no limiar, ICs, LOO aninhado) do notebook da Spec 001. Conferir com `assert` que ela reproduz os números de `E12` citados no requisito 2.
-- [ ] Etapa 2: interface de modelo. No notebook, escrever `CaseData`, `Predictions`, `Model`, `grouped_loo` e `decide`, e envolver a linha de base TF-IDF, `E8 RRF + E1a` e `E12` nessa interface. Conferir que `E12` pela interface dá as mesmas probabilidades LOO, o mesmo limiar e o mesmo `publicacao.csv` (hash) que `fit_reranker` / `classify`.
-- [ ] Etapa 3: registro e comandos. Promover o que Rafael aprovou nas etapas 1 e 2, criar `registry.py`, a opção `--model` em `predict` e `train`, o comando `compare` e o alvo `make comparar`. Conferir que `make publicacao` continua idêntico e que `make comparar` roda, e medir o tempo de `make comparar` para a decisão da etapa 4.
+- [x] Etapa 1: avaliação. No notebook, generalizar `ExperimentEvaluator` (referência por nome, `compare(a, b)`, entrada `Predictions`) e trazer a avaliação seletiva (precisão/cobertura no limiar, ICs, LOO aninhado) do notebook da Spec 001. Conferir com `assert` que ela reproduz os números de `E12` citados no requisito 2.
+  - 16/12/2026: Rafael mandou começar. Etapa escrita no notebook (seções 1 a 3): `Predictions`, `ExperimentEvaluator` generalizado, `binomial_cis`, `selective_summary`, `risk_coverage`, `FoldSelection` / `nested_selective_eval`, `conclude_selective`, e a reprodução de `E8`, `E12` e do `publicacao.csv` (hash). O notebook roda sem erros descartando a saída.
+  - 16/12/2026: **aprovada por Rafael** nos quatro itens. `ExperimentEvaluator` generalizado e a avaliação seletiva (com `PRECISION_TARGETS`, `COVERAGE_GRID` e `CI_LEVEL`) foram para `desafio_vde/evaluation.py`; `Predictions` e `predictions_from_scores` para `desafio_vde/modeling/base.py`; o código de `E12` do notebook fica nele até a etapa 2. O notebook passou a importar o pacote.
+- [x] Etapa 2: interface de modelo. No notebook, escrever `CaseData`, `Predictions`, `Model`, `grouped_loo` e `decide`, e envolver a linha de base TF-IDF, `E8 RRF + E1a` e `E12` nessa interface. Conferir que `E12` pela interface dá as mesmas probabilidades LOO, o mesmo limiar e o mesmo `publicacao.csv` (hash) que `fit_reranker` / `classify`.
+  - 16/12/2026: Rafael mandou começar. Etapa escrita no notebook (seções 4 a 8): `CaseData` (com visões sem rótulos guardadas), `guardrails` comum, protocolo `Model`, `ScoreMatrixModel` / `TfidfBaseline` / `E8RrfE1a` / `E12Reranker`, `grouped_loo`, `top1_hits`, `calibrate_threshold`, `nested_folds` (LOO aninhado genérico), `decide` e `classify_with`. As conferências comparam campo a campo com o pacote e com a seção 2 (LOO, limiar, as 100 dobras do LOO aninhado, `publicacao.csv` por hash) e testam que trocar os rótulos de questões de fora não muda as previsões. A seção 7 mede os três modelos pela mesma interface, e a seção 8 lista as escolhas de desenho sugeridas pelo Claude que Rafael decide ao aprovar. O notebook roda sem erros descartando a saída; o pacote não mudou.
+  - 16/12/2026: **Rafael decidiu as escolhas de desenho da etapa**, seguindo as sugestões do Claude, feitas ao comparar as perguntas com o que as Specs 004–006 precisam ([registro](../sugestoes-aceitas.md)): `ids` em `grouped_loo` e `nested_folds`, exigido pela calibração de Platt duplamente aninhada da Spec 004; `fit` muda o modelo e o devolve, com os laços trabalhando numa cópia rasa que usa o mesmo cache sem rótulos (`PerDataCache`); guardrails em `Predictions` pela função comum, com o campo de `fora` só se o `E18` entrar; `predict` sempre em todas as questões; `CaseData` como está; e o lugar de cada peça no pacote ([seção 8 do notebook](../../notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb)). As duas mudanças de código entraram no notebook, com 4 conferências novas (o laço restrito por `ids` não lê rótulos de fora do subconjunto, no LOO e no LOO aninhado; os laços não mudam o modelo de quem chama; as cópias usam o mesmo pool). O notebook roda sem erros descartando a saída; a etapa ainda aguarda Rafael rodá-la.
+  - 16/12/2026: **aprovada por Rafael** depois de rodar o notebook ([resultados](#etapa-2-16122026)). Como na etapa 1, o código foi promovido ao ser aprovado: `CaseData`, `Model`, `take` e `concat` para `desafio_vde/modeling/base.py`; os modelos, `guardrails`, `PerDataCache`, `pair_labels`, `fit_pairwise` e `predict_pairwise` para o novo `desafio_vde/modeling/models.py`; `top1_hits`, `grouped_loo`, `calibrate_threshold`, `nested_folds` e `INNER_FOLDS` para o novo `desafio_vde/modeling/validation.py`; `decide` e `classify_with` para `predict.py`, e `classify` passou a ser `classify_with(E12Reranker(), CaseData(...))`. O notebook passou a importar o pacote; `guardrail`, `e12_loo_predictions` e `e12_nested_folds` da seção 2 ficaram nele como cópias de referência. `fit_reranker` não mudou (vira camada fina na etapa 3).
+- [ ] Etapa 3: registro e comandos. As etapas 1 e 2 já foram promovidas ao serem aprovadas; criar `registry.py`, a opção `--model` em `predict` e `train`, o comando `compare` e o alvo `make comparar`. `fit_reranker` passa a ser uma camada fina sobre `grouped_loo` e `calibrate_threshold`, e `make comparar` mostra log-loss só dos modelos cuja confiança é uma probabilidade (decisões de Rafael de 16/12/2026). Conferir que `make publicacao` continua idêntico, que `make comparar` roda e que o notebook da Spec 004 continua dando as mesmas saídas na etapa 0, e medir o tempo de `make comparar` para a decisão da etapa 4 e para a de um `predict` restrito a algumas questões.
 - [ ] Etapa 4 (opcional): cache das matrizes de escores em `data/interim/`, com chave pelo hash dos dados brutos e dos parâmetros. Só entra se, com o tempo de `make comparar` medido na etapa 3, Rafael decidir que ele é lento demais (decisão de 16/12/2026).
-- [ ] Ao fim: remover as cópias duplicadas (`select_threshold_for_target`, laço LOO de `fit_reranker`), atualizar "State of the code" no `AGENTS.md` e registrar as escolhas de Rafael em [`decisoes.md`](../decisoes.md).
+- [ ] Ao fim: remover as cópias duplicadas (`select_threshold_for_target` nos notebooks novos; o laço LOO de `fit_reranker`, que vira a camada fina da etapa 3), atualizar "State of the code" no `AGENTS.md` e registrar as escolhas de Rafael em [`decisoes.md`](../decisoes.md).
 
 ## Critérios de conclusão
 
@@ -140,6 +145,64 @@ Todas decididas por Rafael em 16/12/2026, seguindo as sugestões do Claude ([reg
 - ~~**Nomes dos modelos no registro:** português ou inglês?~~ **Inglês** (`tfidf-baseline`, `e8-rrf-e1a`, `e12-reranker`), como o resto do código.
 - ~~**`previsao.txt`:** escrito à mão ou gerado do relatório?~~ **Continua escrito à mão**; gerá-lo fica fora do escopo.
 
+As escolhas de desenho da etapa 2 também foram decididas por Rafael em 16/12/2026, seguindo as sugestões do Claude ([registro](../sugestoes-aceitas.md); detalhes na seção 8 do notebook):
+
+- ~~**Laços restritos a um subconjunto?**~~ **Sim:** `ids` em `grouped_loo` e `nested_folds`, padrão as 100 rotuladas, para a calibração de Platt da Spec 004.
+- ~~**`fit` muda o modelo ou devolve um novo?**~~ **Muda e devolve o próprio modelo**; os laços ajustam uma cópia rasa que usa o mesmo cache sem rótulos.
+- ~~**Guardrails no modelo ou só em `decide`?**~~ **Em `Predictions`**, pela função comum `guardrails`; o campo de `fora` só entra se o `E18` (Spec 004) entrar.
+- ~~**`predict` em todas as questões ou em algumas?**~~ **Em todas**; um `predict` restrito só se o tempo de `make comparar` mostrar lentidão.
+- ~~**`CaseData` com visões guardadas?**~~ **Sim, como está.**
+- ~~**Lugar no pacote?**~~ `base.py` (`CaseData`, `Model`, `take`, `concat`), novos `models.py` e `validation.py`, `decide` e `classify_with` em `predict.py`; `fit_reranker` vira camada fina para não quebrar o notebook da Spec 004. Na etapa 3, `make comparar` mostra log-loss dos modelos com probabilidade.
+
 ## Resultados
 
-Nada medido ainda.
+### Etapa 1 (16/12/2026)
+
+Todos os números citados no requisito 2 foram recalculados pelas funções novas e conferem (23 afirmações com `assert` na seção 3 do notebook):
+
+| Medida | Valor | Observação |
+| --- | --- | --- |
+| Linha de base TF-IDF / `E8 RRF + E1a` | `49/92` · `72/92` / `56/92` · `81/92` | 1º colocado · 5 primeiros |
+| `E12` em LOO (`C = 1,0`) | `58/92` · `86/92` | Contra a linha de base: `ganhou = 12`, `perdeu = 3`, `p = 0,035`. Confiança, acertos e bloqueios idênticos aos de `fit_reranker` |
+| Limiar de produção (alvo 95%) | `0,8836` | Igual ao de `fit_reranker` |
+| LOO aninhado, alvo 95% | `22/23 = 95,7%` (23% de cobertura) | 1 erro de tema, 0 `fora`; Wilson `[79,0%, 99,2%]`, exato `[78,1%, 99,9%]` |
+| LOO aninhado, alvo 90% | `22/25 = 88,0%` (25%) | 1 erro de tema, 2 `fora`; Wilson `[70,0%, 95,8%]`; não atinge o alvo |
+| LOO aninhado, alvo 85% | `26/32 = 81,2%` (32%) | 4 erros de tema, 2 `fora`; Wilson `[64,7%, 91,1%]`; não atinge o alvo |
+| Curva risco–cobertura de `E12` (LOO, descritiva) | `19/20 = 95,0%` em 20% de cobertura | Maior cobertura da grade com precisão ≥ 95%; Wilson `[76,4%, 99,1%]` |
+| `publicacao.csv` | `94/559` publicadas (`41/259` banco, `53/300` recentes) | Cobertura com Wilson `[13,9%, 20,1%]`; SHA-256 igual ao de antes da spec |
+
+**Equivalência antes da promoção:** com a referência padrão, o avaliador do notebook deu linhas idênticas campo a campo e conclusão idêntica caractere a caractere às do avaliador do pacote (linha de base e `E8 + E1a`); `binomial_cis` coincidiu com as fórmulas da Spec 001 em 27 pares `(k, n)`.
+
+**Depois da promoção:** o notebook da Spec 001, congelado, foi executado antes e depois da troca de `desafio_vde/evaluation.py`; as 252 saídas (tabelas, conclusões e textos) são idênticas (requisito 6). O notebook desta spec roda sem erros importando o pacote, e `make lint` passa.
+
+### Etapa 2 (16/12/2026)
+
+Rafael rodou o notebook e aprovou a etapa. As 43 conferências passaram (10 de `CaseData`, 4 do protocolo `Model`, 20 de equivalência com o pacote e de vazamento, 9 afirmações citadas recalculadas pela interface):
+
+| Conferência | Resultado |
+| --- | --- |
+| `tfidf-baseline` e `e8-rrf-e1a` pela interface | Mesmos 15 candidatos, escores e bloqueios que as matrizes da seção 1; mesmas linhas do avaliador (`49/92` · `72/92` e `56/92` · `81/92`, com o teste pareado de `E8` contra a linha de base) |
+| `e12-reranker` pela interface | Mesmo LOO (15 candidatos, escores, confiança, bloqueios) que a cópia da seção 2 e que `fit_reranker` (`58/92` · `86/92`); limiar `0,8836` igual; as 100 `FoldSelection` do LOO aninhado idênticas, e a tabela também (`22/23` no alvo de 95%) |
+| `publicacao.csv` por `classify_with` | Igual ao de `predict.classify`, `94/559` publicadas, `0` `fora`, SHA-256 igual ao de antes da spec |
+| Vazamento | Com os rótulos das 5 primeiras questões da `folha_verdade.csv` trocados por `fora`, `E12` ajustado nas outras 95 dá as mesmas previsões para as 659; `grouped_loo` e `nested_folds` restritos às 95 (`ids`) dão as mesmas previsões e dobras |
+| Cópias | Os laços não mudam o modelo de quem chama; as cópias usam o mesmo pool |
+
+**Os três modelos medidos da mesma forma** (seção 7; LOO, 92 questões com tema, teste do sinal contra `e12-reranker`; 2 comparações, cerca de `0,1` esperada com p < 0,05 por acaso):
+
+| Modelo | 1º colocado | 5 primeiros | Contra `e12-reranker` |
+| --- | --- | --- | --- |
+| `e12-reranker` | `58/92` | `86/92` | — |
+| `tfidf-baseline` | `49/92` | `72/92` | ganha 3, perde 12, `p = 0,035` |
+| `e8-rrf-e1a` | `56/92` | `81/92` | ganha 3, perde 5, `p = 0,727` |
+
+**LOO aninhado pela interface** (100 questões; a confiança dos ranqueadores sem rótulos é o escore bruto do 1º colocado):
+
+| Modelo | Alvo 85% | Alvo 90% | Alvo 95% |
+| --- | --- | --- | --- |
+| `e12-reranker` | `26/32 = 81,2%` (4 de tema, 2 `fora`); Wilson `[64,7%, 91,1%]` | `22/25 = 88,0%` (1 de tema, 2 `fora`); Wilson `[70,0%, 95,8%]` | `22/23 = 95,7%` (1 de tema); Wilson `[79,0%, 99,2%]` |
+| `tfidf-baseline` | `32/38 = 84,2%` (6 de tema); Wilson `[69,6%, 92,6%]` | `21/23 = 91,3%` (2 de tema); Wilson `[73,2%, 97,6%]` | `0/2` (2 de tema) |
+| `e8-rrf-e1a` | nenhuma publicada | nenhuma publicada | nenhuma publicada |
+
+**Depois da promoção:** o notebook desta spec roda sem erros importando o pacote (com uma conferência de que as 8 peças vêm dele); `python -m desafio_vde.modeling.predict` gera um `publicacao.csv` com o SHA-256 de antes da spec; os notebooks das Specs 001 e 004 foram executados antes e depois da promoção, com saídas idênticas (252 e 35); e `make lint` passa.
+
+**Leitura do Claude (agente), não é decisão:** a seção 7 mostra que o caminho genérico funciona nos modelos sem rótulos, mas a confiança bruta deles não serve para escolher limiar. A do `e8-rrf-e1a` nunca chega aos alvos com pelo menos 10 publicadas no treino; a da linha de base dá `21/23` a 90% e `0/2` a 95%, instável entre alvos vizinhos. Nada disso sugere trocar o `e12-reranker`.
