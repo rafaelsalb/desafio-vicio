@@ -4,7 +4,12 @@
 
 PROJECT_NAME = desafio-vde
 PYTHON_VERSION = 3.13
-PYTHON_INTERPRETER = uv run python
+# --frozen: install and run exactly the versions pinned in uv.lock. Without it, uv re-resolves
+# the lock whenever the local uv settings differ from those that wrote it (uv.lock was written
+# with a global 7-day exclude-newer) and silently upgrades packages, so `make publicacao` would
+# not reproduce on another machine. Update the lock on purpose with `uv lock`.
+UV_RUN = uv run --frozen
+PYTHON_INTERPRETER = $(UV_RUN) python
 
 #################################################################################
 # COMMANDS                                                                      #
@@ -14,7 +19,7 @@ PYTHON_INTERPRETER = uv run python
 ## Install Python dependencies
 .PHONY: requirements
 requirements:
-	uv sync
+	uv sync --frozen
 
 
 ## Delete all compiled Python files
@@ -27,15 +32,15 @@ clean:
 ## Lint using ruff (use `make format` to do formatting)
 .PHONY: lint
 lint:
-	uv run ruff format --check
-	uv run ruff check
+	$(UV_RUN) ruff format --check
+	$(UV_RUN) ruff check
 
 
 ## Format source code with ruff
 .PHONY: format
 format:
-	uv run ruff check --fix
-	uv run ruff format
+	$(UV_RUN) ruff check --fix
+	$(UV_RUN) ruff format
 
 
 ## Set up Python interpreter environment

@@ -68,7 +68,10 @@ No test suite is configured yet.
 Exploration is in `notebooks/01-eda.ipynb` and `notebooks/02-tfidf-knn.ipynb`. Spec 001 runs in `notebooks/1.0-ra-spec001-modelos-simples.ipynb`, Spec 002 (text cleaning) in `notebooks/1.1-ra-spec002-limpeza-texto.ipynb`. The repository follows the Cookiecutter Data Science (CCDS v2) layout with `desafio_vde/` as the source package and `RAW_DATA_DIR` pointing to `data/raw/`. Approved code reused across notebooks and scripts lives in the package, not in notebooks (see "Notebook first, package after approval"):
 
 - `dataset.py`: loaders for the case files (inactive topics, nullable ids, `;`-separated extras).
+- `evaluation.py`: paired experiment evaluator (`ExperimentEvaluator`, `REFERENCE_NAME`) approved in Spec 001 (Stages 1–2); computes top-k hits, subtheme rate, paired sign tests (`binomtest`) and automatic conclusions.
 - `features.py`: text cleaning approved in Spec 002 (variant L5b). `question_text` cleans HTML, literal `\n`/`\t` and PDF/OCR artifacts by default (`clean=False` gives the pre-Spec 002 text, only to reproduce its L0); `clean_topic_text` and `topic_path` fix topic titles and paths, and `clean_topic_text` is also applied to `assunto_origem`. `normalize` lowercases and strips accents and punctuation.
+- `hierarchy.py`: topic hierarchy matrices (`TopicHierarchy`, `build_hierarchy`), zero-variance-safe standardization/softmax temperature calibration, and parent-backoff rules `E1a` (`lift_to_theme`) and `E1c` (`expected_hit`) approved in Spec 001.
+- `retrieval.py`: lexical retrieval building blocks approved in Spec 001 (`topic_paths`, `subtree_paths` / `E4`, `tfidf_scores`, and Okapi/BM25+ `prepare_bm25_index` / `bm25_scores_from_index` / `bm25_scores` with combined-corpus IDF by default).
 - `scoring.py`: the scoring rule (`is_correct`, `parent_map`, `valid_topics`).
 - `modeling/predict.py`: the regeneration command (`make publicacao`). It loads `data/raw/`, calls `classify`, validates the format against the LEIA-ME and writes `publicacao.csv` at the repository root. `classify` still raises `NotImplementedError`: there is no classifier yet.
 
@@ -78,6 +81,7 @@ Exploration is in `notebooks/01-eda.ipynb` and `notebooks/02-tfidf-knn.ipynb`. S
 
 - **Deliverables:** `publicacao.csv` (one row for each of the 659 questions, `decisao` = `publicar` | `revisar` | `fora`) and `previsao.txt` (predicted precision and coverage with intervals, then the reasoning).
 - **Regeneration:** the repository must have a command that generates `publicacao.csv` from `data/raw/` **without calling a language model**.
+- **Classical machine learning only:** Rafael decided on 15/12/2026 to use only classical machine learning models, with **no LLMs and no semantic embeddings**. This goes further than the regeneration rule, and it applies to every spec. Don't propose options that break it. See `docs/decisoes.md`.
 - **Scoring:** a published theme counts as correct if it is the central theme, an extra theme, or a parent or child of one of them. A sibling subtheme is wrong.
 - **Evaluation set:** the 100 questions in `folha_verdade.csv` are excluded from evaluation. The sample is random and stratified by discipline, so it has the same mix as the evaluated questions, including out-of-taxonomy ones.
 
