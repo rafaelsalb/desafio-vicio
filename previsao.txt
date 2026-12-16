@@ -1,0 +1,34 @@
+precisao_prevista: 0.95
+precisao_intervalo: 0.78-0.99
+cobertura_prevista: 0.17
+cobertura_intervalo: 0.14-0.20
+
+## Como cheguei nos números
+
+### 1. Pipeline de classificação (somente ML clássico, sem LLM e sem embeddings)
+O arquivo `publicacao.csv` é regenerado de forma determinística a partir de `data/raw/` pelo comando `make publicacao` (`uv run --frozen python -m desafio_vde.modeling.predict`), sem chamar nenhum modelo de linguagem:
+- **Limpeza determinística de texto (Spec 002, L5b):** parser HTML seguro (ignorando `<style>`, `<script>` e `<xml>`), desescape de `\n`/`\t`/`\r` literais, correção de artefatos de PDF/OCR e limpeza de títulos/caminhos em `temas.csv`.
+- **Recuperação de candidatos (`E8` + `E1a`):** fusão por *Reciprocal Rank Fusion* (`k = 60` fixo *a priori*) de `BM25 word (1,2)`, `BM25 char_wb (3,5)` (`k1 = 1,2; b = 0,75`, IDF do corpus conjunto) e `TF-IDF char_wb (3,5)` sobre caminhos estendidos pela subárvore (`E4`), com recuo para o tema pai de nível 1 (`E1a`). O pool dos 15 primeiros temas de nível 1 atinge **89/92 (96,7%)** de revocação na folha-verdade.
+- **Reordenador por pares (`E12`):** regressão logística L2 (`C = 1,0` fixo *a priori*, padronizada) sobre 5 atributos genéricos por par `(questão, candidato)`: z-scores por questão de `BM25 word (1,2)`, `BM25 char_wb (3,5)` e `E4 TF-IDF`, suporte lexical bruto de `E4 TF-IDF` e sinal suave de concordância com `disciplina_origem` (`+1` concorda, `0` fora da árvore/vazia, `-1` conflita, agrupando `Direito Penal`, `Penal` e `Direito Penal - Legislação Especial` no mesmo conjunto). Em LOO agrupado por questão nas 100 rotuladas, atinge **58/92** no 1º colocado e **86/92 (93,5%)** nos 5 primeiros, estável em toda a grade `C ∈ {0,1; 0,3; 1,0}` e em LOO aninhado.
+- **Limiar e guardrails de publicação:** o limiar de `publicar` (`p_top1 ≥ 0,8836`) é calibrado exclusivamente sobre as probabilidades fora da amostra (LOO de 100 dobras na `folha_verdade.csv`) para atingir o alvo de 95% de precisão, combinado a guardrails determinísticos de `revisar`.
+
+### 2. Precisão prevista (`0.95`, intervalo `0.78-0.99`)
+- A precisão foi medida em **LOO aninhado rigoroso (100 dobras agrupadas por `question_id`)** sobre **todas as 100 questões rotuladas** (`92` na taxonomia + `8` `fora_da_taxonomia = 1`, em que publicar qualquer questão `fora` conta como erro), com probabilidades internas de seleção de limiar obtidas via `GroupKFold(5)` dentro das 99 questões de treino de cada dobra.
+- Resultado fora da amostra no alvo de 95%: **22/23 = 95,7%** de precisão (**0** erros por `fora_da_taxonomia`, apenas **1** erro de tema), com IC de Wilson 95% de **`[79,0%, 99,2%]`** e IC binomial exato de Clopper–Pearson 95% de **`[78,1%, 99,9%]`**.
+- Adoto a estimativa pontual conservadora de **`0.95`** (abaixo dos `95,7%` medidos) e o intervalo **`0.78-0.99`**, que junta o limite inferior do IC exato de Clopper–Pearson (`78,1%`) ao limite superior do IC de Wilson (`99,2%`), arredondados para duas casas.
+- Esse intervalo mede só a incerteza amostral de $n = 23$ publicações no LOO. Ele não incorpora a ausência de rótulos nas questões recentes (`Q0360–Q0659`), que é um risco à parte (seção 5).
+
+### 3. Cobertura prevista (`0.17`, intervalo `0.14-0.20`)
+- Nas **559 questões avaliadas** (fora da `folha_verdade.csv`), `publicacao.csv` publica exatamente **94/559 = 16,8%** (`0.17`): **41/259 (15,8%)** no banco próprio (`Q0001–Q0359`) e **53/300 (17,7%)** nas provas recentes (`Q0360–Q0659`), sem diferença significativa entre coortes (teste exato de Fisher, `p = 0,5731`).
+- Como o `publicacao.csv` é fixo, a cobertura nas 559 é conhecida exatamente: `94/559 = 16,8%`. O intervalo **`0.14-0.20`** é o IC de Wilson 95% (`[13,9%, 20,1%]`) dessa fração. Ele não expressa incerteza sobre este arquivo, e sim a variação esperada da taxa de publicação numa outra amostra de questões do mesmo tipo. Para comparação, no LOO das 100 rotuladas a cobertura foi de `23/100`.
+
+### 4. Política para `fora` e guardrails de `revisar`
+- **Zero `fora` automáticos:** na avaliação nas 100 rotuladas (`8` `fora` vs. `92` válidas), nenhum escore lexical bruto separou `fora` acima do acaso (`AUROC = 0,507–0,552`; quantis `p05–p15` de `E4` capturaram apenas `1/8` `fora` gerando `6–16/92` falsos `fora`), e `0/8` questões `fora` rotuladas tinham `disciplina_origem` fora da árvore. Por isso, optou-se por não emitir `fora` automático e encaminhar todos os casos duvidosos para `revisar`.
+- **Guardrails de `revisar`:** (1) enunciado com imagem (`Q0641`, cuja confiança textual era `0,98` e seria publicada indevidamente sem o guardrail); (2) as **18** questões com `disciplina_origem` vazia ou fora das 6 denominações da árvore — incluindo todas as **10** questões inéditas de `Direito Penal Militar` (5) e `Direito Processual Penal Militar` (5) em `Q0360–Q0659`; (3) conflito entre `disciplina_origem` conhecida e a disciplina do tema previsto (na etapa 6, questões em conflito tiveram apenas `15,8%` de acerto vs. `65,4%` nas concordantes).
+
+### 5. Risco principal: mudança de coorte (`Q0001–Q0359` vs. `Q0360–Q0659`)
+Todas as 100 questões da `folha_verdade.csv` pertencem ao banco próprio (`Q0001–Q0359`), sem rótulos diretos nas 300 questões recentes (`Q0360–Q0659`). Para mitigar esse risco, uma auditoria sem rótulos da mudança de coorte (pré-etapa 4) orientou o desenho do modelo:
+- `assunto_origem` (`E13`) foi descartado pela deriva severa de vocabulário (`Jaccard = 0,080`, casamento exato com títulos caindo de `66,3%` para `19,7%`);
+- `comando` não recebeu peso separado (`71,9%` preenchido no banco vs. `0,0%` nas recentes);
+- os escores de BM25 entram em `E12` apenas como z-scores por questão, eliminando o deslocamento de comprimento das recentes (`105` vs. `130` palavras);
+- a distribuição final de `p_top1` do `E12` não apresenta deslocamento significativo entre banco e recentes (`KS = 0,044`, Mann-Whitney `p = 0,8648`), e a taxa de publicação nas 559 avaliadas é estável entre coortes (`15,8%` vs. `17,7%`, `p = 0,5731`).

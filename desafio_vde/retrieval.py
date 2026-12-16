@@ -1,19 +1,23 @@
-"""Lexical topic retrieval: TF-IDF cosine, Okapi/BM25+ and subtree indexing (Spec 001, Stage 2).
+"""Lexical topic retrieval: TF-IDF cosine, Okapi/BM25+, subtree indexing and RRF (Spec 001).
 
-Approved by Rafael on 15/12/2026: keeps TF-IDF cosine, BM25 (``word`` and ``char_wb`` with
-combined-corpus IDF by default) and subtree-extended level-1 topics (``E4``) as active blocks.
+Approved by Rafael on 15/12/2026 (Stage 2): keeps TF-IDF cosine, BM25 (``word`` and ``char_wb``
+with combined-corpus IDF by default) and subtree-extended level-1 topics (``E4``) as active blocks.
+Approved on 16/12/2026 (Stage 4): adds Reciprocal Rank Fusion (``rrf_scores``, ``RRF_K = 60``).
 """
 
+from collections.abc import Sequence
 from dataclasses import dataclass
 
 import numpy as np
 import pandas as pd
 from scipy.sparse import csr_matrix
+from scipy.stats import rankdata
 from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 
 from desafio_vde.features import clean_topic_text, topic_path
 
 BM25_DEFAULT: tuple[float, float] = (1.2, 0.75)
+RRF_K: int = 60
 
 
 def topic_paths(candidates: pd.DataFrame) -> list[str]:
@@ -137,3 +141,14 @@ def bm25_scores(
         idf_corpus=idf_corpus,
     )
     return bm25_scores_from_index(index, k1=k1, b=b)
+
+
+def rrf_scores(score_matrices: Sequence[np.ndarray], *, k: int = RRF_K) -> np.ndarray:
+    """E8: Reciprocal Rank Fusion (Cormack et al., 2009) with average-rank tie handling."""
+    if not score_matrices:
+        raise ValueError("score_matrices must not be empty")
+    total = np.zeros_like(score_matrices[0], dtype=float)
+    for scores in score_matrices:
+        ranks = np.apply_along_axis(lambda row: rankdata(-row, method="average"), 1, scores)
+        total += 1.0 / (k + ranks)
+    return total

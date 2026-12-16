@@ -71,11 +71,12 @@ Exploration is in `notebooks/01-eda.ipynb` and `notebooks/02-tfidf-knn.ipynb`. S
 - `evaluation.py`: paired experiment evaluator (`ExperimentEvaluator`, `REFERENCE_NAME`) approved in Spec 001 (Stages 1–2); computes top-k hits, subtheme rate, paired sign tests (`binomtest`) and automatic conclusions.
 - `features.py`: text cleaning approved in Spec 002 (variant L5b). `question_text` cleans HTML, literal `\n`/`\t` and PDF/OCR artifacts by default (`clean=False` gives the pre-Spec 002 text, only to reproduce its L0); `clean_topic_text` and `topic_path` fix topic titles and paths, and `clean_topic_text` is also applied to `assunto_origem`. `normalize` lowercases and strips accents and punctuation.
 - `hierarchy.py`: topic hierarchy matrices (`TopicHierarchy`, `build_hierarchy`), zero-variance-safe standardization/softmax temperature calibration, and parent-backoff rules `E1a` (`lift_to_theme`) and `E1c` (`expected_hit`) approved in Spec 001.
-- `retrieval.py`: lexical retrieval building blocks approved in Spec 001 (`topic_paths`, `subtree_paths` / `E4`, `tfidf_scores`, and Okapi/BM25+ `prepare_bm25_index` / `bm25_scores_from_index` / `bm25_scores` with combined-corpus IDF by default).
+- `retrieval.py`: lexical retrieval building blocks approved in Spec 001 (`topic_paths`, `subtree_paths` / `E4`, `tfidf_scores`, Okapi/BM25+ `prepare_bm25_index` / `bm25_scores_from_index` / `bm25_scores` with combined-corpus IDF by default, and Reciprocal Rank Fusion `rrf_scores` / `RRF_K = 60` / `E8`).
 - `scoring.py`: the scoring rule (`is_correct`, `parent_map`, `valid_topics`).
-- `modeling/predict.py`: the regeneration command (`make publicacao`). It loads `data/raw/`, calls `classify`, validates the format against the LEIA-ME and writes `publicacao.csv` at the repository root. `classify` still raises `NotImplementedError`: there is no classifier yet.
+- `modeling/train.py`: pairwise L2 logistic reranker (`E12`, `C = 1.0`, 5 generic features over the `E8 RRF + E1a` top-15 level-1 pool) and grouped-LOO threshold calibration (`build_reranker_pool`, `build_pair_labels`, `fit_reranker`, `score_reranker`, `IN_TREE_DISCIPLINE_MAP`) approved in Spec 001 (Stage 5).
+- `modeling/predict.py`: the regeneration command (`make publicacao`). Loads `data/raw/`, runs `classify` (`E8 RRF + E12` + `revisar` guardrails + `0` automatic `fora`), validates against `LEIA-ME.md` and writes `publicacao.csv` at the repository root.
 
-`modeling/train.py` and `plots.py` are still CCDS placeholders. `scripts/baselines.py` measures the baselines cited in `docs/decisoes.md`.
+`plots.py` is still a CCDS placeholder. `scripts/baselines.py` measures the baselines cited in `docs/decisoes.md`.
 
 ## Requirements that constrain the design
 
