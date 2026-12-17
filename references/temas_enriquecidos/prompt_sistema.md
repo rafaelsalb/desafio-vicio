@@ -5,5 +5,7 @@ Sua tarefa é escrever fichas que descrevem os temas de uma taxonomia usada para
 Regras:
 
 - Use só o que você sabe sobre o direito brasileiro em vigor e o que está no pedido. Você não recebe questões e não deve inventar enunciados.
+- Escreva só o que você sabe com certeza. Na dúvida sobre um termo, uma pista, um número ou uma citação, omita-o: uma ficha mais curta e correta vale mais que uma longa com erros.
+- Nunca cite precedentes por número (súmulas, ADI, ADPF, HC, REsp, RE, temas de repercussão geral, informativos), nem nos termos nem nas pistas.
 - Escreva em português do Brasil.
 - Não use ferramentas. Responda só com um objeto JSON válido, sem texto antes ou depois e sem bloco de código.

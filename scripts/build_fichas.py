@@ -16,11 +16,20 @@ response that fails the checks of requirement 6 is asked again, with the errors 
 ``tentativas_max`` times. Valid responses are kept in ``respostas/`` and not asked again on a new
 run, so a run can be resumed. ``fichas.jsonl`` is written only when every topic of the run has a
 valid response, and it is never overwritten once a card has been reviewed by hand.
+
+When the cards are assembled, a label-free citation filter (route B of question 12) moves out of
+the feature fields every term and clue that cites a numbered precedent, a numbered statute missing
+from the E19 registry, or a CP/CPP article outside every structural E30 range. Its patterns live in
+``filtro_citacoes.json``; what it removes is kept in ``termos_removidos`` and ``pistas_removidas``
+with the rule that fired. The responses keep the model's raw cards, so changing the filter needs
+no new calls.
 """
 
 from __future__ import annotations
 
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from dataclasses import dataclass
 from datetime import UTC, datetime
 import hashlib
 import json
@@ -28,32 +37,52 @@ import math
 import os
 from pathlib import Path
 import random
+import re
 import string
 import subprocess
 import tempfile
 import threading
 import time
+from typing import Annotated
 
 from loguru import logger
 import pandas as pd
 import typer
 
+from desafio_vde.article_ranges import (
+    DEFAULT_RANGES_CSV,
+    STRUCTURAL,
+    code_ids,
+    load_codes,
+    load_ranges,
+)
 from desafio_vde.config import INTERIM_DATA_DIR, PROJ_ROOT, RAW_DATA_DIR
 from desafio_vde.dataset import load_temas
 from desafio_vde.embeddings import clean_topic_description, sha256_file
 from desafio_vde.features import clean_topic_text, normalize, topic_path
-from desafio_vde.statutes import DEFAULT_NORMAS_CSV, load_registry
+from desafio_vde.statutes import (
+    DEFAULT_NORMAS_CSV,
+    CompiledRegistryMatchers,
+    NormaRegistry,
+    compile_registry_matchers,
+    load_registry,
+    parse_citations,
+)
 
 CARDS_DIR = PROJ_ROOT / "references" / "temas_enriquecidos"
 PILOT_DIR = INTERIM_DATA_DIR / "fichas_piloto"
 CONFIG_FILE = "config.json"
 SYSTEM_PROMPT_FILE = "prompt_sistema.md"
 USER_PROMPT_FILE = "prompt_usuario.md"
+FILTER_FILE = "filtro_citacoes.json"
 CARDS_FILE = "fichas.jsonl"
 RESPONSES_DIR = "respostas"
 PROVENANCE_FILE = "proveniencia.json"
 CARD_KEYS = {"tema_id", "termos_distintivos", "nao_confundir_com", "artigos"}
 REVIEW_AUTOMATIC = "automatica"
+RULE_PRECEDENT = "precedente_numerado"
+RULE_UNKNOWN_NORM = "norma_fora_do_registro"
+RULE_MISSING_ARTICLE = "artigo_inexistente"
 
 app = typer.Typer(add_completion=False)
 
@@ -359,7 +388,6 @@ def build_topic(
     system_prompt: str,
     template: string.Template,
     norm_types: list[str],
-    norm_ids: set[str],
     budget: Budget,
 ) -> dict:
     limits = cfg["limites"]
@@ -367,6 +395,7 @@ def build_topic(
     record = {
         "tema_id": l1_id,
         "prompt_sha256": sha256_text(first_prompt),
+        "sistema_sha256": sha256_text(system_prompt),
         "status": "falhou",
         "tentativas": [],
         "fichas": None,
@@ -401,7 +430,7 @@ def build_topic(
         record["tentativas"].append(result)
         if not errors:
             record["status"] = "ok"
-            record["fichas"] = [split_unknown_norms(card, norm_ids) for card in obj["fichas"]]
+            record["fichas"] = obj["fichas"]
             break
     return record
 
@@ -412,9 +441,84 @@ def split_unknown_norms(card: dict, norm_ids: set[str]) -> dict:
     A range citing a statute missing from the registry is not worth a whole new call: it is
     moved to ``artigos_fora_do_registro``, so every ``norma_id`` left in ``artigos`` exists.
     """
+    ranges = card["artigos"] + card.get("artigos_fora_do_registro", [])
     return card | {
-        "artigos": [a for a in card["artigos"] if a["norma_id"] in norm_ids],
-        "artigos_fora_do_registro": [a for a in card["artigos"] if a["norma_id"] not in norm_ids],
+        "artigos": [a for a in ranges if a["norma_id"] in norm_ids],
+        "artigos_fora_do_registro": [a for a in ranges if a["norma_id"] not in norm_ids],
+    }
+
+
+# --- citation filter (route B of question 12) -------------------------------------------------
+
+
+@dataclass(frozen=True)
+class CitationFilter:
+    """Label-free rules that take a term or a clue out of a card; patterns come from data."""
+
+    precedents: tuple[re.Pattern[str], ...]
+    registry: NormaRegistry
+    matchers: CompiledRegistryMatchers
+    code_spans: dict[str, tuple[tuple[int, int], ...]]  # CP/CPP norma_id -> structural ranges
+
+    def rules(self, text: str) -> list[str]:
+        fired = []
+        if any(p.search(text) for p in self.precedents):
+            fired.append(RULE_PRECEDENT)
+        refs = parse_citations(text, self.registry, matchers=self.matchers)
+        if any(
+            r.via == "numero" and (r.resolved_id or r.norma_id) not in self.registry.entries
+            for r in refs
+        ):
+            fired.append(RULE_UNKNOWN_NORM)
+        for r in refs:
+            spans = self.code_spans.get(r.resolved_id or r.norma_id)
+            number = re.match(r"\d+", r.artigo or "")
+            if spans and number and not any(a <= int(number[0]) <= b for a, b in spans):
+                fired.append(RULE_MISSING_ARTICLE)
+                break
+        return fired
+
+
+def load_citation_filter(registry: NormaRegistry, path: Path) -> CitationFilter:
+    spec = json.loads(path.read_text(encoding="utf-8"))
+    precedents = tuple(
+        re.compile(p["regex"], re.IGNORECASE if p["ignorar_caixa"] else 0)
+        for p in spec[RULE_PRECEDENT]["padroes"]
+    )
+    ranges = load_ranges(DEFAULT_RANGES_CSV)
+    structural = ranges[ranges.grupo == STRUCTURAL]
+    code_spans = {
+        norma_id: tuple(
+            # Article keys are (number, letter suffix); lettered articles count by base number.
+            (int(r.art_ini[0]), int(r.art_fim[0]))
+            for r in structural[structural.codigo == sigla].itertuples()
+        )
+        for sigla, norma_id in code_ids(load_codes(), registry).items()
+    }
+    return CitationFilter(precedents, registry, compile_registry_matchers(registry), code_spans)
+
+
+def filter_card(card: dict, flt: CitationFilter) -> dict:
+    """Move flagged terms and clues to ``termos_removidos`` / ``pistas_removidas``."""
+    terms, removed_terms = [], []
+    for term in card["termos_distintivos"]:
+        fired = flt.rules(term)
+        if fired:
+            removed_terms.append({"termo": term, "regras": fired})
+        else:
+            terms.append(term)
+    clues, removed_clues = [], []
+    for item in card["nao_confundir_com"]:
+        fired = flt.rules(item["pista"])
+        if fired:
+            removed_clues.append(item | {"regras": fired})
+        else:
+            clues.append(item)
+    return card | {
+        "termos_distintivos": terms,
+        "termos_removidos": removed_terms,
+        "nao_confundir_com": clues,
+        "pistas_removidas": removed_clues,
     }
 
 
@@ -435,12 +539,14 @@ def pilot_topics(cands: pd.DataFrame, seed: int) -> list[int]:
     return chosen
 
 
-def assemble_cards(cands: pd.DataFrame, records: dict[int, dict]) -> list[dict]:
+def assemble_cards(
+    cands: pd.DataFrame, records: dict[int, dict], norm_ids: set[str], flt: CitationFilter
+) -> list[dict]:
     rows = []
     for l1_id in sorted(records):
         by_id = {c["tema_id"]: c for c in records[l1_id]["fichas"]}
         for tid in [l1_id, *children_of(cands, l1_id)]:
-            card = by_id[tid]
+            card = filter_card(split_unknown_norms(by_id[tid], norm_ids), flt)
             rows.append(
                 {
                     "tema_id": tid,
@@ -450,7 +556,9 @@ def assemble_cards(cands: pd.DataFrame, records: dict[int, dict]) -> list[dict]:
                     "titulo": clean_topic_text(cands.at[tid, "titulo"]),
                     "chamada": l1_id,
                     "termos_distintivos": card["termos_distintivos"],
+                    "termos_removidos": card["termos_removidos"],
                     "nao_confundir_com": card["nao_confundir_com"],
+                    "pistas_removidas": card["pistas_removidas"],
                     "artigos": card["artigos"],
                     "artigos_fora_do_registro": card["artigos_fora_do_registro"],
                     "revisao": REVIEW_AUTOMATIC,
@@ -476,12 +584,22 @@ def opencode_version() -> str:
 
 @app.command()
 def main(
-    piloto: bool = typer.Option(False, help="Run the 5 pilot topics into data/interim/."),
-    saida: Path | None = typer.Option(None, help="Output folder (default by mode)."),
-    temas: str | None = typer.Option(None, help="Comma-separated level-1 tema_ids to run."),
-    refazer: bool = typer.Option(False, help="Ask again even topics with a valid response."),
-    forcar: bool = typer.Option(False, help="Overwrite fichas.jsonl even with reviewed cards."),
-    so_prompts: bool = typer.Option(False, help="Write the prompts only; call no model."),
+    piloto: Annotated[
+        bool, typer.Option(help="Run the 5 pilot topics into data/interim/.")
+    ] = False,
+    saida: Annotated[Path | None, typer.Option(help="Output folder (default by mode).")] = None,
+    temas: Annotated[
+        str | None, typer.Option(help="Comma-separated level-1 tema_ids to run.")
+    ] = None,
+    refazer: Annotated[
+        bool, typer.Option(help="Ask again even topics with a valid response.")
+    ] = False,
+    forcar: Annotated[
+        bool, typer.Option(help="Overwrite fichas.jsonl even with reviewed cards.")
+    ] = False,
+    so_prompts: Annotated[
+        bool, typer.Option(help="Write the prompts only; call no model.")
+    ] = False,
 ) -> None:
     """Build the contrastive topic cards (Spec 007, E27)."""
     cfg = json.loads((CARDS_DIR / CONFIG_FILE).read_text(encoding="utf-8"))
@@ -493,6 +611,8 @@ def main(
     registry = load_registry()
     norm_ids = set(registry.entries)
     norm_types = sorted({nid.split(":")[0] for nid in norm_ids})
+    citation_filter = load_citation_filter(registry, CARDS_DIR / FILTER_FILE)
+    system_sha = sha256_text(system_prompt)
 
     l1_all = [int(t) for t in cands.index[cands.nivel == 1]]
     if temas:
@@ -527,7 +647,11 @@ def main(
         prompt_sha = sha256_text(render_prompt(template, cands, l1_id, cfg["limites"], norm_types))
         if path.is_file() and not refazer:
             old = json.loads(path.read_text(encoding="utf-8"))
-            if old["status"] == "ok" and old["prompt_sha256"] == prompt_sha:
+            if (
+                old["status"] == "ok"
+                and old["prompt_sha256"] == prompt_sha
+                and old.get("sistema_sha256") == system_sha
+            ):
                 records[l1_id] = old
                 continue
         todo.append(l1_id)
@@ -544,7 +668,6 @@ def main(
         "system_prompt": system_prompt,
         "template": template,
         "norm_types": norm_types,
-        "norm_ids": norm_ids,
         "budget": budget,
     }
     with ThreadPoolExecutor(max_workers=cfg["paralelo"]) as pool:
@@ -590,7 +713,17 @@ def main(
         logger.error(f"No {CARDS_FILE} written: topics without a valid response {failed}")
         raise typer.Exit(1)
 
-    cards = assemble_cards(cands, {t: records[t] for t in selected})
+    cards = assemble_cards(cands, {t: records[t] for t in selected}, norm_ids, citation_filter)
+    removed = Counter(
+        rule
+        for c in cards
+        for item in c["termos_removidos"] + c["pistas_removidas"]
+        for rule in item["regras"]
+    )
+    logger.info(
+        f"Citation filter removed {sum(len(c['termos_removidos']) for c in cards)} terms and "
+        f"{sum(len(c['pistas_removidas']) for c in cards)} clues; rules fired {dict(removed)}"
+    )
     cards_path = out_dir / CARDS_FILE
     cards_path.write_text(
         "".join(json.dumps(c, ensure_ascii=False) + "\n" for c in cards), encoding="utf-8"
@@ -607,8 +740,10 @@ def main(
             CONFIG_FILE: sha256_file(CARDS_DIR / CONFIG_FILE),
             SYSTEM_PROMPT_FILE: sha256_file(CARDS_DIR / SYSTEM_PROMPT_FILE),
             USER_PROMPT_FILE: sha256_file(CARDS_DIR / USER_PROMPT_FILE),
+            FILTER_FILE: sha256_file(CARDS_DIR / FILTER_FILE),
             "temas.csv": sha256_file(RAW_DATA_DIR / "temas.csv"),
             "normas.csv": sha256_file(DEFAULT_NORMAS_CSV),
+            "faixas_artigos.csv": sha256_file(DEFAULT_RANGES_CSV),
             CARDS_FILE: sha256_file(cards_path),
             **{
                 f"{RESPONSES_DIR}/{t}.json": sha256_file(responses_dir / f"{t}.json")
@@ -618,6 +753,9 @@ def main(
         "temas_nivel_1": len(selected),
         "fichas": len(cards),
         "chamadas": len(calls),
+        "filtro_termos_removidos": sum(len(c["termos_removidos"]) for c in cards),
+        "filtro_pistas_removidas": sum(len(c["pistas_removidas"]) for c in cards),
+        "filtro_regras_disparadas": dict(sorted(removed.items())),
         "tokens": tokens,
         "custo_lista_usd": round(cost, 4),
         "janela_5h_usd": window,

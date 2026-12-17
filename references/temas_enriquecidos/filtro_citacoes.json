@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "origem": "Rota B da pergunta 12 da Spec 007: sugestão do Claude, escolhida por Rafael em 17/12/2026. Regras fixadas sem rótulos, a partir das citações erradas que o Claude achou ao ler 2 fichas do primeiro piloto (Súmula 504 do STJ, ADI 1571, Lei 11.713/2008). Sai do campo o termo ou a pista em que alguma regra dispara; o que sai fica em termos_removidos e pistas_removidas, com a regra, para a revisão humana.",
+  "campos": [
+    "termos_distintivos",
+    "nao_confundir_com[].pista"
+  ],
+  "precedente_numerado": {
+    "descricao": "Precedente citado por número: nada offline confere se o número existe e trata do tema, e o piloto errou dois (Súmula 504 do STJ, ADI 1571). Os padrões casam a sigla ou o nome seguido de número; 'habeas corpus' sem número não dispara. 'Tema N' só dispara seguido de STF, STJ, repercussão geral ou repetitivos, porque as pistas citam temas da taxonomia por tema_id.",
+    "padroes": [
+      {
+        "regex": "\\bs[úu]mulas?(?:\\s+vinculantes?)?\\s*(?:n[º°o.]*\\s*)?\\d",
+        "ignorar_caixa": true
+      },
+      {
+        "regex": "\\bSV\\s*(?:n[º°o.]*\\s*)?\\d",
+        "ignorar_caixa": false
+      },
+      {
+        "regex": "\\b(?:ADI|ADC|ADO|ADPF|HC|RHC|REsp|AREsp|EREsp|RE|ARE|AgRg|AgInt|MS|RMS|Rcl|APn|AP|Inq)\\s*(?:n[º°o.]*\\s*)?\\d",
+        "ignorar_caixa": false
+      },
+      {
+        "regex": "\\btema\\s+(?:n[º°o.]*\\s*)?\\d+\\s+(?:d[oa]s?\\s+)?(?:STF|STJ|repercuss[ãa]o|recursos?\\s+repetitivos?)",
+        "ignorar_caixa": true
+      },
+      {
+        "regex": "\\binformativo\\s*(?:n[º°o.]*\\s*)?\\d",
+        "ignorar_caixa": true
+      }
+    ]
+  },
+  "norma_fora_do_registro": {
+    "descricao": "Lei, decreto-lei, lei complementar, decreto, medida provisória ou emenda citada com número (gramática de citações do E19, parse_citations) cujo norma_id, depois da sucessão, não está no registro references/normas/normas.csv. O piloto citou a Lei 11.713/2008 ao lado da 11.719/2008."
+  },
+  "artigo_inexistente": {
+    "descricao": "Artigo citado junto do CP ou do CPP (pela gramática do E19) cujo número não cai em nenhuma faixa estrutural do E30 (references/normas/faixas_artigos.csv). Os artigos com letra contam pelo número base."
+  }
+}

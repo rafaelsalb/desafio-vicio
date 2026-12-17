@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 | --- | --- |
-| Status | Em andamento: etapas 0 e 1a aprovadas por Rafael em 17/12/2026; etapa 1b em andamento (build escrito, a rodar por Rafael). Perguntas em aberto 1–11 respondidas por Rafael em 17/12/2026 |
+| Status | Em andamento: etapas 0 e 1a aprovadas por Rafael em 17/12/2026; etapa 1b em andamento (piloto interrompido em 4/5 temas; prompt mais restrito, filtro de citações e destaques da revisão em escrita, pergunta 12). Perguntas em aberto 1–12 respondidas por Rafael em 17/12/2026; a 13 fica para depois das métricas |
 | Criada em | 17/12/2026 (v1 e v2) |
 | Origem | **v1:** proposta do Claude (Claude Code) em 17/12/2026, a pedido de Rafael, depois da pergunta dele sobre a cobertura baixa (`92/559 = 16,5%` publicadas). **v2 (17/12/2026):** reescrita pelo Claude a pedido de Rafael, a partir de duas fontes: a análise do Antigravity (Gemini), pedida por Rafael, e um conselho de três agentes (Claude Sonnet: estatística e avaliação, RI jurídica e representação dos temas, arquitetura de ML) convocado pelo Claude com autorização de Rafael, com o Claude na presidência. Todas as rotas e valores abaixo são sugestões desses agentes, com o autor indicado em cada uma; nenhuma foi aprovada |
 | Notebook | [`notebooks/1.6-ra-spec007-cobertura.ipynb`](../../notebooks/1.6-ra-spec007-cobertura.ipynb) |
@@ -105,12 +105,15 @@ Aumentar a cobertura com precisão ≥ 95% com um pacote testado uma vez, em vez
      - `nao_confundir_com`: lista de `(tema_id, pista)`, em que a pista diz o que indica este tema e não aquele;
      - `artigos`: lista de `(norma_id, artigo_inicial, artigo_final)`.
    - **Conferência automática:** todo `tema_id` é ativo e da mesma disciplina, todo `norma_id` existe no registro do `E19` e `artigo_inicial ≤ artigo_final`.
+   - **Prompt restrito (rota A da pergunta 12):** os termos e as pistas não trazem número de precedente (súmula, ADI, HC, REsp, tema de repercussão geral, informativo); os termos não citam dispositivos (artigo, parágrafo, inciso, alínea), que ficam só no campo `artigos`, no nível do artigo; os termos são palavras que aparecem num enunciado, não afirmações de doutrina; na dúvida, o modelo omite.
+   - **Filtro de citações sem LLM (rota B da pergunta 12):** aplicado ao montar `fichas.jsonl`, sobre os termos e as pistas, com as regras num arquivo de dados (`references/temas_enriquecidos/filtro_citacoes.json`). Sai o termo ou a pista que (i) cita precedente com número; (ii) cita lei com número que não está no registro do `E19`, pela gramática de citações do `E19`; ou (iii) cita artigo do CP ou do CPP fora de todas as faixas estruturais do `E30`. O que sai vai para `termos_removidos` e `pistas_removidas`, com a regra que o tirou, para a revisão ver e poder devolver. Os limites de quantidade valem para a resposta do modelo, antes do filtro. O filtro não pega erro de conteúdo (um limite de pena errado) nem parágrafo errado em lei sem texto versionado; isso fica para a revisão.
 7. **Sem protótipos nem questões sintéticas** (decisão de Rafael de 17/12/2026, pergunta 4). As fichas não trazem enunciados, então não há filtro de memorização. O risco de o LLM levar para os termos a redação de provas que viu no treino fica coberto pelas conferências sem rótulos por coorte da etapa 1b.
 8. **Revisão humana, como pede o case** (protocolo escolhido por Rafael em 17/12/2026, pela sugestão do Claude).
    - Conferências automáticas em todas as fichas (requisito 6), mais a conferência dos `artigos` contra as faixas oficiais do `E30`.
    - Rafael lê as `109` fichas de nível 1, com atenção ao campo `nao_confundir_com`, que é o que mais mexe na ordenação e o mais sujeito a erro.
    - Rafael lê uma amostra aleatória de `30` fichas de nível 2, estratificada por disciplina na proporção dos temas, com semente fixa. O tamanho foi fixado a priori pelo Claude, sem rótulos, para caber numa sessão de revisão.
    - Cada ficha registra o estado da revisão (`automatica`, `lida` ou `corrigida`) e a data; o que for corrigido à mão fica no próprio arquivo de dados.
+   - **Destaques para a leitura (rota E da pergunta 12):** o notebook lista, por ficha a ler, os termos e as pistas com número, citação de norma ou de dispositivo (os pontos em que o piloto errou) e o que o filtro tirou, para a leitura começar por eles.
 9. **Faixas oficiais sem LLM (`E30`).** O texto oficial do CP (Decreto-Lei 2.848/1940) e do CPP (Decreto-Lei 3.689/1941) é baixado uma vez, com fonte, data e SHA-256, para `references/normas/`. Fonte escolhida por Rafael em 17/12/2026 (pergunta 3): o texto compilado do Planalto (`del2848compilado` e `del3689compilado`). O download em si é confirmado com Rafael quando a etapa 1a começar.
    - Os títulos, capítulos e seções viram faixas de artigos.
    - As faixas são ligadas aos temas pelo texto normalizado do cabeçalho contra o título do tema, como o `link_to_topics` do `E19`, sem rótulos e sem `tema_id` no código Python.
@@ -149,7 +152,8 @@ As faixas oficiais vêm primeiro, porque a revisão das fichas as usa para confe
       - o `opencode` toma a pasta do projeto da variável `PWD`, não da pasta corrente; o script define `PWD` e confere, na sessão exportada, que ela rodou na pasta vazia com o agente sem ferramentas;
       - o `glm-5.3` gasta muito raciocínio: ~13–15 mil tokens e ~2,5 min por chamada, ~US$ 0,07 em preço de lista para 3 fichas. Isso projeta ~US$ 9 para o build completo, acima da estimativa da pergunta 9, mas ainda dentro da janela de US$ 40. O teto foi revisto para US$ 30, o paralelismo para 8 e o tempo limite por chamada para 30 min; o piloto refaz a projeção.
     - **Saída:** `fichas.jsonl` (uma linha por ficha, com o estado da revisão do requisito 8), `respostas/` (texto bruto, sessão, tokens e tempo de cada chamada) e `proveniencia.json` (modelo devolvido pela sessão, versão do `opencode`, SHA-256 dos prompts, da configuração, dos dados de entrada e das saídas).
-  - **Conferências:** as automáticas do requisito 6, a concordância dos `artigos` com as faixas do `E30` e a revisão do requisito 8.
+  - **Piloto interrompido e correções (17/12/2026, pergunta 12):** o primeiro piloto foi interrompido depois de `4/5` temas, todos válidos na 1ª tentativa. Na leitura de duas fichas, o Claude achou citações erradas com aparência correta (Súmula 504 do STJ, que é de direito civil; ADI 1571 no lugar da Súmula Vinculante 24; Lei 11.713/2008 ao lado da 11.719/2008; evasão de divisas atribuída à Lei 8.383/91) e erros de conteúdo (pena mínima de 1 ano como requisito do rito sumário; § 2º no lugar do § 4º no art. 1º da Lei 9.613/98). Rafael escolheu as rotas A, B e E (requisitos 6 e 8); o piloto roda de novo com o prompt novo antes do build completo. As respostas antigas não são reaproveitadas, porque o SHA-256 dos prompts mudou.
+  - **Conferências:** as automáticas do requisito 6, o filtro de citações (contagem do que saiu, por regra), a concordância dos `artigos` com as faixas do `E30` e a revisão do requisito 8.
   - **Conferências sem rótulos nas `659`, por coorte:** concentração do 1º colocado de um BM25 só sobre o campo das fichas (HHI, temas com mais de 10% das questões), como no `E23`.
   - **Tabela de custo:** tempo e custo do build.
 
@@ -204,7 +208,7 @@ Uma etapa por vez. A spec é uma proposta: Rafael decide se a aprova e indica qu
 
 ## Perguntas em aberto
 
-Rafael respondeu as perguntas 1 a 11 em 17/12/2026 (registro em `Resultados`):
+Rafael respondeu as perguntas 1 a 12 em 17/12/2026 (registro em `Resultados`); a 13 está em aberto:
 
 1. ~~**Liberar LLM no build das fichas (`E27`)?**~~ **Sim**, só no build, com modelo forte por API paga, versão fixada e teto de gasto rígido (sugestão do Claude). A API paga foi trocada pela assinatura do OpenCode Go na pergunta 9.
 2. ~~**Regra de entrada do `E31`?**~~ **(b):** `α = 0,05` numa comparação, com a salvaguarda no 1º colocado (sugestão do Claude).
@@ -216,6 +220,10 @@ Rafael respondeu as perguntas 1 a 11 em 17/12/2026 (registro em `Resultados`):
 8. ~~**Ordem?**~~ **Construção dos dados primeiro** (sugestão dos membros de ML e de RI e do Claude).
 10\. ~~**Leitura da tabela `disciplina_origem` → código do requisito 9?**~~ **Ampliada** (Rafael, 17/12/2026, pela sugestão do Claude). Contexto da pergunta: o requisito escrevia `Penal` → CP e `Processo Penal` → CPP, mas `disciplina_origem` traz `Penal` (27 questões) e `Direito Penal` (279), `Processo Penal` (246) e `Direito Processual Penal` (1). Opções: *literal*, só os valores `Penal` e `Processo Penal`; *ampliada*, também `Direito Penal` e `Direito Processual Penal`, os sinônimos que o `IN_TREE_DISCIPLINE_MAP` da Spec 001 já trata assim. O Claude sugeriu a ampliada, porque a literal deixa de fora a maior parte das questões de Penal. A seção 6a do notebook conta as duas, a literal só para comparação.
 11\. ~~**Variante das faixas do `E30` que o `E31` usa?**~~ **Estrutural + rubricas** (Rafael, 17/12/2026, pela sugestão do Claude). A escolha era entre *estrutural* (títulos, capítulos e seções, como escreve o requisito 9) e *estrutural + rubricas* (os títulos curtos antes dos artigos, como `Homicídio simples`, que alcançam temas de nível 2 que nenhum capítulo nomeia). Na etapa 1a, a variante com rubricas ligou `121/183` temas do CP (contra `61/183`) e `45/137` do CPP (contra `44/137`), e alcançou `47/659` questões (contra `44/659`).
+
+13\. **As pistas entram nos atributos do `E27`?** (em aberto; Rafael, 17/12/2026, deixou para depois, caso as métricas não satisfaçam). O requisito 3 diz "campo da ficha" (BM25) e "texto da ficha" (denso), sem dizer se as pistas de `nao_confundir_com` entram. Por construção, a pista de uma ficha traz o vocabulário do tema vizinho ("Lei 9.099, transação penal → sumaríssimo", na ficha do sumário), e nem o BM25 nem o e5 leem a negação, então esse vocabulário contaria a favor do tema errado. Opções levantadas pelo Claude: (a) só os termos nos dois atributos (sugestão do Claude, sem rótulos); (b) termos no BM25 e termos + pistas no denso; (c) termos + pistas nos dois. Observação do Claude: a etapa 2 precisa de uma leitura fixada antes de rodar; trocar de leitura depois de ver as métricas é uma segunda comparação, fora do requisito 2, a declarar como viés de seleção (requisito 6 da Spec 004).
+
+12\. ~~**Como corrigir as citações erradas das fichas do piloto?**~~ **A + B + E** (Rafael, 17/12/2026, pela sugestão do Claude): prompt mais restrito (A), filtro de citações sem LLM (B) e destaques na revisão humana (E); ver requisitos 6 e 8. Opções em aberto para uma próxima spec: (C) pôr no prompt o texto dos artigos do CP e do CPP ligados ao tema pelo `E30`; (D) segunda passada do LLM conferindo as fichas, não recomendada pelo Claude por dobrar o gasto e repetir os pontos cegos do mesmo modelo.
 
 9\. ~~**Modelo e teto de gasto do build do `E27`?**~~ **`opencode-go/glm-5.3` (variante `default`) pelo OpenCode Go, chamado pelo CLI `opencode run`; o teto é a assinatura de US$ 10/mês com o saldo avulso desligado, e o build completo tem de caber numa janela de 5 h** (Rafael, 17/12/2026). Como se chegou aí:
    - **Sugestão inicial do Claude, recusada por Rafael pelo custo:** Claude Opus 5.5 pela API da Anthropic, com Batch, ~US$ 8 por build e teto de US$ 40.
@@ -244,6 +252,9 @@ Rafael respondeu as perguntas 1 a 11 em 17/12/2026 (registro em `Resultados`):
 - **17/12/2026:** recusou o build das fichas por API paga (Claude Opus 5.5, sugestão do Claude), por não ter verba para isso, e preferiu o OpenCode Go (pergunta 9).
 - **17/12/2026:** exigiu que o build completo caiba numa janela de 5 h do OpenCode Go e fique pronto o mais rápido possível (pergunta 9).
 - **17/12/2026:** escolheu `opencode-go/glm-5.3` para o build das fichas, pela sugestão do Claude, e mandou escrever a etapa 1b (pergunta 9).
+- **17/12/2026:** mandou o Claude rodar o piloto das fichas, que parou depois de `4/5` temas.
+- **17/12/2026:** escolheu as rotas A (prompt restrito), B (filtro de citações sem LLM) e E (destaques na revisão), pela sugestão do Claude, contra as citações erradas vistas no piloto; C e D ficam em aberto (pergunta 12).
+- **17/12/2026:** rodou-se o novo piloto (`5/5` temas válidos na 1ª tentativa); Rafael perguntou se os erros de conteúdo das fichas afetam as métricas e deixou para depois, caso as métricas não satisfaçam, a decisão sobre as pistas entrarem nos atributos do `E27` (pergunta 13).
 
 ### Resultados medidos
 
