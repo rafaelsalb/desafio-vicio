@@ -323,12 +323,32 @@ def call_model(prompt: str, title: str, cfg: dict, system_prompt: str) -> dict:
         if export.returncode != 0:
             raise RuntimeError(f"opencode session export falhou: {export.stderr[-2000:]}")
         session = json.loads(export.stdout)
-    if session["info"].get("agent") != cfg["agente"]:
-        raise RuntimeError(f"a sessão usou o agente {session['info'].get('agent')!r}")
     ran_in = str(Path(session["info"]["location"]["directory"]).resolve())
     if ran_in != tmp:
         raise RuntimeError(f"a sessão rodou em {ran_in}, não na pasta vazia {tmp}")
+    return {
+        "session_id": session_id,
+        "inicio_utc": started.isoformat(timespec="seconds"),
+        "segundos": round(time.perf_counter() - t0, 1),
+    } | parse_session(session, cfg)
+
+
+def parse_session(session: dict, cfg: dict) -> dict:
+    """Answer text, tokens, model and transport errors of one exported ``opencode`` session.
+
+    When the provider drops a stream, ``opencode`` keeps the failed attempt as an assistant
+    message with ``finish == "error"`` and no ``tokens``, then retries inside the same session.
+    The answer is the text of the last message that did not fail; the tokens are summed over
+    the messages that have them (the session total counts the same ones), and the failed
+    attempts are listed in ``erros_transporte``. Their consumption is not measured.
+    """
+    if session["info"].get("agent") != cfg["agente"]:
+        raise RuntimeError(f"a sessão usou o agente {session['info'].get('agent')!r}")
     assistant = [m for m in session["messages"] if m.get("type") == "assistant"]
+    failed = [m for m in assistant if m.get("finish") == "error"]
+    answered = [m for m in assistant if m.get("finish") != "error"]
+    if not answered:
+        raise RuntimeError(f"nenhuma resposta sem erro: {[m.get('error') for m in failed]}")
     models = sorted(
         {
             f"{m['model']['providerID']}/{m['model']['id']}#{m['model']['variant']}"
@@ -336,19 +356,20 @@ def call_model(prompt: str, title: str, cfg: dict, system_prompt: str) -> dict:
         }
     )
     tokens = session["info"]["tokens"]
-    summed = {k: sum(m["tokens"][k] for m in assistant) for k in ("input", "output", "reasoning")}
+    metered = [m for m in assistant if "tokens" in m]
+    summed = {k: sum(m["tokens"][k] for m in metered) for k in ("input", "output", "reasoning")}
     if any(summed[k] != tokens[k] for k in summed):
         raise RuntimeError(f"a sessão tem chamadas fora do agente: {tokens} vs {summed}")
     text = "".join(
-        part["text"] for m in assistant for part in m.get("content", []) if part["type"] == "text"
+        part["text"] for part in answered[-1].get("content", []) if part["type"] == "text"
     )
     return {
-        "session_id": session_id,
         "modelos": models,
         "desfecho": session["info"].get("outcome"),
-        "inicio_utc": started.isoformat(timespec="seconds"),
-        "segundos": round(time.perf_counter() - t0, 1),
         "tokens": tokens,
+        "erros_transporte": [
+            str((m.get("error") or {}).get("message", m.get("error")))[:500] for m in failed
+        ],
         "texto": text,
     }
 
@@ -408,8 +429,9 @@ def build_topic(
         prompt = render_prompt(template, cands, l1_id, limits, norm_types, errors or None)
         try:
             result = call_model(prompt, f"fichas-{l1_id}-{attempt}", cfg, system_prompt)
-        except (RuntimeError, subprocess.TimeoutExpired, json.JSONDecodeError) as exc:
-            record["tentativas"].append({"erros": [f"chamada falhou: {exc}"[:2000]]})
+        except (RuntimeError, subprocess.TimeoutExpired, ValueError, KeyError, TypeError) as exc:
+            # Any failure of one call is recorded and retried; it must never stop the whole run.
+            record["tentativas"].append({"erros": [f"chamada falhou: {exc!r}"[:2000]]})
             continue
         cost = list_price_usd(result["tokens"], cfg["precos_lista_usd_por_milhao"])
         budget.add(cost)
@@ -424,7 +446,7 @@ def build_topic(
         try:
             obj = parse_response(result["texto"])
             errors = validate_cards(obj, cands, l1_id, limits)
-        except ValueError as exc:  # json.JSONDecodeError is a ValueError
+        except (ValueError, TypeError) as exc:  # json.JSONDecodeError is a ValueError
             obj, errors = None, [f"JSON inválido: {exc}"]
         result["erros"] = errors
         record["tentativas"].append(result)
@@ -673,7 +695,13 @@ def main(
     with ThreadPoolExecutor(max_workers=cfg["paralelo"]) as pool:
         futures = {pool.submit(build_topic, l1_id, **kwargs): l1_id for l1_id in todo}
         for done, future in enumerate(as_completed(futures), start=1):
-            record = future.result()
+            try:
+                record = future.result()
+            except BaseException:
+                # A bug outside the per-call handling: stop opening calls at once, instead of
+                # letting the pool spend the allowance on answers nobody will save.
+                pool.shutdown(wait=False, cancel_futures=True)
+                raise
             write_json(responses_dir / f"{record['tema_id']}.json", record)
             records[record["tema_id"]] = record
             tries = len(record["tentativas"])
@@ -753,6 +781,7 @@ def main(
         "temas_nivel_1": len(selected),
         "fichas": len(cards),
         "chamadas": len(calls),
+        "erros_transporte": sum(len(a.get("erros_transporte", [])) for a in calls),
         "filtro_termos_removidos": sum(len(c["termos_removidos"]) for c in cards),
         "filtro_pistas_removidas": sum(len(c["pistas_removidas"]) for c in cards),
         "filtro_regras_disparadas": dict(sorted(removed.items())),
