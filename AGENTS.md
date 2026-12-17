@@ -85,6 +85,16 @@ Rebuild the versioned `intfloat/multilingual-e5-small` embedding matrices (`refe
 make embeddings
 ```
 
+Build the contrastive topic cards of Spec 007 (`E27`) with an LLM, at build time only, through the `opencode` CLI (OpenCode Go, `opencode-go/glm-5.3`; values and prompts in `references/temas_enriquecidos/`). Run the 5-topic pilot first (into `data/interim/fichas_piloto/`), then the full build (resumable; never overwrites hand-reviewed cards). Both are Rafael's to run, since they use his Go allowance:
+
+```bash
+make fichas-piloto
+```
+
+```bash
+make fichas
+```
+
 No test suite is configured yet.
 
 ## State of the code

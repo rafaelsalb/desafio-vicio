@@ -80,6 +80,16 @@ normas: requirements
 faixas: requirements
 	$(PYTHON_INTERPRETER) scripts/build_faixas.py
 
+## Pilot of the topic cards (E27): 5 topics into data/interim/fichas_piloto/ (calls opencode)
+.PHONY: fichas-piloto
+fichas-piloto: requirements
+	$(PYTHON_INTERPRETER) scripts/build_fichas.py --piloto
+
+## Build the topic cards (E27) in references/temas_enriquecidos/ (calls opencode; resumable)
+.PHONY: fichas
+fichas: requirements
+	$(PYTHON_INTERPRETER) scripts/build_fichas.py
+
 ## Build versioned embedding matrices in references/embeddings/ (CPU, isolated group)
 .PHONY: embeddings
 embeddings:

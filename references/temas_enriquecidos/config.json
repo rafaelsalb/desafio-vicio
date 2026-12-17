@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "modelo": "opencode-go/glm-5.3",
+  "variante": "default",
+  "agente": "fichas",
+  "precos_lista_usd_por_milhao": {
+    "entrada": 1.4,
+    "entrada_cache": 0.26,
+    "saida": 4.4,
+    "fonte": "https://opencode.ai/inference/go/v1/models (glm-5.3, cost.text)",
+    "consultado_em": "2026-12-17"
+  },
+  "janela_5h_usd": 40.0,
+  "janela_5h_origem": "glm-5.3: go.monthly_usage.go = 200 USD (lista de modelos, 17/12/2026) x 20% por janela de 5 h (https://opencode.ai/docs/go/)",
+  "teto_usd": 30.0,
+  "teto_origem": "A priori (Claude, 17/12/2026), revisto depois de um teste de fumaça sem rótulos (1 tema, 3 fichas): o glm-5.3 gastou ~13–15 mil tokens de raciocínio e ~0,07 USD por chamada, o que projeta ~9 USD para as 371 fichas, mais as novas tentativas. 30 USD é 75% da janela de 5 h; o build para de abrir chamadas novas quando o custo estimado passa do teto",
+  "paralelo": 8,
+  "paralelo_origem": "A priori (Claude, 17/12/2026): o teste de fumaça levou ~2,5 min por chamada; com 8 ao mesmo tempo, as 109 terminam em cerca de meia hora. O OpenCode monitora o tráfego do Go contra abuso, então o paralelismo fica moderado; chamadas que falham são refeitas",
+  "tentativas_max": 3,
+  "timeout_s": 1800,
+  "limites": {
+    "termos_min": 5,
+    "termos_max": 15,
+    "confundir_min": 1,
+    "confundir_max": 5,
+    "artigos_max": 10
+  },
+  "limites_origem": "A priori (Claude, 17/12/2026), sem rótulos: termos suficientes para um campo BM25 sem virar lista genérica; até 5 vizinhos confundíveis; até 10 faixas de artigos por ficha",
+  "piloto": {
+    "semente": 20261217,
+    "regra": "um tema de nível 1 por disciplina, sorteado com a semente, mais o tema de nível 1 com mais subtemas (a resposta mais longa)"
+  },
+  "timeout_origem": "A priori: o teste de fumaça levou ~2,5 min por chamada com 3 fichas; o tema com mais subtemas tem 17"
+}

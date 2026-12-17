@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 | --- | --- |
-| Status | Em andamento: etapas 0 e 1a aprovadas por Rafael em 17/12/2026; próxima, etapa 1b, depende da pergunta 9. Perguntas em aberto 1–8, 10 e 11 respondidas por Rafael em 17/12/2026; 9 em aberto |
+| Status | Em andamento: etapas 0 e 1a aprovadas por Rafael em 17/12/2026; etapa 1b em andamento (build escrito, a rodar por Rafael). Perguntas em aberto 1–11 respondidas por Rafael em 17/12/2026 |
 | Criada em | 17/12/2026 (v1 e v2) |
 | Origem | **v1:** proposta do Claude (Claude Code) em 17/12/2026, a pedido de Rafael, depois da pergunta dele sobre a cobertura baixa (`92/559 = 16,5%` publicadas). **v2 (17/12/2026):** reescrita pelo Claude a pedido de Rafael, a partir de duas fontes: a análise do Antigravity (Gemini), pedida por Rafael, e um conselho de três agentes (Claude Sonnet: estatística e avaliação, RI jurídica e representação dos temas, arquitetura de ML) convocado pelo Claude com autorização de Rafael, com o Claude na presidência. Todas as rotas e valores abaixo são sugestões desses agentes, com o autor indicado em cada uma; nenhuma foi aprovada |
 | Notebook | [`notebooks/1.6-ra-spec007-cobertura.ipynb`](../../notebooks/1.6-ra-spec007-cobertura.ipynb) |
@@ -97,7 +97,7 @@ Aumentar a cobertura com precisão ≥ 95% com um pacote testado uma vez, em vez
 
    A escolha desta rota veio depois de ver os resultados nos mesmos 100 rótulos; o viés de seleção é declarado (requisito 6 da Spec 004).
 4. **Código dos atributos reproduzido antes de combinar.** O código de `E20`, `E21`, `E23`, `E25` e `E26` está nos notebooks `1.4` e `1.5`, não no pacote. O notebook copia esse código e reproduz, por `assert`, o 1º colocado e o log-loss que as Specs 005–006 registraram para cada atributo isolado.
-5. **LLM só no build, nunca na decisão (`E27`).** Um comando separado, com grupo de dependências isolado (como o `make embeddings`), chama o LLM e grava as fichas em `references/temas_enriquecidos/`, com modelo e versão, prompt, data e SHA-256 de cada arquivo. `make publicacao` lê os arquivos e não chama modelo nenhum.
+5. **LLM só no build, nunca na decisão (`E27`).** Um comando separado (`make fichas`) chama o LLM e grava as fichas em `references/temas_enriquecidos/`, com modelo e versão, prompt, data e SHA-256 de cada arquivo. `make publicacao` lê os arquivos e não chama modelo nenhum. Desde a pergunta 9 (17/12/2026), o LLM é chamado pelo CLI `opencode` (OpenCode Go), não por um SDK; o comando não acrescenta dependência Python, então não precisa do grupo isolado que o `make embeddings` usa.
 6. **O que o LLM vê e o que devolve.**
    - **Entrada:** só `temas.csv`. É uma chamada por tema de nível 1, com o título e o caminho dele, os títulos dos filhos, os títulos dos outros temas de nível 1 da mesma disciplina e as descrições com texto próprio que houver. Nunca `questoes.jsonl`, `folha_verdade.csv`, `assunto_origem` ou `disciplina_origem`.
    - **Saída:** uma ficha para o tema de nível 1 e uma para cada filho, com três campos:
@@ -140,7 +140,15 @@ As faixas oficiais vêm primeiro, porque a revisão das fichas as usa para confe
   - **Build:** download versionado do texto compilado do Planalto, extração das faixas, ligação aos temas e resolução do "art. N" sem lei (requisito 9).
   - **Conferências sem rótulos:** temas ligados por lei e questões alcançadas, por coorte.
 - **1b, `E27`, fichas contrastivas (LLM liberado por Rafael só no build, em 17/12/2026):**
-  - **Build:** `109` chamadas, uma por tema de nível 1 (requisito 6), com modelo, versão e teto de gasto fixados antes (pergunta 9).
+  - **Build:** `109` chamadas, uma por tema de nível 1 (requisito 6), com `opencode-go/glm-5.3` pelo OpenCode Go (pergunta 9). Detalhes:
+    - **Valores fixados antes:** modelo, variante, preços de lista, janela de 5 h, teto, paralelismo, tentativas e limites dos campos ficam em `references/temas_enriquecidos/config.json`, e os prompts em `prompt_sistema.md` e `prompt_usuario.md` na mesma pasta, todos versionados antes do build.
+    - **Isolamento:** cada chamada roda numa pasta temporária vazia, com um agente sem ferramentas (permissões e políticas `deny`), para que o modelo veja só o prompt montado a partir de `temas.csv`. O Claude conferiu em 17/12/2026, com um arquivo plantado na pasta, que o agente não consegue lê-lo.
+    - **Piloto primeiro:** `make fichas-piloto` roda `5` temas (um por disciplina, sorteado com semente fixa, mais o tema com mais subtemas, que testa a resposta mais longa) em `data/interim/fichas_piloto/`, e projeta o custo do build completo contra a janela de 5 h. Depois, `make fichas` roda os `109`.
+    - **Validação e novas tentativas:** cada resposta passa pelas conferências automáticas do requisito 6 e pelos limites dos campos; se falhar, a chamada é refeita até o número máximo de tentativas, com os erros anexados ao prompt. Respostas válidas não são refeitas numa nova execução. Uma faixa de artigos com `norma_id` fora do registro do `E19` não provoca nova chamada: sai de `artigos` e fica em `artigos_fora_do_registro`, de modo que todo `norma_id` em `artigos` existe no registro.
+    - **Teste de fumaça (Claude, 17/12/2026, sem rótulos):** uma chamada real num tema de Criminologia com 2 subtemas, numa pasta temporária, só para conferir o comando; as fichas foram descartadas. Mostrou dois pontos que mudaram o plano:
+      - o `opencode` toma a pasta do projeto da variável `PWD`, não da pasta corrente; o script define `PWD` e confere, na sessão exportada, que ela rodou na pasta vazia com o agente sem ferramentas;
+      - o `glm-5.3` gasta muito raciocínio: ~13–15 mil tokens e ~2,5 min por chamada, ~US$ 0,07 em preço de lista para 3 fichas. Isso projeta ~US$ 9 para o build completo, acima da estimativa da pergunta 9, mas ainda dentro da janela de US$ 40. O teto foi revisto para US$ 30, o paralelismo para 8 e o tempo limite por chamada para 30 min; o piloto refaz a projeção.
+    - **Saída:** `fichas.jsonl` (uma linha por ficha, com o estado da revisão do requisito 8), `respostas/` (texto bruto, sessão, tokens e tempo de cada chamada) e `proveniencia.json` (modelo devolvido pela sessão, versão do `opencode`, SHA-256 dos prompts, da configuração, dos dados de entrada e das saídas).
   - **Conferências:** as automáticas do requisito 6, a concordância dos `artigos` com as faixas do `E30` e a revisão do requisito 8.
   - **Conferências sem rótulos nas `659`, por coorte:** concentração do 1º colocado de um BM25 só sobre o campo das fichas (HHI, temas com mais de 10% das questões), como no `E23`.
   - **Tabela de custo:** tempo e custo do build.
@@ -196,9 +204,9 @@ Uma etapa por vez. A spec é uma proposta: Rafael decide se a aprova e indica qu
 
 ## Perguntas em aberto
 
-Rafael respondeu as perguntas 1 a 8 da v2, a 10 e a 11 em 17/12/2026 (registro em `Resultados`):
+Rafael respondeu as perguntas 1 a 11 em 17/12/2026 (registro em `Resultados`):
 
-1. ~~**Liberar LLM no build das fichas (`E27`)?**~~ **Sim**, só no build, com modelo forte por API paga, versão fixada e teto de gasto rígido (sugestão do Claude).
+1. ~~**Liberar LLM no build das fichas (`E27`)?**~~ **Sim**, só no build, com modelo forte por API paga, versão fixada e teto de gasto rígido (sugestão do Claude). A API paga foi trocada pela assinatura do OpenCode Go na pergunta 9.
 2. ~~**Regra de entrada do `E31`?**~~ **(b):** `α = 0,05` numa comparação, com a salvaguarda no 1º colocado (sugestão do Claude).
 3. ~~**Faixas oficiais (`E30`)?**~~ **Sim**, do texto compilado do Planalto. O "art. N" sem lei é resolvido pela `disciplina_origem` (`Penal` → CP, `Processo Penal` → CPP), só quando a questão não cita outra lei e nunca em Legislação Especial (sugestão do Claude).
 4. ~~**Protótipos?**~~ **Nenhum** (sugestão do membro de RI e do Claude).
@@ -209,9 +217,11 @@ Rafael respondeu as perguntas 1 a 8 da v2, a 10 e a 11 em 17/12/2026 (registro e
 10\. ~~**Leitura da tabela `disciplina_origem` → código do requisito 9?**~~ **Ampliada** (Rafael, 17/12/2026, pela sugestão do Claude). Contexto da pergunta: o requisito escrevia `Penal` → CP e `Processo Penal` → CPP, mas `disciplina_origem` traz `Penal` (27 questões) e `Direito Penal` (279), `Processo Penal` (246) e `Direito Processual Penal` (1). Opções: *literal*, só os valores `Penal` e `Processo Penal`; *ampliada*, também `Direito Penal` e `Direito Processual Penal`, os sinônimos que o `IN_TREE_DISCIPLINE_MAP` da Spec 001 já trata assim. O Claude sugeriu a ampliada, porque a literal deixa de fora a maior parte das questões de Penal. A seção 6a do notebook conta as duas, a literal só para comparação.
 11\. ~~**Variante das faixas do `E30` que o `E31` usa?**~~ **Estrutural + rubricas** (Rafael, 17/12/2026, pela sugestão do Claude). A escolha era entre *estrutural* (títulos, capítulos e seções, como escreve o requisito 9) e *estrutural + rubricas* (os títulos curtos antes dos artigos, como `Homicídio simples`, que alcançam temas de nível 2 que nenhum capítulo nomeia). Na etapa 1a, a variante com rubricas ligou `121/183` temas do CP (contra `61/183`) e `45/137` do CPP (contra `44/137`), e alcançou `47/659` questões (contra `44/659`).
 
-Ainda em aberto:
-
-9. **Modelo e teto de gasto do build do `E27`**, a decidir antes da etapa 1b: qual modelo e versão exatos por API e qual o teto. Sugestão do Claude: fixar os dois quando a etapa 1b for escrita, com uma estimativa de tokens das `109` chamadas.
+9\. ~~**Modelo e teto de gasto do build do `E27`?**~~ **`opencode-go/glm-5.3` (variante `default`) pelo OpenCode Go, chamado pelo CLI `opencode run`; o teto é a assinatura de US$ 10/mês com o saldo avulso desligado, e o build completo tem de caber numa janela de 5 h** (Rafael, 17/12/2026). Como se chegou aí:
+   - **Sugestão inicial do Claude, recusada por Rafael pelo custo:** Claude Opus 5.5 pela API da Anthropic, com Batch, ~US$ 8 por build e teto de US$ 40.
+   - **Rota escolhida por Rafael:** OpenCode Go, que ele preferiu, com o build cabendo numa janela de 5 h, o mais rápido possível.
+   - **Modelo, sugestão do Claude escolhida por Rafael:** `glm-5.3`. A janela de 5 h é 20% do limite mensal de cada modelo, e o de `glm-5.3` é US$ 200 no plano Go, o que dá US$ 40 por janela. Um build completo custa ~US$ 3,24 em preço de lista, `8%` da janela. As alternativas mais fortes (`glm-5.4`, `qwen4-max`, `grok-4.7`) têm janela de US$ 3 e não cabem; `kimi-k3.1-pro` usaria `59%` e não caberia se o consumo fosse o dobro do estimado.
+   - **Estimativa do Claude, sem rótulos, a partir de `temas.csv`:** `109` chamadas, `371` fichas (`3,4` por chamada, até `17`), ~`0,27` M tokens de entrada e ~`0,4–0,65` M de saída, com raciocínio. Os preços são os da lista pública de modelos do OpenCode Go, consultada em 17/12/2026. O piloto mede o consumo real antes do build completo.
 
 ## Resultados
 
@@ -231,6 +241,9 @@ Ainda em aberto:
 - **17/12/2026:** rodou a etapa 1a e aprovou-a; a variante das faixas (pergunta 11) ficou em aberto.
 - **17/12/2026:** escolheu a variante estrutural + rubricas das faixas do `E30` para o `E31` (pergunta 11), pela sugestão do Claude.
 - **17/12/2026:** escolheu a leitura ampliada da tabela `disciplina_origem` → código do requisito 9 (`Penal` e `Direito Penal` → CP; `Processo Penal` e `Direito Processual Penal` → CPP), pela sugestão do Claude (pergunta 10).
+- **17/12/2026:** recusou o build das fichas por API paga (Claude Opus 5.5, sugestão do Claude), por não ter verba para isso, e preferiu o OpenCode Go (pergunta 9).
+- **17/12/2026:** exigiu que o build completo caiba numa janela de 5 h do OpenCode Go e fique pronto o mais rápido possível (pergunta 9).
+- **17/12/2026:** escolheu `opencode-go/glm-5.3` para o build das fichas, pela sugestão do Claude, e mandou escrever a etapa 1b (pergunta 9).
 
 ### Resultados medidos
 
