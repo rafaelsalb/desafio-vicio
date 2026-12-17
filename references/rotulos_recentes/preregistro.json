@@ -1,0 +1,34 @@
+{
+  "spec": "008",
+  "escolha": "regra fixada na seção 6 do notebook 1.7 pelo Claude, por delegação de Rafael (17/12/2026)",
+  "motivo": "nenhum elegível; maior limite inferior de Wilson da precisão a 95%",
+  "desafiante": {
+    "candidato": "C2",
+    "descricao": "E34 (listwise), regra A",
+    "ordem": "E34",
+    "regra": "A",
+    "tau": 0.9856814371436341
+  },
+  "campeao": {
+    "candidato": "C0",
+    "descricao": "campeão (e17-dup-title), regra A",
+    "regra": "A",
+    "tau": 0.883595471565758
+  },
+  "decisoes_80_sha256": {
+    "C0": "94cd6c9289862279241c58457e610186f2349ba52d92b37d9fbd7ae6e22117fb",
+    "C2": "0e5da4f32766161c6fbb9fcbe316f07f3b174fce834d051f04664056ed69d130"
+  },
+  "sha256_entradas": {
+    "questoes.jsonl": "318f1fea970633a4d84eb5a4dd071b2ae76ad3e49288a073ab381f61a09da3f3",
+    "temas.csv": "9c6e98a6cd568816671c0fa14e2449b152cee10e20cb1327b3b097c1c5ce4cbc",
+    "folha_verdade.csv": "c1412ce8d336ae248a2f0e46d8e34cbc07dd33c78af9ce6bbe1337c516ee8e3b",
+    "fichas.jsonl": "f7837b6100c71a4ed1edb672a58bc3f37bf74dbf5fbd75096c6ac257687266e3",
+    "fichas.npy": "52f5b7bf6f1b2ac3ff780bbb4e998f105b1dd1b77bb54a16626916af5ebe4942",
+    "faixas_artigos.csv": "0b456421107de65cee126dc633d4d61bdf8a655ef5da1ec93dd6dcbdde943f3b",
+    "normas.csv": "58cfece29b4b3356868c6db6aedb97c50edcb33df4e4fc06d462226fdd2fcb8a",
+    "mapa_codigos.csv": "e4f2ee64b22bee90271008cc39d6fae5f81a3fdc98c4bc0d1c7ba92722e1ece3"
+  },
+  "sha256_celulas_etapa2": "d1c0107fc37dc41e4a34e308437247498ad4fa4e1d6203c9b6cb2ffc80a37eb9",
+  "celulas_etapa2": 11
+}
