@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 | --- | --- |
-| Status | Em andamento: etapas 0 e 1a aprovadas por Rafael em 17/12/2026; próxima, etapa 1b, depende da pergunta 9. Perguntas em aberto 1–8 e 10 respondidas por Rafael em 17/12/2026; 9 e 11 em aberto |
+| Status | Em andamento: etapas 0 e 1a aprovadas por Rafael em 17/12/2026; próxima, etapa 1b, depende da pergunta 9. Perguntas em aberto 1–8, 10 e 11 respondidas por Rafael em 17/12/2026; 9 em aberto |
 | Criada em | 17/12/2026 (v1 e v2) |
 | Origem | **v1:** proposta do Claude (Claude Code) em 17/12/2026, a pedido de Rafael, depois da pergunta dele sobre a cobertura baixa (`92/559 = 16,5%` publicadas). **v2 (17/12/2026):** reescrita pelo Claude a pedido de Rafael, a partir de duas fontes: a análise do Antigravity (Gemini), pedida por Rafael, e um conselho de três agentes (Claude Sonnet: estatística e avaliação, RI jurídica e representação dos temas, arquitetura de ML) convocado pelo Claude com autorização de Rafael, com o Claude na presidência. Todas as rotas e valores abaixo são sugestões desses agentes, com o autor indicado em cada uma; nenhuma foi aprovada |
 | Notebook | [`notebooks/1.6-ra-spec007-cobertura.ipynb`](../../notebooks/1.6-ra-spec007-cobertura.ipynb) |
@@ -88,7 +88,7 @@ Aumentar a cobertura com precisão ≥ 95% com um pacote testado uma vez, em vez
 3. **Atributos do `E31` fixados a priori, sem escolha pelo sinal.** São os 5 do `E12`, mais:
    - os 5 das Specs 005–006: `norma_no_candidato` (`E20`), `z_bm25_focus` (`E21`), perfil minerado *leave-out* (`E23`), cosseno denso com o texto do tema (`E25`) e com o centróide *leave-out* (`E26`);
    - os 2 do `E27`: BM25 padronizado da questão contra o campo da ficha; cosseno denso da questão com o texto da ficha;
-   - o do `E30`: `artigo_no_candidato`.
+   - o do `E30`: `artigo_no_candidato`, sobre as faixas estruturais e as rubricas (variante escolhida por Rafael em 17/12/2026, pergunta 11).
 
    São no máximo `13` coeficientes, com `C = 1,0` fixo como no `E12`. Sensibilidades descritivas, sem α:
    - `C = 0,1`;
@@ -115,7 +115,7 @@ Aumentar a cobertura com precisão ≥ 95% com um pacote testado uma vez, em vez
    - Os títulos, capítulos e seções viram faixas de artigos.
    - As faixas são ligadas aos temas pelo texto normalizado do cabeçalho contra o título do tema, como o `link_to_topics` do `E19`, sem rótulos e sem `tema_id` no código Python.
    - "Art. N" sem lei: a lei sai de um arquivo de dados `disciplina_origem` → código (`Penal` e `Direito Penal` → CP; `Processo Penal` e `Direito Processual Penal` → CPP; leitura ampliada, escolhida por Rafael em 17/12/2026, pergunta 10), aplicado só quando a questão não cita outra lei e nunca em Legislação Especial, onde o artigo sem lei é ambíguo.
-   - O `E31` usa as faixas oficiais; os `artigos` das fichas do `E27` servem só de conferência, e a concordância entre os dois é tabelada.
+   - O `E31` usa as faixas oficiais, estruturais e rubricas (pergunta 11); os `artigos` das fichas do `E27` servem só de conferência, e a concordância entre os dois é tabelada.
 10. **Calibração junto com o modelo.** Se o `E31` entrar, o τ é recalculado pela mesma regra (menor limiar com precisão pontual OOF ≥ 95%), medido em LOO aninhado. A calibração OOF por quintil é tabelada, como no `E16`.
 11. **Proteção do `previsao.txt`** (membros de estatística e de ML).
     - As tabelas da etapa 4 usam a estimativa do LOO aninhado, com Wilson e Clopper–Pearson, e a cobertura separada por coorte.
@@ -196,7 +196,7 @@ Uma etapa por vez. A spec é uma proposta: Rafael decide se a aprova e indica qu
 
 ## Perguntas em aberto
 
-Rafael respondeu as perguntas 1 a 8 da v2 e a 10 em 17/12/2026 (registro em `Resultados`):
+Rafael respondeu as perguntas 1 a 8 da v2, a 10 e a 11 em 17/12/2026 (registro em `Resultados`):
 
 1. ~~**Liberar LLM no build das fichas (`E27`)?**~~ **Sim**, só no build, com modelo forte por API paga, versão fixada e teto de gasto rígido (sugestão do Claude).
 2. ~~**Regra de entrada do `E31`?**~~ **(b):** `α = 0,05` numa comparação, com a salvaguarda no 1º colocado (sugestão do Claude).
@@ -207,11 +207,11 @@ Rafael respondeu as perguntas 1 a 8 da v2 e a 10 em 17/12/2026 (registro em `Res
 7. ~~**Encerrar a frente de cobertura nesta spec?**~~ **Não**, contra a sugestão do membro de estatística e do Claude: a cobertura continua entre o que mais importa melhorar.
 8. ~~**Ordem?**~~ **Construção dos dados primeiro** (sugestão dos membros de ML e de RI e do Claude).
 10\. ~~**Leitura da tabela `disciplina_origem` → código do requisito 9?**~~ **Ampliada** (Rafael, 17/12/2026, pela sugestão do Claude). Contexto da pergunta: o requisito escrevia `Penal` → CP e `Processo Penal` → CPP, mas `disciplina_origem` traz `Penal` (27 questões) e `Direito Penal` (279), `Processo Penal` (246) e `Direito Processual Penal` (1). Opções: *literal*, só os valores `Penal` e `Processo Penal`; *ampliada*, também `Direito Penal` e `Direito Processual Penal`, os sinônimos que o `IN_TREE_DISCIPLINE_MAP` da Spec 001 já trata assim. O Claude sugeriu a ampliada, porque a literal deixa de fora a maior parte das questões de Penal. A seção 6a do notebook conta as duas, a literal só para comparação.
+11\. ~~**Variante das faixas do `E30` que o `E31` usa?**~~ **Estrutural + rubricas** (Rafael, 17/12/2026, pela sugestão do Claude). A escolha era entre *estrutural* (títulos, capítulos e seções, como escreve o requisito 9) e *estrutural + rubricas* (os títulos curtos antes dos artigos, como `Homicídio simples`, que alcançam temas de nível 2 que nenhum capítulo nomeia). Na etapa 1a, a variante com rubricas ligou `121/183` temas do CP (contra `61/183`) e `45/137` do CPP (contra `44/137`), e alcançou `47/659` questões (contra `44/659`).
 
 Ainda em aberto:
 
 9. **Modelo e teto de gasto do build do `E27`**, a decidir antes da etapa 1b: qual modelo e versão exatos por API e qual o teto. Sugestão do Claude: fixar os dois quando a etapa 1b for escrita, com uma estimativa de tokens das `109` chamadas.
-11\. **Variante das faixas do `E30` que o `E31` usa**, a decidir depois de rodar a etapa 1a e antes da etapa 2: *estrutural* (títulos, capítulos e seções, como escreve o requisito 9) ou *estrutural + rubricas* (os títulos curtos antes dos artigos, como `Homicídio simples`, que alcançam temas de nível 2 que nenhum capítulo nomeia; sugestão do Claude, não aprovada). A seção 9 do notebook mede as duas, sem rótulos, e traz a tabela completa das ligações para Rafael revisar e, se preciso, corrigir.
 
 ## Resultados
 
@@ -229,6 +229,7 @@ Ainda em aberto:
 - **17/12/2026:** rodou a etapa 0, aprovou-a e mandou iniciar a etapa 1a.
 - **17/12/2026:** confirmou o download do texto compilado do CP e do CPP no Planalto (requisito 9).
 - **17/12/2026:** rodou a etapa 1a e aprovou-a; a variante das faixas (pergunta 11) ficou em aberto.
+- **17/12/2026:** escolheu a variante estrutural + rubricas das faixas do `E30` para o `E31` (pergunta 11), pela sugestão do Claude.
 - **17/12/2026:** escolheu a leitura ampliada da tabela `disciplina_origem` → código do requisito 9 (`Penal` e `Direito Penal` → CP; `Processo Penal` e `Direito Processual Penal` → CPP), pela sugestão do Claude (pergunta 10).
 
 ### Resultados medidos
