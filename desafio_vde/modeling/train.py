@@ -98,21 +98,37 @@ def has_discipline_conflict(disc_src: str, pred_disc: str) -> bool:
     return disc_src in IN_TREE_DISCIPLINE_MAP and pred_disc not in IN_TREE_DISCIPLINE_MAP[disc_src]
 
 
-def build_reranker_pool(questions: pd.DataFrame, topics: pd.DataFrame) -> RerankerPool:
-    """Compute E8 RRF top-15 level-1 candidates, 5 generic features and guardrail flags."""
+def build_reranker_pool(
+    questions: pd.DataFrame,
+    topics: pd.DataFrame,
+    *,
+    score_matrices: tuple[np.ndarray, np.ndarray, np.ndarray] | None = None,
+) -> RerankerPool:
+    """Compute E8 RRF top-15 level-1 candidates, 5 generic features and guardrail flags.
+
+    When ``score_matrices`` ``(bm25_w12, bm25_ch, tfidf_e4)`` is given (e.g. from ``ScoreCache``),
+    text parsing and lexical scoring are skipped.
+    """
     candidates = topics[topics.nivel > 0]
     candidate_ids = candidates.index.to_numpy()
     parents = scoring.parent_map(topics)
     hierarchy = build_hierarchy(candidates, parents)
     l1_cols = np.flatnonzero(hierarchy.level == 1)
 
-    texts = [question_text(q) for q in questions.itertuples()]
-    subtree_docs = subtree_paths(candidates)
-    k1, b = BM25_DEFAULT
+    if score_matrices is None:
+        texts = [question_text(q) for q in questions.itertuples()]
+        subtree_docs = subtree_paths(candidates)
+        k1, b = BM25_DEFAULT
 
-    bm25_w12 = bm25_scores(texts, subtree_docs, k1=k1, b=b, analyzer="word", ngram_range=(1, 2))
-    bm25_ch = bm25_scores(texts, subtree_docs, k1=k1, b=b, analyzer="char_wb", ngram_range=(3, 5))
-    tfidf_e4 = tfidf_scores(texts, subtree_docs)
+        bm25_w12 = bm25_scores(
+            texts, subtree_docs, k1=k1, b=b, analyzer="word", ngram_range=(1, 2)
+        )
+        bm25_ch = bm25_scores(
+            texts, subtree_docs, k1=k1, b=b, analyzer="char_wb", ngram_range=(3, 5)
+        )
+        tfidf_e4 = tfidf_scores(texts, subtree_docs)
+    else:
+        bm25_w12, bm25_ch, tfidf_e4 = score_matrices
 
     e8_e1a = lift_to_theme(rrf_scores([bm25_w12, bm25_ch, tfidf_e4], k=RRF_K), hierarchy)
     top15_l1_pos = np.argsort(-e8_e1a[:, l1_cols], axis=1, kind="stable")[:, :TOP_K_RERANK]
@@ -294,14 +310,20 @@ def train_report(model: "Model", data: "CaseData", *, target: float = TARGET_PRE
 @app.command()
 def main(
     # registry.DEFAULT_MODEL, written out because registry imports this module.
-    model: Annotated[str, typer.Option(help="Registered model name.")] = "e12-reranker",
+    model: Annotated[str, typer.Option(help="Registered model name.")] = "e17-dup-title",
+    cache: Annotated[
+        bool,
+        typer.Option("--cache/--no-cache", help="Use disk cache for score matrices."),
+    ] = True,
 ) -> None:
     """Fit ``model`` on ``data/raw/`` and log its LOO hits, threshold and coefficients."""
+    from desafio_vde.cache import DEFAULT_CACHE_DIR
     from desafio_vde.modeling.base import CaseData
     from desafio_vde.modeling.registry import check_registered, get_model
 
     check_registered([model])
-    report = train_report(get_model(model), CaseData.load())
+    data = CaseData.load(cache_dir=DEFAULT_CACHE_DIR if cache else None)
+    report = train_report(get_model(model), data)
     logger.info(f"{model} LOO top-1 hits: {report['acertos_loo']}/{report['rotuladas']}")
     logger.info(f"{model} LOO threshold (target {TARGET_PRECISION:.0%}): {report['limiar']:.4f}")
     if report["coeficientes"] is not None:

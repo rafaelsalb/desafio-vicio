@@ -14,6 +14,7 @@ import numpy as np
 import pandas as pd
 import typer
 
+from desafio_vde.cache import DEFAULT_CACHE_DIR
 from desafio_vde.config import PROJ_ROOT, REPORTS_DIR
 from desafio_vde.modeling.base import CaseData, Model, Predictions
 from desafio_vde.modeling.models import E12Reranker
@@ -137,10 +138,13 @@ def default_output(model_name: str) -> Path:
 
 
 def run_predict(
-    model_name: str = DEFAULT_MODEL, output_path: Path | None = None
+    model_name: str = DEFAULT_MODEL,
+    output_path: Path | None = None,
+    *,
+    cache: bool = True,
 ) -> tuple[Path, float]:
     """Writes the decisions of ``model_name`` for every question; returns the path and threshold."""
-    data = CaseData.load()
+    data = CaseData.load(cache_dir=DEFAULT_CACHE_DIR if cache else None)
     publicacao, threshold = classify_with(get_model(model_name), data)
     validate_publicacao(publicacao, data.questions, data.topics)
     path = default_output(model_name) if output_path is None else output_path
@@ -154,11 +158,15 @@ def main(
     model: Annotated[str, typer.Option(help="Registered model name.")] = DEFAULT_MODEL,
     output_path: Annotated[
         Path | None,
-        typer.Option(help="Default: publicacao.csv for e12-reranker, reports/ otherwise."),
+        typer.Option(help=f"Default: publicacao.csv for {DEFAULT_MODEL}, reports/ otherwise."),
     ] = None,
+    cache: Annotated[
+        bool,
+        typer.Option("--cache/--no-cache", help="Use disk cache for score matrices."),
+    ] = True,
 ) -> None:
     check_registered([model])
-    path, threshold = run_predict(model, output_path)
+    path, threshold = run_predict(model, output_path, cache=cache)
     logger.success(f"{model} (threshold {threshold:.4f}): decisions written to {path}")
 
 

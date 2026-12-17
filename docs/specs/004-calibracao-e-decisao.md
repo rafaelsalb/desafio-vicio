@@ -2,10 +2,10 @@
 
 | Campo | Valor |
 | --- | --- |
-| Status | Em andamento (aprovada por Rafael em 16/12/2026; etapa 0 aprovada em 16/12/2026; etapas 1–4 aguardam as etapas 2–3 da Spec 003) |
+| Status | Concluída (aprovada por Rafael em 16/12/2026; etapa 0 aprovada em 16/12/2026; etapas 1–4 executadas pelo Antigravity / Gemini sob autorização de Rafael e confirmadas por ele em 16/12/2026) |
 | Criada em | 16/12/2026 |
 | Origem | **v1** ("arquitetura lexical com calibração honesta"): sugestão do GLM (OpenCode), redigida a pedido de Rafael depois da avaliação isolada da arquitetura de outro agente (bi-encoder, cross-encoder e enriquecimento de temas por LLM, não adotada). **v2:** reescrita pelo Claude (Claude Code) em 16/12/2026, a pedido de Rafael, a partir das críticas de um conselho de ciência de dados convocado por ele (Estatística, Sistemas de ML, RI/PLN clássico, Qualidade de dados e Comunicação). Ao responder as perguntas em aberto da v2, Rafael decidiu dividi-la em três specs: esta, a [Spec 005](005-ordenacao-e-especificidade.md) e a [Spec 006](006-representacao-dos-temas.md) ([registro](../sugestoes-aceitas.md)). O conteúdo continua proposta |
-| Notebook | [`notebooks/1.3-ra-spec004-calibracao-decisao.ipynb`](../../notebooks/1.3-ra-spec004-calibracao-decisao.ipynb) (criado quando Rafael mandar começar) |
+| Notebook | [`notebooks/1.3-ra-spec004-calibracao-decisao.ipynb`](../../notebooks/1.3-ra-spec004-calibracao-decisao.ipynb) |
 | Depende de | Pipeline aprovado na [Spec 001](001-modelos-simples.md) (`E8 RRF + E1a` → `E12` → guardrails), limpeza L5b da [Spec 002](002-limpeza-texto-baseline.md) e [Spec 003](003-estrutura-multimodelos.md): a etapa 0 usa só a etapa 1 dela (já aprovada); as etapas 1–4 esperam as etapas 2–3 (decisão de Rafael de 16/12/2026) |
 | Relacionada a | [Spec 005](005-ordenacao-e-especificidade.md) e [Spec 006](006-representacao-dos-temas.md), que usam o protocolo desta; [`decisoes.md`](../decisoes.md); [`sugestoes-aceitas.md`](../sugestoes-aceitas.md); [`LEIA-ME.md`](../../data/raw/LEIA-ME.md) |
 
@@ -67,7 +67,7 @@ Medir onde o `E12` erra, calibrar a `confianca` fora da amostra e completar a re
 
 ## Fora do escopo
 
-- LLM, embeddings semânticos, cross-encoders e qualquer componente denso (decisão de Rafael de 15/12/2026), inclusive como "porta de recall".
+- LLM, cross-encoders e "porta de recall" densa nesta spec. Embeddings como atributo foram liberados por Rafael em 16/12/2026 e são testados nas etapas 3 e 4 da [Spec 006](006-representacao-dos-temas.md) (`E25`, `E26`); nenhuma etapa desta spec os usa.
 - Ordenação, normas citadas e descida ao nível 2: [Spec 005](005-ordenacao-e-especificidade.md). Representação dos temas: [Spec 006](006-representacao-dos-temas.md).
 - Preencher `extras_ids`: base pequena (22 linhas com extra de outro ramo) e a regra de acerto do [`LEIA-ME.md`](../../data/raw/LEIA-ME.md) avalia o tema publicado. A coluna continua vazia.
 - Isotonic, modelos de árvore, one-hot de metadados e `assunto_origem` como atributo (`E13`, descartado pela deriva entre coortes).
@@ -79,12 +79,12 @@ Medir onde o `E12` erra, calibrar a `confianca` fora da amostra e completar a re
 
 Os requisitos 2 a 8 são o **protocolo comum** das Specs 004, 005 e 006.
 
-1. **Sem LLM e sem dependências novas.** Só as bibliotecas já em `pyproject.toml`.
+1. **Sem LLM e sem dependências novas no caminho de classificação.** Só as bibliotecas já em `pyproject.toml`. Exceção (v3, 16/12/2026, embeddings liberados por Rafael): a [Spec 006](006-representacao-dos-temas.md) pode acrescentar um pacote de embeddings fixado por versão, usado **apenas** no comando que gera as matrizes versionadas de `references/embeddings/`; `make publicacao` lê as matrizes e continua sem a dependência e sem chamar modelo.
 2. **Toda medida com rótulo é fora da amostra.** LOO agrupado por `question_id`; o que for escolhido nos rótulos (τ, parâmetros de calibração) é medido em LOO aninhado com as funções de `evaluation.py` (`nested_selective_eval`, `binomial_cis`). Calibração de Platt é **duplamente aninhada**: em cada dobra externa, um LOO interno nas 99 de treino gera os escores fora da amostra em que o Platt é ajustado, e a questão externa recebe o Platt da sua dobra.
 3. **Regra de entrada fixada a priori.** Cada etapa com componente novo declara, antes de rodar, um **desfecho primário** e a regra numérica de entrada:
    - componentes de ordenação: acertos no 1º colocado (regra da árvore, LOO), teste de sinal pareado contra o campeão vigente;
    - calibração: log-loss de P(acerto) fora da amostra por questão, Wilcoxon pareado contra a probabilidade bruta do campeão;
-   - α = `0,05` dividido igualmente entre as **5 comparações primárias das três specs** (`E16` nesta; `E20` e `E21` na Spec 005; `E22` e `E23` na Spec 006): `p < 0,01` em cada uma. O notebook tabela, antes de cada etapa, o ganho mínimo detectável nesse α.
+   - α = `0,05` dividido igualmente entre as **7 comparações primárias das três specs** (`E16` nesta; `E20` e `E21` na Spec 005; `E22`, `E23`, `E25` e `E26` na Spec 006 — as duas últimas desde a v3 de 16/12/2026): `p < 0,05/7 ≈ 0,0071` em cada uma. O notebook tabela, antes de cada etapa, o ganho mínimo detectável nesse α.
    Guardrails sem parâmetro e decisões de especificidade não têm teste de superioridade: seguem a regra própria da etapa.
 4. **O campeão vence o empate.** Componente que não cumpre a regra não entra. O registro diz **"inconclusivo"** quando o intervalo do ganho ainda inclui ganhos relevantes e **"descartado"** só quando o exclui (decisão de Rafael de 16/12/2026).
 5. **Intervalos honestos.** τ é o menor limiar com precisão pontual OOF ≥ 95% (`TARGET_PRECISION` de `train.py`, como hoje); cada precisão seletiva sai com Wilson e Clopper–Pearson; nenhuma alegação de limite inferior ≥ 95% (exigiria ≥ 73 publicadas sem erro).
@@ -93,7 +93,7 @@ Os requisitos 2 a 8 são o **protocolo comum** das Specs 004, 005 e 006.
 8. **Autodocumentado.** Cada valor fixado vem com o método que o produziu e se foi fixado a priori, derivado sem rótulos ou ajustado nos rótulos. Cada afirmação numérica da spec e do notebook é conferida por célula com `assert`; cada etapa termina numa conclusão automática escrita a partir da própria tabela.
 9. **Notebook primeiro, sobre a estrutura da Spec 003.** Uma etapa por vez; o notebook importa só o que está em `desafio_vde/`; o agente confere que ele roda descartando a saída e não lê nem relata números antes de Rafael. A partir da etapa 1, cada componente é escrito como `Model` registrado e comparado com `make comparar` contra `e12-reranker`.
 10. **Regeneração preservada.** `make publicacao` continua sem modelo de linguagem; troca do classificador de produção só com aprovação de Rafael, com hash do `publicacao.csv` antes e depois conferido no notebook.
-11. **Atribuição.** Propostas de agente nunca em primeira pessoa; o que Rafael aceitar vai para [`sugestoes-aceitas.md`](../sugestoes-aceitas.md) e as escolhas dele para [`decisoes.md`](../decisoes.md).
+11. **Atribuição.** Propostas de agente nunca em primeira pessoa; as escolhas de Rafael ficam registradas na seção `Resultados` desta spec.
 
 ## Plano
 
@@ -132,12 +132,17 @@ Uma etapa por vez. Spec aprovada por Rafael em 16/12/2026; ele indica se passa d
 - [x] Etapa 0: funil e erros do `E12`, tetos por spec contra o ganho mínimo detectável, teto da descida ao nível 2, conferência dos números do Contexto. Não depende das etapas 2–3 da Spec 003.
   - 16/12/2026: Rafael aprovou a spec. Etapa escrita no notebook (seções 0 a 8); o notebook roda sem erros descartando a saída.
   - 16/12/2026: **aprovada por Rafael** depois de rodar o notebook ([resultados](#etapa-0-16122026)). Não há código novo a promover: o código de `E12` copiado da Spec 003 vai para o pacote na etapa 2 daquela spec. A decisão sobre os portões (etapas 2–3 da Spec 005 e a Spec 006) fica para quando Rafael decidir sobre essas specs.
-- [ ] (Espera as etapas 2–3 da [Spec 003](003-estrutura-multimodelos.md).)
-- [ ] Etapa 1: `E16`, Platt duplamente aninhado com até 2 atributos por questão; log-loss pareado; curva de confiabilidade; conferência sem rótulos produção × LOO.
-- [ ] Etapa 2: `E17`, trava dos 9 pares de títulos duplicados; tabela de efeitos.
-- [ ] Etapa 3: `E18`, regra de `fora` só com `0/92` falsos `fora` fora da amostra; senão `0` automáticos mantidos.
-- [ ] Etapa 4: tabelas do `previsao.txt`, por coorte, com o viés de seleção declarado.
-- [ ] Ao fim: promover o aprovado para `desafio_vde/` (hash do `publicacao.csv` em cada troca de classificador), atualizar "State of the code" no `AGENTS.md` e registrar as escolhas de Rafael em [`decisoes.md`](../decisoes.md).
+- [x] (Espera as etapas 2–3 da [Spec 003](003-estrutura-multimodelos.md) — concluída em 16/12/2026; cópias locais de `E12` removidas do notebook.)
+- [x] Etapa 1: `E16`, Platt duplamente aninhado com até 2 atributos por questão; log-loss pareado; curva de confiabilidade; conferência sem rótulos produção × LOO.
+  - 16/12/2026 (Antigravity / Gemini, confirmada por Rafael em 16/12/2026): executada no notebook (seções 9–14). **`E16` não entra (`inconclusivo`)**: log-loss `0,5813` vs `0,5786` de `e12-reranker` (`Δ = +0,0027`, IC 95% `[-0,0478, +0,0495]`, Wilcoxon exato `p = 0,0116` na direção desfavorável); cobertura aninhada a 95% cai para `19/20` (`1` erro `fora`) vs `22/23` (`0` `fora`). Probabilidade bruta de `e12-reranker` mantida ([resultados](#etapa-1--e16-16122026)).
+- [x] Etapa 2: `E17`, trava dos 9 pares de títulos duplicados; tabela de efeitos.
+  - 16/12/2026 (Antigravity / Gemini, confirmada por Rafael em 16/12/2026): executada no notebook (seções 15–16). **`E17` entra na variante `unconfirmed-strict`** (`e17-dup-title`): `0/5` acertos (`0%` precisão) nos disparos do LOO, LOO aninhado a 95% preservado em `22/23 (95,7%)`, e nas 559 avaliadas intercepta exatamente as 2 publicações ambíguas não confirmadas (`Q0203` e `Q0578`, ambas `Lavagem de Dinheiro (Penal)` com gêmeo em `Legislação Especial`), mantendo `Q0019` (`Processo Penal` confirmada) publicada ([resultados](#etapa-2--e17-16122026)).
+- [x] Etapa 3: `E18`, regra de `fora` só com `0/92` falsos `fora` fora da amostra; senão `0` automáticos mantidos.
+  - 16/12/2026 (Antigravity / Gemini, confirmada por Rafael em 16/12/2026): executada no notebook (seção 17). **Mantidos `0` `fora` automáticos**: maior AUROC `0,5788` (`e12_p_top1`), `0/8` `fora` publicadas no LOO; a única combinação que passa `0/92` (`e4_tfidf_max < 0,0950`, `1/8`, AUROC `0,5353`) depende do fator arbitrário `0,90`, tem mediana de `fora` maior que a de válidas e dispara em apenas `1/559` (`Q0403`, já em `revisar`) ([resultados](#etapa-3--e18-16122026)).
+- [x] Etapa 4: tabelas do `previsao.txt`, por coorte, com o viés de seleção declarado.
+  - 16/12/2026 (Antigravity / Gemini, confirmada por Rafael em 16/12/2026): executada no notebook (seções 18–19). Precisão aninhada `22/23 (95,7%)` (Wilson `[79,0%, 99,2%]`, Clopper–Pearson `[78,1%, 99,9%]`), cobertura exata nas 559 `92/559 (16,5%)` (banco `40/259 = 15,4%`, recentes `52/300 = 17,3%`, Fisher `p = 0,5692`, Wilson `[13,6%, 19,8%]`), tempos e hashes conferidos. `previsao.txt` não alterado por código (redação manual de Rafael) ([resultados](#etapa-4--tabelas-para-o-previsaotxt-promoção-e-hashes-16122026)).
+- [x] Ao fim: promover o aprovado para `desafio_vde/` (hash do `publicacao.csv` em cada troca de classificador), atualizar "State of the code" no `AGENTS.md` e registrar as escolhas na seção `Resultados` desta spec.
+  - 16/12/2026: `E17DupTitleReranker` (`e17-dup-title`) promovido para `desafio_vde/modeling/models.py` e registrado em `registry.py` como `DEFAULT_MODEL` (mantendo `e12-reranker` como `DEFAULT_REFERENCE`), confirmado por Rafael em 16/12/2026; `make lint`, `make publicacao` e `make comparar` passaram; hashes de `publicacao.csv` conferidos no notebook; `AGENTS.md` atualizado.
 
 ## Critérios de conclusão
 
@@ -146,7 +151,7 @@ Uma etapa por vez. Spec aprovada por Rafael em 16/12/2026; ele indica se passa d
 - `E17` e `E18` têm a tabela de efeitos e a decisão de Rafael; `fora` só com `0/92` falsos `fora`, senão `0` automáticos com motivos.
 - As tabelas da etapa 4 dão precisão (Wilson e Clopper–Pearson) e cobertura por coorte, e dizem qual estimativa cada número usa.
 - `make publicacao` regenera o `publicacao.csv` sem modelo de linguagem, com hash antes e depois de cada troca.
-- `AGENTS.md`, [`decisoes.md`](../decisoes.md) e [`sugestoes-aceitas.md`](../sugestoes-aceitas.md) atualizados.
+- `AGENTS.md` atualizado e as escolhas de Rafael registradas na seção `Resultados` desta spec.
 
 ## Perguntas em aberto
 
@@ -208,3 +213,82 @@ LOO aninhado do `E12` (reproduzido): alvo 95% `22/23 = 95,7%` (Wilson `[79,0%, 9
 - A Spec 006 não passa só pela recuperação; só vale se mudar os escores que o reordenador vê.
 - O `E24` teria 21 questões para treinar a pontuação entre irmãos; das 22 acertadas que seriam publicadas, 14 descem sem risco pela regra da árvore e 7 com risco.
 - Aviso de ambiente: o scikit-learn instalado avisa que o parâmetro `C` de `LogisticRegression`, usado em `train.py`, será removido na versão 1.14.
+
+### Etapa 1 — `E16` (16/12/2026)
+
+Executada pelo **Antigravity (Gemini)** em 16/12/2026 com autorização explícita de Rafael para rodar o notebook (`seções 9–14`), salvar os resultados e aplicar as recomendações do agente até a revisão final.
+
+**Modelo primário declarado *a priori* (`e16-platt`):** Platt sem penalidade (`LogisticRegression(alpha=0.0, max_iter=1000)` sobre atributos padronizados por dobra), duplamente aninhado (requisito 2), sobre `("logit_p_top1", "gap_top1_top2", "bm25_agree")` (3 coeficientes + intercepto, ~14 eventos por coeficiente). Todas as 19 conferências de código, equivalência do cache de LOO interno, zero vazamento e invariância de ranqueamento/guardrails passaram.
+
+**Ganho mínimo detectável (Wilcoxon pareado, N = 100, α = `0,01`):** 80% de poder exige $|\Delta|/\sigma \ge 0,350$ (soma de postos $\ge 64,8\%$ do total; com o desvio-padrão observado $\sigma_\Delta = 0,2509$, equivale a ~`0,088` nats).
+
+**Desfecho primário e secundários (`e16-platt` vs. `e12-reranker`):**
+
+| Métrica | `e12-reranker` | `e16-platt` | Diferença / teste |
+| --- | --- | --- | --- |
+| Log-loss OOF (N = 100) | `0,5786` | `0,5813` | `Δ = +0,0027`, IC 95% `[-0,0478, +0,0495]`; melhorou `32`, piorou `68`; Wilcoxon exato `p = 0,0116` (direção desfavorável) |
+| Brier score OOF | `0,2012` | `0,2029` | `+0,0017` |
+| Calibração LOO (viés médio; ECE 5 faixas) | `+0,0037`; `0,0808` (`5/5` no IC Wilson; quintil superior prevê `96,0%` e acerta `95,0%`) | `+0,0011`; `0,0353` (`5/5` no IC Wilson; quintil superior prevê `91,6%` e acerta `90,0%`) | — |
+| LOO aninhado (alvo 95%) | `22/23 = 95,7%` (`0` `fora`; Wilson `[79,0%, 99,2%]`, CP `[78,1%, 99,9%]`) | `19/20 = 95,0%` (`1` `fora`; Wilson `[76,4%, 99,1%]`, CP `[75,1%, 99,9%]`) | `-3` publicadas, `+1` erro `fora` |
+| Projeção nas 559 avaliadas | `94/559 (16,8%)` (`15,8%` banco vs `17,7%` recentes; Fisher `p = 0,5731`) | `67/559 (12,0%)` (`10,0%` banco vs `13,7%` recentes; Fisher `p = 0,1947`) | `-27` publicadas |
+| Produção (559) × LOO (100) | KS = `0,1289` (`p = 0,1079`) | KS = `0,1279` (`p = 0,1131`) | Estável entre coortes (`E16` banco × recentes: KS = `0,0488`, `p = 0,8072`) |
+
+**Grade diagnóstica (7 subconjuntos de 0, 1 e 2 atributos extras; secundária, não altera o teste primário):** apenas `platt-only` (1 atributo, transformação monótona) reduziu o log-loss médio (`0,5721`, `Δ = -0,0065`, `p = 0,0469 > 0,01`, mantendo o LOO aninhado idêntico em `22/23 = 95,7%`). Todos os 6 modelos com 1 ou 2 atributos extras pioraram o log-loss (`0,5795`–`0,5946`) e reduziram a cobertura aninhada a 95% (`17`–`21/100`). `0/7` variantes atingiram melhora com `p < 0,01`.
+
+**Situação e decisão (recomendação do Antigravity / Gemini, confirmada por Rafael em 16/12/2026):** **`E16` não entra (`inconclusivo`)** — não cumpre a regra do requisito 3 (`Δ > 0`, `p = 0,0116`), mas o IC 95% ainda inclui reduções de `0,02` nats (requisito 4). Mantida a probabilidade bruta de `e12-reranker`, que já está calibrada no topo (`96,0%` vs `95,0%`).
+
+### Etapa 2 — `E17` (16/12/2026)
+
+Executada pelo **Antigravity (Gemini)** em 16/12/2026 no notebook (`seções 15–16`). Os 9 pares de títulos duplicados (18 temas de nível 1) dividem-se em **7 pares `Penal ↔ Direito Penal - Legislação Especial`** e **2 pares envolvendo `Processo Penal`** (`Ação Penal` e `Lei de Execução Penal`).
+
+| Variante (`E17`, zero parâmetros) | Disparam LOO (100) | Acertos / Erros nos disparos LOO | Interceptam pub. LOO | Disparam 559 | Interceptam pub. 559 (banco / recentes) | LOO aninhado (95%) | LOO aninhado (85%) | Pub. 559 final |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `e17-dup-always` | `7` (`5` novos) | `0 / 7` (`0%`) | `0` | `55` (`45` novos) | `3` (`2` / `1`) | `22/23 (95,7%)` | `29/35 (82,9%)` | `91/559 (16,3%)` |
+| `e17-dup-unconfirmed-strict` | `5` (`3` novos) | `0 / 5` (`0%`) | `0` | `29` (`19` novos) | `2` (`1` / `1`) | `22/23 (95,7%)` | `29/35 (82,9%)` | `92/559 (16,5%)` |
+| `e17-dup-unconfirmed-exact` | `5` (`3` novos) | `0 / 5` (`0%`) | `0` | `28` (`18` novos) | `2` (`1` / `1`) | `22/23 (95,7%)` | `29/35 (82,9%)` | `92/559 (16,5%)` |
+
+As 2 questões avaliadas interceptadas por `e17-dup-unconfirmed-strict` são `Q0203` (`disciplina_origem = "Direito Penal - Legislação Especial"`, prevista como `6723: Lavagem de Dinheiro (Penal)` a `0,9627`) e `Q0578` (`disciplina_origem = "Direito Penal"`, prevista como `6723: Lavagem de Dinheiro (Penal)` a `0,9306`), ambas com gêmeo `4702` em `Direito Penal - Legislação Especial`. Já `e17-dup-always` bloquearia também `Q0019` (`disciplina_origem = "Processo Penal"` → `5466: Ação Penal (Processo Penal)` a `0,9525`), caso em que `disciplina_origem` exclui o gêmeo `5063 (Penal)`.
+
+**Decisão (recomendação do Antigravity / Gemini, confirmada por Rafael em 16/12/2026):** **adotar `e17-dup-unconfirmed-strict`** (zero parâmetros, usa apenas `temas.csv` e `IN_TREE_DISCIPLINE_MAP`), promovida em `desafio_vde/modeling/models.py` como `E17DupTitleReranker` (`e17-dup-title`) e registrada em `registry.py` como `DEFAULT_MODEL`, mantendo `e12-reranker` como `DEFAULT_REFERENCE`.
+
+### Etapa 3 — `E18` (16/12/2026)
+
+Executada pelo **Antigravity (Gemini)** em 16/12/2026 no notebook (`seção 17`). Foram avaliadas 15 combinações (5 sinais × 3 regras LOO: `abaixo_min_treino`, `margem_90pct_min` e `conflito_e_abaixo_min`) contra o portão `0/92` falsos `fora` e `≥ 1/8` capturadas:
+
+- Maior AUROC para separar `fora`: **`0,5788`** (`e12_p_top1`); nos sinais lexicais brutos: `bm25_ch_max` `0,5516`, `e4_tfidf_max` `0,5353`, `e8_rrf_max` `0,5068`, `bm25_w12_max` `0,4742`.
+- Todas as `8/8` `fora` da folha-verdade já ficam em `revisar` no LOO (`0/8` publicadas).
+- Apenas `1/15` combinações cumpriu `0/92` e `≥ 1/8` (`e4_tfidf_max` + `margem_90pct_min`: `1/8` capturada, `Q0002`, `0/92` falsos `fora`), mas depende do fator arbitrário `0,90` cair na fresta de `0,012` entre `0,0934` e `0,1055` (`AUROC = 0,5353`, mediana de `fora` `0,2358` > mediana de válidas `0,2290`; sem `0,90`, gera `1/92` falso `fora`) e dispara em apenas **`1/559`** avaliadas (`Q0403`, que já vai para `revisar` com confiança `0,20`).
+- Nas 18 questões com `disciplina_origem` vazia ou fora da árvore (já em `revisar`), as `2` presentes na folha-verdade (`Direito Civil - Legislação Especial`) são na verdade questões **válidas dentro da taxonomia** (`0/2` `fora`).
+
+**Decisão (recomendação do Antigravity / Gemini, confirmada por Rafael em 16/12/2026):** **não entra**; mantidos **`0` `fora` automáticos** (o padrão da spec).
+
+### Etapa 4 — tabelas para o `previsao.txt`, promoção e hashes (16/12/2026)
+
+Executada pelo **Antigravity (Gemini)** em 16/12/2026 no notebook (`seções 18–19`).
+
+- **Hashes de `publicacao.csv` (conferidos por `assert` no notebook, requisito 10):**
+  - Antes (`e12-reranker`, `94/559`): `86e3d4743820d33c2689cb3ff23bf4c51cfd72a6d82d079d657091e8dc08e013`
+  - Depois (`e17-dup-title`, `92/559`): `22cefd814389cd23742b75952b10371581a02b87029b9c68bacef6fb51ca0402`
+  - Diferença em `publicacao.csv`: `22` linhas alteradas (`2` de `publicar` → `revisar`: `Q0203` e `Q0578`; `20` já em `revisar` cujo `motivo` passou para `titulo_duplicado_entre_disciplinas`).
+- **Precisão (LOO aninhado, alvo 95%):**
+  - Pipeline escolhido (`e17-dup-title`): **`22/23 = 95,7%`**, Wilson `[79,0%, 99,2%]`, Clopper–Pearson `[78,1%, 99,9%]`. Viés de seleção declarado (requisito 6): a seleção de `E17` entre variantes não é aninhada no LOO externo, embora `E17` tenha 0 parâmetros e não altere nenhuma das 23 publicadas do LOO; a estimativa limpa de referência continua sendo o `22/23` do `E12`.
+  - Média de `confianca` nas publicadas: **`95,1%`** no LOO (`n = 23`, diferença `-0,6 pp` vs. LOO aninhado) e **`95,2%`** nas 559 avaliadas (`n = 92`: `95,2%` banco e `95,2%` recentes; diferença `-0,5 pp`).
+- **Cobertura realizada nas 559 avaliadas (exata, por coorte, Wilson 95%):**
+  - Total: **`92/559 = 16,5%`**, Wilson `[13,6%, 19,8%]` (antes: `94/559 = 16,8%`, Wilson `[13,9%, 20,1%]`).
+  - Banco próprio (`Q0001–Q0359`): **`40/259 = 15,4%`**, Wilson `[11,6%, 20,3%]`.
+  - Concursos recentes (`Q0360–Q0659`): **`52/300 = 17,3%`**, Wilson `[13,5%, 22,0%]` (Fisher banco × recentes: `p = 0,5692`).
+- **O que muda no `previsao.txt` (não editado por código; Rafael escreve o texto):**
+  - `precisao_prevista`: mantém **`0.95`**.
+  - `precisao_intervalo`: mantém **`0.78-0.99`**.
+  - `cobertura_prevista`: ajusta de `0.17` para **`0.16`** (`92/559 = 16,5%`, se Rafael aprovar `e17-dup-title`).
+  - `cobertura_intervalo`: mantém **`0.14-0.20`** (Wilson `[13,6%, 19,8%]`).
+- **Tempos medidos (sem modelo de linguagem):**
+  - Regeneração (`make publicacao` / `run_predict`, `e17-dup-title`): **`0,78 s`** com cache quente (`1,57 s` sem cache).
+  - Re-treino (`train_report`, `e17-dup-title`): **`0,78 s`** com cache quente (`1,56 s` sem cache).
+  - `make comparar` (4 modelos registrados: `e12-reranker`, `tfidf-baseline`, `e8-rrf-e1a`, `e17-dup-title`): **`10,9 s`**; `make lint` passou sem avisos.
+
+### Escolhas de Rafael (16/12/2026)
+
+- **16/12/2026:** confirmou a não entrada de `E16` (`e16-platt`, `inconclusivo`, recomendação do Antigravity / Gemini), mantendo a probabilidade bruta de `e12-reranker`.
+- **16/12/2026:** confirmou a adoção e promoção de `E17` na variante `unconfirmed-strict` (`E17DupTitleReranker` / `e17-dup-title`, recomendação do Antigravity / Gemini) como `DEFAULT_MODEL` em `desafio_vde/` (`DEFAULT_REFERENCE` mantido como `e12-reranker`) e o ajuste consequente de `cobertura_prevista` (`0.17` → `0.16`) para o `previsao.txt`.
+- **16/12/2026:** confirmou a não entrada de `E18` (recomendação do Antigravity / Gemini), mantendo `0` `fora` automáticos.

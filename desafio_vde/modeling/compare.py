@@ -24,6 +24,7 @@ import pandas as pd
 from scipy.stats import wilcoxon
 import typer
 
+from desafio_vde.cache import DEFAULT_CACHE_DIR
 from desafio_vde.config import REPORTS_DIR
 from desafio_vde.evaluation import (
     ExperimentEvaluator,
@@ -313,6 +314,10 @@ def main(
     output_dir: Annotated[
         Path, typer.Option(help="Where the CSV and the Markdown report go.")
     ] = REPORTS_DIR,
+    cache: Annotated[
+        bool,
+        typer.Option("--cache/--no-cache", help="Use disk cache for score matrices."),
+    ] = True,
 ) -> None:
     names = list(dict.fromkeys(model)) if model else list(MODELS)
     check_registered([*names, reference])
@@ -320,7 +325,7 @@ def main(
         logger.info(f"reference {reference} added to the compared models")
         names = [reference, *names]
     start = time.perf_counter()
-    data = CaseData.load()
+    data = CaseData.load(cache_dir=DEFAULT_CACHE_DIR if cache else None)
     models = [get_model(name) for name in names]
     table, measurements = compare_models(models, data, reference=reference)
     report = comparison_report(table, len(data.truth))

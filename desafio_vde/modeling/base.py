@@ -3,18 +3,21 @@
 Promoted from ``notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb``: ``Predictions`` after
 Rafael approved Stage 1 on 16/12/2026, and ``CaseData``, ``Model``, ``take`` and ``concat``
 after he approved Stage 2 on the same day. ``Model.confidence_is_probability`` was added in
-Stage 3 (approved on the same day).
+Stage 3 and ``CaseData.score_cache`` in Stage 4 (both approved on the same day).
 """
 
 from collections.abc import Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from functools import cached_property
+from pathlib import Path
 from typing import Protocol, runtime_checkable
 
 import numpy as np
 import pandas as pd
 
 from desafio_vde import scoring
+from desafio_vde.cache import DEFAULT_CACHE_DIR, ScoreCache, raw_data_hash
+from desafio_vde.config import RAW_DATA_DIR
 from desafio_vde.dataset import load_folha_verdade, load_questoes, load_temas
 from desafio_vde.features import question_text
 from desafio_vde.hierarchy import TopicHierarchy, build_hierarchy
@@ -119,11 +122,27 @@ class CaseData:
     questions: pd.DataFrame
     topics: pd.DataFrame
     truth: pd.DataFrame
+    score_cache: ScoreCache = field(default_factory=ScoreCache.disabled)
 
     @classmethod
-    def load(cls) -> "CaseData":
-        """The case files in ``data/raw/``."""
-        return cls(load_questoes(), load_temas(), load_folha_verdade())
+    def load(
+        cls,
+        raw_dir: Path = RAW_DATA_DIR,
+        *,
+        cache_dir: Path | None = DEFAULT_CACHE_DIR,
+    ) -> "CaseData":
+        """The case files in ``raw_dir``, with disk score-matrix caching enabled by default."""
+        cache = (
+            ScoreCache.disabled()
+            if cache_dir is None
+            else ScoreCache(cache_dir, data_hash=raw_data_hash(raw_dir))
+        )
+        return cls(
+            load_questoes(raw_dir / "questoes.jsonl"),
+            load_temas(raw_dir / "temas.csv"),
+            load_folha_verdade(raw_dir / "folha_verdade.csv"),
+            score_cache=cache,
+        )
 
     @cached_property
     def candidates(self) -> pd.DataFrame:

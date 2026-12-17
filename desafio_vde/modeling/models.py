@@ -4,17 +4,22 @@ Promoted from ``notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb`` after Ra
 Stage 2 on 16/12/2026: the label-free rankers ``TfidfBaseline`` and ``E8RrfE1a`` and the
 ``E12Reranker`` approved in Spec 001, plus the ``revisar`` guardrails shared by every model.
 Stage 3 (approved on the same day) added ``confidence_is_probability`` and the public
-``E12Reranker.use_pool``, ``fitted`` and ``coefficients``.
+``E12Reranker.use_pool``, ``fitted`` and ``coefficients``. Stage 4 (approved on the same day)
+added ``cached_tfidf`` and ``cached_bm25`` so the three models share cached score matrices.
 """
 
 from collections.abc import Callable, Sequence
+import copy
 from dataclasses import replace
+from typing import Literal
 
 import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 
 from desafio_vde import scoring
+from desafio_vde.cache import CACHE_TEXT_CLEANING
+from desafio_vde.features import clean_topic_text
 from desafio_vde.hierarchy import lift_to_theme
 from desafio_vde.modeling.base import CaseData, Predictions, predictions_from_scores
 from desafio_vde.modeling.train import (
@@ -39,6 +44,8 @@ from desafio_vde.retrieval import (
 # Fixed a priori in Spec 003 (Stage 2): the depth of E12's top-15, so every model returns
 # Predictions of the same shape; enough for the evaluator's top-5 and the runner-up in motivo.
 PREDICTION_DEPTH: int = TOP_K_RERANK
+# Fixed a priori in Spec 004 (Stage 2): motivo of the zero-parameter duplicate-title guardrail.
+DUP_TITLE_REASON: str = "titulo_duplicado_entre_disciplinas"
 
 
 class PerDataCache:
@@ -109,13 +116,93 @@ class ScoreMatrixModel:
         return replace(ranked, blocked=blocked, reasons=reasons)
 
 
+def _topic_docs(data: CaseData, docs: Literal["topic_paths", "subtree_paths"]) -> list[str]:
+    if docs == "topic_paths":
+        return topic_paths(data.candidates)
+    if docs == "subtree_paths":
+        return subtree_paths(data.candidates)
+    raise ValueError(f"unknown topic document view: {docs}")
+
+
+def cached_tfidf(
+    data: CaseData,
+    *,
+    docs: Literal["topic_paths", "subtree_paths"],
+    analyzer: str = "char_wb",
+    ngram_range: tuple[int, int] = (3, 5),
+) -> np.ndarray:
+    """TF-IDF cosine score matrix, read from ``data.score_cache`` when enabled."""
+    params = {
+        "docs": docs,
+        "analyzer": analyzer,
+        "ngram_range": list(ngram_range),
+        "strip_accents": "unicode",
+        "sublinear_tf": True,
+        "text_cleaning": CACHE_TEXT_CLEANING,
+    }
+    return data.score_cache.get_or_compute(
+        "tfidf",
+        params,
+        lambda: tfidf_scores(
+            data.texts, _topic_docs(data, docs), analyzer=analyzer, ngram_range=ngram_range
+        ),
+    )
+
+
+def cached_bm25(
+    data: CaseData,
+    *,
+    docs: Literal["topic_paths", "subtree_paths"],
+    k1: float = BM25_DEFAULT[0],
+    b: float = BM25_DEFAULT[1],
+    analyzer: str = "word",
+    ngram_range: tuple[int, int] = (1, 1),
+    idf_corpus: str = "combined",
+) -> np.ndarray:
+    """BM25+ score matrix, read from ``data.score_cache`` when enabled."""
+    params = {
+        "docs": docs,
+        "k1": float(k1),
+        "b": float(b),
+        "analyzer": analyzer,
+        "ngram_range": list(ngram_range),
+        "idf_corpus": idf_corpus,
+        "text_cleaning": CACHE_TEXT_CLEANING,
+    }
+    return data.score_cache.get_or_compute(
+        "bm25",
+        params,
+        lambda: bm25_scores(
+            data.texts,
+            _topic_docs(data, docs),
+            k1=k1,
+            b=b,
+            analyzer=analyzer,
+            ngram_range=ngram_range,
+            idf_corpus=idf_corpus,
+        ),
+    )
+
+
+def _subtree_score_matrices(data: CaseData) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """The three subtree lexical score matrices shared by E8 and E12."""
+    k1, b = BM25_DEFAULT
+    return (
+        cached_bm25(data, docs="subtree_paths", k1=k1, b=b, analyzer="word", ngram_range=(1, 2)),
+        cached_bm25(
+            data, docs="subtree_paths", k1=k1, b=b, analyzer="char_wb", ngram_range=(3, 5)
+        ),
+        cached_tfidf(data, docs="subtree_paths"),
+    )
+
+
 class TfidfBaseline(ScoreMatrixModel):
     """Spec 001 baseline: TF-IDF of the question text against the topic path."""
 
     name = "tfidf-baseline"
 
     def scores(self, data: CaseData) -> np.ndarray:
-        return tfidf_scores(data.texts, topic_paths(data.candidates))
+        return cached_tfidf(data, docs="topic_paths")
 
 
 class E8RrfE1a(ScoreMatrixModel):
@@ -124,16 +211,7 @@ class E8RrfE1a(ScoreMatrixModel):
     name = "e8-rrf-e1a"
 
     def scores(self, data: CaseData) -> np.ndarray:
-        k1, b = BM25_DEFAULT
-        docs = subtree_paths(data.candidates)
-        fused = rrf_scores(
-            [
-                bm25_scores(data.texts, docs, k1=k1, b=b, analyzer="word", ngram_range=(1, 2)),
-                bm25_scores(data.texts, docs, k1=k1, b=b, analyzer="char_wb", ngram_range=(3, 5)),
-                tfidf_scores(data.texts, docs),
-            ],
-            k=RRF_K,
-        )
+        fused = rrf_scores(_subtree_score_matrices(data), k=RRF_K)
         return lift_to_theme(fused, data.hierarchy)
 
 
@@ -185,7 +263,12 @@ class E12Reranker:
 
     def pool(self, data: CaseData) -> RerankerPool:
         """Label-free pool, features and guardrail inputs, computed once per ``CaseData``."""
-        return self._pool.get(data, lambda: build_reranker_pool(data.questions, data.topics))
+        return self._pool.get(
+            data,
+            lambda: build_reranker_pool(
+                data.questions, data.topics, score_matrices=_subtree_score_matrices(data)
+            ),
+        )
 
     def use_pool(self, data: CaseData, pool: RerankerPool) -> "E12Reranker":
         """Use an already computed ``pool`` for ``data`` instead of building it again."""
@@ -228,3 +311,73 @@ class E12Reranker:
         return Predictions(
             data.questions.index, ids, ranked, ranked[:, 0].copy(), blocked, reasons
         )
+
+
+def duplicate_title_twins(data: CaseData) -> dict[int, tuple[int, ...]]:
+    """Active topics whose cleaned title (Spec 002) appears in more than one topic, to their twins."""
+    cleaned = data.candidates.titulo.map(clean_topic_text).str.strip().str.lower()
+    twins: dict[int, tuple[int, ...]] = {}
+    for _, group in data.candidates.groupby(cleaned):
+        if len(group) > 1:
+            ids = [int(t) for t in group.index]
+            for tid in ids:
+                twins[tid] = tuple(other for other in ids if other != tid)
+    return twins
+
+
+def dup_title_unconfirmed(
+    data: CaseData,
+    top1_ids: np.ndarray,
+    twins: dict[int, tuple[int, ...]],
+) -> np.ndarray:
+    """Zero-parameter E17 trigger (Spec 004, Stage 2): top-1 is in a duplicate-title pair and
+    ``IN_TREE_DISCIPLINE_MAP[disciplina_origem]`` does not uniquely exclude its twin(s).
+    """
+    triggered = np.zeros(len(top1_ids), dtype=bool)
+    for i, (disc_src, tid) in enumerate(zip(data.source_discipline, top1_ids, strict=True)):
+        tid_int = int(tid)
+        if tid_int not in twins:
+            continue
+        pred_disc = data.topic_discipline[tid_int]
+        twin_discs = {data.topic_discipline[t] for t in twins[tid_int]}
+        allowed = IN_TREE_DISCIPLINE_MAP.get(disc_src, frozenset())
+        excludes_twins = (pred_disc in allowed) and allowed.isdisjoint(twin_discs)
+        triggered[i] = not excludes_twins
+    return triggered
+
+
+class E17DupTitleReranker:
+    """E12 + zero-parameter unconfirmed duplicate-title guardrail (Spec 004, Stage 2)."""
+
+    name = "e17-dup-title"
+    uses_labels = True
+    confidence_is_probability = True
+
+    def __init__(self, C: float = RERANKER_C) -> None:
+        self.C = C
+        self._base = E12Reranker(C=C)
+        self._twins = PerDataCache()
+
+    @property
+    def coefficients(self) -> dict[str, float]:
+        """Standardized coefficients of the underlying E12 reranker."""
+        return self._base.coefficients
+
+    def fit(self, data: CaseData, train_ids: Sequence[str]) -> "E17DupTitleReranker":
+        """Fit the underlying E12 reranker on ``train_ids`` (the guardrail has zero parameters)."""
+        self._base = copy.copy(self._base).fit(data, train_ids)
+        return self
+
+    def predict(self, data: CaseData) -> Predictions:
+        """E12 predictions with unconfirmed duplicate-title top-1 predictions routed to revisar."""
+        pred = self._base.predict(data)
+        twins = self._twins.get(data, lambda: duplicate_title_twins(data))
+        triggered = dup_title_unconfirmed(data, pred.candidate_ids[:, 0], twins)
+        blocked = pred.blocked | triggered
+        reasons = tuple(
+            reason if was_blocked else (DUP_TITLE_REASON if trig else "")
+            for was_blocked, reason, trig in zip(
+                pred.blocked, pred.reasons, triggered, strict=True
+            )
+        )
+        return replace(pred, blocked=blocked, reasons=reasons)

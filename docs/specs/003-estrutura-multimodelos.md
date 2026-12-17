@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 | --- | --- |
-| Status | Em andamento (etapas 1 a 3 aprovadas em 16/12/2026; a etapa 4, opcional, aguarda a decisão de Rafael com o tempo medido; falta a tarefa final) |
+| Status | Concluída (em 16/12/2026; etapas 1 a 4 e tarefa final aprovadas e promovidas) |
 | Criada em | 16/12/2026 |
 | Origem | Sugestão do Claude (Claude Code), feita ao revisar a estrutura de `desafio_vde/` em 16/12/2026. Rafael pediu que ela fosse redigida como spec e a aprovou em 16/12/2026 ([registro](../sugestoes-aceitas.md)) |
 | Notebook | [`notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb`](../../notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb) |
@@ -126,8 +126,11 @@ Uma etapa por vez. Spec aprovada por Rafael em 16/12/2026; ele indica quando com
   - 16/12/2026: Rafael mandou começar. Etapa escrita no notebook (seções 9 a 14), sem mudar o pacote: `MODELS` / `get_model`; `fit_reranker_thin`, com a assinatura e o `TrainedReranker` de `fit_reranker`, sobre `grouped_loo` e `calibrate_threshold`; os comandos `predict --model`, `train --model` (`train_report`) e `compare` (`measure`, log-loss por questão com Wilcoxon pareado quando o modelo e a referência têm probabilidade, `compare_models`, `conclude_comparison`, `comparison_report`) como aplicativos Typer chamados com `CliRunner` numa pasta temporária; e a medida de tempo da seção 13 (parte sem rótulos, LOO, LOO aninhado, `fit` e `predict` do `E12`), com uma conclusão automática do que o cache e um `predict` restrito poderiam economizar. As conferências comparam a camada fina com `fit_reranker` campo a campo, o `publicacao.csv` de `predict` com o hash de antes da spec, e o que `compare` grava com a seção 7. A seção 14 lista 8 escolhas de desenho sugeridas pelo Claude, em aberto. O notebook roda sem erros descartando a saída; `make comparar`, a troca de `fit_reranker` e a conferência do notebook da Spec 004 ficam para a promoção.
   - 16/12/2026: **Rafael adotou as 8 escolhas de desenho da etapa** sugeridas pelo Claude ([registro](../sugestoes-aceitas.md); detalhes na [seção 14 do notebook](../../notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb) e nas perguntas em aberto abaixo). O notebook já seguia cada uma; só o texto mudou. Rafael também decidiu que `reports/comparacao-modelos.*` entram no repositório, como o `publicacao.csv`. A etapa ainda aguarda a aprovação de Rafael.
   - 16/12/2026: **aprovada por Rafael** depois de rodar o notebook ([resultados](#etapa-3-16122026)). O código foi promovido nos lugares da escolha 8: os novos `desafio_vde/modeling/registry.py` e `compare.py`; `--model`, `default_output` e `run_predict` em `predict.py`; `train_report`, `coefficients` e `--model` em `train.py`, onde `fit_reranker` virou a camada fina (imports locais, escolha 7); `confidence_is_probability` em `base.py` e nos modelos, e `use_pool`, `fitted` e `coefficients` em `E12Reranker`; e o alvo `make comparar` no `Makefile`. O notebook passou a importar o pacote e guarda `fit_reranker_loop`, cópia do laço antigo, só para conferir a camada fina. `reports/comparacao-modelos.csv` e `.md` entraram no repositório.
-- [ ] Etapa 4 (opcional): cache das matrizes de escores em `data/interim/`, com chave pelo hash dos dados brutos e dos parâmetros. Só entra se, com o tempo de `make comparar` medido na etapa 3, Rafael decidir que ele é lento demais (decisão de 16/12/2026).
-- [ ] Ao fim: remover as cópias duplicadas (`select_threshold_for_target` nos notebooks novos; o laço LOO de `fit_reranker`, que vira a camada fina da etapa 3), atualizar "State of the code" no `AGENTS.md` e registrar as escolhas de Rafael em [`decisoes.md`](../decisoes.md).
+- [x] Etapa 4 (opcional): cache das matrizes de escores em `data/interim/`, com chave pelo hash dos dados brutos e dos parâmetros. Só entra se, com o tempo de `make comparar` medido na etapa 3, Rafael decidir que ele é lento demais (decisão de 16/12/2026).
+  - 16/12/2026: **Rafael decidiu implementar a etapa 4** (e manter `predict` pontuando as 659 questões). Etapa escrita no notebook (seções 15 a 18), sem mudar o pacote e usando pastas temporárias (nada gravado em `data/interim/`): `raw_data_hash` (SHA-256 apenas de `questoes.jsonl` e `temas.csv`, sem `folha_verdade.csv`), `ScoreCache` (`.npy` com `allow_pickle=False` e escrita atômica), `CachedCaseData`, `cached_tfidf`, `cached_bm25`, `build_reranker_pool_cached` e os três modelos atuais lendo as 4 matrizes do cache (`E8` e `E12` compartilhando as 3 da subárvore). As conferências testam equivalência bit a bit (`np.array_equal`), compartilhamento no cache frio, cache quente sem HTML (`texts`), invalidação por parâmetro e por arquivo bruto, independência de `folha_verdade.csv`, desativação em memória, `publicacao.csv` (hash), medição de tempo (sem cache, frio, quente) e as afirmações aprovadas; a seção 18 lista 6 escolhas de desenho sugeridas pelo Antigravity (Gemini), em aberto. O notebook roda sem erros descartando a saída.
+  - 16/12/2026: **aprovada por Rafael** depois de rodar o notebook, adotando as 6 escolhas de desenho ([registro](../sugestoes-aceitas.md); [resultados](#etapa-4-16122026)). O código foi promovido para o novo `desafio_vde/cache.py`, `CaseData.score_cache` (`modeling/base.py`), `cached_tfidf` e `cached_bm25` (`modeling/models.py`), `score_matrices` opcional em `build_reranker_pool` (`modeling/train.py`) e `--cache / --no-cache` nos comandos (`predict.py`, `train.py` e `compare.py`), e o notebook passou a importar o pacote.
+- [x] Ao fim: remover as cópias duplicadas (`select_threshold_for_target` nos notebooks novos; o laço LOO de `fit_reranker`, que vira a camada fina da etapa 3), atualizar "State of the code" no `AGENTS.md` e registrar as escolhas de Rafael em [`decisoes.md`](../decisoes.md).
+  - 16/12/2026: removidas as cópias locais de `E12` (`guardrail`, `fit_pairwise`, `predict_pairwise`, `e12_loo_predictions`, `e12_nested_folds`, `select_threshold_for_target`, `INNER_FOLDS = 5`) de `notebooks/1.3-ra-spec004-calibracao-decisao.ipynb`, que agora importa `CaseData`, `E12Reranker`, `grouped_loo`, `calibrate_threshold`, `nested_folds`, `top1_hits`, `INNER_FOLDS` e `classify_with` diretamente de `desafio_vde`; `AGENTS.md`, [`decisoes.md`](../decisoes.md) e [`sugestoes-aceitas.md`](../sugestoes-aceitas.md) atualizados. O notebook da Spec 001 (congelado) e os das Specs 003 e 004 rodam sem erros.
 
 ## Critérios de conclusão
 
@@ -144,7 +147,7 @@ Todas decididas por Rafael em 16/12/2026, seguindo as sugestões do Claude ([reg
 
 - ~~**Referência padrão das comparações:** linha de base TF-IDF ou `E12`?~~ **`e12-reranker`** por padrão em `make comparar`, trocável com `--reference`.
 - ~~**Notebook da Spec 001:** reescrever para importar a nova estrutura ou congelar?~~ **Congelado**, como registro da spec concluída (requisito 6 garante que continua rodando).
-- ~~**Cache (etapa 4):** vale a pena?~~ **Só se for lento:** a etapa 4 continua opcional e Rafael decide com o tempo de `make comparar` medido na etapa 3.
+- ~~**Cache (etapa 4):** vale a pena?~~ **Só se for lento:** em 16/12/2026, com o tempo medido na etapa 3, Rafael decidiu **implementar a etapa 4**.
 - ~~**Nomes dos modelos no registro:** português ou inglês?~~ **Inglês** (`tfidf-baseline`, `e8-rrf-e1a`, `e12-reranker`), como o resto do código.
 - ~~**`previsao.txt`:** escrito à mão ou gerado do relatório?~~ **Continua escrito à mão**; gerá-lo fica fora do escopo.
 
@@ -153,7 +156,7 @@ As escolhas de desenho da etapa 2 também foram decididas por Rafael em 16/12/20
 - ~~**Laços restritos a um subconjunto?**~~ **Sim:** `ids` em `grouped_loo` e `nested_folds`, padrão as 100 rotuladas, para a calibração de Platt da Spec 004.
 - ~~**`fit` muda o modelo ou devolve um novo?**~~ **Muda e devolve o próprio modelo**; os laços ajustam uma cópia rasa que usa o mesmo cache sem rótulos.
 - ~~**Guardrails no modelo ou só em `decide`?**~~ **Em `Predictions`**, pela função comum `guardrails`; o campo de `fora` só entra se o `E18` (Spec 004) entrar.
-- ~~**`predict` em todas as questões ou em algumas?**~~ **Em todas**; um `predict` restrito só se o tempo de `make comparar` mostrar lentidão.
+- ~~**`predict` em todas as questões ou em algumas?**~~ **Em todas**; em 16/12/2026, com o tempo da etapa 3 medido, Rafael confirmou manter `predict` pontuando as 659 questões.
 - ~~**`CaseData` com visões guardadas?**~~ **Sim, como está.**
 - ~~**Lugar no pacote?**~~ `base.py` (`CaseData`, `Model`, `take`, `concat`), novos `models.py` e `validation.py`, `decide` e `classify_with` em `predict.py`; `fit_reranker` vira camada fina para não quebrar o notebook da Spec 004. Na etapa 3, `make comparar` mostra log-loss dos modelos com probabilidade.
 
@@ -168,6 +171,15 @@ As escolhas de desenho da etapa 3 também foram decididas por Rafael em 16/12/20
 - ~~**Teste pareado do log-loss?**~~ **Wilcoxon pareado da perda por questão** (protocolo comum da Spec 004), quando o modelo e a referência têm probabilidade.
 - ~~**Imports circulares na promoção?**~~ **Imports dentro de `fit_reranker` e de `main` em `train.py`**, sem mover constantes.
 - ~~**Lugar no pacote?**~~ Novos `registry.py` e `compare.py`; `--model` em `predict.py` e `train.py`; alvo `comparar` no `Makefile` (item 8 da seção 14).
+
+As escolhas de desenho da etapa 4 também foram decididas por Rafael em 16/12/2026, adotando todas as 6 sugestões do Antigravity (Gemini) ([registro](../sugestoes-aceitas.md); detalhes na seção 18 do notebook):
+
+- ~~**Arquivos no hash dos dados brutos?**~~ **Apenas `questoes.jsonl` e `temas.csv`** (excluindo `folha_verdade.csv`, sem vazamento de rótulos).
+- ~~**Formato e pasta em `data/interim/`?**~~ **Um `.npy` por matriz (`allow_pickle=False`)** em `data/interim/score_matrices/`, com escrita atômica (temporário + `replace`).
+- ~~**Ativação padrão?**~~ **Ativo em `CaseData.load()`**, desativado em `CaseData(questions, topics, truth)` construído em memória.
+- ~~**Opção de linha de comando?**~~ **`--cache / --no-cache`** (padrão `--cache`) em `predict`, `train` e `compare`.
+- ~~**Compatibilidade de `build_reranker_pool`?**~~ **Parâmetro opcional `score_matrices`** (somente por nome), mantendo a assinatura usada pelo notebook congelado da Spec 001.
+- ~~**Lugar no pacote?**~~ Novo `desafio_vde/cache.py`; `score_cache` em `modeling/base.py`; `cached_tfidf` e `cached_bm25` em `modeling/models.py`; `score_matrices` opcional em `modeling/train.py`; e `--cache / --no-cache` em `predict.py`, `train.py` e `compare.py`.
 
 ## Resultados
 
@@ -249,3 +261,25 @@ Rafael rodou o notebook e aprovou a etapa. As 60 conferências passaram sobre o 
 **Depois da promoção:** `make publicacao` gera um `publicacao.csv` com o SHA-256 de antes da spec; `make comparar` roda duas vezes com os mesmos bytes; `python -m desafio_vde.modeling.train` dá os mesmos acertos, limiar e coeficientes de antes (só o formato dos coeficientes no log mudou, de `np.float64(0.7041)` para `0.7041`); os notebooks das Specs 001 e 004 foram executados antes e depois da promoção, com saídas idênticas (252 e 35); o notebook desta spec roda sem erros importando o pacote; e `make lint` passa.
 
 **Leitura do Claude (agente), não é decisão:** com `make comparar` em cerca de 9 s, nem o cache (no máximo cerca de 2 s) nem um `predict` restrito (no máximo cerca de 0,6 s) parecem necessários; a decisão sobre a etapa 4 é de Rafael.
+
+### Etapa 4 (16/12/2026)
+
+Rafael decidiu implementar a etapa 4 (e manter `predict` pontuando as 659 questões), rodou o notebook e aprovou a etapa. As 40 conferências da etapa passaram (8 de constantes, 20 de equivalência/compartilhamento/invalidação/vazamento e 12 afirmações citadas recalculadas sobre o cache quente), e a célula de promoção confere que as 6 peças vêm do pacote.
+
+| Conferência | Resultado |
+| --- | --- |
+| Cache frio e compartilhamento | `compare_models` (3 modelos) grava exatamente 4 arquivos `.npy` (`7,46 MB` no total), `0` `.tmp`, com `4 misses` e `3 hits` (`e8-rrf-e1a` reaproveita as 3 matrizes da subárvore gravadas por `e12-reranker`) |
+| Cache quente | `0 misses`, `7 hits`, e `data.texts` (parser de HTML) nem chega a ser calculado |
+| Equivalência bit a bit | As 4 matrizes lidas do `.npy` (`np.array_equal`), o `RerankerPool`, as previsões LOO, `compare_models`, `comparison_report` e o `publicacao.csv` (SHA-256) coincidem exatamente com o cálculo sem cache |
+| Invalidação e sem vazamento | Mudar 1 parâmetro (`k1 = 1,5`) ou 1 byte em `questoes.jsonl` / `temas.csv` altera a chave e causa *miss*; alterar `folha_verdade.csv` não muda `raw_data_hash`; `CaseData.load(cache_dir=None)` e `CaseData(questions, topics, truth)` desativam o cache em disco |
+
+**Tempo medido no notebook** (seção 17; `CaseData` e modelos novos em cada cenário, pasta temporária):
+
+| Fluxo | Sem cache | Cache frio | Cache quente | Economia (quente) |
+| --- | --- | --- | --- | --- |
+| `compare_models` (3 modelos) | `10,20 s` | `6,48 s` | `5,62 s` | `4,58 s` (`45%`) |
+| `classify_with` (`e12-reranker` / `publicacao`) | `1,79 s` | `1,56 s` | `0,80 s` | `0,99 s` (`55%`) |
+
+Parte sem rótulos isolada (sem cache → cache quente): `tfidf-baseline` `0,520 s → 0,013 s`; `e8-rrf-e1a` `1,045 s → 0,166 s`; `e12-reranker` `1,011 s → 0,149 s`.
+
+**Depois da promoção e tarefa final:** `make comparar` (cache quente: `7,3 s` wall time com `uv sync --frozen` e imports; `4,8–6,3 s` no comando) e `--no-cache` geram `reports/comparacao-modelos.csv` e `.md` idênticos byte a byte; `make publicacao` (cache quente: `1,8–2,3 s` wall time) e `--no-cache` geram `publicacao.csv` com o mesmo SHA-256 de antes da spec (`86e3d4743820d33c2689cb3ff23bf4c51cfd72a6d82d079d657091e8dc08e013`); `train --no-cache` reproduz `58/100`, limiar `0,8836` e os mesmos coeficientes; os notebooks das Specs 001 (congelado), 003 e 004 (já sem as cópias locais de `E12`) rodam sem erros; e `make lint` passa nos 18 arquivos.
