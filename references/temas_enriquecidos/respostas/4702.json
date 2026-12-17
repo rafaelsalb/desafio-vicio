@@ -1,0 +1,88 @@
+{
+  "tema_id": 4702,
+  "prompt_sha256": "ef4ac73804ac0eb6d01c98a23e763bfb593ad9d9995fbae5d6abfc654096dee7",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aedc630ffeoWZil6KmliYf20",
+      "inicio_utc": "2026-12-17T17:34:53+00:00",
+      "segundos": 240.3,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1280,
+        "output": 658,
+        "reasoning": 26656,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4702, \"termos_distintivos\": [\"ocultar ou dissimular\", \"bens, direitos e valores\", \"crime antecedente\", \"autolavagem\", \"lavagem de capitais\", \"COAF\", \"Conselho de Controle de Atividades Financeiras\", \"operações suspeitas\", \"identificação do cliente\", \"recursos de origem ilícita\", \"beneficiário final\"], \"nao_confundir_com\": [{\"tema_id\": 4705, \"pista\": \"Enunciado sobre ocultar ou dissimular a origem de bens provenientes de infração penal e sobre as comunicações ao COAF indica lavagem de dinheiro; se trata da associação estruturalmente ordenada de quatro ou mais pessoas para cometer crimes, indica organizações criminosas (Lei 12.850/2013).\"}, {\"tema_id\": 4689, \"pista\": \"Enunciado sobre ocultação da natureza, origem, movimentação ou propriedade de bens de infração penal indica lavagem; enunciado sobre condutas de administradores de instituições financeiras, como gestão fraudulenta ou temerária e evasão de divisas (Lei 7.492/1986), indica crime contra o sistema financeiro nacional.\"}, {\"tema_id\": 4706, \"pista\": \"Enunciado sobre ocultação ou dissimulação de proveitos de infração penal indica lavagem; enunciado sobre atos destinados a provocar estado de terror ou sobre o financiamento ao terrorismo tipificado na Lei 13.260/2016 indica terrorismo.\"}, {\"tema_id\": 4695, \"pista\": \"Enunciado que pergunta pela ocultação do produto de sonegação fiscal, com o ilícito tributário como crime antecedente, indica lavagem; se pergunta pela conduta de suprimir ou reduzir tributo mediante fraude (Lei 8.137/1990), indica crime tributário.\"}, {\"tema_id\": 4708, \"pista\": \"Enunciado sobre ocultar ou movimentar recursos provenientes do tráfico indica lavagem, com o tráfico como crime antecedente; enunciado sobre condutas com substâncias entorpecentes, como vender, oferecer ou transportar drogas (Lei 11.343/2006), indica tráfico de drogas.\"}], \"artigos\": [{\"norma_id\": \"lei:9613:1998\", \"artigo_inicial\": 1, \"artigo_final\": 2}, {\"norma_id\": \"lei:9613:1998\", \"artigo_inicial\": 7, \"artigo_final\": 11}, {\"norma_id\": \"lei:9613:1998\", \"artigo_inicial\": 14, \"artigo_final\": 14}]}]}",
+      "custo_lista_usd": 0.12209,
+      "prompt_sha256": "ef4ac73804ac0eb6d01c98a23e763bfb593ad9d9995fbae5d6abfc654096dee7",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4702,
+      "termos_distintivos": [
+        "ocultar ou dissimular",
+        "bens, direitos e valores",
+        "crime antecedente",
+        "autolavagem",
+        "lavagem de capitais",
+        "COAF",
+        "Conselho de Controle de Atividades Financeiras",
+        "operações suspeitas",
+        "identificação do cliente",
+        "recursos de origem ilícita",
+        "beneficiário final"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4705,
+          "pista": "Enunciado sobre ocultar ou dissimular a origem de bens provenientes de infração penal e sobre as comunicações ao COAF indica lavagem de dinheiro; se trata da associação estruturalmente ordenada de quatro ou mais pessoas para cometer crimes, indica organizações criminosas (Lei 12.850/2013)."
+        },
+        {
+          "tema_id": 4689,
+          "pista": "Enunciado sobre ocultação da natureza, origem, movimentação ou propriedade de bens de infração penal indica lavagem; enunciado sobre condutas de administradores de instituições financeiras, como gestão fraudulenta ou temerária e evasão de divisas (Lei 7.492/1986), indica crime contra o sistema financeiro nacional."
+        },
+        {
+          "tema_id": 4706,
+          "pista": "Enunciado sobre ocultação ou dissimulação de proveitos de infração penal indica lavagem; enunciado sobre atos destinados a provocar estado de terror ou sobre o financiamento ao terrorismo tipificado na Lei 13.260/2016 indica terrorismo."
+        },
+        {
+          "tema_id": 4695,
+          "pista": "Enunciado que pergunta pela ocultação do produto de sonegação fiscal, com o ilícito tributário como crime antecedente, indica lavagem; se pergunta pela conduta de suprimir ou reduzir tributo mediante fraude (Lei 8.137/1990), indica crime tributário."
+        },
+        {
+          "tema_id": 4708,
+          "pista": "Enunciado sobre ocultar ou movimentar recursos provenientes do tráfico indica lavagem, com o tráfico como crime antecedente; enunciado sobre condutas com substâncias entorpecentes, como vender, oferecer ou transportar drogas (Lei 11.343/2006), indica tráfico de drogas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9613:1998",
+          "artigo_inicial": 1,
+          "artigo_final": 2
+        },
+        {
+          "norma_id": "lei:9613:1998",
+          "artigo_inicial": 7,
+          "artigo_final": 11
+        },
+        {
+          "norma_id": "lei:9613:1998",
+          "artigo_inicial": 14,
+          "artigo_final": 14
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "tema_id": 5530,
+  "prompt_sha256": "9d3118dc9109f6d87c023f4a8e16463148ffeb111335a4c9d2607e149bf6cda9",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7acab59bffeKr4ILXo0amD9l0",
+      "inicio_utc": "2026-12-17T18:13:11+00:00",
+      "segundos": 389.0,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 2207,
+        "output": 3801,
+        "reasoning": 46073,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5530, \"termos_distintivos\": [\"procedimento ordinário\", \"rito comum\", \"denúncia\", \"queixa\", \"recebimento da denúncia\", \"citação do acusado\", \"resposta à acusação\", \"absolvição sumária\", \"instrução criminal\", \"audiência de instrução e julgamento\", \"interrogatório\", \"alegações finais\", \"fases do procedimento\"], \"nao_confundir_com\": [{\"tema_id\": 5538, \"pista\": \"Enunciado que pergunta pela sequência dos atos do rito comum pleno, do recebimento da denúncia aos debates orais, indica o procedimento ordinário; se a questão gira em torno do rito comum mais célere, reservado às infrações de pena máxima menor, trata do procedimento sumário.\"}, {\"tema_id\": 5539, \"pista\": \"A tramitação perante o juízo criminal comum, com resposta à acusação, audiência de instrução e sentença, é do ordinário; o rito de competência dos juizados especiais criminais, com composição civil e transação penal, é o sumaríssimo.\"}, {\"tema_id\": 5524, \"pista\": \"Se o enunciado pergunta pela ordem dos atos do rito comum dos arts. 394 a 405 do CPP, é o procedimento ordinário; enunciados que citam pronúncia, preparação do plenário e conselho de sentença pertencem ao procedimento do tribunal do júri.\"}, {\"tema_id\": 5498, \"pista\": \"Atos praticados em juízo, a partir do recebimento da peça acusatória, indicam o procedimento ordinário; a investigação conduzida pela autoridade policial antes da denúncia é o inquérito policial.\"}, {\"tema_id\": 5509, \"pista\": \"Pergunta sobre como se encadeiam as fases do rito é deste tema; se o enunciado indaga sobre invalidação de atos, prejuízo da parte e aproveitamento do feito, é nulidades.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 394, \"artigo_final\": 405}]}, {\"tema_id\": 5531, \"termos_distintivos\": [\"oferecimento da denúncia\", \"rejeição da denúncia\", \"recebimento da denúncia\", \"inépcia da inicial\", \"manifestamente inepta\", \"justa causa\", \"pressuposto processual\", \"condição da ação\", \"aditamento\", \"peça acusatória\", \"queixa-crime\", \"juízo de admissibilidade\"], \"nao_confundir_com\": [{\"tema_id\": 5533, \"pista\": \"Se o enunciado focaliza o exame da inicial pelo juiz, com as hipóteses de rejeição do art. 395 do CPP, é este o tema; a peça escrita com que o acusado responde depois, arguindo preliminares e requerendo provas, é a defesa preliminar.\"}, {\"tema_id\": 5534, \"pista\": \"A recusa da inicial por vícios da peça, antes da citação, é rejeição da denúncia; a absolvição por causa excludente manifesta, após a resposta do acusado, é absolvição sumária.\"}, {\"tema_id\": 5466, \"pista\": \"Perguntar quando o juiz pode rejeitar ou deixar de receber a denúncia, já dentro do rito comum, é deste tema; se o enunciado examina titularidade, modalidades e condições da ação penal, é o tema da ação penal.\"}, {\"tema_id\": 5498, \"pista\": \"O oferecimento e o juízo de admissibilidade da peça acusatória já ocorrem em juízo; se o enunciado descreve diligências investigativas, exames e relatório da autoridade policial, é inquérito policial.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 41, \"artigo_final\": 46}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 395, \"artigo_final\": 396}]}, {\"tema_id\": 5532, \"termos_distintivos\": [\"procedimento comum\", \"procedimento especial\", \"procedimento ordinário\", \"procedimento sumário\", \"procedimento sumaríssimo\", \"pena máxima em abstrato\", \"pena máxima cominada\", \"infração penal de menor potencial ofensivo\", \"rito aplicável\", \"aplicação subsidiária do procedimento comum\"], \"nao_confundir_com\": [{\"tema_id\": 5538, \"pista\": \"Se o enunciado pergunta qual rito comum cabe a determinada infração ou se o rito especial prevalece sobre o comum, é a classificação do art. 394 do CPP; se a questão já pressupõe o rito sumário e pergunta sobre sua tramitação, é o procedimento sumário em si.\"}, {\"tema_id\": 5539, \"pista\": \"Indagar que procedimento se aplica conforme a gravidade da infração é classificação; se o enunciado examina a dinâmica dos juizados especiais, com transação penal e composição civil, é o sumaríssimo.\"}, {\"tema_id\": 5524, \"pista\": \"Perguntar qual o procedimento aplicável a uma infração é classificação; se a questão descreve a fase de pronúncia e o julgamento em plenário, é o rito especial do tribunal do júri.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 394, \"artigo_final\": 394}]}, {\"tema_id\": 5533, \"termos_distintivos\": [\"resposta à acusação\", \"defesa preliminar\", \"defesa prévia\", \"resposta escrita\", \"preliminares\", \"documentos e justificações\", \"especificação de provas\", \"arrolamento de testemunhas\", \"citação para responder por escrito\"], \"nao_confundir_com\": [{\"tema_id\": 5531, \"pista\": \"Se o enunciado pergunta pela peça escrita do acusado, com direito de arguir preliminares e indicar provas, é a resposta à acusação; se pergunta sobre a admissão ou rejeição da peça acusatória pelo juiz, é o recebimento da denúncia.\"}, {\"tema_id\": 5534, \"pista\": \"O direito de defender-se por escrito antes da instrução é a defesa preliminar; as hipóteses em que o juiz, após essa resposta, encerra o feito por excludente manifesta pertencem à absolvição sumária.\"}, {\"tema_id\": 5524, \"pista\": \"No rito comum, a resposta escrita vem logo após o recebimento da denúncia, nos arts. 396 e 396-A do CPP; no júri, a peça de defesa inicial obedece ao calendário próprio daquele rito especial, ligado à fase de pronúncia.\"}, {\"tema_id\": 5536, \"pista\": \"A defesa escrita que antecede a produção da prova é a resposta à acusação; as razões orais ou por memoriais, apresentadas depois de encerrada a prova, são as alegações finais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 396, \"artigo_final\": 396}]}, {\"tema_id\": 5534, \"termos_distintivos\": [\"absolvição sumária\", \"causa excludente da ilicitude do fato\", \"causa excludente da culpabilidade\", \"salvo inimputabilidade\", \"extinção da punibilidade\", \"fato evidentemente não constitui crime\", \"excludente manifesta\", \"absolvição sem instrução\", \"julgamento antecipado\"], \"nao_confundir_com\": [{\"tema_id\": 5531, \"pista\": \"Se o feito termina antes da citação porque a denúncia é inepta ou falta justa causa, é rejeição da peça acusatória; a absolvição sumária do art. 397 do CPP pressupõe resposta do acusado e enfrenta o mérito.\"}, {\"tema_id\": 5533, \"pista\": \"Perguntas sobre o que o acusado pode alegar em sua peça escrita são da defesa preliminar; as hipóteses de desate antecipado, por excludente manifesta ou atipicidade evidente, são da absolvição sumária.\"}, {\"tema_id\": 5524, \"pista\": \"A impronúncia é o desate da fase de admissibilidade dos crimes dolosos contra a vida, no rito do júri; no rito comum, o desate antecipado com exame de mérito é a absolvição sumária.\"}, {\"tema_id\": 5537, \"pista\": \"A absolvição sumária ocorre antes da audiência de instrução; a absolvição em sentença pressupõe instrução, debates e prolação da decisão que encerra a fase cognitiva.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 397, \"artigo_final\": 397}]}, {\"tema_id\": 5535, \"termos_distintivos\": [\"audiência de instrução e julgamento\", \"oitiva do ofendido\", \"testemunhas de acusação\", \"testemunhas de defesa\", \"esclarecimentos dos peritos\", \"acareação\", \"reconhecimento de pessoas\", \"identidade física do juiz\", \"concentração dos atos\", \"interrogatório\", \"adiamento da audiência\", \"intimação das testemunhas\"], \"nao_confundir_com\": [{\"tema_id\": 5536, \"pista\": \"Se o enunciado pergunta pela produção da prova oral em audiência, do ofendido ao interrogatório, é a audiência de instrução e julgamento; o debate oral após a prova é o momento das alegações finais.\"}, {\"tema_id\": 5533, \"pista\": \"Atos de colheita de prova perante o juiz, na audiência do art. 400 do CPP, pertencem a este tema; a peça escrita apresentada antes, com preliminares e indicação de provas, é a defesa preliminar.\"}, {\"tema_id\": 5524, \"pista\": \"No tribunal do júri, a prova oral é colhida no plenário, perante o conselho de sentença; no rito comum, a prova se produz na audiência de instrução e julgamento, perante o juiz singular que depois profere a sentença.\"}, {\"tema_id\": 5543, \"pista\": \"Se a questão destaca a organização e a sequência dos atos da audiência dentro do rito comum, é este tema; se pergunta pelo regime jurídico de cada meio de prova em si, como admissibilidade e valor, é o tema de provas em espécie.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 399, \"artigo_final\": 405}]}, {\"tema_id\": 5536, \"termos_distintivos\": [\"alegações finais\", \"debates orais\", \"memoriais\", \"tréplica\", \"sustentação oral\", \"razões finais\", \"debate da causa\", \"debates entre acusação e defesa\", \"substituição dos debates por memoriais\"], \"nao_confundir_com\": [{\"tema_id\": 5535, \"pista\": \"Se o enunciado pergunta pelas oitivas, esclarecimentos de peritos e interrogatório na audiência, é a instrução e julgamento; os debates orais que sucedem a prova são as alegações finais.\"}, {\"tema_id\": 5533, \"pista\": \"Razões apresentadas depois da prova, pela oralidade ou por memoriais, são alegações finais; a defesa escrita que antecede a prova é a resposta à acusação.\"}, {\"tema_id\": 5537, \"pista\": \"Perguntar pelo tempo e pela forma dos debates finais, no art. 405 do CPP, é deste tema; a decisão que encerra a fase cognitiva, com relatório e dispositivo, é a sentença.\"}, {\"tema_id\": 5524, \"pista\": \"Os debates perante o conselho de sentença, antes do veredicto, pertencem ao plenário do júri; no rito comum, os debates orais encerram a audiência e precedem a sentença do juiz singular.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 405, \"artigo_final\": 405}]}, {\"tema_id\": 5537, \"termos_distintivos\": [\"sentença\", \"relatório\", \"fundamentação\", \"dispositivo\", \"emendatio libelli\", \"mutatio libelli\", \"dosimetria\", \"regime inicial\", \"penas restritivas de direitos\", \"suspensão condicional da pena\", \"mandado de prisão\", \"efeitos da condenação\", \"erro material\"], \"nao_confundir_com\": [{\"tema_id\": 5536, \"pista\": \"A decisão final, com relatório, fundamentação e dispositivo, e eventual fixação da pena, é a sentença; o debate oral que a antecede são as alegações finais.\"}, {\"tema_id\": 5534, \"pista\": \"A sentença encerra o processo após a instrução e os debates; o desate sem instrução, por excludente manifesta, é a absolvição sumária.\"}, {\"tema_id\": 5572, \"pista\": \"Se o enunciado ancora a questão no rito comum, com audiência do art. 400 e debates do art. 405 do CPP, a decisão final é tratada como fase do procedimento ordinário; perguntas gerais sobre natureza, classificação, publicação e efeitos das decisões penais pertencem ao tema da sentença penal em geral.\"}, {\"tema_id\": 5509, \"pista\": \"Se a questão pergunta pela estrutura da decisão, pela dosimetria e pelos efeitos, é sentença; se pergunta pela invalidação de atos viciados, com prejuízo e cerceamento de defesa, é nulidades.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 381, \"artigo_final\": 393}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 33, \"artigo_final\": 33}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 44, \"artigo_final\": 47}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 59, \"artigo_final\": 59}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 68, \"artigo_final\": 68}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 76, \"artigo_final\": 78}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 93, \"artigo_final\": 93}]}]}",
+      "custo_lista_usd": 0.22265,
+      "prompt_sha256": "9d3118dc9109f6d87c023f4a8e16463148ffeb111335a4c9d2607e149bf6cda9",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5530,
+      "termos_distintivos": [
+        "procedimento ordinário",
+        "rito comum",
+        "denúncia",
+        "queixa",
+        "recebimento da denúncia",
+        "citação do acusado",
+        "resposta à acusação",
+        "absolvição sumária",
+        "instrução criminal",
+        "audiência de instrução e julgamento",
+        "interrogatório",
+        "alegações finais",
+        "fases do procedimento"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5538,
+          "pista": "Enunciado que pergunta pela sequência dos atos do rito comum pleno, do recebimento da denúncia aos debates orais, indica o procedimento ordinário; se a questão gira em torno do rito comum mais célere, reservado às infrações de pena máxima menor, trata do procedimento sumário."
+        },
+        {
+          "tema_id": 5539,
+          "pista": "A tramitação perante o juízo criminal comum, com resposta à acusação, audiência de instrução e sentença, é do ordinário; o rito de competência dos juizados especiais criminais, com composição civil e transação penal, é o sumaríssimo."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Se o enunciado pergunta pela ordem dos atos do rito comum dos arts. 394 a 405 do CPP, é o procedimento ordinário; enunciados que citam pronúncia, preparação do plenário e conselho de sentença pertencem ao procedimento do tribunal do júri."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "Atos praticados em juízo, a partir do recebimento da peça acusatória, indicam o procedimento ordinário; a investigação conduzida pela autoridade policial antes da denúncia é o inquérito policial."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Pergunta sobre como se encadeiam as fases do rito é deste tema; se o enunciado indaga sobre invalidação de atos, prejuízo da parte e aproveitamento do feito, é nulidades."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 394,
+          "artigo_final": 405
+        }
+      ]
+    },
+    {
+      "tema_id": 5531,
+      "termos_distintivos": [
+        "oferecimento da denúncia",
+        "rejeição da denúncia",
+        "recebimento da denúncia",
+        "inépcia da inicial",
+        "manifestamente inepta",
+        "justa causa",
+        "pressuposto processual",
+        "condição da ação",
+        "aditamento",
+        "peça acusatória",
+        "queixa-crime",
+        "juízo de admissibilidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5533,
+          "pista": "Se o enunciado focaliza o exame da inicial pelo juiz, com as hipóteses de rejeição do art. 395 do CPP, é este o tema; a peça escrita com que o acusado responde depois, arguindo preliminares e requerendo provas, é a defesa preliminar."
+        },
+        {
+          "tema_id": 5534,
+          "pista": "A recusa da inicial por vícios da peça, antes da citação, é rejeição da denúncia; a absolvição por causa excludente manifesta, após a resposta do acusado, é absolvição sumária."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "Perguntar quando o juiz pode rejeitar ou deixar de receber a denúncia, já dentro do rito comum, é deste tema; se o enunciado examina titularidade, modalidades e condições da ação penal, é o tema da ação penal."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "O oferecimento e o juízo de admissibilidade da peça acusatória já ocorrem em juízo; se o enunciado descreve diligências investigativas, exames e relatório da autoridade policial, é inquérito policial."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 41,
+          "artigo_final": 46
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 395,
+          "artigo_final": 396
+        }
+      ]
+    },
+    {
+      "tema_id": 5532,
+      "termos_distintivos": [
+        "procedimento comum",
+        "procedimento especial",
+        "procedimento ordinário",
+        "procedimento sumário",
+        "procedimento sumaríssimo",
+        "pena máxima em abstrato",
+        "pena máxima cominada",
+        "infração penal de menor potencial ofensivo",
+        "rito aplicável",
+        "aplicação subsidiária do procedimento comum"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5538,
+          "pista": "Se o enunciado pergunta qual rito comum cabe a determinada infração ou se o rito especial prevalece sobre o comum, é a classificação do art. 394 do CPP; se a questão já pressupõe o rito sumário e pergunta sobre sua tramitação, é o procedimento sumário em si."
+        },
+        {
+          "tema_id": 5539,
+          "pista": "Indagar que procedimento se aplica conforme a gravidade da infração é classificação; se o enunciado examina a dinâmica dos juizados especiais, com transação penal e composição civil, é o sumaríssimo."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Perguntar qual o procedimento aplicável a uma infração é classificação; se a questão descreve a fase de pronúncia e o julgamento em plenário, é o rito especial do tribunal do júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 394,
+          "artigo_final": 394
+        }
+      ]
+    },
+    {
+      "tema_id": 5533,
+      "termos_distintivos": [
+        "resposta à acusação",
+        "defesa preliminar",
+        "defesa prévia",
+        "resposta escrita",
+        "preliminares",
+        "documentos e justificações",
+        "especificação de provas",
+        "arrolamento de testemunhas",
+        "citação para responder por escrito"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5531,
+          "pista": "Se o enunciado pergunta pela peça escrita do acusado, com direito de arguir preliminares e indicar provas, é a resposta à acusação; se pergunta sobre a admissão ou rejeição da peça acusatória pelo juiz, é o recebimento da denúncia."
+        },
+        {
+          "tema_id": 5534,
+          "pista": "O direito de defender-se por escrito antes da instrução é a defesa preliminar; as hipóteses em que o juiz, após essa resposta, encerra o feito por excludente manifesta pertencem à absolvição sumária."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "No rito comum, a resposta escrita vem logo após o recebimento da denúncia, nos arts. 396 e 396-A do CPP; no júri, a peça de defesa inicial obedece ao calendário próprio daquele rito especial, ligado à fase de pronúncia."
+        },
+        {
+          "tema_id": 5536,
+          "pista": "A defesa escrita que antecede a produção da prova é a resposta à acusação; as razões orais ou por memoriais, apresentadas depois de encerrada a prova, são as alegações finais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 396,
+          "artigo_final": 396
+        }
+      ]
+    },
+    {
+      "tema_id": 5534,
+      "termos_distintivos": [
+        "absolvição sumária",
+        "causa excludente da ilicitude do fato",
+        "causa excludente da culpabilidade",
+        "salvo inimputabilidade",
+        "extinção da punibilidade",
+        "fato evidentemente não constitui crime",
+        "excludente manifesta",
+        "absolvição sem instrução",
+        "julgamento antecipado"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5531,
+          "pista": "Se o feito termina antes da citação porque a denúncia é inepta ou falta justa causa, é rejeição da peça acusatória; a absolvição sumária do art. 397 do CPP pressupõe resposta do acusado e enfrenta o mérito."
+        },
+        {
+          "tema_id": 5533,
+          "pista": "Perguntas sobre o que o acusado pode alegar em sua peça escrita são da defesa preliminar; as hipóteses de desate antecipado, por excludente manifesta ou atipicidade evidente, são da absolvição sumária."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "A impronúncia é o desate da fase de admissibilidade dos crimes dolosos contra a vida, no rito do júri; no rito comum, o desate antecipado com exame de mérito é a absolvição sumária."
+        },
+        {
+          "tema_id": 5537,
+          "pista": "A absolvição sumária ocorre antes da audiência de instrução; a absolvição em sentença pressupõe instrução, debates e prolação da decisão que encerra a fase cognitiva."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 397,
+          "artigo_final": 397
+        }
+      ]
+    },
+    {
+      "tema_id": 5535,
+      "termos_distintivos": [
+        "audiência de instrução e julgamento",
+        "oitiva do ofendido",
+        "testemunhas de acusação",
+        "testemunhas de defesa",
+        "esclarecimentos dos peritos",
+        "acareação",
+        "reconhecimento de pessoas",
+        "identidade física do juiz",
+        "concentração dos atos",
+        "interrogatório",
+        "adiamento da audiência",
+        "intimação das testemunhas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5536,
+          "pista": "Se o enunciado pergunta pela produção da prova oral em audiência, do ofendido ao interrogatório, é a audiência de instrução e julgamento; o debate oral após a prova é o momento das alegações finais."
+        },
+        {
+          "tema_id": 5533,
+          "pista": "Atos de colheita de prova perante o juiz, na audiência do art. 400 do CPP, pertencem a este tema; a peça escrita apresentada antes, com preliminares e indicação de provas, é a defesa preliminar."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "No tribunal do júri, a prova oral é colhida no plenário, perante o conselho de sentença; no rito comum, a prova se produz na audiência de instrução e julgamento, perante o juiz singular que depois profere a sentença."
+        },
+        {
+          "tema_id": 5543,
+          "pista": "Se a questão destaca a organização e a sequência dos atos da audiência dentro do rito comum, é este tema; se pergunta pelo regime jurídico de cada meio de prova em si, como admissibilidade e valor, é o tema de provas em espécie."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 399,
+          "artigo_final": 405
+        }
+      ]
+    },
+    {
+      "tema_id": 5536,
+      "termos_distintivos": [
+        "alegações finais",
+        "debates orais",
+        "memoriais",
+        "tréplica",
+        "sustentação oral",
+        "razões finais",
+        "debate da causa",
+        "debates entre acusação e defesa",
+        "substituição dos debates por memoriais"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5535,
+          "pista": "Se o enunciado pergunta pelas oitivas, esclarecimentos de peritos e interrogatório na audiência, é a instrução e julgamento; os debates orais que sucedem a prova são as alegações finais."
+        },
+        {
+          "tema_id": 5533,
+          "pista": "Razões apresentadas depois da prova, pela oralidade ou por memoriais, são alegações finais; a defesa escrita que antecede a prova é a resposta à acusação."
+        },
+        {
+          "tema_id": 5537,
+          "pista": "Perguntar pelo tempo e pela forma dos debates finais, no art. 405 do CPP, é deste tema; a decisão que encerra a fase cognitiva, com relatório e dispositivo, é a sentença."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Os debates perante o conselho de sentença, antes do veredicto, pertencem ao plenário do júri; no rito comum, os debates orais encerram a audiência e precedem a sentença do juiz singular."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 405,
+          "artigo_final": 405
+        }
+      ]
+    },
+    {
+      "tema_id": 5537,
+      "termos_distintivos": [
+        "sentença",
+        "relatório",
+        "fundamentação",
+        "dispositivo",
+        "emendatio libelli",
+        "mutatio libelli",
+        "dosimetria",
+        "regime inicial",
+        "penas restritivas de direitos",
+        "suspensão condicional da pena",
+        "mandado de prisão",
+        "efeitos da condenação",
+        "erro material"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5536,
+          "pista": "A decisão final, com relatório, fundamentação e dispositivo, e eventual fixação da pena, é a sentença; o debate oral que a antecede são as alegações finais."
+        },
+        {
+          "tema_id": 5534,
+          "pista": "A sentença encerra o processo após a instrução e os debates; o desate sem instrução, por excludente manifesta, é a absolvição sumária."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "Se o enunciado ancora a questão no rito comum, com audiência do art. 400 e debates do art. 405 do CPP, a decisão final é tratada como fase do procedimento ordinário; perguntas gerais sobre natureza, classificação, publicação e efeitos das decisões penais pertencem ao tema da sentença penal em geral."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Se a questão pergunta pela estrutura da decisão, pela dosimetria e pelos efeitos, é sentença; se pergunta pela invalidação de atos viciados, com prejuízo e cerceamento de defesa, é nulidades."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 381,
+          "artigo_final": 393
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 33,
+          "artigo_final": 33
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 44,
+          "artigo_final": 47
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 59,
+          "artigo_final": 59
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 68,
+          "artigo_final": 68
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 76,
+          "artigo_final": 78
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 93,
+          "artigo_final": 93
+        }
+      ]
+    }
+  ]
+}

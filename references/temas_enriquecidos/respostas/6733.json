@@ -1,0 +1,127 @@
+{
+  "tema_id": 6733,
+  "prompt_sha256": "26ae940903345d9981876c1aed87fc2d7162a725fb8f9f7b0b317c4f3a58a65f",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad06390ffepN2RuxIL7ejHRS",
+      "inicio_utc": "2026-12-17T18:06:59+00:00",
+      "segundos": 270.3,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1344,
+        "output": 940,
+        "reasoning": 29772,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6733, \"termos_distintivos\": [\"conexão\", \"continência\", \"conflito de competência\", \"conflito de jurisdição\", \"prorrogação de competência\", \"incompetência relativa\", \"incompetência absoluta\", \"foro por prerrogativa de função\", \"competência originária\", \"reunião de processos\", \"separação de processos\", \"conexão instrumental\", \"juízo prevento\", \"crimes dolosos contra a vida\", \"incidente de deslocamento de competência\"], \"nao_confundir_com\": [{\"tema_id\": 6732, \"pista\": \"Enunciados sobre conexão, continência, prevenção, prorrogação, conflito de competência e foro por prerrogativa de função apontam para esta ficha; se a questão fixa o juízo pelo lugar da infração (art. 70 do CPP) ou pelo domicílio ou residência do réu (art. 73 do CPP), é a Parte 1.\"}, {\"tema_id\": 5480, \"pista\": \"Questões que percorrem os critérios gerais de determinação da competência e a competência territorial, como crime continuado e teoria do resultado, cabem na ficha Competência; junção ou separação de processos, conflito e prorrogação ficam nesta ficha.\"}, {\"tema_id\": 5509, \"pista\": \"Perguntar sobre o efeito da incompetência sobre os atos já praticados e sobre a prorrogação da competência (art. 91 do CPP) indica esta ficha; o rol de nulidades do art. 564 do CPP e o princípio pas de nullité sans grief pertencem a Nulidades.\"}, {\"tema_id\": 5524, \"pista\": \"Indagar qual foro julga crimes dolosos contra a vida e a prevalência do júri sobre o juízo singular em caso de conexão (art. 78 do CPP) é competência, desta ficha; a instrução bifásica, os quesitos, o veredicto e o desaforamento pertencem ao procedimento do Tribunal do Júri.\"}, {\"tema_id\": 5490, \"pista\": \"Enunciado sobre conflito de competência entre juízes ou tribunais, positivo ou negativo, aponta para esta ficha; restituição de coisas apreendidas, incidente de insanidade mental e incidente de falsidade de documento são questões e processos incidentes.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 76, \"artigo_final\": 82}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 83, \"artigo_final\": 85}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 91, \"artigo_final\": 91}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 113, \"artigo_final\": 124}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 96, \"artigo_final\": 96}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 102, \"artigo_final\": 102}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 105, \"artigo_final\": 105}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 109, \"artigo_final\": 109}, {\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 60, \"artigo_final\": 63}, {\"norma_id\": \"lei:11340:2006\", \"artigo_inicial\": 17, \"artigo_final\": 17}]}]}",
+      "custo_lista_usd": 0.13713,
+      "prompt_sha256": "26ae940903345d9981876c1aed87fc2d7162a725fb8f9f7b0b317c4f3a58a65f",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6733,
+      "termos_distintivos": [
+        "conexão",
+        "continência",
+        "conflito de competência",
+        "conflito de jurisdição",
+        "prorrogação de competência",
+        "incompetência relativa",
+        "incompetência absoluta",
+        "foro por prerrogativa de função",
+        "competência originária",
+        "reunião de processos",
+        "separação de processos",
+        "conexão instrumental",
+        "juízo prevento",
+        "crimes dolosos contra a vida",
+        "incidente de deslocamento de competência"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6732,
+          "pista": "Enunciados sobre conexão, continência, prevenção, prorrogação, conflito de competência e foro por prerrogativa de função apontam para esta ficha; se a questão fixa o juízo pelo lugar da infração (art. 70 do CPP) ou pelo domicílio ou residência do réu (art. 73 do CPP), é a Parte 1."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Questões que percorrem os critérios gerais de determinação da competência e a competência territorial, como crime continuado e teoria do resultado, cabem na ficha Competência; junção ou separação de processos, conflito e prorrogação ficam nesta ficha."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Perguntar sobre o efeito da incompetência sobre os atos já praticados e sobre a prorrogação da competência (art. 91 do CPP) indica esta ficha; o rol de nulidades do art. 564 do CPP e o princípio pas de nullité sans grief pertencem a Nulidades."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Indagar qual foro julga crimes dolosos contra a vida e a prevalência do júri sobre o juízo singular em caso de conexão (art. 78 do CPP) é competência, desta ficha; a instrução bifásica, os quesitos, o veredicto e o desaforamento pertencem ao procedimento do Tribunal do Júri."
+        },
+        {
+          "tema_id": 5490,
+          "pista": "Enunciado sobre conflito de competência entre juízes ou tribunais, positivo ou negativo, aponta para esta ficha; restituição de coisas apreendidas, incidente de insanidade mental e incidente de falsidade de documento são questões e processos incidentes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 76,
+          "artigo_final": 82
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 83,
+          "artigo_final": 85
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 91,
+          "artigo_final": 91
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 113,
+          "artigo_final": 124
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 96,
+          "artigo_final": 96
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 102,
+          "artigo_final": 102
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 105,
+          "artigo_final": 105
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 109,
+          "artigo_final": 109
+        },
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 60,
+          "artigo_final": 63
+        },
+        {
+          "norma_id": "lei:11340:2006",
+          "artigo_inicial": 17,
+          "artigo_final": 17
+        }
+      ]
+    }
+  ]
+}

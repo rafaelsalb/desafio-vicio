@@ -1,0 +1,174 @@
+{
+  "tema_id": 5144,
+  "prompt_sha256": "a7b4aef90728c6102c6abd0409721b081aace15a2d767c6105f4cbb077b84132",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae2fb86ffe52Kwr8Om4h3XLi",
+      "inicio_utc": "2026-12-17T17:46:40+00:00",
+      "segundos": 173.6,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1672,
+        "output": 1571,
+        "reasoning": 18739,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5144, \"termos_distintivos\": [\"epidemia\", \"envenenamento de água potável\", \"corrupção ou poluição de água potável\", \"substância alimentícia ou medicinal\", \"medida sanitária preventiva\", \"notificação compulsória\", \"receituário\", \"exercício ilegal da medicina\", \"curandeirismo\", \"charlatanismo\", \"incitação ao crime\", \"apologia de crime ou criminoso\", \"associação criminosa\", \"quadrilha ou bando\", \"milícia particular\"], \"nao_confundir_com\": [{\"tema_id\": 5125, \"pista\": \"Enunciado que menciona epidemia, envenenamento de água potável, curandeirismo, incitação ao crime ou associação para delinquir indica este tema; incêndio, explosão, inundação, desabamento e crimes contra a segurança de transportes e comunicações pertencem à incolumidade pública.\"}, {\"tema_id\": 5138, \"pista\": \"O perigo difuso e coletivo, como propagar epidemia ou envenenar água de abastecimento público, indica este tema; expor a perigo a vida ou a saúde de pessoa concreta, como na omissão de socorro e no abandono de incapaz, é periclitação da vida e da saúde.\"}, {\"tema_id\": 6725, \"pista\": \"A associação criminosa do Código Penal, formada por três ou mais pessoas com o fim de cometer crimes, indica este tema; a organização criminosa da Lei 12.850/2013 exige quatro ou mais pessoas com estrutura ordenada e divisão de tarefas.\"}, {\"tema_id\": 6728, \"pista\": \"Enunciado sobre água potável, alimentos, medicamentos, curandeirismo ou incitação indica este tema; a venda e a posse de entorpecentes apontam o tráfico de drogas da Lei 11.343/2006, que não integra este capítulo do Código Penal.\"}, {\"tema_id\": 5116, \"pista\": \"Falsificar ou corromper alimento, medicamento ou produto destinado a consumo indica este tema; falsificar moeda, selo ou documento, ou usar documento falso, pertence aos crimes contra a fé pública.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 267, \"artigo_final\": 284}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 286, \"artigo_final\": 288}]}, {\"tema_id\": 5145, \"termos_distintivos\": [\"epidemia\", \"doença contagiosa\", \"envenenamento de água potável\", \"corrupção ou poluição de água potável\", \"substância alimentícia ou medicinal\", \"medida sanitária preventiva\", \"notificação compulsória\", \"medicamento\", \"princípio ativo\", \"produto destinado a consumo\", \"vigilância sanitária\", \"receituário\", \"exercício ilegal da medicina\", \"curandeirismo\", \"charlatanismo\"], \"nao_confundir_com\": [{\"tema_id\": 5146, \"pista\": \"Enunciado sobre epidemia, envenenamento de água potável, medicamento falsificado ou curandeirismo indica este tema; incitação ao crime, apologia de criminoso e associação para delinquir pertencem à paz pública.\"}, {\"tema_id\": 5138, \"pista\": \"O perigo a número indeterminado de pessoas, como propagar epidemia ou corromper água de abastecimento, indica este tema; o contágio de moléstia venérea, o abandono de incapaz e a omissão de socorro atingem pessoa determinada e são periclitação da vida e da saúde.\"}, {\"tema_id\": 5125, \"pista\": \"Corromper água potável destinada a consumo, falsificar medicamento ou exercer ilegalmente a medicina indica este tema; incêndio, explosão, inundação e crimes contra a segurança de meios de transporte e comunicação pertencem à incolumidade pública.\"}, {\"tema_id\": 6717, \"pista\": \"A corrupção ou poluição de água potável destinada a consumo humano, típica do Código Penal, indica este tema; a poluição de rios e o dano à fauna e à flora regem-se pela Lei 9.605/1998, de crimes ambientais.\"}, {\"tema_id\": 5116, \"pista\": \"Falsificar ou corromper alimento, medicamento ou produto destinado a consumo, tornando-o nocivo à saúde, indica este tema; a falsidade de moeda, selo ou documento pertence à fé pública.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 267, \"artigo_final\": 284}]}, {\"tema_id\": 5146, \"termos_distintivos\": [\"incitação ao crime\", \"apologia de crime ou criminoso\", \"crime determinado\", \"publicamente\", \"associação criminosa\", \"quadrilha ou bando\", \"fim de cometer crimes\", \"milícia particular\"], \"nao_confundir_com\": [{\"tema_id\": 5145, \"pista\": \"Incitar publicamente a prática de crime determinado, fazer apologia de criminoso ou associar-se para delinquir indica este tema; epidemia, envenenamento de água potável, medicamento falsificado e curandeirismo indicam crimes contra a saúde pública.\"}, {\"tema_id\": 6725, \"pista\": \"A associação criminosa do Código Penal, reunindo três ou mais pessoas com o fim de cometer crimes, indica este tema; a organização criminosa da Lei 12.850/2013 exige quatro ou mais pessoas estruturadamente ordenadas e com divisão de tarefas.\"}, {\"tema_id\": 5071, \"pista\": \"A reunião com o fim de cometer crimes, punível ainda que nenhum delito venha a ser praticado, indica este tema; a conjugação de esforços de vários agentes na execução de um crime concreto é concurso de pessoas.\"}, {\"tema_id\": 5066, \"pista\": \"Enunciado sobre incitação, apologia, quadrilha ou milícia particular indica este tema; a soma de penas, o crime continuado e o conflito aparente de normas pertencem ao concurso de crimes.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 286, \"artigo_final\": 288}]}]}",
+      "custo_lista_usd": 0.09182,
+      "prompt_sha256": "a7b4aef90728c6102c6abd0409721b081aace15a2d767c6105f4cbb077b84132",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5144,
+      "termos_distintivos": [
+        "epidemia",
+        "envenenamento de água potável",
+        "corrupção ou poluição de água potável",
+        "substância alimentícia ou medicinal",
+        "medida sanitária preventiva",
+        "notificação compulsória",
+        "receituário",
+        "exercício ilegal da medicina",
+        "curandeirismo",
+        "charlatanismo",
+        "incitação ao crime",
+        "apologia de crime ou criminoso",
+        "associação criminosa",
+        "quadrilha ou bando",
+        "milícia particular"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5125,
+          "pista": "Enunciado que menciona epidemia, envenenamento de água potável, curandeirismo, incitação ao crime ou associação para delinquir indica este tema; incêndio, explosão, inundação, desabamento e crimes contra a segurança de transportes e comunicações pertencem à incolumidade pública."
+        },
+        {
+          "tema_id": 5138,
+          "pista": "O perigo difuso e coletivo, como propagar epidemia ou envenenar água de abastecimento público, indica este tema; expor a perigo a vida ou a saúde de pessoa concreta, como na omissão de socorro e no abandono de incapaz, é periclitação da vida e da saúde."
+        },
+        {
+          "tema_id": 6725,
+          "pista": "A associação criminosa do Código Penal, formada por três ou mais pessoas com o fim de cometer crimes, indica este tema; a organização criminosa da Lei 12.850/2013 exige quatro ou mais pessoas com estrutura ordenada e divisão de tarefas."
+        },
+        {
+          "tema_id": 6728,
+          "pista": "Enunciado sobre água potável, alimentos, medicamentos, curandeirismo ou incitação indica este tema; a venda e a posse de entorpecentes apontam o tráfico de drogas da Lei 11.343/2006, que não integra este capítulo do Código Penal."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "Falsificar ou corromper alimento, medicamento ou produto destinado a consumo indica este tema; falsificar moeda, selo ou documento, ou usar documento falso, pertence aos crimes contra a fé pública."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 267,
+          "artigo_final": 284
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 286,
+          "artigo_final": 288
+        }
+      ]
+    },
+    {
+      "tema_id": 5145,
+      "termos_distintivos": [
+        "epidemia",
+        "doença contagiosa",
+        "envenenamento de água potável",
+        "corrupção ou poluição de água potável",
+        "substância alimentícia ou medicinal",
+        "medida sanitária preventiva",
+        "notificação compulsória",
+        "medicamento",
+        "princípio ativo",
+        "produto destinado a consumo",
+        "vigilância sanitária",
+        "receituário",
+        "exercício ilegal da medicina",
+        "curandeirismo",
+        "charlatanismo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5146,
+          "pista": "Enunciado sobre epidemia, envenenamento de água potável, medicamento falsificado ou curandeirismo indica este tema; incitação ao crime, apologia de criminoso e associação para delinquir pertencem à paz pública."
+        },
+        {
+          "tema_id": 5138,
+          "pista": "O perigo a número indeterminado de pessoas, como propagar epidemia ou corromper água de abastecimento, indica este tema; o contágio de moléstia venérea, o abandono de incapaz e a omissão de socorro atingem pessoa determinada e são periclitação da vida e da saúde."
+        },
+        {
+          "tema_id": 5125,
+          "pista": "Corromper água potável destinada a consumo, falsificar medicamento ou exercer ilegalmente a medicina indica este tema; incêndio, explosão, inundação e crimes contra a segurança de meios de transporte e comunicação pertencem à incolumidade pública."
+        },
+        {
+          "tema_id": 6717,
+          "pista": "A corrupção ou poluição de água potável destinada a consumo humano, típica do Código Penal, indica este tema; a poluição de rios e o dano à fauna e à flora regem-se pela Lei 9.605/1998, de crimes ambientais."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "Falsificar ou corromper alimento, medicamento ou produto destinado a consumo, tornando-o nocivo à saúde, indica este tema; a falsidade de moeda, selo ou documento pertence à fé pública."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 267,
+          "artigo_final": 284
+        }
+      ]
+    },
+    {
+      "tema_id": 5146,
+      "termos_distintivos": [
+        "incitação ao crime",
+        "apologia de crime ou criminoso",
+        "crime determinado",
+        "publicamente",
+        "associação criminosa",
+        "quadrilha ou bando",
+        "fim de cometer crimes",
+        "milícia particular"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5145,
+          "pista": "Incitar publicamente a prática de crime determinado, fazer apologia de criminoso ou associar-se para delinquir indica este tema; epidemia, envenenamento de água potável, medicamento falsificado e curandeirismo indicam crimes contra a saúde pública."
+        },
+        {
+          "tema_id": 6725,
+          "pista": "A associação criminosa do Código Penal, reunindo três ou mais pessoas com o fim de cometer crimes, indica este tema; a organização criminosa da Lei 12.850/2013 exige quatro ou mais pessoas estruturadamente ordenadas e com divisão de tarefas."
+        },
+        {
+          "tema_id": 5071,
+          "pista": "A reunião com o fim de cometer crimes, punível ainda que nenhum delito venha a ser praticado, indica este tema; a conjugação de esforços de vários agentes na execução de um crime concreto é concurso de pessoas."
+        },
+        {
+          "tema_id": 5066,
+          "pista": "Enunciado sobre incitação, apologia, quadrilha ou milícia particular indica este tema; a soma de penas, o crime continuado e o conflito aparente de normas pertencem ao concurso de crimes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 286,
+          "artigo_final": 288
+        }
+      ]
+    }
+  ]
+}

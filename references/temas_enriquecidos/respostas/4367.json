@@ -1,0 +1,75 @@
+{
+  "tema_id": 4367,
+  "prompt_sha256": "3f2efc61489359429201dea073c783dd082d3859f6016c3f74d1cad72cd8f6ca",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b182b59ffe7DdggvGvNAG9tX",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:48:32+00:00",
+      "segundos": 50.2,
+      "tokens": {
+        "input": 1100,
+        "output": 588,
+        "reasoning": 3780,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4367, \"termos_distintivos\": [\"criminoso nato\", \"criminoso ocasional\", \"criminoso passional\", \"criminoso habitual\", \"criminoso profissional\", \"criminoso por tendência\", \"louco moral\", \"pseudocriminoso\", \"atavismo\", \"estigma atávico\", \"Lombroso\", \"Ferri\", \"Garofalo\", \"Di Tullio\", \"temibilidade\"], \"nao_confundir_com\": [{\"tema_id\": 4371, \"pista\": \"Enunciado que pergunta sobre fases e escolas (criminologia clássica, positivista, defesa social) ou sobre o surgimento da criminologia como ciência cai em Etapas Evolutivas e Escolas Criminológicas; quando pede os tipos de delinquente enumerados por Lombroso, Ferri ou Di Tullio (nato, ocasional, passional, habitual), cai em Classificação dos Criminosos.\"}, {\"tema_id\": 4366, \"pista\": \"Se o enunciado divide as vítimas (inocente, imprudente, provocadora, segundo Mendelsohn), cai em Classificação das Vítimas; se divide o autor do delito (nato, habitual, profissional, por tendência), cai em Classificação dos Criminosos.\"}, {\"tema_id\": 4385, \"pista\": \"Enunciados que citam anomia, associação diferencial, subcultura delinquente ou etiquetamento (labeling approach) para explicar a criminalidade indicam Teorias Sociológicas Explicativas da Criminalidade; a enumeração de tipos de infrator e a menção a estigmas atávicos indicam Classificação dos Criminosos.\"}, {\"tema_id\": 4380, \"pista\": \"Definições de criminologia, seu objeto, método e caráter interdisciplinar pertencem à Teoria Geral da Criminologia; a distribuição dos delinquentes em tipos (nato, ocasional, passional) pertence à Classificação dos Criminosos.\"}, {\"tema_id\": 4377, \"pista\": \"Enunciados sobre criminalização primária, secundária e terciária ou sobre cifra oculta e cifra dourada apontam para Processos de Criminalização e Cifras Criminais; a tipologia do infrator e a temibilidade apontam para Classificação dos Criminosos.\"}], \"artigos\": []}]}",
+      "custo_lista_usd": 0.02088,
+      "prompt_sha256": "3f2efc61489359429201dea073c783dd082d3859f6016c3f74d1cad72cd8f6ca",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4367,
+      "termos_distintivos": [
+        "criminoso nato",
+        "criminoso ocasional",
+        "criminoso passional",
+        "criminoso habitual",
+        "criminoso profissional",
+        "criminoso por tendência",
+        "louco moral",
+        "pseudocriminoso",
+        "atavismo",
+        "estigma atávico",
+        "Lombroso",
+        "Ferri",
+        "Garofalo",
+        "Di Tullio",
+        "temibilidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4371,
+          "pista": "Enunciado que pergunta sobre fases e escolas (criminologia clássica, positivista, defesa social) ou sobre o surgimento da criminologia como ciência cai em Etapas Evolutivas e Escolas Criminológicas; quando pede os tipos de delinquente enumerados por Lombroso, Ferri ou Di Tullio (nato, ocasional, passional, habitual), cai em Classificação dos Criminosos."
+        },
+        {
+          "tema_id": 4366,
+          "pista": "Se o enunciado divide as vítimas (inocente, imprudente, provocadora, segundo Mendelsohn), cai em Classificação das Vítimas; se divide o autor do delito (nato, habitual, profissional, por tendência), cai em Classificação dos Criminosos."
+        },
+        {
+          "tema_id": 4385,
+          "pista": "Enunciados que citam anomia, associação diferencial, subcultura delinquente ou etiquetamento (labeling approach) para explicar a criminalidade indicam Teorias Sociológicas Explicativas da Criminalidade; a enumeração de tipos de infrator e a menção a estigmas atávicos indicam Classificação dos Criminosos."
+        },
+        {
+          "tema_id": 4380,
+          "pista": "Definições de criminologia, seu objeto, método e caráter interdisciplinar pertencem à Teoria Geral da Criminologia; a distribuição dos delinquentes em tipos (nato, ocasional, passional) pertence à Classificação dos Criminosos."
+        },
+        {
+          "tema_id": 4377,
+          "pista": "Enunciados sobre criminalização primária, secundária e terciária ou sobre cifra oculta e cifra dourada apontam para Processos de Criminalização e Cifras Criminais; a tipologia do infrator e a temibilidade apontam para Classificação dos Criminosos."
+        }
+      ],
+      "artigos": []
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tema_id": 5583,
+  "prompt_sha256": "5d36ec831ab9e20cdddb49b8fd23f40e62e263be2422a1fb66f36341136ce9e2",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac4c5a6ffeXYewWnLFDjUsyU",
+      "inicio_utc": "2026-12-17T18:19:40+00:00",
+      "segundos": 261.0,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1345,
+        "output": 661,
+        "reasoning": 31533,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5583, \"termos_distintivos\": [\"poderes do juiz\", \"impedimento do juiz\", \"suspeição do juiz\", \"amigo íntimo ou inimigo capital\", \"regularidade do processo\", \"Ministério Público\", \"custos legis\", \"assistente de acusação\", \"habilitação como assistente\", \"curador especial\", \"defensor constituído\", \"defensor dativo\", \"defensor público\", \"auxiliares da justiça\", \"juiz das garantias\"], \"nao_confundir_com\": [{\"tema_id\": 5466, \"pista\": \"Indica Sujeitos do Processo o enunciado voltado a quem atua no feito e com que poderes (juiz, defensor, assistente, curador, auxiliares); se a questão versa sobre denúncia, queixa-crime, representação, prazo para o exercício do direito de ação ou condições da ação, é Ação Penal.\"}, {\"tema_id\": 5480, \"pista\": \"Poderes do juiz e sua suspeição ou impedimento no processo concreto indicam Sujeitos do Processo, regidos pelo Código de Processo Penal desde o art. 251; a definição de qual juízo ou tribunal julga, por lugar do crime, domicílio ou prerrogativa de função, indica Competência.\"}, {\"tema_id\": 5490, \"pista\": \"A habilitação e a atuação do assistente de acusação indicam Sujeitos do Processo; incidente de insanidade mental, restituição de coisas apreendidas, medidas assecuratórias e incidente de falsidade indicam Questões e Processos Incidentes.\"}, {\"tema_id\": 5512, \"pista\": \"Indica Sujeitos do Processo o enunciado sobre admissão do assistente, nomeação e atribuições do defensor; a pergunta sobre quem tem legitimidade para recorrer, prazos e requisitos de admissibilidade recursal pertence à Parte Geral dos Recursos.\"}, {\"tema_id\": 5509, \"pista\": \"Indica Sujeitos do Processo o enunciado sobre nomeação, escusa e funções do defensor dativo ou do curador especial; se a questão pergunta por prejuízo, reconhecimento do desvio e seus efeitos, é Nulidades.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 251, \"artigo_final\": 281}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 127, \"artigo_final\": 130}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 134, \"artigo_final\": 134}]}]}",
+      "custo_lista_usd": 0.14365,
+      "prompt_sha256": "5d36ec831ab9e20cdddb49b8fd23f40e62e263be2422a1fb66f36341136ce9e2",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5583,
+      "termos_distintivos": [
+        "poderes do juiz",
+        "impedimento do juiz",
+        "suspeição do juiz",
+        "amigo íntimo ou inimigo capital",
+        "regularidade do processo",
+        "Ministério Público",
+        "custos legis",
+        "assistente de acusação",
+        "habilitação como assistente",
+        "curador especial",
+        "defensor constituído",
+        "defensor dativo",
+        "defensor público",
+        "auxiliares da justiça",
+        "juiz das garantias"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5466,
+          "pista": "Indica Sujeitos do Processo o enunciado voltado a quem atua no feito e com que poderes (juiz, defensor, assistente, curador, auxiliares); se a questão versa sobre denúncia, queixa-crime, representação, prazo para o exercício do direito de ação ou condições da ação, é Ação Penal."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Poderes do juiz e sua suspeição ou impedimento no processo concreto indicam Sujeitos do Processo, regidos pelo Código de Processo Penal desde o art. 251; a definição de qual juízo ou tribunal julga, por lugar do crime, domicílio ou prerrogativa de função, indica Competência."
+        },
+        {
+          "tema_id": 5490,
+          "pista": "A habilitação e a atuação do assistente de acusação indicam Sujeitos do Processo; incidente de insanidade mental, restituição de coisas apreendidas, medidas assecuratórias e incidente de falsidade indicam Questões e Processos Incidentes."
+        },
+        {
+          "tema_id": 5512,
+          "pista": "Indica Sujeitos do Processo o enunciado sobre admissão do assistente, nomeação e atribuições do defensor; a pergunta sobre quem tem legitimidade para recorrer, prazos e requisitos de admissibilidade recursal pertence à Parte Geral dos Recursos."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Indica Sujeitos do Processo o enunciado sobre nomeação, escusa e funções do defensor dativo ou do curador especial; se a questão pergunta por prejuízo, reconhecimento do desvio e seus efeitos, é Nulidades."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 251,
+          "artigo_final": 281
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 127,
+          "artigo_final": 130
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 134,
+          "artigo_final": 134
+        }
+      ]
+    }
+  ]
+}

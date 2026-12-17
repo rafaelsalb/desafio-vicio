@@ -1,0 +1,86 @@
+{
+  "tema_id": 6737,
+  "prompt_sha256": "95250ef5be559907d9dc73ebfcd8ac65552a48d6f49961fa135808922933f1ba",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac5e968ffevbDeyfyRpxd4Mm",
+      "inicio_utc": "2026-12-17T18:18:25+00:00",
+      "segundos": 99.2,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1349,
+        "output": 632,
+        "reasoning": 11061,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6737, \"termos_distintivos\": [\"sentença penal\", \"requisitos da sentença\", \"relatório\", \"fundamentação\", \"dispositivo\", \"emendatio libelli\", \"mutatio libelli\", \"princípio da correlação\", \"adstrição do juiz à denúncia\", \"classificação do crime\", \"fato novo\", \"sentença absolutória\", \"in dubio pro reo\", \"extra petita\"], \"nao_confundir_com\": [{\"tema_id\": 5572, \"pista\": \"Questão que coba pontos concretos da decisão final — requisitos do art. 381 do Código de Processo Penal, emendatio e mutatio libelli, absolvição por insuficiência de prova — cai nesta parte; enunciado genérico sobre sentença, sem esses recortes, tende ao tema amplo de Sentença Penal.\"}, {\"tema_id\": 6738, \"pista\": \"Enunciado voltado à estrutura e à forma da decisão (relatório, fundamentação, dispositivo, alteração de classificação e fato novo) indica a Parte 1; quando o eixo é a sentença condenatória, seus efeitos, o regime prisional fixado na dosimetria, a intimação da sentença e o prazo para recorrer, é a Parte 2.\"}, {\"tema_id\": 5530, \"pista\": \"Se a questão pergunta sobre o conteúdo e os requisitos da decisão de mérito, é sentença; se pergunta sobre o rito que antecede o julgamento (recebimento da denúncia, citação, interrogatório, audiência de instrução e alegações finais), é procedimento ordinário.\"}, {\"tema_id\": 5509, \"pista\": \"A fundamentação tratada como obrigação do juiz ao sentenciar indica sentença; quando o enunciado fala em prejuízo da parte, causa da nulidade ou aproveitamento dos atos processuais, o tema é nulidades.\"}, {\"tema_id\": 5512, \"pista\": \"Enunciado que examina a sentença em si mesma (forma, requisitos, adstrição à acusação, espécies) é sentença; o que examina sua impugnação posterior — cabimento, prazo, efeitos suspensivo e regressivo do recurso — é parte geral dos recursos.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 381, \"artigo_final\": 393}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 93, \"artigo_final\": 93}]}]}",
+      "custo_lista_usd": 0.05345,
+      "prompt_sha256": "95250ef5be559907d9dc73ebfcd8ac65552a48d6f49961fa135808922933f1ba",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6737,
+      "termos_distintivos": [
+        "sentença penal",
+        "requisitos da sentença",
+        "relatório",
+        "fundamentação",
+        "dispositivo",
+        "emendatio libelli",
+        "mutatio libelli",
+        "princípio da correlação",
+        "adstrição do juiz à denúncia",
+        "classificação do crime",
+        "fato novo",
+        "sentença absolutória",
+        "in dubio pro reo",
+        "extra petita"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5572,
+          "pista": "Questão que coba pontos concretos da decisão final — requisitos do art. 381 do Código de Processo Penal, emendatio e mutatio libelli, absolvição por insuficiência de prova — cai nesta parte; enunciado genérico sobre sentença, sem esses recortes, tende ao tema amplo de Sentença Penal."
+        },
+        {
+          "tema_id": 6738,
+          "pista": "Enunciado voltado à estrutura e à forma da decisão (relatório, fundamentação, dispositivo, alteração de classificação e fato novo) indica a Parte 1; quando o eixo é a sentença condenatória, seus efeitos, o regime prisional fixado na dosimetria, a intimação da sentença e o prazo para recorrer, é a Parte 2."
+        },
+        {
+          "tema_id": 5530,
+          "pista": "Se a questão pergunta sobre o conteúdo e os requisitos da decisão de mérito, é sentença; se pergunta sobre o rito que antecede o julgamento (recebimento da denúncia, citação, interrogatório, audiência de instrução e alegações finais), é procedimento ordinário."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "A fundamentação tratada como obrigação do juiz ao sentenciar indica sentença; quando o enunciado fala em prejuízo da parte, causa da nulidade ou aproveitamento dos atos processuais, o tema é nulidades."
+        },
+        {
+          "tema_id": 5512,
+          "pista": "Enunciado que examina a sentença em si mesma (forma, requisitos, adstrição à acusação, espécies) é sentença; o que examina sua impugnação posterior — cabimento, prazo, efeitos suspensivo e regressivo do recurso — é parte geral dos recursos."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 381,
+          "artigo_final": 393
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 93,
+          "artigo_final": 93
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tema_id": 4695,
+  "prompt_sha256": "5fb922a1d1e4113148fb1a9cab5447502d7231a2a118091a842e4f2bcc77fae8",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b1521d2ffegRvLq9mGIHwMm1",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:51:53+00:00",
+      "segundos": 142.1,
+      "tokens": {
+        "input": 1279,
+        "output": 624,
+        "reasoning": 14572,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4695, \"termos_distintivos\": [\"ordem tributária\", \"suprimir ou reduzir tributo\", \"sonegação fiscal\", \"fraude fiscal\", \"declaração falsa\", \"omissão de declaração\", \"lançamento definitivo\", \"contribuição previdenciária\", \"folha de pagamento\", \"apropriação indébita previdenciária\", \"INSS\", \"extinção da punibilidade pelo pagamento\", \"parcelamento do débito fiscal\", \"imposto de renda\", \"nota fiscal\"], \"nao_confundir_com\": [{\"tema_id\": 4687, \"pista\": \"Enunciado que fala em suprimir ou reduzir tributo, contribuição social, fraude fiscal ou lançamento definitivo aponta os crimes da Lei 8.137/1990; usura, especulação com gêneros e venda abaixo do custo apontam a Lei de Economia Popular (Lei 1.521/1951).\"}, {\"tema_id\": 4689, \"pista\": \"Omissão de receita tributária e não recolhimento de contribuição previdenciária indicam crime tributário; evasão de divisas, depósitos no exterior não escriturados e fraudes contra instituições financeiras indicam a Lei 7.492/1986.\"}, {\"tema_id\": 4702, \"pista\": \"A sonegação fiscal em si configura delito da Lei 8.137/1990; ocultar ou dissimular a natureza, a origem e a disponibilidade de bens e valores provenientes dessa sonegação é o objeto da Lei 9.613/1998.\"}, {\"tema_id\": 4693, \"pista\": \"Crimes contra a ordem tributária não integram o rol da Lei 8.072/1990; se o enunciado gira em torno de tributo sonegado e extinção da punibilidade pelo pagamento, é crime tributário, não hediondo.\"}], \"artigos\": [{\"norma_id\": \"lei:8137:1990\", \"artigo_inicial\": 1, \"artigo_final\": 2}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 337, \"artigo_final\": 337}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 168, \"artigo_final\": 168}, {\"norma_id\": \"lei:10684:2003\", \"artigo_inicial\": 9, \"artigo_final\": 9}]}]}",
+      "custo_lista_usd": 0.06877,
+      "prompt_sha256": "5fb922a1d1e4113148fb1a9cab5447502d7231a2a118091a842e4f2bcc77fae8",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4695,
+      "termos_distintivos": [
+        "ordem tributária",
+        "suprimir ou reduzir tributo",
+        "sonegação fiscal",
+        "fraude fiscal",
+        "declaração falsa",
+        "omissão de declaração",
+        "lançamento definitivo",
+        "contribuição previdenciária",
+        "folha de pagamento",
+        "apropriação indébita previdenciária",
+        "INSS",
+        "extinção da punibilidade pelo pagamento",
+        "parcelamento do débito fiscal",
+        "imposto de renda",
+        "nota fiscal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4687,
+          "pista": "Enunciado que fala em suprimir ou reduzir tributo, contribuição social, fraude fiscal ou lançamento definitivo aponta os crimes da Lei 8.137/1990; usura, especulação com gêneros e venda abaixo do custo apontam a Lei de Economia Popular (Lei 1.521/1951)."
+        },
+        {
+          "tema_id": 4689,
+          "pista": "Omissão de receita tributária e não recolhimento de contribuição previdenciária indicam crime tributário; evasão de divisas, depósitos no exterior não escriturados e fraudes contra instituições financeiras indicam a Lei 7.492/1986."
+        },
+        {
+          "tema_id": 4702,
+          "pista": "A sonegação fiscal em si configura delito da Lei 8.137/1990; ocultar ou dissimular a natureza, a origem e a disponibilidade de bens e valores provenientes dessa sonegação é o objeto da Lei 9.613/1998."
+        },
+        {
+          "tema_id": 4693,
+          "pista": "Crimes contra a ordem tributária não integram o rol da Lei 8.072/1990; se o enunciado gira em torno de tributo sonegado e extinção da punibilidade pelo pagamento, é crime tributário, não hediondo."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:8137:1990",
+          "artigo_inicial": 1,
+          "artigo_final": 2
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 337,
+          "artigo_final": 337
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 168,
+          "artigo_final": 168
+        },
+        {
+          "norma_id": "lei:10684:2003",
+          "artigo_inicial": 9,
+          "artigo_final": 9
+        }
+      ]
+    }
+  ]
+}

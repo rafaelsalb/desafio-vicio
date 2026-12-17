@@ -1,0 +1,82 @@
+{
+  "tema_id": 5155,
+  "prompt_sha256": "b76df4bf901c8adf9ba5033cfe083298e36d1744cf8129e9e12e046c84a91174",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7add278cffeuHTW8wYAJ1bWCm",
+      "inicio_utc": "2026-12-17T17:53:02+00:00",
+      "segundos": 469.2,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1660,
+        "output": 703,
+        "reasoning": 55501,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5155, \"termos_distintivos\": [\"Lei 14.197/2021\", \"Lei de Segurança Nacional\", \"Estado Democrático de Direito\", \"abolição violenta do Estado Democrático de Direito\", \"golpe de Estado\", \"conspiração\", \"guerra civil\", \"espionagem\", \"governo legitimamente constituído\", \"ordem constitucional\", \"ordem política e social\", \"Lei 7.170/1983\", \"segurança nacional\", \"soberania\", \"desmembramento do território nacional\"], \"nao_confundir_com\": [{\"tema_id\": 5148, \"pista\": \"Enunciado fundado na Lei 14.197/2021 que descreve ataques ao regime e à ordem constitucional, como a tentativa de abolir violentamente o Estado Democrático de Direito, o golpe de Estado, a conspiração e a provocação de guerra civil, indica este tema; menção à captação não autorizada de comunicados ou comunicações de autoridades e a outras condutas dirigidas contra autoridades e órgãos públicos em funcionamento indica os crimes contra as instituições democráticas.\"}, {\"tema_id\": 5156, \"pista\": \"Enunciado que cite a Lei 14.197/2021 tratando de depor o governo ou de subverter o regime indica este tema; a menção a impedir, perturbar ou interromper o funcionamento de serviços essenciais, como abastecimento de água, energia e transporte, indica o outro tema.\"}, {\"tema_id\": 5144, \"pista\": \"Incitação ao crime, apologia de fato criminoso ou de autor de crime e associação para o crime, tipificadas nos arts. 286 a 288 do Código Penal, indicam o outro tema; a imputação pela Lei 14.197/2021 de tentativa de abolição violenta do Estado Democrático de Direito ou de golpe de Estado indica este tema.\"}, {\"tema_id\": 6725, \"pista\": \"Enunciado que exige associação de quatro ou mais pessoas estruturalmente ordenada e com divisão de tarefas, na forma da Lei 12.850/2013, indica organização criminosa; a conspiração para golpe e os demais crimes contra o Estado Democrático de Direito seguem a Lei 14.197/2021 e não dependem dessa estrutura ordenada.\"}, {\"tema_id\": 6716, \"pista\": \"Enunciado sobre conduta de agente público que abusa da função que exerce, regida pela Lei 13.869/2019, indica abuso de autoridade; os crimes contra o Estado Democrático de Direito atacam o regime e a ordem constitucional, seguem a Lei 14.197/2021 e não exigem que o autor seja agente público.\"}], \"artigos\": [{\"norma_id\": \"lei:14197:2021\", \"artigo_inicial\": 4, \"artigo_final\": 4}]}]}",
+      "custo_lista_usd": 0.24974,
+      "prompt_sha256": "b76df4bf901c8adf9ba5033cfe083298e36d1744cf8129e9e12e046c84a91174",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5155,
+      "termos_distintivos": [
+        "Lei 14.197/2021",
+        "Lei de Segurança Nacional",
+        "Estado Democrático de Direito",
+        "abolição violenta do Estado Democrático de Direito",
+        "golpe de Estado",
+        "conspiração",
+        "guerra civil",
+        "espionagem",
+        "governo legitimamente constituído",
+        "ordem constitucional",
+        "ordem política e social",
+        "Lei 7.170/1983",
+        "segurança nacional",
+        "soberania",
+        "desmembramento do território nacional"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5148,
+          "pista": "Enunciado fundado na Lei 14.197/2021 que descreve ataques ao regime e à ordem constitucional, como a tentativa de abolir violentamente o Estado Democrático de Direito, o golpe de Estado, a conspiração e a provocação de guerra civil, indica este tema; menção à captação não autorizada de comunicados ou comunicações de autoridades e a outras condutas dirigidas contra autoridades e órgãos públicos em funcionamento indica os crimes contra as instituições democráticas."
+        },
+        {
+          "tema_id": 5156,
+          "pista": "Enunciado que cite a Lei 14.197/2021 tratando de depor o governo ou de subverter o regime indica este tema; a menção a impedir, perturbar ou interromper o funcionamento de serviços essenciais, como abastecimento de água, energia e transporte, indica o outro tema."
+        },
+        {
+          "tema_id": 5144,
+          "pista": "Incitação ao crime, apologia de fato criminoso ou de autor de crime e associação para o crime, tipificadas nos arts. 286 a 288 do Código Penal, indicam o outro tema; a imputação pela Lei 14.197/2021 de tentativa de abolição violenta do Estado Democrático de Direito ou de golpe de Estado indica este tema."
+        },
+        {
+          "tema_id": 6725,
+          "pista": "Enunciado que exige associação de quatro ou mais pessoas estruturalmente ordenada e com divisão de tarefas, na forma da Lei 12.850/2013, indica organização criminosa; a conspiração para golpe e os demais crimes contra o Estado Democrático de Direito seguem a Lei 14.197/2021 e não dependem dessa estrutura ordenada."
+        },
+        {
+          "tema_id": 6716,
+          "pista": "Enunciado sobre conduta de agente público que abusa da função que exerce, regida pela Lei 13.869/2019, indica abuso de autoridade; os crimes contra o Estado Democrático de Direito atacam o regime e a ordem constitucional, seguem a Lei 14.197/2021 e não exigem que o autor seja agente público."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:14197:2021",
+          "artigo_inicial": 4,
+          "artigo_final": 4
+        }
+      ]
+    }
+  ]
+}

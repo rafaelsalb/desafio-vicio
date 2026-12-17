@@ -1,0 +1,87 @@
+{
+  "tema_id": 4708,
+  "prompt_sha256": "a86fe3f23b3a1c333da7819c1759a6dfaf9fbf875168aa1244aec661cbf7fa0b",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aec844affeDbJqIYH6ksoFVO",
+      "inicio_utc": "2026-12-17T17:36:15+00:00",
+      "segundos": 162.1,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1281,
+        "output": 706,
+        "reasoning": 17506,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4708, \"termos_distintivos\": [\"tráfico de drogas\", \"entorpecentes e drogas afins\", \"porte de droga para consumo pessoal\", \"tráfico privilegiado\", \"associação para o tráfico\", \"financiamento do tráfico\", \"induzir, instigar ou auxiliar o uso indevido de droga\", \"advertência sobre os efeitos das drogas\", \"prestação de serviços à comunidade\", \"medida educativa\", \"natureza e quantidade da substância\", \"região de fronteira\", \"insumos destinados à fabricação de drogas\", \"oferecimento eventual e gratuito de droga\", \"laudo de constatação de droga\"], \"nao_confundir_com\": [{\"tema_id\": 4693, \"pista\": \"Enunciado centrado em condutas com entorpecentes, como portar, vender ou produzir droga, indica este tema; se a droga só aparece como item do rol constitucional dos crimes equiparados a hediondos e a pergunta é sobre regime de cumprimento, anistia, graça, indulto ou fiança, o tema é crimes hediondos.\"}, {\"tema_id\": 4705, \"pista\": \"Se o enunciado descreve associação estável de duas ou mais pessoas para praticar os crimes da Lei 11.343/2006, indica este tema; estruturação de quatro ou mais pessoas com divisão de tarefas, típica da Lei 12.850/2013, indica organizações criminosas.\"}, {\"tema_id\": 4702, \"pista\": \"Condutas de produzir, transportar, vender ou financiar entorpecentes indicam este tema; ocultar ou dissimular bens, valores e direitos provenientes do tráfico, típico da Lei 9.613/1998, indica lavagem de dinheiro, ainda que o enunciado cite a droga como origem do produto.\"}, {\"tema_id\": 4701, \"pista\": \"Se o enunciado pergunta pelas sanções do porte de droga para consumo pessoal, como advertência, prestação de serviços à comunidade e medida educativa, indica este tema; se a droga é apenas a infração a ser julgada e a questão trata de transação penal, composição civil ou competência da Lei 9.099/95, o tema é o Juizado Especial Criminal.\"}, {\"tema_id\": 4697, \"pista\": \"Arma citada dentro da dinâmica do crime de drogas, como circunstância ligada à conduta do traficante, indica este tema; posse, porte, comércio ou transporte irregular de arma de fogo como conduta autônoma indica o Estatuto do Desarmamento.\"}], \"artigos\": [{\"norma_id\": \"lei:11343:2006\", \"artigo_inicial\": 28, \"artigo_final\": 28}, {\"norma_id\": \"lei:11343:2006\", \"artigo_inicial\": 33, \"artigo_final\": 44}]}]}",
+      "custo_lista_usd": 0.08204,
+      "prompt_sha256": "a86fe3f23b3a1c333da7819c1759a6dfaf9fbf875168aa1244aec661cbf7fa0b",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4708,
+      "termos_distintivos": [
+        "tráfico de drogas",
+        "entorpecentes e drogas afins",
+        "porte de droga para consumo pessoal",
+        "tráfico privilegiado",
+        "associação para o tráfico",
+        "financiamento do tráfico",
+        "induzir, instigar ou auxiliar o uso indevido de droga",
+        "advertência sobre os efeitos das drogas",
+        "prestação de serviços à comunidade",
+        "medida educativa",
+        "natureza e quantidade da substância",
+        "região de fronteira",
+        "insumos destinados à fabricação de drogas",
+        "oferecimento eventual e gratuito de droga",
+        "laudo de constatação de droga"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4693,
+          "pista": "Enunciado centrado em condutas com entorpecentes, como portar, vender ou produzir droga, indica este tema; se a droga só aparece como item do rol constitucional dos crimes equiparados a hediondos e a pergunta é sobre regime de cumprimento, anistia, graça, indulto ou fiança, o tema é crimes hediondos."
+        },
+        {
+          "tema_id": 4705,
+          "pista": "Se o enunciado descreve associação estável de duas ou mais pessoas para praticar os crimes da Lei 11.343/2006, indica este tema; estruturação de quatro ou mais pessoas com divisão de tarefas, típica da Lei 12.850/2013, indica organizações criminosas."
+        },
+        {
+          "tema_id": 4702,
+          "pista": "Condutas de produzir, transportar, vender ou financiar entorpecentes indicam este tema; ocultar ou dissimular bens, valores e direitos provenientes do tráfico, típico da Lei 9.613/1998, indica lavagem de dinheiro, ainda que o enunciado cite a droga como origem do produto."
+        },
+        {
+          "tema_id": 4701,
+          "pista": "Se o enunciado pergunta pelas sanções do porte de droga para consumo pessoal, como advertência, prestação de serviços à comunidade e medida educativa, indica este tema; se a droga é apenas a infração a ser julgada e a questão trata de transação penal, composição civil ou competência da Lei 9.099/95, o tema é o Juizado Especial Criminal."
+        },
+        {
+          "tema_id": 4697,
+          "pista": "Arma citada dentro da dinâmica do crime de drogas, como circunstância ligada à conduta do traficante, indica este tema; posse, porte, comércio ou transporte irregular de arma de fogo como conduta autônoma indica o Estatuto do Desarmamento."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:11343:2006",
+          "artigo_inicial": 28,
+          "artigo_final": 28
+        },
+        {
+          "norma_id": "lei:11343:2006",
+          "artigo_inicial": 33,
+          "artigo_final": 44
+        }
+      ]
+    }
+  ]
+}

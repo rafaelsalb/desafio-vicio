@@ -1,0 +1,78 @@
+{
+  "tema_id": 4697,
+  "prompt_sha256": "b304447d1fc95c049e4b0adea90f3f48cc13724b1c47a9bdaa039113403f0012",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aef9607ffeR0tmFrK6rH6EtV",
+      "inicio_utc": "2026-12-17T17:32:53+00:00",
+      "segundos": 260.8,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1284,
+        "output": 556,
+        "reasoning": 28177,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4697, \"termos_distintivos\": [\"arma de fogo\", \"Estatuto do Desarmamento\", \"SINARM\", \"registro de arma de fogo\", \"posse de arma de fogo\", \"porte de arma de fogo\", \"arma de fogo de uso permitido\", \"arma de fogo de uso restrito\", \"disparo de arma de fogo\", \"comércio ilegal de arma de fogo\", \"tráfico internacional de arma de fogo\", \"omissão de cautela\", \"arma de brinquedo\", \"guia de tráfego\", \"extravio de arma de fogo\"], \"nao_confundir_com\": [{\"tema_id\": 4693, \"pista\": \"Enunciado que pergunta pela tipificação de condutas com arma de fogo (posse, porte, disparo, comércio ilegal, tráfico internacional) indica o Estatuto; se a arma só serve para discutir regime inicial fechado, vedação de fiança e liberdade provisória da Lei 8.072/90, que inclui crimes da Lei 10.826/2003 em seu rol, o tema é Crimes Hediondos.\"}, {\"tema_id\": 4708, \"pista\": \"Se o objeto vendido, transportado ou importado é arma de fogo, munição ou acessório, é o Estatuto; se é droga ou entorpecente, o enunciado versa sobre Tráfico de Drogas, regido pela Lei 11.343/2006.\"}, {\"tema_id\": 4686, \"pista\": \"Portar arma de fogo sem autorização é hoje crime do Estatuto, que revogou a antiga contravenção de andar com arma da Lei de Contravenções Penais; enunciado sobre jogo do bicho, curandeirismo ou prática de tiro ao alvo aponta Contravenções Penais.\"}, {\"tema_id\": 4692, \"pista\": \"Enunciado que amarra a arma ao dia da eleição, à seção ou ao local de votação indica Crimes Eleitorais; sem esse contexto, posse, porte e disparo de arma de fogo seguem o Estatuto do Desarmamento.\"}], \"artigos\": [{\"norma_id\": \"lei:10826:2003\", \"artigo_inicial\": 1, \"artigo_final\": 25}]}]}",
+      "custo_lista_usd": 0.12834,
+      "prompt_sha256": "b304447d1fc95c049e4b0adea90f3f48cc13724b1c47a9bdaa039113403f0012",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4697,
+      "termos_distintivos": [
+        "arma de fogo",
+        "Estatuto do Desarmamento",
+        "SINARM",
+        "registro de arma de fogo",
+        "posse de arma de fogo",
+        "porte de arma de fogo",
+        "arma de fogo de uso permitido",
+        "arma de fogo de uso restrito",
+        "disparo de arma de fogo",
+        "comércio ilegal de arma de fogo",
+        "tráfico internacional de arma de fogo",
+        "omissão de cautela",
+        "arma de brinquedo",
+        "guia de tráfego",
+        "extravio de arma de fogo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4693,
+          "pista": "Enunciado que pergunta pela tipificação de condutas com arma de fogo (posse, porte, disparo, comércio ilegal, tráfico internacional) indica o Estatuto; se a arma só serve para discutir regime inicial fechado, vedação de fiança e liberdade provisória da Lei 8.072/90, que inclui crimes da Lei 10.826/2003 em seu rol, o tema é Crimes Hediondos."
+        },
+        {
+          "tema_id": 4708,
+          "pista": "Se o objeto vendido, transportado ou importado é arma de fogo, munição ou acessório, é o Estatuto; se é droga ou entorpecente, o enunciado versa sobre Tráfico de Drogas, regido pela Lei 11.343/2006."
+        },
+        {
+          "tema_id": 4686,
+          "pista": "Portar arma de fogo sem autorização é hoje crime do Estatuto, que revogou a antiga contravenção de andar com arma da Lei de Contravenções Penais; enunciado sobre jogo do bicho, curandeirismo ou prática de tiro ao alvo aponta Contravenções Penais."
+        },
+        {
+          "tema_id": 4692,
+          "pista": "Enunciado que amarra a arma ao dia da eleição, à seção ou ao local de votação indica Crimes Eleitorais; sem esse contexto, posse, porte e disparo de arma de fogo seguem o Estatuto do Desarmamento."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:10826:2003",
+          "artigo_inicial": 1,
+          "artigo_final": 25
+        }
+      ]
+    }
+  ]
+}

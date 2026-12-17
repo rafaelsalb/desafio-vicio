@@ -1,0 +1,291 @@
+{
+  "tema_id": 5512,
+  "prompt_sha256": "1ca697da45fb610e67af5c5d991c3e888aaa8da76ac2620daf88f2821fa6632e",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7acca46cffekvcUs2bNjEiqnx",
+      "inicio_utc": "2026-12-17T18:11:04+00:00",
+      "segundos": 362.1,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1662,
+        "output": 2668,
+        "reasoning": 41827,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5512, \"termos_distintivos\": [\"juízo de admissibilidade\", \"juízo de mérito\", \"tempestividade\", \"fungibilidade\", \"efeito devolutivo\", \"efeito suspensivo\", \"efeito regressivo\", \"renúncia ao direito de recorrer\", \"desistência do recurso\", \"contrarrazões\", \"interposição\", \"duplo grau de jurisdição\", \"reexame necessário\", \"pressupostos recursais\", \"recorribilidade\"], \"nao_confundir_com\": [{\"tema_id\": 5476, \"pista\": \"Enunciado que impugna sentença transitada em julgado por revisão criminal, sem prazo e por processo novo e autônomo, indica Ações Autônomas de Impugnação; a impugnação da decisão dentro do mesmo processo, sujeita a prazo e a juízo de admissibilidade, indica este tema.\"}, {\"tema_id\": 5560, \"pista\": \"Perguntar qual recurso cabe contra uma decisão concreta e como ele se processa (apelação, recurso em sentido estrito, embargos) indica Recursos em Espécies; quando o enunciado trata de admissibilidade, efeitos e princípios comuns a qualquer recurso, indica este tema.\"}, {\"tema_id\": 6736, \"pista\": \"Se a questão gira em torno de uma decisão específica e do recurso próprio para impugná-la, é espécie de recurso; se aborda tempestividade, legitimidade, fungibilidade e efeitos genéricos do reexame, indica este tema.\"}, {\"tema_id\": 5509, \"pista\": \"Prejuízo, causa e interesse para invalidar ato processual defeituoso indicam Nulidades; prazo, legitimidade e efeitos do reexame da decisão pelo órgão de grau superior indicam este tema.\"}, {\"tema_id\": 5580, \"pista\": \"Duplo grau de jurisdição invocado como postulado geral do sistema processual, ao lado de juiz natural e ampla defesa, indica Sistemas e Princípios Processuais; a mesma garantia concretizada em interposição, prazos e admissibilidade do recurso indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 574, \"artigo_final\": 580}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 581, \"artigo_final\": 592}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 593, \"artigo_final\": 603}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 609, \"artigo_final\": 610}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 617, \"artigo_final\": 620}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 639, \"artigo_final\": 646}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 197, \"artigo_final\": 198}]}, {\"tema_id\": 5513, \"termos_distintivos\": [\"taxatividade\", \"unirrecorribilidade\", \"non reformatio in pejus\", \"reformatio in pejus indireta\", \"duplo grau de jurisdição\", \"dialeticidade\", \"recorribilidade\", \"motivação das decisões\", \"julgamento ultra petita\", \"vedação ao duplo grau obrigatório\", \"contraditório recursal\"], \"nao_confundir_com\": [{\"tema_id\": 5580, \"pista\": \"Princípios citados como fundamento de todo o processo penal, como presunção de inocência e juiz natural, indicam Sistemas e Princípios Processuais; princípios próprios do sistema recursal, como taxatividade, unirrecorribilidade e proibição da reformatio in pejus, indicam este tema.\"}, {\"tema_id\": 5514, \"pista\": \"Verificação concreta de tempestividade, cabimento e legitimidade de um recurso indica Pressupostos de Admissibilidade; a invocação de postulados que estruturam e limitam o direito de recorrer indica este tema.\"}, {\"tema_id\": 5515, \"pista\": \"Perguntar o que a interposição acarreta, como suspensão da execução ou devolução da matéria, indica Efeito dos Recursos; proibições tratadas como garantias do recorrente, como a reformatio in pejus e o duplo grau obrigatório, indicam este tema.\"}, {\"tema_id\": 5516, \"pista\": \"Enquadrar recursos em classes, como ordinário e extraordinário ou voluntário e necessário, indica Classificação dos Recursos; fundamentar o direito de recorrer e seus limites em princípios indica este tema.\"}], \"artigos\": []}, {\"tema_id\": 5514, \"termos_distintivos\": [\"pressupostos objetivos\", \"pressupostos subjetivos\", \"juízo de admissibilidade\", \"tempestividade\", \"intempestividade\", \"cabimento\", \"legitimidade recursal\", \"interesse recursal\", \"regularidade formal\", \"fato obstativo\", \"renúncia ao direito de recorrer\", \"desistência do recurso\", \"fungibilidade\", \"prequestionamento\", \"preparo\"], \"nao_confundir_com\": [{\"tema_id\": 5513, \"pista\": \"Taxatividade e unirrecorribilidade enquanto postulados do sistema recursal indicam Princípios Recursais; o exame concreto de prazo, cabimento e legitimidade para conhecer de um recurso indica este tema.\"}, {\"tema_id\": 5515, \"pista\": \"Se o enunciado pergunta o que o recurso produz, como suspender a execução ou devolver a matéria, indica Efeito dos Recursos; se pergunta se o recurso pode ser conhecido e processado, indica este tema.\"}, {\"tema_id\": 5516, \"pista\": \"Agrupar recursos em categorias doutrinárias indica Classificação dos Recursos; aferir requisitos objetivos e subjetivos de recepção do recurso indica este tema.\"}, {\"tema_id\": 5509, \"pista\": \"Ato processual defeituoso cuja invalidação depende de prejuízo indica Nulidades; recurso intempestivo ou sem legitimidade, que leva ao seu não conhecimento sem anular a decisão impugnada, indica este tema.\"}, {\"tema_id\": 5560, \"pista\": \"Prazo e forma de uma espécie determinada, como a apelação do art. 593 do Código de Processo Penal, indicam Recursos em Espécies; a sistematização de pressupostos vale para qualquer recurso e indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 574, \"artigo_final\": 580}]}, {\"tema_id\": 5515, \"termos_distintivos\": [\"efeito devolutivo\", \"efeito suspensivo\", \"efeito regressivo\", \"juízo de retratação\", \"tantum devolutum quantum appellatum\", \"amplitude devolutiva\", \"reformatio in pejus\", \"efeito translativo\", \"efeito extensivo\", \"execução provisória\", \"suspensão da execução da sentença\", \"retratação do juiz\", \"benefício do co-réu\"], \"nao_confundir_com\": [{\"tema_id\": 5514, \"pista\": \"Tempestividade, legitimidade e regularidade formal para admitir o recurso indicam Pressupostos de Admissibilidade; devolução, suspensão e retratação como consequências da interposição indicam este tema.\"}, {\"tema_id\": 5513, \"pista\": \"A vedação à reformatio in pejus apresentada como garantia, ao lado da taxatividade e da unirrecorribilidade, indica Princípios Recursais; se o enunciado pergunta o que ocorre com a sentença ou sua execução após o recurso, indica este tema.\"}, {\"tema_id\": 5516, \"pista\": \"Recurso de ofício e recurso adesivo enquanto classes de recursos indicam Classificação; se o enunciado trata de efeito devolutivo, suspensivo ou regressivo, indica este tema.\"}, {\"tema_id\": 5560, \"pista\": \"Efeito de uma espécie concreta, como o agravo na execução penal sem efeito suspensivo do art. 198 da Lei de Execução Penal, costuma aparecer em Recursos em Espécies; efeitos genéricos de qualquer recurso, como devolutivo, suspensivo e regressivo, indicam este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 582, \"artigo_final\": 582}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 637, \"artigo_final\": 637}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 197, \"artigo_final\": 198}]}, {\"tema_id\": 5516, \"termos_distintivos\": [\"recursos ordinários e extraordinários\", \"recurso de ofício\", \"recurso adesivo\", \"reexame necessário\", \"recursos comuns e especiais\", \"recursos verticais e horizontais\", \"recursos voluntários\", \"recursos necessários\", \"verticalidade\", \"classificação dos recursos\", \"duplo grau obrigatório\", \"recursos principais e subsidiários\"], \"nao_confundir_com\": [{\"tema_id\": 5513, \"pista\": \"Postulados como taxatividade e unirrecorribilidade indicam Princípios Recursais; a divisão dos recursos em grupos, como comuns e especiais ou verticais e horizontais, indica este tema.\"}, {\"tema_id\": 5514, \"pista\": \"Aferição concreta de tempestividade, cabimento e legitimidade indica Pressupostos de Admissibilidade; a distinção entre recurso voluntário e recurso de ofício como categorias indica este tema.\"}, {\"tema_id\": 5515, \"pista\": \"Efeitos devolutivo, suspensivo e regressivo indicam Efeito dos Recursos; classificar o recurso em ordinário e extraordinário ou em principal e adesivo indica este tema.\"}, {\"tema_id\": 5560, \"pista\": \"Descrever cabimento e processamento de cada recurso individual indica Recursos em Espécies; agrupar os recursos em classes abstratas, sem detalhar um recurso concreto, indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 574, \"artigo_final\": 580}]}]}",
+      "custo_lista_usd": 0.19822,
+      "prompt_sha256": "1ca697da45fb610e67af5c5d991c3e888aaa8da76ac2620daf88f2821fa6632e",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5512,
+      "termos_distintivos": [
+        "juízo de admissibilidade",
+        "juízo de mérito",
+        "tempestividade",
+        "fungibilidade",
+        "efeito devolutivo",
+        "efeito suspensivo",
+        "efeito regressivo",
+        "renúncia ao direito de recorrer",
+        "desistência do recurso",
+        "contrarrazões",
+        "interposição",
+        "duplo grau de jurisdição",
+        "reexame necessário",
+        "pressupostos recursais",
+        "recorribilidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5476,
+          "pista": "Enunciado que impugna sentença transitada em julgado por revisão criminal, sem prazo e por processo novo e autônomo, indica Ações Autônomas de Impugnação; a impugnação da decisão dentro do mesmo processo, sujeita a prazo e a juízo de admissibilidade, indica este tema."
+        },
+        {
+          "tema_id": 5560,
+          "pista": "Perguntar qual recurso cabe contra uma decisão concreta e como ele se processa (apelação, recurso em sentido estrito, embargos) indica Recursos em Espécies; quando o enunciado trata de admissibilidade, efeitos e princípios comuns a qualquer recurso, indica este tema."
+        },
+        {
+          "tema_id": 6736,
+          "pista": "Se a questão gira em torno de uma decisão específica e do recurso próprio para impugná-la, é espécie de recurso; se aborda tempestividade, legitimidade, fungibilidade e efeitos genéricos do reexame, indica este tema."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Prejuízo, causa e interesse para invalidar ato processual defeituoso indicam Nulidades; prazo, legitimidade e efeitos do reexame da decisão pelo órgão de grau superior indicam este tema."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Duplo grau de jurisdição invocado como postulado geral do sistema processual, ao lado de juiz natural e ampla defesa, indica Sistemas e Princípios Processuais; a mesma garantia concretizada em interposição, prazos e admissibilidade do recurso indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 574,
+          "artigo_final": 580
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 581,
+          "artigo_final": 592
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 593,
+          "artigo_final": 603
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 609,
+          "artigo_final": 610
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 617,
+          "artigo_final": 620
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 639,
+          "artigo_final": 646
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 197,
+          "artigo_final": 198
+        }
+      ]
+    },
+    {
+      "tema_id": 5513,
+      "termos_distintivos": [
+        "taxatividade",
+        "unirrecorribilidade",
+        "non reformatio in pejus",
+        "reformatio in pejus indireta",
+        "duplo grau de jurisdição",
+        "dialeticidade",
+        "recorribilidade",
+        "motivação das decisões",
+        "julgamento ultra petita",
+        "vedação ao duplo grau obrigatório",
+        "contraditório recursal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5580,
+          "pista": "Princípios citados como fundamento de todo o processo penal, como presunção de inocência e juiz natural, indicam Sistemas e Princípios Processuais; princípios próprios do sistema recursal, como taxatividade, unirrecorribilidade e proibição da reformatio in pejus, indicam este tema."
+        },
+        {
+          "tema_id": 5514,
+          "pista": "Verificação concreta de tempestividade, cabimento e legitimidade de um recurso indica Pressupostos de Admissibilidade; a invocação de postulados que estruturam e limitam o direito de recorrer indica este tema."
+        },
+        {
+          "tema_id": 5515,
+          "pista": "Perguntar o que a interposição acarreta, como suspensão da execução ou devolução da matéria, indica Efeito dos Recursos; proibições tratadas como garantias do recorrente, como a reformatio in pejus e o duplo grau obrigatório, indicam este tema."
+        },
+        {
+          "tema_id": 5516,
+          "pista": "Enquadrar recursos em classes, como ordinário e extraordinário ou voluntário e necessário, indica Classificação dos Recursos; fundamentar o direito de recorrer e seus limites em princípios indica este tema."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 5514,
+      "termos_distintivos": [
+        "pressupostos objetivos",
+        "pressupostos subjetivos",
+        "juízo de admissibilidade",
+        "tempestividade",
+        "intempestividade",
+        "cabimento",
+        "legitimidade recursal",
+        "interesse recursal",
+        "regularidade formal",
+        "fato obstativo",
+        "renúncia ao direito de recorrer",
+        "desistência do recurso",
+        "fungibilidade",
+        "prequestionamento",
+        "preparo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5513,
+          "pista": "Taxatividade e unirrecorribilidade enquanto postulados do sistema recursal indicam Princípios Recursais; o exame concreto de prazo, cabimento e legitimidade para conhecer de um recurso indica este tema."
+        },
+        {
+          "tema_id": 5515,
+          "pista": "Se o enunciado pergunta o que o recurso produz, como suspender a execução ou devolver a matéria, indica Efeito dos Recursos; se pergunta se o recurso pode ser conhecido e processado, indica este tema."
+        },
+        {
+          "tema_id": 5516,
+          "pista": "Agrupar recursos em categorias doutrinárias indica Classificação dos Recursos; aferir requisitos objetivos e subjetivos de recepção do recurso indica este tema."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Ato processual defeituoso cuja invalidação depende de prejuízo indica Nulidades; recurso intempestivo ou sem legitimidade, que leva ao seu não conhecimento sem anular a decisão impugnada, indica este tema."
+        },
+        {
+          "tema_id": 5560,
+          "pista": "Prazo e forma de uma espécie determinada, como a apelação do art. 593 do Código de Processo Penal, indicam Recursos em Espécies; a sistematização de pressupostos vale para qualquer recurso e indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 574,
+          "artigo_final": 580
+        }
+      ]
+    },
+    {
+      "tema_id": 5515,
+      "termos_distintivos": [
+        "efeito devolutivo",
+        "efeito suspensivo",
+        "efeito regressivo",
+        "juízo de retratação",
+        "tantum devolutum quantum appellatum",
+        "amplitude devolutiva",
+        "reformatio in pejus",
+        "efeito translativo",
+        "efeito extensivo",
+        "execução provisória",
+        "suspensão da execução da sentença",
+        "retratação do juiz",
+        "benefício do co-réu"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5514,
+          "pista": "Tempestividade, legitimidade e regularidade formal para admitir o recurso indicam Pressupostos de Admissibilidade; devolução, suspensão e retratação como consequências da interposição indicam este tema."
+        },
+        {
+          "tema_id": 5513,
+          "pista": "A vedação à reformatio in pejus apresentada como garantia, ao lado da taxatividade e da unirrecorribilidade, indica Princípios Recursais; se o enunciado pergunta o que ocorre com a sentença ou sua execução após o recurso, indica este tema."
+        },
+        {
+          "tema_id": 5516,
+          "pista": "Recurso de ofício e recurso adesivo enquanto classes de recursos indicam Classificação; se o enunciado trata de efeito devolutivo, suspensivo ou regressivo, indica este tema."
+        },
+        {
+          "tema_id": 5560,
+          "pista": "Efeito de uma espécie concreta, como o agravo na execução penal sem efeito suspensivo do art. 198 da Lei de Execução Penal, costuma aparecer em Recursos em Espécies; efeitos genéricos de qualquer recurso, como devolutivo, suspensivo e regressivo, indicam este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 582,
+          "artigo_final": 582
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 637,
+          "artigo_final": 637
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 197,
+          "artigo_final": 198
+        }
+      ]
+    },
+    {
+      "tema_id": 5516,
+      "termos_distintivos": [
+        "recursos ordinários e extraordinários",
+        "recurso de ofício",
+        "recurso adesivo",
+        "reexame necessário",
+        "recursos comuns e especiais",
+        "recursos verticais e horizontais",
+        "recursos voluntários",
+        "recursos necessários",
+        "verticalidade",
+        "classificação dos recursos",
+        "duplo grau obrigatório",
+        "recursos principais e subsidiários"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5513,
+          "pista": "Postulados como taxatividade e unirrecorribilidade indicam Princípios Recursais; a divisão dos recursos em grupos, como comuns e especiais ou verticais e horizontais, indica este tema."
+        },
+        {
+          "tema_id": 5514,
+          "pista": "Aferição concreta de tempestividade, cabimento e legitimidade indica Pressupostos de Admissibilidade; a distinção entre recurso voluntário e recurso de ofício como categorias indica este tema."
+        },
+        {
+          "tema_id": 5515,
+          "pista": "Efeitos devolutivo, suspensivo e regressivo indicam Efeito dos Recursos; classificar o recurso em ordinário e extraordinário ou em principal e adesivo indica este tema."
+        },
+        {
+          "tema_id": 5560,
+          "pista": "Descrever cabimento e processamento de cada recurso individual indica Recursos em Espécies; agrupar os recursos em classes abstratas, sem detalhar um recurso concreto, indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 574,
+          "artigo_final": 580
+        }
+      ]
+    }
+  ]
+}

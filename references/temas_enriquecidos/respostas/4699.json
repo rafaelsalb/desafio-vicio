@@ -1,0 +1,84 @@
+{
+  "tema_id": 4699,
+  "prompt_sha256": "5ca87a7fe983a54f4e2cd9612d9b5e43909384484a71077e59dfe66ef9df3631",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aef99caffeFnvUW39L2lPfSd",
+      "inicio_utc": "2026-12-17T17:32:53+00:00",
+      "segundos": 68.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1276,
+        "output": 596,
+        "reasoning": 7032,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4699, \"termos_distintivos\": [\"identificação criminal\", \"civilmente identificado\", \"identificação civil\", \"datiloscopia\", \"impressões digitais\", \"exame papiloscópico\", \"perfil genético\", \"coleta de material biológico\", \"banco de dados de perfis genéticos\", \"preso em flagrante\", \"documento de identidade\", \"identificação do indiciado\"], \"nao_confundir_com\": [{\"tema_id\": 4700, \"pista\": \"Enunciados sobre captação de conversas telefônicas ou telemáticas por ordem judicial indicam interceptação telefônica; se o foco é datiloscopia, impressões digitais ou perfil genético do indiciado, é identificação criminal (Lei 12.037/2009).\"}, {\"tema_id\": 4684, \"pista\": \"O abuso de autoridade pune o agente público que submete pessoa sob sua custódia a constrangimento ou vexame ilegal; se a questão gira em torno de submeter o preso à identificação civil ou criminal, com coleta de dados biométricos e genéticos, é identificação criminal.\"}, {\"tema_id\": 4693, \"pista\": \"Crime hediondo aparece como hipótese de coleta de material biológico, mas o tema crimes hediondos se define por regime inicial fechado e vedação de fiança, anistia e indulto; a pergunta sobre geração de perfil genético ou datiloscopia é de identificação criminal.\"}, {\"tema_id\": 4705, \"pista\": \"Estrutura de quatro ou mais pessoas com divisão de tarefas e meios de investigação como infiltração de agentes indicam organizações criminosas; se o enunciado pergunta sobre identificação criminal do civilmente identificado em crimes cometidos com organização criminosa, a resposta está na Lei 12.037/2009.\"}, {\"tema_id\": 4703, \"pista\": \"Progressão de regime, livramento condicional e demais benefícios do condenado pertencem à Lei de Execução Penal; a identificação criminal regula a coleta de impressões digitais e de material biológico do preso e do indiciado.\"}], \"artigos\": [{\"norma_id\": \"lei:12037:2009\", \"artigo_inicial\": 1, \"artigo_final\": 10}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}]}",
+      "custo_lista_usd": 0.03547,
+      "prompt_sha256": "5ca87a7fe983a54f4e2cd9612d9b5e43909384484a71077e59dfe66ef9df3631",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4699,
+      "termos_distintivos": [
+        "identificação criminal",
+        "civilmente identificado",
+        "identificação civil",
+        "datiloscopia",
+        "impressões digitais",
+        "exame papiloscópico",
+        "perfil genético",
+        "coleta de material biológico",
+        "banco de dados de perfis genéticos",
+        "preso em flagrante",
+        "documento de identidade",
+        "identificação do indiciado"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4700,
+          "pista": "Enunciados sobre captação de conversas telefônicas ou telemáticas por ordem judicial indicam interceptação telefônica; se o foco é datiloscopia, impressões digitais ou perfil genético do indiciado, é identificação criminal (Lei 12.037/2009)."
+        },
+        {
+          "tema_id": 4684,
+          "pista": "O abuso de autoridade pune o agente público que submete pessoa sob sua custódia a constrangimento ou vexame ilegal; se a questão gira em torno de submeter o preso à identificação civil ou criminal, com coleta de dados biométricos e genéticos, é identificação criminal."
+        },
+        {
+          "tema_id": 4693,
+          "pista": "Crime hediondo aparece como hipótese de coleta de material biológico, mas o tema crimes hediondos se define por regime inicial fechado e vedação de fiança, anistia e indulto; a pergunta sobre geração de perfil genético ou datiloscopia é de identificação criminal."
+        },
+        {
+          "tema_id": 4705,
+          "pista": "Estrutura de quatro ou mais pessoas com divisão de tarefas e meios de investigação como infiltração de agentes indicam organizações criminosas; se o enunciado pergunta sobre identificação criminal do civilmente identificado em crimes cometidos com organização criminosa, a resposta está na Lei 12.037/2009."
+        },
+        {
+          "tema_id": 4703,
+          "pista": "Progressão de regime, livramento condicional e demais benefícios do condenado pertencem à Lei de Execução Penal; a identificação criminal regula a coleta de impressões digitais e de material biológico do preso e do indiciado."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:12037:2009",
+          "artigo_inicial": 1,
+          "artigo_final": 10
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    }
+  ]
+}

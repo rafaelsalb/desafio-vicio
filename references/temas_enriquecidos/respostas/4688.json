@@ -1,0 +1,93 @@
+{
+  "tema_id": 4688,
+  "prompt_sha256": "f7c083782b4f93fea66aed5ca42374e2f717889f4a61f2c6adc3f22c5df43cdd",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aef9645ffe2YlxpMFj7XLEvQ",
+      "inicio_utc": "2026-12-17T17:32:53+00:00",
+      "segundos": 189.3,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1278,
+        "output": 631,
+        "reasoning": 21599,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4688, \"termos_distintivos\": [\"fauna silvestre\", \"caça\", \"pesca\", \"flora\", \"desmatamento\", \"floresta de preservação permanente\", \"incêndio em floresta\", \"poluição\", \"degradação ambiental\", \"resíduos tóxicos\", \"licença ambiental\", \"unidade de conservação\", \"espécies ameaçadas de extinção\", \"maus-tratos a animais\", \"responsabilidade penal da pessoa jurídica\"], \"nao_confundir_com\": [{\"tema_id\": 4685, \"pista\": \"Enunciados sobre poluição, caça, pesca, desmatamento ou licenciamento ambiental regidos pela Lei 9.605/1998 indicam crimes contra o meio ambiente; já organismos geneticamente modificados, engenharia genética e CTNBio remetem à Biossegurança (Lei 11.105/2005).\"}, {\"tema_id\": 4686, \"pista\": \"Maus-tratos a animais e poluição que expõe a população a risco são crimes da Lei 9.605/1998; a perturbação do sossego e a poluição sonora remetem às contravenções penais do Decreto-Lei 3.688/1941.\"}, {\"tema_id\": 4694, \"pista\": \"Quando o bem jurídico protegido é o meio ambiente, com condutas tipificadas na Lei 9.605/1998, o tema é crime ambiental; se o enunciado gira em torno da saúde e da incolumidade do consumidor e cita a Lei 8.078/1990, é crime previsto no CDC.\"}, {\"tema_id\": 4701, \"pista\": \"A menção a caça, pesca, desmatamento ou poluição indica crimes da Lei 9.605/1998; se o enunciado trata apenas de transação penal, composição civil ou suspensão condicional do processo como procedimentos da Lei 9.099/1995, o tema é o Juizado Especial Criminal.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 225, \"artigo_final\": 225}, {\"norma_id\": \"lei:9605:1998\", \"artigo_inicial\": 1, \"artigo_final\": 4}, {\"norma_id\": \"lei:9605:1998\", \"artigo_inicial\": 21, \"artigo_final\": 22}, {\"norma_id\": \"lei:9605:1998\", \"artigo_inicial\": 29, \"artigo_final\": 69}]}]}",
+      "custo_lista_usd": 0.09972,
+      "prompt_sha256": "f7c083782b4f93fea66aed5ca42374e2f717889f4a61f2c6adc3f22c5df43cdd",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4688,
+      "termos_distintivos": [
+        "fauna silvestre",
+        "caça",
+        "pesca",
+        "flora",
+        "desmatamento",
+        "floresta de preservação permanente",
+        "incêndio em floresta",
+        "poluição",
+        "degradação ambiental",
+        "resíduos tóxicos",
+        "licença ambiental",
+        "unidade de conservação",
+        "espécies ameaçadas de extinção",
+        "maus-tratos a animais",
+        "responsabilidade penal da pessoa jurídica"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4685,
+          "pista": "Enunciados sobre poluição, caça, pesca, desmatamento ou licenciamento ambiental regidos pela Lei 9.605/1998 indicam crimes contra o meio ambiente; já organismos geneticamente modificados, engenharia genética e CTNBio remetem à Biossegurança (Lei 11.105/2005)."
+        },
+        {
+          "tema_id": 4686,
+          "pista": "Maus-tratos a animais e poluição que expõe a população a risco são crimes da Lei 9.605/1998; a perturbação do sossego e a poluição sonora remetem às contravenções penais do Decreto-Lei 3.688/1941."
+        },
+        {
+          "tema_id": 4694,
+          "pista": "Quando o bem jurídico protegido é o meio ambiente, com condutas tipificadas na Lei 9.605/1998, o tema é crime ambiental; se o enunciado gira em torno da saúde e da incolumidade do consumidor e cita a Lei 8.078/1990, é crime previsto no CDC."
+        },
+        {
+          "tema_id": 4701,
+          "pista": "A menção a caça, pesca, desmatamento ou poluição indica crimes da Lei 9.605/1998; se o enunciado trata apenas de transação penal, composição civil ou suspensão condicional do processo como procedimentos da Lei 9.099/1995, o tema é o Juizado Especial Criminal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 225,
+          "artigo_final": 225
+        },
+        {
+          "norma_id": "lei:9605:1998",
+          "artigo_inicial": 1,
+          "artigo_final": 4
+        },
+        {
+          "norma_id": "lei:9605:1998",
+          "artigo_inicial": 21,
+          "artigo_final": 22
+        },
+        {
+          "norma_id": "lei:9605:1998",
+          "artigo_inicial": 29,
+          "artigo_final": 69
+        }
+      ]
+    }
+  ]
+}

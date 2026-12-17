@@ -1,0 +1,76 @@
+{
+  "tema_id": 4687,
+  "prompt_sha256": "69bca05c47b87acead98636bd4d56cbc537d6a2b41becedfed9243a59849b596",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b1515bbfferq5htqmVHmoWv5",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:51:56+00:00",
+      "segundos": 148.5,
+      "tokens": {
+        "input": 1277,
+        "output": 515,
+        "reasoning": 16681,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4687, \"termos_distintivos\": [\"economia popular\", \"usura\", \"usurário\", \"anatocismo\", \"capitalização de juros\", \"usura pecuniária\", \"usura real\", \"açambarcamento\", \"monopólio de gêneros e mercadorias\", \"especulação\", \"preço tabelado\", \"gêneros necessários ao consumo do povo\", \"curso natural da oferta e da procura\", \"pesar ou medir falsamente\"], \"nao_confundir_com\": [{\"tema_id\": 4695, \"pista\": \"Enunciado de sonegação de tributo, fraude fiscal ou emissão de nota fiscal falsa indica a Lei 8.137/90, de crimes contra a ordem tributária; tabelamento de preços, açambarcamento e juros usurários indicam a Lei de Economia Popular (Lei 1.521/51).\"}, {\"tema_id\": 4689, \"pista\": \"Gestão fraudulenta de instituição financeira, captação irregular de poupança popular ou operação sem autorização do Banco Central indicam a Lei 7.492/86; a Lei 1.521/51 cuida de preços, gêneros e juros, não do sistema financeiro nacional.\"}, {\"tema_id\": 4686, \"pista\": \"Vender acima do preço tabelado é contravenção prevista na própria Lei 1.521/51, art. 2º; quando a contravenção vem do Decreto-lei 3.688/41, como jogo, vadiagem ou mendicância, o tema é Contravenções Penais.\"}, {\"tema_id\": 4694, \"pista\": \"Publicidade enganosa e oferta de produto ou serviço que coloque em risco a vida ou saúde do consumidor indicam crimes do CDC (Lei 8.078/90); gêneros deteriorados, preços tabelados e açambarcamento indicam economia popular.\"}], \"artigos\": [{\"norma_id\": \"lei:1521:1951\", \"artigo_inicial\": 1, \"artigo_final\": 5}]}]}",
+      "custo_lista_usd": 0.07757,
+      "prompt_sha256": "69bca05c47b87acead98636bd4d56cbc537d6a2b41becedfed9243a59849b596",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4687,
+      "termos_distintivos": [
+        "economia popular",
+        "usura",
+        "usurário",
+        "anatocismo",
+        "capitalização de juros",
+        "usura pecuniária",
+        "usura real",
+        "açambarcamento",
+        "monopólio de gêneros e mercadorias",
+        "especulação",
+        "preço tabelado",
+        "gêneros necessários ao consumo do povo",
+        "curso natural da oferta e da procura",
+        "pesar ou medir falsamente"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4695,
+          "pista": "Enunciado de sonegação de tributo, fraude fiscal ou emissão de nota fiscal falsa indica a Lei 8.137/90, de crimes contra a ordem tributária; tabelamento de preços, açambarcamento e juros usurários indicam a Lei de Economia Popular (Lei 1.521/51)."
+        },
+        {
+          "tema_id": 4689,
+          "pista": "Gestão fraudulenta de instituição financeira, captação irregular de poupança popular ou operação sem autorização do Banco Central indicam a Lei 7.492/86; a Lei 1.521/51 cuida de preços, gêneros e juros, não do sistema financeiro nacional."
+        },
+        {
+          "tema_id": 4686,
+          "pista": "Vender acima do preço tabelado é contravenção prevista na própria Lei 1.521/51, art. 2º; quando a contravenção vem do Decreto-lei 3.688/41, como jogo, vadiagem ou mendicância, o tema é Contravenções Penais."
+        },
+        {
+          "tema_id": 4694,
+          "pista": "Publicidade enganosa e oferta de produto ou serviço que coloque em risco a vida ou saúde do consumidor indicam crimes do CDC (Lei 8.078/90); gêneros deteriorados, preços tabelados e açambarcamento indicam economia popular."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:1521:1951",
+          "artigo_inicial": 1,
+          "artigo_final": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "tema_id": 5087,
+  "prompt_sha256": "2c719717461ba4b44bef660f7789197173137085567c8d5736891a89258b33a0",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae7c7c7ffepN0n994Dl0mI3V",
+      "inicio_utc": "2026-12-17T17:41:26+00:00",
+      "segundos": 348.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1878,
+        "output": 5892,
+        "reasoning": 39988,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5087, \"termos_distintivos\": [\"funcionário público\", \"administração pública\", \"crime funcional\", \"peculato\", \"corrupção passiva\", \"corrupção ativa\", \"concussão\", \"prevaricação\", \"desacato\", \"tráfico de influência\", \"contrabando ou descaminho\", \"entidade paraestatal\", \"ato de ofício\", \"vantagem indevida\", \"em razão do cargo\"], \"nao_confundir_com\": [{\"tema_id\": 6718, \"pista\": \"Enunciado que exige visão de conjunto do título XI do Código Penal (conceito legal de funcionário público, classificação dos crimes funcionais, bem jurídico protegido) caracteriza o tema geral; a pergunta pontual sobre crime determinado do título, com elementos típicos e consequências próprias, remete às fichas de parte.\"}, {\"tema_id\": 6719, \"pista\": \"Questão que reúne vários crimes funcionais e crimes de particular contra a Administração no mesmo contexto indica o tema geral; quando o enunciado se restringe a um bloco fechado de figuras do título, com parâmetros próprios, cabe ficha de parte.\"}, {\"tema_id\": 5079, \"pista\": \"Denunciação caluniosa, fraude processual e falso testemunho lesam a atividade jurisdicional e indicam crime contra a administração da justiça; quando o enunciado gira em torno de funcionário, ato de ofício e lesão à Administração em geral, indica crime contra a administração pública.\"}, {\"tema_id\": 5147, \"pista\": \"Contratação irregular de operação de crédito e omissão de receitas no orçamento são crimes contra as finanças públicas, tipificados no Código Penal a partir do art. 359-A; a exigência ou o recebimento de vantagem indevida por funcionário indica crime contra a administração pública.\"}, {\"tema_id\": 6716, \"pista\": \"A conduta do agente público que atinge liberdade ou direitos individuais do cidadão, tipificada na Lei 13.869/2019, indica abuso de autoridade; peculato, corrupção, concussão e figuras afins tutelam a Administração e indicam crime contra a administração pública.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 312, \"artigo_final\": 337}]}, {\"tema_id\": 5088, \"termos_distintivos\": [\"funcionário público\", \"considera-se funcionário público\", \"cargo, emprego ou função pública\", \"transitoriamente\", \"sem remuneração\", \"entidade paraestatal\", \"empresa pública\", \"sociedade de economia mista\", \"crimes funcionais\", \"bem jurídico tutelado\", \"sujeito ativo\", \"crimes praticados por particular\", \"funcionário público estrangeiro\", \"para os efeitos penais\"], \"nao_confundir_com\": [{\"tema_id\": 5089, \"pista\": \"Enunciado que descreve apropriação ou desvio de bem sob posse funcional indica peculato; o enunciado sobre quem se considera funcionário público e como se estruturam os crimes do título indica noções gerais.\"}, {\"tema_id\": 5079, \"pista\": \"Denunciação caluniosa e fraude processual atacam a jurisdição e indicam crimes contra a administração judicial; a definição de funcionário público e a tutela da Administração indicam noções gerais dos crimes contra a administração pública.\"}, {\"tema_id\": 5147, \"pista\": \"Gestor que contrata operação de crédito irregular ou omite receitas comete crime contra as finanças públicas; a equiparação de quem exerce cargo, emprego ou função em entidade paraestatal a funcionário público é matéria das noções gerais.\"}, {\"tema_id\": 6716, \"pista\": \"A Lei 13.869/2019 pune o agente público que abusa da função contra o cidadão (abuso de autoridade); o enunciado sobre o conceito penal de funcionário público e a proteção da Administração indica noções gerais dos crimes contra a administração pública.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 327, \"artigo_final\": 327}]}, {\"tema_id\": 5089, \"termos_distintivos\": [\"apropriar-se\", \"desviar\", \"posse em razão do cargo\", \"dinheiro, valor ou qualquer outro bem móvel\", \"proveito próprio ou alheio\", \"peculato\", \"peculato culposo\", \"peculato mediante erro de outrem\", \"por erro de outrem\", \"reparação do dano\", \"sentença irrecorrível\", \"subtrair\", \"peculato-furto\", \"bem público ou particular\"], \"nao_confundir_com\": [{\"tema_id\": 5090, \"pista\": \"Funcionário que dá às verbas públicas aplicação diversa da legal, sem levar o valor para si, comete emprego irregular de verbas; apropriar-se ou desviar o bem em proveito próprio ou alheio indica peculato.\"}, {\"tema_id\": 5092, \"pista\": \"Pedir ou aceitar vantagem indevida para praticar, omitir ou retardar ato de ofício indica corrupção passiva; apropriar-se de dinheiro ou bem de que tem a posse em razão do cargo indica peculato.\"}, {\"tema_id\": 5091, \"pista\": \"Exigir vantagem indevida em razão da função, com imposição ao particular, indica concussão; o peculato pressupõe a posse do dinheiro ou do bem por força do cargo.\"}, {\"tema_id\": 5157, \"pista\": \"Furto e apropriação indébita são crimes contra o patrimônio praticáveis por qualquer pessoa; se o agente é funcionário público e detém o bem em razão do cargo, a figura é o peculato.\"}, {\"tema_id\": 5147, \"pista\": \"Contratação de operação de crédito irregular pelo gestor indica crime contra as finanças públicas; a apropriação ou o desvio de bem sob posse funcional indica peculato.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 312, \"artigo_final\": 313}]}, {\"tema_id\": 5090, \"termos_distintivos\": [\"verbas ou rendas públicas\", \"aplicação diversa da estabelecida em lei\", \"dinheiro público\", \"funcionário público\", \"destinação legal da verba\", \"fim público diverso\", \"desvio de verba para outra finalidade\", \"orçamento público\", \"rendas públicas\"], \"nao_confundir_com\": [{\"tema_id\": 5089, \"pista\": \"Desviar a verba em proveito próprio ou alheio indica peculato; aplicar verba pública em destino diverso do legal, ainda que para fim público, indica emprego irregular de verbas ou rendas públicas (art. 337 do Código Penal).\"}, {\"tema_id\": 5147, \"pista\": \"Contratação irregular de operação de crédito e omissão de receitas indicam crimes contra as finanças públicas; dar às verbas ou rendas públicas aplicação diversa da estabelecida em lei indica emprego irregular de verbas.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 337, \"artigo_final\": 337}]}, {\"tema_id\": 5091, \"termos_distintivos\": [\"exigir vantagem indevida\", \"concussão\", \"excesso de exação\", \"tributo ou contribuição social\", \"meio vexatório ou gravoso\", \"cobrança indevida\", \"em razão da função\", \"ainda que fora da função\", \"imposição tácita\", \"funcionário público\", \"cobrar tributo indevido\"], \"nao_confundir_com\": [{\"tema_id\": 5092, \"pista\": \"Solicitar ou receber vantagem indevida, sem impô-la, indica corrupção passiva; exigir, tirando da vítima a possibilidade de recusa, indica concussão.\"}, {\"tema_id\": 5089, \"pista\": \"Funcionário que se apropria de bem que detém em razão do cargo comete peculato; na concussão ele exige vantagem que ainda não detém.\"}, {\"tema_id\": 5093, \"pista\": \"Quem paga por exigência do funcionário não comete corrupção ativa, pois falta a iniciativa de corromper; a oferta ou a promessa espontânea de vantagem ao funcionário indica corrupção ativa.\"}, {\"tema_id\": 5157, \"pista\": \"Extorsão, com violência ou grave ameaça empregadas por particular, é crime contra o patrimônio; a exigência feita por funcionário, em razão da função, é concussão.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 316, \"artigo_final\": 316}]}, {\"tema_id\": 5092, \"termos_distintivos\": [\"solicitar ou receber\", \"para si ou para outrem\", \"direta ou indiretamente\", \"ainda que fora da função\", \"antes de assumi-la\", \"em razão dela\", \"aceitar promessa de tal vantagem\", \"corrupção passiva\", \"vantagem indevida\", \"funcionário público\", \"propina\", \"agilizar o andamento\"], \"nao_confundir_com\": [{\"tema_id\": 5091, \"pista\": \"Exigir a vantagem, impondo o pagamento ao particular, indica concussão; solicitar, pedir ou aceitar, sem imposição, indica corrupção passiva.\"}, {\"tema_id\": 5093, \"pista\": \"Oferecer ou prometer a vantagem é conduta do particular e configura corrupção ativa; solicitá-la ou recebê-la é conduta do funcionário e configura corrupção passiva.\"}, {\"tema_id\": 5089, \"pista\": \"Apropriar-se ou desviar bem de que tem a posse em razão do cargo indica peculato; pedir ou aceitar vantagem indevida para ato de ofício indica corrupção passiva.\"}, {\"tema_id\": 5095, \"pista\": \"Retardar ou omitir ato de ofício por interesse ou sentimento pessoal, sem vantagem, indica prevaricação; a promessa ou o recebimento de vantagem em razão da função indica corrupção passiva.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 317, \"artigo_final\": 317}]}, {\"tema_id\": 5093, \"termos_distintivos\": [\"corrupção ativa\", \"oferecer ou prometer vantagem indevida\", \"determiná-lo a praticar, omitir ou retardar ato de ofício\", \"particular\", \"suborno\", \"crime formal\", \"iniciativa do corruptor\", \"ato de ofício\", \"funcionário público\", \"recusa do funcionário\"], \"nao_confundir_com\": [{\"tema_id\": 5092, \"pista\": \"Solicitar ou receber a vantagem pelo próprio funcionário indica corrupção passiva; oferecer ou prometer a vantagem ao funcionário indica corrupção ativa, praticada pelo particular.\"}, {\"tema_id\": 5101, \"pista\": \"Pedir ou receber vantagem a pretexto de influir em ato decisório de funcionário indica tráfico de influência, praticado por quem alega influência; a vantagem oferecida diretamente ao funcionário para ato de ofício configura corrupção ativa.\"}, {\"tema_id\": 5091, \"pista\": \"Pagamento feito em razão de exigência do funcionário não configura corrupção ativa, que pressupõe a iniciativa espontânea do corruptor em oferecer ou prometer a vantagem.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 333, \"artigo_final\": 333}]}, {\"tema_id\": 5094, \"termos_distintivos\": [\"contrabando\", \"descaminho\", \"importar ou exportar mercadoria\", \"mercadoria proibida\", \"iludir o pagamento\", \"direito ou imposto devido\", \"entrada, saída ou consumo de mercadoria\", \"facilitação de contrabando ou descaminho\", \"proibição de importação\", \"aduana\"], \"nao_confundir_com\": [{\"tema_id\": 6728, \"pista\": \"Envio ou transporte de entorpecentes ao exterior indica tráfico de drogas da Lei 11.343/2006; importar ou exportar mercadoria proibida, sem figura especial, indica contrabando, e iludir tributo aduaneiro indica descaminho.\"}, {\"tema_id\": 5144, \"pista\": \"Falsificação ou adulteração de produto que expõe a saúde indica crime contra a saúde pública; a entrada ou a saída irregular de mercadoria pela fronteira indica contrabando ou descaminho.\"}, {\"tema_id\": 6725, \"pista\": \"Enunciado sobre associação estável de quatro ou mais pessoas para a prática de infrações indica organizações criminosas; contrabando e descaminho são tipos contra a administração pública que independem de estrutura criminosa.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 318, \"artigo_final\": 318}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 334, \"artigo_final\": 334}]}, {\"tema_id\": 5095, \"termos_distintivos\": [\"retardar ou omitir\", \"ato de ofício\", \"interesse ou sentimento pessoal\", \"executá-lo com desobediência a dispositivo legal\", \"prevaricação\", \"indevidamente\", \"funcionário público\", \"protelar\", \"sentimento de vingança\", \"favor pessoal\"], \"nao_confundir_com\": [{\"tema_id\": 5096, \"pista\": \"Deixar de responsabilizar subordinado que cometeu infração no exercício do cargo indica condescendência criminosa; retardar ou omitir o próprio ato de ofício por interesse ou sentimento pessoal indica prevaricação.\"}, {\"tema_id\": 5092, \"pista\": \"O pedido ou o recebimento de vantagem indevida em razão da função indica corrupção passiva; a prevaricação dispensa vantagem, bastando o interesse ou o sentimento pessoal do agente.\"}, {\"tema_id\": 5097, \"pista\": \"Patrocinar interesse privado perante a Administração, valendo-se da qualidade de funcionário, indica advocacia administrativa; omitir ou retardar ato de ofício por sentimento pessoal indica prevaricação.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 319, \"artigo_final\": 319}]}, {\"tema_id\": 5096, \"termos_distintivos\": [\"condescendência criminosa\", \"por indulgência\", \"deixar de responsabilizar subordinado\", \"infração no exercício do cargo\", \"não levar o fato ao conhecimento da autoridade competente\", \"falta de competência\", \"superior hierárquico\", \"indulgência\", \"subordinado\", \"funcionário público\", \"omissão\"], \"nao_confundir_com\": [{\"tema_id\": 5095, \"pista\": \"Retardar ou omitir ato de ofício do próprio agente, por interesse ou sentimento pessoal, indica prevaricação; deixar de responsabilizar subordinado infrator, por indulgência, indica condescendência criminosa.\"}, {\"tema_id\": 5092, \"pista\": \"Se o enunciado traz pedido ou recebimento de vantagem indevida, o crime é de corrupção; a condescendência pressupõe apenas a indulgência do superior para com o subordinado.\"}, {\"tema_id\": 5097, \"pista\": \"Patrocinar interesse privado perante a Administração indica advocacia administrativa; a condescendência é a omissão do superior diante da infração cometida pelo subordinado.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 320, \"artigo_final\": 320}]}, {\"tema_id\": 5097, \"termos_distintivos\": [\"advocacia administrativa\", \"patrocinar interesse privado\", \"perante a administração pública\", \"valendo-se da qualidade de funcionário público\", \"interceder\", \"influência do cargo\", \"interesse de terceiro\", \"funcionário público\", \"proteção de interesse alheio\"], \"nao_confundir_com\": [{\"tema_id\": 5101, \"pista\": \"Particular que alega influência sobre funcionário para obter vantagem comete tráfico de influência; a advocacia administrativa é crime próprio do funcionário que patrocina interesse alheio valendo-se da função.\"}, {\"tema_id\": 5095, \"pista\": \"Omitir ou retardar ato de ofício por interesse ou sentimento pessoal indica prevaricação; patrocinar interesse privado perante a Administração indica advocacia administrativa.\"}, {\"tema_id\": 5092, \"pista\": \"Pedir ou receber vantagem indevida em razão da função indica corrupção passiva; patrocinar interesse privado de terceiro, sem promessa ou recebimento de vantagem, indica advocacia administrativa.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 321, \"artigo_final\": 321}]}, {\"tema_id\": 5098, \"termos_distintivos\": [\"praticar violência\", \"no exercício de função\", \"a pretexto de exercê-la\", \"violência arbitrária\", \"funcionário público\", \"abuso da função\", \"pena correspondente à violência\", \"agressão por agente público\"], \"nao_confundir_com\": [{\"tema_id\": 6716, \"pista\": \"A violência do agente público contra o cidadão, tipificada na Lei 13.869/2019, indica abuso de autoridade; a violência arbitrária do Código Penal é a violência no exercício da função ou a pretexto de exercê-la, com pena cumulada com a da violência comum.\"}, {\"tema_id\": 5077, \"pista\": \"Ofender a integridade corporal sem que o agente seja funcionário ou invoque função pública configura lesão corporal; a violência praticada no exercício da função ou a pretexto de exercê-la configura violência arbitrária.\"}, {\"tema_id\": 5128, \"pista\": \"Constrangimento ilegal é crime comum, praticável por qualquer pessoa; a violência cometida por funcionário em razão da função, cumulada com a pena da violência, é violência arbitrária.\"}, {\"tema_id\": 5100, \"pista\": \"Resistência é a violência ou ameaça usada pelo particular contra funcionário que executa ato legal; a violência arbitrária é a violência praticada pelo próprio funcionário.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 322, \"artigo_final\": 322}]}, {\"tema_id\": 5099, \"termos_distintivos\": [\"usurpar o exercício de função pública\", \"usurpação de função pública\", \"sem ser funcionário público\", \"exercer atribuições públicas\", \"fingir-se de funcionário público\", \"investidura\", \"exercício de fato das funções\", \"auferir vantagem\", \"cargo ou função pública\"], \"nao_confundir_com\": [{\"tema_id\": 5116, \"pista\": \"Uso de documento falso ou falsa identidade para se passar por servidor indica crime contra a fé pública; exercer de fato atribuições funcionais sem investidura configura usurpação de função pública.\"}, {\"tema_id\": 5101, \"pista\": \"Se do exercício indevido da função o agente aufere vantagem, o Código Penal manda aplicar a pena do tráfico de influência; o tipo básico da usurpação pune o exercício da função em si.\"}, {\"tema_id\": 5157, \"pista\": \"Obter vantagem fingindo ser funcionário configura estelionato, crime contra o patrimônio; a usurpação de função pública pressupõe o exercício material das funções, e não a mera encenação para enganar.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 328, \"artigo_final\": 328}]}, {\"tema_id\": 5100, \"termos_distintivos\": [\"opor-se à execução de ato legal\", \"violência ou ameaça\", \"funcionário competente\", \"resistência\", \"desobedecer a ordem legal de funcionário público\", \"desobediência\", \"desafiar, insultar ou vilipendiar\", \"no exercício da função ou em razão dela\", \"desacato\", \"ordem judicial\"], \"nao_confundir_com\": [{\"tema_id\": 5120, \"pista\": \"Injúria contra funcionário, ainda que em razão da função mas fora do exercício do ato, é crime contra a honra; desafiar, insultar ou vilipendiar funcionário no exercício da função ou em razão dela é desacato.\"}, {\"tema_id\": 5098, \"pista\": \"Violência ou ameaça usada pelo particular contra funcionário que executa ato legal configura resistência; a violência praticada pelo funcionário, no exercício da função ou a pretexto de exercê-la, é violência arbitrária.\"}, {\"tema_id\": 5077, \"pista\": \"Agressão que não visa impedir ato legal de funcionário configura lesão corporal; a oposição à execução de ato legal, mediante violência ou ameaça, configura resistência.\"}, {\"tema_id\": 6724, \"pista\": \"Descumprir medida protetiva de urgência deferida à mulher tem tipo próprio na Lei 11.340/2006 e não é crime de desobediência; o art. 330 do Código Penal exige ordem legal de funcionário público.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 329, \"artigo_final\": 331}]}, {\"tema_id\": 5101, \"termos_distintivos\": [\"tráfico de influência\", \"a pretexto de influir\", \"ato decisório de funcionário público\", \"solicitar, exigir, cobrar ou receber\", \"vender influência\", \"intermediar\", \"alegar influência\", \"particular\", \"nome de terceiro funcionário\", \"promessa de influência\"], \"nao_confundir_com\": [{\"tema_id\": 5092, \"pista\": \"Funcionário que pede ou aceita vantagem em razão do próprio cargo comete corrupção passiva; no tráfico de influência o agente é particular e alega influência sobre terceiro funcionário.\"}, {\"tema_id\": 5093, \"pista\": \"Oferecer ou prometer vantagem diretamente ao funcionário para ato de ofício indica corrupção ativa; pedir ou receber vantagem a pretexto de influir em ato decisório de funcionário indica tráfico de influência.\"}, {\"tema_id\": 5097, \"pista\": \"Funcionário que patrocina interesse privado perante a Administração valendo-se da função comete advocacia administrativa; no tráfico de influência o sujeito ativo não é funcionário público.\"}, {\"tema_id\": 5157, \"pista\": \"Simular influência para induzir alguém a erro e obter vantagem configura estelionato, crime contra o patrimônio; pedir ou receber vantagem a pretexto de influir em ato decisório de funcionário público configura tráfico de influência.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 332, \"artigo_final\": 332}]}]}",
+      "custo_lista_usd": 0.20462,
+      "prompt_sha256": "2c719717461ba4b44bef660f7789197173137085567c8d5736891a89258b33a0",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5087,
+      "termos_distintivos": [
+        "funcionário público",
+        "administração pública",
+        "crime funcional",
+        "peculato",
+        "corrupção passiva",
+        "corrupção ativa",
+        "concussão",
+        "prevaricação",
+        "desacato",
+        "tráfico de influência",
+        "contrabando ou descaminho",
+        "entidade paraestatal",
+        "ato de ofício",
+        "vantagem indevida",
+        "em razão do cargo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6718,
+          "pista": "Enunciado que exige visão de conjunto do título XI do Código Penal (conceito legal de funcionário público, classificação dos crimes funcionais, bem jurídico protegido) caracteriza o tema geral; a pergunta pontual sobre crime determinado do título, com elementos típicos e consequências próprias, remete às fichas de parte."
+        },
+        {
+          "tema_id": 6719,
+          "pista": "Questão que reúne vários crimes funcionais e crimes de particular contra a Administração no mesmo contexto indica o tema geral; quando o enunciado se restringe a um bloco fechado de figuras do título, com parâmetros próprios, cabe ficha de parte."
+        },
+        {
+          "tema_id": 5079,
+          "pista": "Denunciação caluniosa, fraude processual e falso testemunho lesam a atividade jurisdicional e indicam crime contra a administração da justiça; quando o enunciado gira em torno de funcionário, ato de ofício e lesão à Administração em geral, indica crime contra a administração pública."
+        },
+        {
+          "tema_id": 5147,
+          "pista": "Contratação irregular de operação de crédito e omissão de receitas no orçamento são crimes contra as finanças públicas, tipificados no Código Penal a partir do art. 359-A; a exigência ou o recebimento de vantagem indevida por funcionário indica crime contra a administração pública."
+        },
+        {
+          "tema_id": 6716,
+          "pista": "A conduta do agente público que atinge liberdade ou direitos individuais do cidadão, tipificada na Lei 13.869/2019, indica abuso de autoridade; peculato, corrupção, concussão e figuras afins tutelam a Administração e indicam crime contra a administração pública."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 312,
+          "artigo_final": 337
+        }
+      ]
+    },
+    {
+      "tema_id": 5088,
+      "termos_distintivos": [
+        "funcionário público",
+        "considera-se funcionário público",
+        "cargo, emprego ou função pública",
+        "transitoriamente",
+        "sem remuneração",
+        "entidade paraestatal",
+        "empresa pública",
+        "sociedade de economia mista",
+        "crimes funcionais",
+        "bem jurídico tutelado",
+        "sujeito ativo",
+        "crimes praticados por particular",
+        "funcionário público estrangeiro",
+        "para os efeitos penais"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5089,
+          "pista": "Enunciado que descreve apropriação ou desvio de bem sob posse funcional indica peculato; o enunciado sobre quem se considera funcionário público e como se estruturam os crimes do título indica noções gerais."
+        },
+        {
+          "tema_id": 5079,
+          "pista": "Denunciação caluniosa e fraude processual atacam a jurisdição e indicam crimes contra a administração judicial; a definição de funcionário público e a tutela da Administração indicam noções gerais dos crimes contra a administração pública."
+        },
+        {
+          "tema_id": 5147,
+          "pista": "Gestor que contrata operação de crédito irregular ou omite receitas comete crime contra as finanças públicas; a equiparação de quem exerce cargo, emprego ou função em entidade paraestatal a funcionário público é matéria das noções gerais."
+        },
+        {
+          "tema_id": 6716,
+          "pista": "A Lei 13.869/2019 pune o agente público que abusa da função contra o cidadão (abuso de autoridade); o enunciado sobre o conceito penal de funcionário público e a proteção da Administração indica noções gerais dos crimes contra a administração pública."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 327,
+          "artigo_final": 327
+        }
+      ]
+    },
+    {
+      "tema_id": 5089,
+      "termos_distintivos": [
+        "apropriar-se",
+        "desviar",
+        "posse em razão do cargo",
+        "dinheiro, valor ou qualquer outro bem móvel",
+        "proveito próprio ou alheio",
+        "peculato",
+        "peculato culposo",
+        "peculato mediante erro de outrem",
+        "por erro de outrem",
+        "reparação do dano",
+        "sentença irrecorrível",
+        "subtrair",
+        "peculato-furto",
+        "bem público ou particular"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5090,
+          "pista": "Funcionário que dá às verbas públicas aplicação diversa da legal, sem levar o valor para si, comete emprego irregular de verbas; apropriar-se ou desviar o bem em proveito próprio ou alheio indica peculato."
+        },
+        {
+          "tema_id": 5092,
+          "pista": "Pedir ou aceitar vantagem indevida para praticar, omitir ou retardar ato de ofício indica corrupção passiva; apropriar-se de dinheiro ou bem de que tem a posse em razão do cargo indica peculato."
+        },
+        {
+          "tema_id": 5091,
+          "pista": "Exigir vantagem indevida em razão da função, com imposição ao particular, indica concussão; o peculato pressupõe a posse do dinheiro ou do bem por força do cargo."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Furto e apropriação indébita são crimes contra o patrimônio praticáveis por qualquer pessoa; se o agente é funcionário público e detém o bem em razão do cargo, a figura é o peculato."
+        },
+        {
+          "tema_id": 5147,
+          "pista": "Contratação de operação de crédito irregular pelo gestor indica crime contra as finanças públicas; a apropriação ou o desvio de bem sob posse funcional indica peculato."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 312,
+          "artigo_final": 313
+        }
+      ]
+    },
+    {
+      "tema_id": 5090,
+      "termos_distintivos": [
+        "verbas ou rendas públicas",
+        "aplicação diversa da estabelecida em lei",
+        "dinheiro público",
+        "funcionário público",
+        "destinação legal da verba",
+        "fim público diverso",
+        "desvio de verba para outra finalidade",
+        "orçamento público",
+        "rendas públicas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5089,
+          "pista": "Desviar a verba em proveito próprio ou alheio indica peculato; aplicar verba pública em destino diverso do legal, ainda que para fim público, indica emprego irregular de verbas ou rendas públicas (art. 337 do Código Penal)."
+        },
+        {
+          "tema_id": 5147,
+          "pista": "Contratação irregular de operação de crédito e omissão de receitas indicam crimes contra as finanças públicas; dar às verbas ou rendas públicas aplicação diversa da estabelecida em lei indica emprego irregular de verbas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 337,
+          "artigo_final": 337
+        }
+      ]
+    },
+    {
+      "tema_id": 5091,
+      "termos_distintivos": [
+        "exigir vantagem indevida",
+        "concussão",
+        "excesso de exação",
+        "tributo ou contribuição social",
+        "meio vexatório ou gravoso",
+        "cobrança indevida",
+        "em razão da função",
+        "ainda que fora da função",
+        "imposição tácita",
+        "funcionário público",
+        "cobrar tributo indevido"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5092,
+          "pista": "Solicitar ou receber vantagem indevida, sem impô-la, indica corrupção passiva; exigir, tirando da vítima a possibilidade de recusa, indica concussão."
+        },
+        {
+          "tema_id": 5089,
+          "pista": "Funcionário que se apropria de bem que detém em razão do cargo comete peculato; na concussão ele exige vantagem que ainda não detém."
+        },
+        {
+          "tema_id": 5093,
+          "pista": "Quem paga por exigência do funcionário não comete corrupção ativa, pois falta a iniciativa de corromper; a oferta ou a promessa espontânea de vantagem ao funcionário indica corrupção ativa."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Extorsão, com violência ou grave ameaça empregadas por particular, é crime contra o patrimônio; a exigência feita por funcionário, em razão da função, é concussão."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 316,
+          "artigo_final": 316
+        }
+      ]
+    },
+    {
+      "tema_id": 5092,
+      "termos_distintivos": [
+        "solicitar ou receber",
+        "para si ou para outrem",
+        "direta ou indiretamente",
+        "ainda que fora da função",
+        "antes de assumi-la",
+        "em razão dela",
+        "aceitar promessa de tal vantagem",
+        "corrupção passiva",
+        "vantagem indevida",
+        "funcionário público",
+        "propina",
+        "agilizar o andamento"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5091,
+          "pista": "Exigir a vantagem, impondo o pagamento ao particular, indica concussão; solicitar, pedir ou aceitar, sem imposição, indica corrupção passiva."
+        },
+        {
+          "tema_id": 5093,
+          "pista": "Oferecer ou prometer a vantagem é conduta do particular e configura corrupção ativa; solicitá-la ou recebê-la é conduta do funcionário e configura corrupção passiva."
+        },
+        {
+          "tema_id": 5089,
+          "pista": "Apropriar-se ou desviar bem de que tem a posse em razão do cargo indica peculato; pedir ou aceitar vantagem indevida para ato de ofício indica corrupção passiva."
+        },
+        {
+          "tema_id": 5095,
+          "pista": "Retardar ou omitir ato de ofício por interesse ou sentimento pessoal, sem vantagem, indica prevaricação; a promessa ou o recebimento de vantagem em razão da função indica corrupção passiva."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 317,
+          "artigo_final": 317
+        }
+      ]
+    },
+    {
+      "tema_id": 5093,
+      "termos_distintivos": [
+        "corrupção ativa",
+        "oferecer ou prometer vantagem indevida",
+        "determiná-lo a praticar, omitir ou retardar ato de ofício",
+        "particular",
+        "suborno",
+        "crime formal",
+        "iniciativa do corruptor",
+        "ato de ofício",
+        "funcionário público",
+        "recusa do funcionário"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5092,
+          "pista": "Solicitar ou receber a vantagem pelo próprio funcionário indica corrupção passiva; oferecer ou prometer a vantagem ao funcionário indica corrupção ativa, praticada pelo particular."
+        },
+        {
+          "tema_id": 5101,
+          "pista": "Pedir ou receber vantagem a pretexto de influir em ato decisório de funcionário indica tráfico de influência, praticado por quem alega influência; a vantagem oferecida diretamente ao funcionário para ato de ofício configura corrupção ativa."
+        },
+        {
+          "tema_id": 5091,
+          "pista": "Pagamento feito em razão de exigência do funcionário não configura corrupção ativa, que pressupõe a iniciativa espontânea do corruptor em oferecer ou prometer a vantagem."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 333,
+          "artigo_final": 333
+        }
+      ]
+    },
+    {
+      "tema_id": 5094,
+      "termos_distintivos": [
+        "contrabando",
+        "descaminho",
+        "importar ou exportar mercadoria",
+        "mercadoria proibida",
+        "iludir o pagamento",
+        "direito ou imposto devido",
+        "entrada, saída ou consumo de mercadoria",
+        "facilitação de contrabando ou descaminho",
+        "proibição de importação",
+        "aduana"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6728,
+          "pista": "Envio ou transporte de entorpecentes ao exterior indica tráfico de drogas da Lei 11.343/2006; importar ou exportar mercadoria proibida, sem figura especial, indica contrabando, e iludir tributo aduaneiro indica descaminho."
+        },
+        {
+          "tema_id": 5144,
+          "pista": "Falsificação ou adulteração de produto que expõe a saúde indica crime contra a saúde pública; a entrada ou a saída irregular de mercadoria pela fronteira indica contrabando ou descaminho."
+        },
+        {
+          "tema_id": 6725,
+          "pista": "Enunciado sobre associação estável de quatro ou mais pessoas para a prática de infrações indica organizações criminosas; contrabando e descaminho são tipos contra a administração pública que independem de estrutura criminosa."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 318,
+          "artigo_final": 318
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 334,
+          "artigo_final": 334
+        }
+      ]
+    },
+    {
+      "tema_id": 5095,
+      "termos_distintivos": [
+        "retardar ou omitir",
+        "ato de ofício",
+        "interesse ou sentimento pessoal",
+        "executá-lo com desobediência a dispositivo legal",
+        "prevaricação",
+        "indevidamente",
+        "funcionário público",
+        "protelar",
+        "sentimento de vingança",
+        "favor pessoal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5096,
+          "pista": "Deixar de responsabilizar subordinado que cometeu infração no exercício do cargo indica condescendência criminosa; retardar ou omitir o próprio ato de ofício por interesse ou sentimento pessoal indica prevaricação."
+        },
+        {
+          "tema_id": 5092,
+          "pista": "O pedido ou o recebimento de vantagem indevida em razão da função indica corrupção passiva; a prevaricação dispensa vantagem, bastando o interesse ou o sentimento pessoal do agente."
+        },
+        {
+          "tema_id": 5097,
+          "pista": "Patrocinar interesse privado perante a Administração, valendo-se da qualidade de funcionário, indica advocacia administrativa; omitir ou retardar ato de ofício por sentimento pessoal indica prevaricação."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 319,
+          "artigo_final": 319
+        }
+      ]
+    },
+    {
+      "tema_id": 5096,
+      "termos_distintivos": [
+        "condescendência criminosa",
+        "por indulgência",
+        "deixar de responsabilizar subordinado",
+        "infração no exercício do cargo",
+        "não levar o fato ao conhecimento da autoridade competente",
+        "falta de competência",
+        "superior hierárquico",
+        "indulgência",
+        "subordinado",
+        "funcionário público",
+        "omissão"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5095,
+          "pista": "Retardar ou omitir ato de ofício do próprio agente, por interesse ou sentimento pessoal, indica prevaricação; deixar de responsabilizar subordinado infrator, por indulgência, indica condescendência criminosa."
+        },
+        {
+          "tema_id": 5092,
+          "pista": "Se o enunciado traz pedido ou recebimento de vantagem indevida, o crime é de corrupção; a condescendência pressupõe apenas a indulgência do superior para com o subordinado."
+        },
+        {
+          "tema_id": 5097,
+          "pista": "Patrocinar interesse privado perante a Administração indica advocacia administrativa; a condescendência é a omissão do superior diante da infração cometida pelo subordinado."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 320,
+          "artigo_final": 320
+        }
+      ]
+    },
+    {
+      "tema_id": 5097,
+      "termos_distintivos": [
+        "advocacia administrativa",
+        "patrocinar interesse privado",
+        "perante a administração pública",
+        "valendo-se da qualidade de funcionário público",
+        "interceder",
+        "influência do cargo",
+        "interesse de terceiro",
+        "funcionário público",
+        "proteção de interesse alheio"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5101,
+          "pista": "Particular que alega influência sobre funcionário para obter vantagem comete tráfico de influência; a advocacia administrativa é crime próprio do funcionário que patrocina interesse alheio valendo-se da função."
+        },
+        {
+          "tema_id": 5095,
+          "pista": "Omitir ou retardar ato de ofício por interesse ou sentimento pessoal indica prevaricação; patrocinar interesse privado perante a Administração indica advocacia administrativa."
+        },
+        {
+          "tema_id": 5092,
+          "pista": "Pedir ou receber vantagem indevida em razão da função indica corrupção passiva; patrocinar interesse privado de terceiro, sem promessa ou recebimento de vantagem, indica advocacia administrativa."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 321,
+          "artigo_final": 321
+        }
+      ]
+    },
+    {
+      "tema_id": 5098,
+      "termos_distintivos": [
+        "praticar violência",
+        "no exercício de função",
+        "a pretexto de exercê-la",
+        "violência arbitrária",
+        "funcionário público",
+        "abuso da função",
+        "pena correspondente à violência",
+        "agressão por agente público"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6716,
+          "pista": "A violência do agente público contra o cidadão, tipificada na Lei 13.869/2019, indica abuso de autoridade; a violência arbitrária do Código Penal é a violência no exercício da função ou a pretexto de exercê-la, com pena cumulada com a da violência comum."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Ofender a integridade corporal sem que o agente seja funcionário ou invoque função pública configura lesão corporal; a violência praticada no exercício da função ou a pretexto de exercê-la configura violência arbitrária."
+        },
+        {
+          "tema_id": 5128,
+          "pista": "Constrangimento ilegal é crime comum, praticável por qualquer pessoa; a violência cometida por funcionário em razão da função, cumulada com a pena da violência, é violência arbitrária."
+        },
+        {
+          "tema_id": 5100,
+          "pista": "Resistência é a violência ou ameaça usada pelo particular contra funcionário que executa ato legal; a violência arbitrária é a violência praticada pelo próprio funcionário."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 322,
+          "artigo_final": 322
+        }
+      ]
+    },
+    {
+      "tema_id": 5099,
+      "termos_distintivos": [
+        "usurpar o exercício de função pública",
+        "usurpação de função pública",
+        "sem ser funcionário público",
+        "exercer atribuições públicas",
+        "fingir-se de funcionário público",
+        "investidura",
+        "exercício de fato das funções",
+        "auferir vantagem",
+        "cargo ou função pública"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5116,
+          "pista": "Uso de documento falso ou falsa identidade para se passar por servidor indica crime contra a fé pública; exercer de fato atribuições funcionais sem investidura configura usurpação de função pública."
+        },
+        {
+          "tema_id": 5101,
+          "pista": "Se do exercício indevido da função o agente aufere vantagem, o Código Penal manda aplicar a pena do tráfico de influência; o tipo básico da usurpação pune o exercício da função em si."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Obter vantagem fingindo ser funcionário configura estelionato, crime contra o patrimônio; a usurpação de função pública pressupõe o exercício material das funções, e não a mera encenação para enganar."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 328,
+          "artigo_final": 328
+        }
+      ]
+    },
+    {
+      "tema_id": 5100,
+      "termos_distintivos": [
+        "opor-se à execução de ato legal",
+        "violência ou ameaça",
+        "funcionário competente",
+        "resistência",
+        "desobedecer a ordem legal de funcionário público",
+        "desobediência",
+        "desafiar, insultar ou vilipendiar",
+        "no exercício da função ou em razão dela",
+        "desacato",
+        "ordem judicial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5120,
+          "pista": "Injúria contra funcionário, ainda que em razão da função mas fora do exercício do ato, é crime contra a honra; desafiar, insultar ou vilipendiar funcionário no exercício da função ou em razão dela é desacato."
+        },
+        {
+          "tema_id": 5098,
+          "pista": "Violência ou ameaça usada pelo particular contra funcionário que executa ato legal configura resistência; a violência praticada pelo funcionário, no exercício da função ou a pretexto de exercê-la, é violência arbitrária."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Agressão que não visa impedir ato legal de funcionário configura lesão corporal; a oposição à execução de ato legal, mediante violência ou ameaça, configura resistência."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "Descumprir medida protetiva de urgência deferida à mulher tem tipo próprio na Lei 11.340/2006 e não é crime de desobediência; o art. 330 do Código Penal exige ordem legal de funcionário público."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 329,
+          "artigo_final": 331
+        }
+      ]
+    },
+    {
+      "tema_id": 5101,
+      "termos_distintivos": [
+        "tráfico de influência",
+        "a pretexto de influir",
+        "ato decisório de funcionário público",
+        "solicitar, exigir, cobrar ou receber",
+        "vender influência",
+        "intermediar",
+        "alegar influência",
+        "particular",
+        "nome de terceiro funcionário",
+        "promessa de influência"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5092,
+          "pista": "Funcionário que pede ou aceita vantagem em razão do próprio cargo comete corrupção passiva; no tráfico de influência o agente é particular e alega influência sobre terceiro funcionário."
+        },
+        {
+          "tema_id": 5093,
+          "pista": "Oferecer ou prometer vantagem diretamente ao funcionário para ato de ofício indica corrupção ativa; pedir ou receber vantagem a pretexto de influir em ato decisório de funcionário indica tráfico de influência."
+        },
+        {
+          "tema_id": 5097,
+          "pista": "Funcionário que patrocina interesse privado perante a Administração valendo-se da função comete advocacia administrativa; no tráfico de influência o sujeito ativo não é funcionário público."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Simular influência para induzir alguém a erro e obter vantagem configura estelionato, crime contra o patrimônio; pedir ou receber vantagem a pretexto de influir em ato decisório de funcionário público configura tráfico de influência."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 332,
+          "artigo_final": 332
+        }
+      ]
+    }
+  ]
+}

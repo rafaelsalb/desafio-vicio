@@ -1,0 +1,446 @@
+{
+  "tema_id": 5480,
+  "prompt_sha256": "ee9fd5b35462930ad025a8ad9501696ffcc66ce518eb29f3c67a36f9d6d0d6f4",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad23c6effeeMRdVLpjfNxdN2",
+      "inicio_utc": "2026-12-17T18:04:58+00:00",
+      "segundos": 493.4,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1688,
+        "output": 3811,
+        "reasoning": 53965,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5480, \"termos_distintivos\": [\"competência absoluta\", \"competência relativa\", \"conflito de competência\", \"prevenção\", \"conexão\", \"continência\", \"desmembramento\", \"perpetuatio jurisdictionis\", \"foro por prerrogativa de função\", \"juiz natural\", \"incompetência\", \"Tribunal do Júri\", \"distribuição\", \"competência originária\", \"jurisdição\"], \"nao_confundir_com\": [{\"tema_id\": 6732, \"pista\": \"O enunciado pergunta qual órgão judiciário deve processar e julgar a infração e combina ou confronta critérios de competência (lugar, matéria, função, conexão e continência), em vez de se limitar a um único bloco pontual da mesma matéria.\"}, {\"tema_id\": 6733, \"pista\": \"O enunciado exige identificar o juízo ou tribunal competente, a prevenção, o conflito de competência ou o foro especial, e não apenas um recorte isolado de parte específica do estudo da competência.\"}, {\"tema_id\": 5524, \"pista\": \"Mencionado o júri, a pergunta recai sobre o órgão competente para o crime doloso contra a vida ou sobre a opção por aquele juízo, e não sobre os atos e fases do rito do júri (instrução, pronúncia, plenário, quesitação).\"}, {\"tema_id\": 5509, \"pista\": \"O enunciado investiga qual órgão deve julgar a causa e os critérios legais que o definem, e não o vício do processo, o prejuízo decorrente e os meios de renovação dos atos (nulidades).\"}, {\"tema_id\": 5580, \"pista\": \"A questão aplica regras concretas de repartição da jurisdição criminal entre juízos e tribunais, e não princípios estruturantes gerais do processo penal, como contraditório, ampla defesa, presunção de inocência ou sistema acusatório.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 69, \"artigo_final\": 91}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 114, \"artigo_final\": 124}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 102, \"artigo_final\": 102}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 105, \"artigo_final\": 105}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 108, \"artigo_final\": 108}]}, {\"tema_id\": 5481, \"termos_distintivos\": [\"competência absoluta\", \"competência relativa\", \"incompetência absoluta\", \"incompetência relativa\", \"determinação da competência\", \"critérios de fixação\", \"natureza da infração\", \"competência funcional\", \"conflito de competência\", \"conflito positivo\", \"conflito negativo\", \"juiz natural\", \"autoridade competente\", \"jurisdição\"], \"nao_confundir_com\": [{\"tema_id\": 5509, \"pista\": \"O enunciado classifica a competência e percorre os critérios de sua fixação (absoluta ou relativa, matéria, pessoa, lugar), e não o vício processual decorrente da ausência de pressuposto e suas consequências.\"}, {\"tema_id\": 5486, \"pista\": \"A pergunta é sobre como a competência se determina e se classifica desde a instauração da causa, e não sobre a prorrogação, a perpetuação ou a modificação superveniente do juízo já fixado.\"}, {\"tema_id\": 5482, \"pista\": \"O enunciado percorre as espécies de competência e os critérios gerais do art. 69 do Código de Processo Penal, e não se restringe à justiça competente pela natureza da infração.\"}, {\"tema_id\": 5580, \"pista\": \"A questão trata das espécies e da fixação da competência criminal com base no Código de Processo Penal, e não de princípios informativos do processo penal considerados em abstrato.\"}, {\"tema_id\": 5483, \"pista\": \"A pergunta envolve classificação e critérios variados de determinação da competência, e não se esgota no foro do lugar da infração (comarca da consumação ou da tentativa).\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 69, \"artigo_final\": 69}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 114, \"artigo_final\": 124}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5482, \"termos_distintivos\": [\"competência em razão da matéria\", \"natureza da infração\", \"ratione materiae\", \"crimes dolosos contra a vida\", \"justiça federal\", \"crimes políticos\", \"interesse da União\", \"crimes militares\", \"justiça militar\", \"justiça estadual\", \"justiça eleitoral\", \"competência residual\", \"infração de menor potencial ofensivo\", \"juizado especial criminal\"], \"nao_confundir_com\": [{\"tema_id\": 5484, \"pista\": \"A competência resulta da natureza ou da gravidade da infração (doloso contra a vida, crime militar, infração de menor potencial ofensivo), e não do cargo ou da função exercida pelo acusado.\"}, {\"tema_id\": 5483, \"pista\": \"O enunciado aponta qual justiça ou juízo julga em razão da qualidade da infração, e não em razão do lugar da consumação, do último ato da tentativa ou do domicílio do réu.\"}, {\"tema_id\": 5485, \"pista\": \"A pergunta define a justiça ou o tribunal pela matéria (federal, militar, júri, juizado especial), e não qual vara do mesmo foro conduz a causa por força da distribuição.\"}, {\"tema_id\": 6732, \"pista\": \"A questão se restringe ao critério da natureza da infração para escolher a justiça competente, e não percorre critérios e institutos diversos da competência penal.\"}, {\"tema_id\": 5524, \"pista\": \"Ao citar o júri, o enunciado pergunta pela competência para julgar o crime doloso contra a vida, e não pelos atos e fases do procedimento do tribunal do júri.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 69, \"artigo_final\": 69}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 108, \"artigo_final\": 108}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 121, \"artigo_final\": 121}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 124, \"artigo_final\": 124}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 125, \"artigo_final\": 125}, {\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 60, \"artigo_final\": 62}]}, {\"tema_id\": 5483, \"termos_distintivos\": [\"lugar da infração\", \"locus delicti\", \"consumação\", \"último ato de execução\", \"tentativa\", \"comarca\", \"seção judiciária\", \"domicílio do réu\", \"crime a distância\", \"crime de espaço máximo\", \"crime permanente\", \"crime continuado\", \"ubiquidade\", \"crimes culposos\"], \"nao_confundir_com\": [{\"tema_id\": 5505, \"pista\": \"O enunciado pergunta qual comarca ou seção judiciária é competente para julgar a infração (critério do lugar), e não qual lei processual se aplica a atos fora do território nacional ou em relação ao tempo.\"}, {\"tema_id\": 5485, \"pista\": \"A dúvida é sobre o foro territorial da causa (comarca da consumação, da tentativa, do domicílio do réu), e não sobre qual juízo ou vara do mesmo foro pratica os atos.\"}, {\"tema_id\": 5482, \"pista\": \"O critério decisivo é o lugar da infração, do último ato de execução ou do domicílio do réu, e não a natureza da infração que fixa a justiça competente.\"}, {\"tema_id\": 5486, \"pista\": \"Busca-se o foro competente desde o início pelo lugar (arts. 70 a 76 do Código de Processo Penal), e não a reunião ou separação superveniente de processos, nem a prorrogação ou a perpetuação da jurisdição.\"}, {\"tema_id\": 6732, \"pista\": \"A pergunta limita-se ao critério territorial de fixação da competência, sem misturar critérios de matéria, pessoa ou conexão e continência.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 70, \"artigo_final\": 76}]}, {\"tema_id\": 5484, \"termos_distintivos\": [\"foro por prerrogativa de função\", \"foro privilegiado\", \"prerrogativa de função\", \"competência funcional\", \"competência originária\", \"Supremo Tribunal Federal\", \"Superior Tribunal de Justiça\", \"Tribunal de Justiça\", \"Tribunal Regional Federal\", \"crimes comuns\", \"crimes de responsabilidade\", \"parlamentar\", \"governador\", \"foro especial\"], \"nao_confundir_com\": [{\"tema_id\": 5482, \"pista\": \"O foro decorre do cargo ou da função exercida pelo réu (tribunal por prerrogativa), e não da natureza da infração praticada.\"}, {\"tema_id\": 5486, \"pista\": \"A pergunta é qual tribunal julga pela função exercida pelo agente, e não se a competência já fixada se prorroga, se perpetua ou se modifica por fato posterior, como a perda do cargo.\"}, {\"tema_id\": 5481, \"pista\": \"O enunciado identifica o órgão julgador pela posição funcional do acusado, e não classifica a competência em absoluta ou relativa nem enumera critérios gerais de fixação.\"}, {\"tema_id\": 5485, \"pista\": \"O foro especial está no tribunal competente pela prerrogativa do cargo, e não na divisão interna entre varas ou juízos do mesmo foro.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 69, \"artigo_final\": 69}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 102, \"artigo_final\": 102}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 105, \"artigo_final\": 105}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 108, \"artigo_final\": 108}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 125, \"artigo_final\": 125}]}, {\"tema_id\": 5485, \"termos_distintivos\": [\"competência de juízo\", \"distribuição\", \"vara criminal\", \"vara do júri\", \"vara especializada\", \"vara de execução penal\", \"juízo da execução\", \"juízo da condenação\", \"juízo deprecado\", \"juízo deprecante\", \"carta precatória\"], \"nao_confundir_com\": [{\"tema_id\": 5487, \"pista\": \"O enunciado pergunta a qual juízo ou vara compete a causa ou determinado ato decisório, e não como se pratica, requisita e comunica o ato processual fora da comarca (prazos e cumprimento da precatória).\"}, {\"tema_id\": 6734, \"pista\": \"Mencionada a execução penal, a pergunta recai sobre qual juízo é competente para os atos da execução, e não sobre o cumprimento da pena e a situação jurídica do sentenciado.\"}, {\"tema_id\": 5482, \"pista\": \"A dúvida é sobre o juízo ou vara dentro do mesmo foro (distribuição, vara criminal, juízo da execução), e não sobre a justiça competente pela natureza da infração.\"}, {\"tema_id\": 5481, \"pista\": \"A pergunta delimita o órgão específico que conduz a causa no mesmo foro, e não a classificação da competência ou os critérios legais de sua fixação.\"}, {\"tema_id\": 5483, \"pista\": \"O enunciado investiga qual juízo atua dentro do mesmo território, e não qual comarca é competente em razão do lugar da infração.\"}], \"artigos\": [{\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 66, \"artigo_final\": 66}]}, {\"tema_id\": 5486, \"termos_distintivos\": [\"prorrogação\", \"perpetuatio jurisdictionis\", \"perpetuação da jurisdição\", \"conexão\", \"continência\", \"reunião de processos\", \"desmembramento\", \"separação de processos\", \"prevenção\", \"juízo prevento\", \"incompetência relativa\", \"prevalência do Tribunal do Júri\"], \"nao_confundir_com\": [{\"tema_id\": 5509, \"pista\": \"O enunciado cuida da dinâmica da competência, como prorrogação, perpetuação, reunião e separação de processos conexos, e não do vício processual e de seus efeitos.\"}, {\"tema_id\": 5481, \"pista\": \"A competência já está fixada e a pergunta é sobre sua alteração superveniente, e não sobre os critérios e espécies que a determinaram de início.\"}, {\"tema_id\": 5483, \"pista\": \"A questão envolve conexão, continência, desmembramento ou prevenção entre juízos, e não o foro do lugar da infração (comarca da consumação ou da tentativa).\"}, {\"tema_id\": 5484, \"pista\": \"A menção a cargo público serve para examinar se a jurisdição se perpetua ou se o foro especial se altera com a perda da função, e não para identificar o foro pela prerrogativa de função em si.\"}, {\"tema_id\": 5524, \"pista\": \"Citado o júri, a pergunta testa a prevalência de sua competência e o desmembramento de crimes conexos, e não os atos e fases do procedimento do tribunal do júri.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 77, \"artigo_final\": 80}]}]}",
+      "custo_lista_usd": 0.25669,
+      "prompt_sha256": "ee9fd5b35462930ad025a8ad9501696ffcc66ce518eb29f3c67a36f9d6d0d6f4",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5480,
+      "termos_distintivos": [
+        "competência absoluta",
+        "competência relativa",
+        "conflito de competência",
+        "prevenção",
+        "conexão",
+        "continência",
+        "desmembramento",
+        "perpetuatio jurisdictionis",
+        "foro por prerrogativa de função",
+        "juiz natural",
+        "incompetência",
+        "Tribunal do Júri",
+        "distribuição",
+        "competência originária",
+        "jurisdição"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6732,
+          "pista": "O enunciado pergunta qual órgão judiciário deve processar e julgar a infração e combina ou confronta critérios de competência (lugar, matéria, função, conexão e continência), em vez de se limitar a um único bloco pontual da mesma matéria."
+        },
+        {
+          "tema_id": 6733,
+          "pista": "O enunciado exige identificar o juízo ou tribunal competente, a prevenção, o conflito de competência ou o foro especial, e não apenas um recorte isolado de parte específica do estudo da competência."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Mencionado o júri, a pergunta recai sobre o órgão competente para o crime doloso contra a vida ou sobre a opção por aquele juízo, e não sobre os atos e fases do rito do júri (instrução, pronúncia, plenário, quesitação)."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "O enunciado investiga qual órgão deve julgar a causa e os critérios legais que o definem, e não o vício do processo, o prejuízo decorrente e os meios de renovação dos atos (nulidades)."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "A questão aplica regras concretas de repartição da jurisdição criminal entre juízos e tribunais, e não princípios estruturantes gerais do processo penal, como contraditório, ampla defesa, presunção de inocência ou sistema acusatório."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 69,
+          "artigo_final": 91
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 114,
+          "artigo_final": 124
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 102,
+          "artigo_final": 102
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 105,
+          "artigo_final": 105
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 108,
+          "artigo_final": 108
+        }
+      ]
+    },
+    {
+      "tema_id": 5481,
+      "termos_distintivos": [
+        "competência absoluta",
+        "competência relativa",
+        "incompetência absoluta",
+        "incompetência relativa",
+        "determinação da competência",
+        "critérios de fixação",
+        "natureza da infração",
+        "competência funcional",
+        "conflito de competência",
+        "conflito positivo",
+        "conflito negativo",
+        "juiz natural",
+        "autoridade competente",
+        "jurisdição"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5509,
+          "pista": "O enunciado classifica a competência e percorre os critérios de sua fixação (absoluta ou relativa, matéria, pessoa, lugar), e não o vício processual decorrente da ausência de pressuposto e suas consequências."
+        },
+        {
+          "tema_id": 5486,
+          "pista": "A pergunta é sobre como a competência se determina e se classifica desde a instauração da causa, e não sobre a prorrogação, a perpetuação ou a modificação superveniente do juízo já fixado."
+        },
+        {
+          "tema_id": 5482,
+          "pista": "O enunciado percorre as espécies de competência e os critérios gerais do art. 69 do Código de Processo Penal, e não se restringe à justiça competente pela natureza da infração."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "A questão trata das espécies e da fixação da competência criminal com base no Código de Processo Penal, e não de princípios informativos do processo penal considerados em abstrato."
+        },
+        {
+          "tema_id": 5483,
+          "pista": "A pergunta envolve classificação e critérios variados de determinação da competência, e não se esgota no foro do lugar da infração (comarca da consumação ou da tentativa)."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 69,
+          "artigo_final": 69
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 114,
+          "artigo_final": 124
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5482,
+      "termos_distintivos": [
+        "competência em razão da matéria",
+        "natureza da infração",
+        "ratione materiae",
+        "crimes dolosos contra a vida",
+        "justiça federal",
+        "crimes políticos",
+        "interesse da União",
+        "crimes militares",
+        "justiça militar",
+        "justiça estadual",
+        "justiça eleitoral",
+        "competência residual",
+        "infração de menor potencial ofensivo",
+        "juizado especial criminal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5484,
+          "pista": "A competência resulta da natureza ou da gravidade da infração (doloso contra a vida, crime militar, infração de menor potencial ofensivo), e não do cargo ou da função exercida pelo acusado."
+        },
+        {
+          "tema_id": 5483,
+          "pista": "O enunciado aponta qual justiça ou juízo julga em razão da qualidade da infração, e não em razão do lugar da consumação, do último ato da tentativa ou do domicílio do réu."
+        },
+        {
+          "tema_id": 5485,
+          "pista": "A pergunta define a justiça ou o tribunal pela matéria (federal, militar, júri, juizado especial), e não qual vara do mesmo foro conduz a causa por força da distribuição."
+        },
+        {
+          "tema_id": 6732,
+          "pista": "A questão se restringe ao critério da natureza da infração para escolher a justiça competente, e não percorre critérios e institutos diversos da competência penal."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Ao citar o júri, o enunciado pergunta pela competência para julgar o crime doloso contra a vida, e não pelos atos e fases do procedimento do tribunal do júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 69,
+          "artigo_final": 69
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 108,
+          "artigo_final": 108
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 121,
+          "artigo_final": 121
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 124,
+          "artigo_final": 124
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 125,
+          "artigo_final": 125
+        },
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 60,
+          "artigo_final": 62
+        }
+      ]
+    },
+    {
+      "tema_id": 5483,
+      "termos_distintivos": [
+        "lugar da infração",
+        "locus delicti",
+        "consumação",
+        "último ato de execução",
+        "tentativa",
+        "comarca",
+        "seção judiciária",
+        "domicílio do réu",
+        "crime a distância",
+        "crime de espaço máximo",
+        "crime permanente",
+        "crime continuado",
+        "ubiquidade",
+        "crimes culposos"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5505,
+          "pista": "O enunciado pergunta qual comarca ou seção judiciária é competente para julgar a infração (critério do lugar), e não qual lei processual se aplica a atos fora do território nacional ou em relação ao tempo."
+        },
+        {
+          "tema_id": 5485,
+          "pista": "A dúvida é sobre o foro territorial da causa (comarca da consumação, da tentativa, do domicílio do réu), e não sobre qual juízo ou vara do mesmo foro pratica os atos."
+        },
+        {
+          "tema_id": 5482,
+          "pista": "O critério decisivo é o lugar da infração, do último ato de execução ou do domicílio do réu, e não a natureza da infração que fixa a justiça competente."
+        },
+        {
+          "tema_id": 5486,
+          "pista": "Busca-se o foro competente desde o início pelo lugar (arts. 70 a 76 do Código de Processo Penal), e não a reunião ou separação superveniente de processos, nem a prorrogação ou a perpetuação da jurisdição."
+        },
+        {
+          "tema_id": 6732,
+          "pista": "A pergunta limita-se ao critério territorial de fixação da competência, sem misturar critérios de matéria, pessoa ou conexão e continência."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 70,
+          "artigo_final": 76
+        }
+      ]
+    },
+    {
+      "tema_id": 5484,
+      "termos_distintivos": [
+        "foro por prerrogativa de função",
+        "foro privilegiado",
+        "prerrogativa de função",
+        "competência funcional",
+        "competência originária",
+        "Supremo Tribunal Federal",
+        "Superior Tribunal de Justiça",
+        "Tribunal de Justiça",
+        "Tribunal Regional Federal",
+        "crimes comuns",
+        "crimes de responsabilidade",
+        "parlamentar",
+        "governador",
+        "foro especial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5482,
+          "pista": "O foro decorre do cargo ou da função exercida pelo réu (tribunal por prerrogativa), e não da natureza da infração praticada."
+        },
+        {
+          "tema_id": 5486,
+          "pista": "A pergunta é qual tribunal julga pela função exercida pelo agente, e não se a competência já fixada se prorroga, se perpetua ou se modifica por fato posterior, como a perda do cargo."
+        },
+        {
+          "tema_id": 5481,
+          "pista": "O enunciado identifica o órgão julgador pela posição funcional do acusado, e não classifica a competência em absoluta ou relativa nem enumera critérios gerais de fixação."
+        },
+        {
+          "tema_id": 5485,
+          "pista": "O foro especial está no tribunal competente pela prerrogativa do cargo, e não na divisão interna entre varas ou juízos do mesmo foro."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 69,
+          "artigo_final": 69
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 102,
+          "artigo_final": 102
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 105,
+          "artigo_final": 105
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 108,
+          "artigo_final": 108
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 125,
+          "artigo_final": 125
+        }
+      ]
+    },
+    {
+      "tema_id": 5485,
+      "termos_distintivos": [
+        "competência de juízo",
+        "distribuição",
+        "vara criminal",
+        "vara do júri",
+        "vara especializada",
+        "vara de execução penal",
+        "juízo da execução",
+        "juízo da condenação",
+        "juízo deprecado",
+        "juízo deprecante",
+        "carta precatória"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5487,
+          "pista": "O enunciado pergunta a qual juízo ou vara compete a causa ou determinado ato decisório, e não como se pratica, requisita e comunica o ato processual fora da comarca (prazos e cumprimento da precatória)."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Mencionada a execução penal, a pergunta recai sobre qual juízo é competente para os atos da execução, e não sobre o cumprimento da pena e a situação jurídica do sentenciado."
+        },
+        {
+          "tema_id": 5482,
+          "pista": "A dúvida é sobre o juízo ou vara dentro do mesmo foro (distribuição, vara criminal, juízo da execução), e não sobre a justiça competente pela natureza da infração."
+        },
+        {
+          "tema_id": 5481,
+          "pista": "A pergunta delimita o órgão específico que conduz a causa no mesmo foro, e não a classificação da competência ou os critérios legais de sua fixação."
+        },
+        {
+          "tema_id": 5483,
+          "pista": "O enunciado investiga qual juízo atua dentro do mesmo território, e não qual comarca é competente em razão do lugar da infração."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 66,
+          "artigo_final": 66
+        }
+      ]
+    },
+    {
+      "tema_id": 5486,
+      "termos_distintivos": [
+        "prorrogação",
+        "perpetuatio jurisdictionis",
+        "perpetuação da jurisdição",
+        "conexão",
+        "continência",
+        "reunião de processos",
+        "desmembramento",
+        "separação de processos",
+        "prevenção",
+        "juízo prevento",
+        "incompetência relativa",
+        "prevalência do Tribunal do Júri"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5509,
+          "pista": "O enunciado cuida da dinâmica da competência, como prorrogação, perpetuação, reunião e separação de processos conexos, e não do vício processual e de seus efeitos."
+        },
+        {
+          "tema_id": 5481,
+          "pista": "A competência já está fixada e a pergunta é sobre sua alteração superveniente, e não sobre os critérios e espécies que a determinaram de início."
+        },
+        {
+          "tema_id": 5483,
+          "pista": "A questão envolve conexão, continência, desmembramento ou prevenção entre juízos, e não o foro do lugar da infração (comarca da consumação ou da tentativa)."
+        },
+        {
+          "tema_id": 5484,
+          "pista": "A menção a cargo público serve para examinar se a jurisdição se perpetua ou se o foro especial se altera com a perda da função, e não para identificar o foro pela prerrogativa de função em si."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Citado o júri, a pergunta testa a prevalência de sua competência e o desmembramento de crimes conexos, e não os atos e fases do procedimento do tribunal do júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 77,
+          "artigo_final": 80
+        }
+      ]
+    }
+  ]
+}

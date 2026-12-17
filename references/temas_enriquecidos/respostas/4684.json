@@ -1,0 +1,77 @@
+{
+  "tema_id": 4684,
+  "prompt_sha256": "acbd4bb1bc74bfc6ba929c27cb573eca78544f24d4a8f5f10c99a7970d9b8196",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b166060ffe5rWJzh9osoeaHo",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:50:30+00:00",
+      "segundos": 267.5,
+      "tokens": {
+        "input": 1284,
+        "output": 641,
+        "reasoning": 28297,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4684, \"termos_distintivos\": [\"abuso de autoridade\", \"agente público\", \"excesso de poder\", \"sem competência\", \"dano injusto\", \"direitos e garantias individuais\", \"Lei 13.869/2019\", \"Lei 4.898/1965\", \"prender sem fundamento legal\", \"prolongar execução de prisão\", \"deixar de comunicar ao juiz\", \"inviolabilidade do domicílio\", \"acesso de advogado a preso\", \"curiosidade pública\", \"animal de estimação\"], \"nao_confundir_com\": [{\"tema_id\": 4707, \"pista\": \"Menção a ato de agente público praticado com excesso de poder ou sem competência, ofendendo direitos e garantias individuais ou causando dano injusto (Lei 13.869/2019), indica abuso de autoridade; constrangimento com emprego de violência ou grave ameaça, causando sofrimento físico ou mental, para obter informação, confissão ou aplicar castigo (Lei 9.455/1997), indica tortura.\"}, {\"tema_id\": 4699, \"pista\": \"Enunciado que descreve atos de agente público com excesso de poder, como prender sem fundamento legal ou impedir o acesso de advogado a preso (Lei 13.869/2019), indica abuso de autoridade; questões sobre as hipóteses em que cabe identificação criminal do indiciado e sobre a identificação civil (Lei 12.037/2009) apontam identificação criminal.\"}, {\"tema_id\": 4700, \"pista\": \"Enunciado voltado a atos de agente público que ofendem direitos e garantias individuais com excesso de poder ou sem competência (Lei 13.869/2019) indica abuso de autoridade; interceptação de comunicações telefônicas sem autorização judicial e a escuta como meio de prova (Lei 9.296/1996) indicam interceptação telefônica.\"}, {\"tema_id\": 4703, \"pista\": \"Condutas de agente público contra pessoas presas, como impedir o acesso de advogado ao estabelecimento prisional (Lei 13.869/2019), indicam abuso de autoridade; enunciado sobre direitos, deveres, disciplina, regime e benefícios do condenado na execução da pena (Lei 7.210/1984) indica a Lei de Execução Penal.\"}], \"artigos\": [{\"norma_id\": \"lei:13869:2019\", \"artigo_inicial\": 1, \"artigo_final\": 45}]}]}",
+      "custo_lista_usd": 0.12924,
+      "prompt_sha256": "acbd4bb1bc74bfc6ba929c27cb573eca78544f24d4a8f5f10c99a7970d9b8196",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4684,
+      "termos_distintivos": [
+        "abuso de autoridade",
+        "agente público",
+        "excesso de poder",
+        "sem competência",
+        "dano injusto",
+        "direitos e garantias individuais",
+        "Lei 13.869/2019",
+        "Lei 4.898/1965",
+        "prender sem fundamento legal",
+        "prolongar execução de prisão",
+        "deixar de comunicar ao juiz",
+        "inviolabilidade do domicílio",
+        "acesso de advogado a preso",
+        "curiosidade pública",
+        "animal de estimação"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4707,
+          "pista": "Menção a ato de agente público praticado com excesso de poder ou sem competência, ofendendo direitos e garantias individuais ou causando dano injusto (Lei 13.869/2019), indica abuso de autoridade; constrangimento com emprego de violência ou grave ameaça, causando sofrimento físico ou mental, para obter informação, confissão ou aplicar castigo (Lei 9.455/1997), indica tortura."
+        },
+        {
+          "tema_id": 4699,
+          "pista": "Enunciado que descreve atos de agente público com excesso de poder, como prender sem fundamento legal ou impedir o acesso de advogado a preso (Lei 13.869/2019), indica abuso de autoridade; questões sobre as hipóteses em que cabe identificação criminal do indiciado e sobre a identificação civil (Lei 12.037/2009) apontam identificação criminal."
+        },
+        {
+          "tema_id": 4700,
+          "pista": "Enunciado voltado a atos de agente público que ofendem direitos e garantias individuais com excesso de poder ou sem competência (Lei 13.869/2019) indica abuso de autoridade; interceptação de comunicações telefônicas sem autorização judicial e a escuta como meio de prova (Lei 9.296/1996) indicam interceptação telefônica."
+        },
+        {
+          "tema_id": 4703,
+          "pista": "Condutas de agente público contra pessoas presas, como impedir o acesso de advogado ao estabelecimento prisional (Lei 13.869/2019), indicam abuso de autoridade; enunciado sobre direitos, deveres, disciplina, regime e benefícios do condenado na execução da pena (Lei 7.210/1984) indica a Lei de Execução Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:13869:2019",
+          "artigo_inicial": 1,
+          "artigo_final": 45
+        }
+      ]
+    }
+  ]
+}

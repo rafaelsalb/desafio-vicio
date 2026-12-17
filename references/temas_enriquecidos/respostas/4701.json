@@ -1,0 +1,80 @@
+{
+  "tema_id": 4701,
+  "prompt_sha256": "6decd360c86d5c32a5981ceababfe8b958007eafd1082891514af9018fa40c0f",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aee15fdffe8kcx2gInnxz1GE",
+      "inicio_utc": "2026-12-17T17:34:32+00:00",
+      "segundos": 80.2,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1278,
+        "output": 638,
+        "reasoning": 9073,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4701, \"termos_distintivos\": [\"transação penal\", \"composição civil dos danos\", \"suspensão condicional do processo\", \"menor potencial ofensivo\", \"termo circunstanciado\", \"audiência preliminar\", \"aplicação imediata de pena restritiva de direitos ou multa\", \"renúncia ao direito de queixa ou representação\", \"conciliador\", \"Turma Recursal\", \"princípio da informalidade\", \"despenalização\"], \"nao_confundir_com\": [{\"tema_id\": 4686, \"pista\": \"Enunciado que pede transação penal, termo circunstanciado ou audiência preliminar trata do rito dos Juizados Especiais Criminais da Lei 9.099/1995; o regime material das contravenções, com seus tipos próprios, é do Decreto-Lei 3.688/1941, ainda que as contravenções, por serem de menor potencial ofensivo, sejam julgadas pelo rito sumariíssimo.\"}, {\"tema_id\": 4691, \"pista\": \"Se a questão exige as regras da composição civil, da transação penal ou da suspensão condicional do processo em crime culposo de trânsito, o foco é o Juizado Especial Criminal, pois o Código de Trânsito Brasileiro, no art. 291, manda aplicar a Lei 9.099/1995 nesses crimes de menor potencial ofensivo.\"}, {\"tema_id\": 4704, \"pista\": \"Enunciado que discute em abstrato os institutos despenalizadores, os princípios da Lei 9.099/1995 ou o conceito de menor potencial ofensivo aponta o Juizado Especial Criminal; a vedação de aplicar a Lei 9.099/1995 aos crimes de violência doméstica contra a mulher está na Lei Maria da Penha (art. 41 da Lei 11.340/2006).\"}, {\"tema_id\": 4696, \"pista\": \"As regras gerais da transação penal e da suspensão condicional do processo para infrações com pena máxima de até dois anos são da Lei 9.099/1995; a previsão de rito da Lei 9.099/1995 para crimes contra a pessoa idosa com pena máxima de até quatro anos é do Estatuto do Idoso.\"}], \"artigos\": [{\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 60, \"artigo_final\": 89}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 98, \"artigo_final\": 98}]}]}",
+      "custo_lista_usd": 0.04463,
+      "prompt_sha256": "6decd360c86d5c32a5981ceababfe8b958007eafd1082891514af9018fa40c0f",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4701,
+      "termos_distintivos": [
+        "transação penal",
+        "composição civil dos danos",
+        "suspensão condicional do processo",
+        "menor potencial ofensivo",
+        "termo circunstanciado",
+        "audiência preliminar",
+        "aplicação imediata de pena restritiva de direitos ou multa",
+        "renúncia ao direito de queixa ou representação",
+        "conciliador",
+        "Turma Recursal",
+        "princípio da informalidade",
+        "despenalização"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4686,
+          "pista": "Enunciado que pede transação penal, termo circunstanciado ou audiência preliminar trata do rito dos Juizados Especiais Criminais da Lei 9.099/1995; o regime material das contravenções, com seus tipos próprios, é do Decreto-Lei 3.688/1941, ainda que as contravenções, por serem de menor potencial ofensivo, sejam julgadas pelo rito sumariíssimo."
+        },
+        {
+          "tema_id": 4691,
+          "pista": "Se a questão exige as regras da composição civil, da transação penal ou da suspensão condicional do processo em crime culposo de trânsito, o foco é o Juizado Especial Criminal, pois o Código de Trânsito Brasileiro, no art. 291, manda aplicar a Lei 9.099/1995 nesses crimes de menor potencial ofensivo."
+        },
+        {
+          "tema_id": 4704,
+          "pista": "Enunciado que discute em abstrato os institutos despenalizadores, os princípios da Lei 9.099/1995 ou o conceito de menor potencial ofensivo aponta o Juizado Especial Criminal; a vedação de aplicar a Lei 9.099/1995 aos crimes de violência doméstica contra a mulher está na Lei Maria da Penha (art. 41 da Lei 11.340/2006)."
+        },
+        {
+          "tema_id": 4696,
+          "pista": "As regras gerais da transação penal e da suspensão condicional do processo para infrações com pena máxima de até dois anos são da Lei 9.099/1995; a previsão de rito da Lei 9.099/1995 para crimes contra a pessoa idosa com pena máxima de até quatro anos é do Estatuto do Idoso."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 60,
+          "artigo_final": 89
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 98,
+          "artigo_final": 98
+        }
+      ]
+    }
+  ]
+}

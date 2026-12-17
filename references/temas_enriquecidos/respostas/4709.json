@@ -1,0 +1,88 @@
+{
+  "tema_id": 4709,
+  "prompt_sha256": "2644d555c1cd754a8778073daeb11863f4febab8d6530404984e48290cdb0bb3",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aeba10cffeJbmifieuSg4uuK",
+      "inicio_utc": "2026-12-17T17:37:13+00:00",
+      "segundos": 307.4,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1282,
+        "output": 663,
+        "reasoning": 34776,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4709, \"termos_distintivos\": [\"Estatuto da Criança e do Adolescente\", \"ECA\", \"criança ou adolescente\", \"pessoa menor de 18 anos\", \"escuta protegida\", \"escuta especializada\", \"depoimento especial\", \"revitimização\", \"vítima ou testemunha de violência\", \"pornografia infantil\", \"exploração sexual de criança ou adolescente\", \"bebida alcoólica\", \"maus-tratos contra criança\", \"acolhimento familiar\", \"negligência\"], \"nao_confundir_com\": [{\"tema_id\": 4704, \"pista\": \"Se a vítima é tratada como criança ou adolescente e o enunciado cita o Estatuto da Criança e do Adolescente (Lei 8.069/1990) ou a escuta protegida da Lei 13.431/2017, é este tema; se descreve violência doméstica e familiar contra a mulher, com medidas protetivas de urgência, é Lei Maria da Penha.\"}, {\"tema_id\": 4707, \"pista\": \"Se o enunciado descreve condutas típicas do Estatuto da Criança e do Adolescente, como fornecer bebida alcoólica ou arma a menor, pornografia infantil ou impedimento de reintegração familiar, é este tema; se cita a Lei 9.455/1997 e a imposição de grave sofrimento físico ou mental para obter informação, confissão ou por discriminação, é Tortura.\"}, {\"tema_id\": 4693, \"pista\": \"Se o enunciado pergunta pela conduta contra a criança ou pelo procedimento da escuta especializada e do depoimento especial, é este tema; se pergunta pelo regime de cumprimento de pena, vedação de fiança e indulto ou pelo rol da Lei 8.072/1990 — que alcança crimes do Estatuto da Criança e do Adolescente —, é Crimes Hediondos.\"}, {\"tema_id\": 4696, \"pista\": \"Se o enunciado menciona vítima menor de 18 anos e crimes do Estatuto da Criança e do Adolescente, é este tema; se a vítima tem 60 anos ou mais e o enunciado remete à Lei 10.741/2003, é Estatuto do Idoso - Crimes.\"}], \"artigos\": [{\"norma_id\": \"lei:8069:1990\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"lei:8069:1990\", \"artigo_inicial\": 228, \"artigo_final\": 245}, {\"norma_id\": \"lei:13431:2017\", \"artigo_inicial\": 1, \"artigo_final\": 11}]}]}",
+      "custo_lista_usd": 0.15784,
+      "prompt_sha256": "2644d555c1cd754a8778073daeb11863f4febab8d6530404984e48290cdb0bb3",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4709,
+      "termos_distintivos": [
+        "Estatuto da Criança e do Adolescente",
+        "ECA",
+        "criança ou adolescente",
+        "pessoa menor de 18 anos",
+        "escuta protegida",
+        "escuta especializada",
+        "depoimento especial",
+        "revitimização",
+        "vítima ou testemunha de violência",
+        "pornografia infantil",
+        "exploração sexual de criança ou adolescente",
+        "bebida alcoólica",
+        "maus-tratos contra criança",
+        "acolhimento familiar",
+        "negligência"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4704,
+          "pista": "Se a vítima é tratada como criança ou adolescente e o enunciado cita o Estatuto da Criança e do Adolescente (Lei 8.069/1990) ou a escuta protegida da Lei 13.431/2017, é este tema; se descreve violência doméstica e familiar contra a mulher, com medidas protetivas de urgência, é Lei Maria da Penha."
+        },
+        {
+          "tema_id": 4707,
+          "pista": "Se o enunciado descreve condutas típicas do Estatuto da Criança e do Adolescente, como fornecer bebida alcoólica ou arma a menor, pornografia infantil ou impedimento de reintegração familiar, é este tema; se cita a Lei 9.455/1997 e a imposição de grave sofrimento físico ou mental para obter informação, confissão ou por discriminação, é Tortura."
+        },
+        {
+          "tema_id": 4693,
+          "pista": "Se o enunciado pergunta pela conduta contra a criança ou pelo procedimento da escuta especializada e do depoimento especial, é este tema; se pergunta pelo regime de cumprimento de pena, vedação de fiança e indulto ou pelo rol da Lei 8.072/1990 — que alcança crimes do Estatuto da Criança e do Adolescente —, é Crimes Hediondos."
+        },
+        {
+          "tema_id": 4696,
+          "pista": "Se o enunciado menciona vítima menor de 18 anos e crimes do Estatuto da Criança e do Adolescente, é este tema; se a vítima tem 60 anos ou mais e o enunciado remete à Lei 10.741/2003, é Estatuto do Idoso - Crimes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:8069:1990",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "lei:8069:1990",
+          "artigo_inicial": 228,
+          "artigo_final": 245
+        },
+        {
+          "norma_id": "lei:13431:2017",
+          "artigo_inicial": 1,
+          "artigo_final": 11
+        }
+      ]
+    }
+  ]
+}

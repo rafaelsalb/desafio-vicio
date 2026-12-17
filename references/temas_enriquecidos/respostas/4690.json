@@ -1,0 +1,97 @@
+{
+  "tema_id": 4690,
+  "prompt_sha256": "73849919b0d22149077af2a2cb99bfb21d90a66f851051cf6d1e268ac7afbce0",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aef9a04ffe7ggPqTXDd1g7Ru",
+      "inicio_utc": "2026-12-17T17:32:53+00:00",
+      "segundos": 144.6,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1277,
+        "output": 799,
+        "reasoning": 16418,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4690, \"termos_distintivos\": [\"racismo\", \"Lei Caó\", \"Lei Afonso Arinos\", \"preconceito de raça ou de cor\", \"injúria racial\", \"discriminação racial\", \"etnia\", \"procedência nacional\", \"segregação racial\", \"induzir ou incitar\", \"impedir ou obstar o acesso\", \"recusar atendimento\", \"cruz suástica ou gamada\", \"inafiançável\", \"imprescritível\"], \"nao_confundir_com\": [{\"tema_id\": 4698, \"pista\": \"Se o enunciado exige a intenção de destruir, no todo ou em parte, grupo nacional, étnico, racial ou religioso, o crime é o de genocídio, da Lei 2.889 de 1956; no racismo, da Lei 7.716 de 1989, basta discriminar, segregar ou incitar preconceito, sem propósito de eliminar o grupo.\"}, {\"tema_id\": 4693, \"pista\": \"Se o enunciado trata do rol da Lei 8.072 de 1990, com homicídio qualificado, latrocínio e extorsão com resultado morte, o tema é crimes hediondos; o racismo não integra esse rol, e sua inafiançabilidade e imprescritibilidade decorrem do art. 5º da Constituição Federal.\"}, {\"tema_id\": 4707, \"pista\": \"Se a conduta descrita é constranger alguém, mediante violência ou grave ameaça, causando-lhe sofrimento físico ou mental em razão de discriminação racial ou religiosa, o enunciado aponta para a tortura, da Lei 9.455 de 1997; impedir acesso, recusar atendimento ou incitar preconceito de raça ou cor aponta para a Lei 7.716 de 1989.\"}, {\"tema_id\": 4696, \"pista\": \"Se a injúria qualificada se refere à condição de pessoa idosa, a referência é o Estatuto do Idoso, Lei 10.741 de 2003, que incluiu essa modalidade no art. 140 do Código Penal; a injúria racial, ligada aos crimes de racismo, envolve raça, cor, etnia, religião ou origem.\"}, {\"tema_id\": 4684, \"pista\": \"Se o enunciado foca condutas funcionais da Lei 13.869 de 2019, como constranger indevidamente ou retardar ato de ofício, o tema é abuso de autoridade; impedir ou recusar acesso, emprego ou atendimento por raça ou cor, ainda que por agente público, tipifica-se na Lei 7.716 de 1989.\"}], \"artigos\": [{\"norma_id\": \"lei:7716:1989\", \"artigo_inicial\": 1, \"artigo_final\": 20}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 140, \"artigo_final\": 140}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"lei:9459:1997\", \"artigo_inicial\": 1, \"artigo_final\": 2}]}]}",
+      "custo_lista_usd": 0.07766,
+      "prompt_sha256": "73849919b0d22149077af2a2cb99bfb21d90a66f851051cf6d1e268ac7afbce0",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4690,
+      "termos_distintivos": [
+        "racismo",
+        "Lei Caó",
+        "Lei Afonso Arinos",
+        "preconceito de raça ou de cor",
+        "injúria racial",
+        "discriminação racial",
+        "etnia",
+        "procedência nacional",
+        "segregação racial",
+        "induzir ou incitar",
+        "impedir ou obstar o acesso",
+        "recusar atendimento",
+        "cruz suástica ou gamada",
+        "inafiançável",
+        "imprescritível"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4698,
+          "pista": "Se o enunciado exige a intenção de destruir, no todo ou em parte, grupo nacional, étnico, racial ou religioso, o crime é o de genocídio, da Lei 2.889 de 1956; no racismo, da Lei 7.716 de 1989, basta discriminar, segregar ou incitar preconceito, sem propósito de eliminar o grupo."
+        },
+        {
+          "tema_id": 4693,
+          "pista": "Se o enunciado trata do rol da Lei 8.072 de 1990, com homicídio qualificado, latrocínio e extorsão com resultado morte, o tema é crimes hediondos; o racismo não integra esse rol, e sua inafiançabilidade e imprescritibilidade decorrem do art. 5º da Constituição Federal."
+        },
+        {
+          "tema_id": 4707,
+          "pista": "Se a conduta descrita é constranger alguém, mediante violência ou grave ameaça, causando-lhe sofrimento físico ou mental em razão de discriminação racial ou religiosa, o enunciado aponta para a tortura, da Lei 9.455 de 1997; impedir acesso, recusar atendimento ou incitar preconceito de raça ou cor aponta para a Lei 7.716 de 1989."
+        },
+        {
+          "tema_id": 4696,
+          "pista": "Se a injúria qualificada se refere à condição de pessoa idosa, a referência é o Estatuto do Idoso, Lei 10.741 de 2003, que incluiu essa modalidade no art. 140 do Código Penal; a injúria racial, ligada aos crimes de racismo, envolve raça, cor, etnia, religião ou origem."
+        },
+        {
+          "tema_id": 4684,
+          "pista": "Se o enunciado foca condutas funcionais da Lei 13.869 de 2019, como constranger indevidamente ou retardar ato de ofício, o tema é abuso de autoridade; impedir ou recusar acesso, emprego ou atendimento por raça ou cor, ainda que por agente público, tipifica-se na Lei 7.716 de 1989."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:7716:1989",
+          "artigo_inicial": 1,
+          "artigo_final": 20
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 140,
+          "artigo_final": 140
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "lei:9459:1997",
+          "artigo_inicial": 1,
+          "artigo_final": 2
+        }
+      ]
+    }
+  ]
+}

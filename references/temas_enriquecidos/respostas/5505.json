@@ -1,0 +1,227 @@
+{
+  "tema_id": 5505,
+  "prompt_sha256": "648244f3564889c545b9898ab1061d6559244a9a827b23b9ec21231fc68aa10d",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ace52afffeC8qlWf6soIHqBz",
+      "inicio_utc": "2026-12-17T18:09:14+00:00",
+      "segundos": 262.2,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1374,
+        "output": 1973,
+        "reasoning": 30926,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5505, \"termos_distintivos\": [\"aplicação imediata\", \"aplica-se desde logo\", \"tempus regit actum\", \"território brasileiro\", \"territorialidade\", \"tratados e convenções\", \"regras de direito internacional\", \"vacatio legis\", \"repristinação\", \"revogação tácita\", \"interpretação extensiva\", \"aplicação analógica\", \"vigor e eficácia\", \"normas híbridas\"], \"nao_confundir_com\": [{\"tema_id\": 5480, \"pista\": \"Perguntar quando a norma processual passa a viger ou onde o Código de Processo Penal rege (território, tratados) é este tema; determinar o juízo competente pelo lugar do crime, por conexão ou por prerrogativa de função é Competência.\"}, {\"tema_id\": 5487, \"pista\": \"Menção à vigência imediata da lei processual ou ao território e aos tratados indica este tema; enunciados sobre formas, prazos e efeitos de citações, intimações e cartas entre juízes nacionais são de comunicação dos atos processuais.\"}, {\"tema_id\": 5580, \"pista\": \"Aqui a imediatidade é da lei processual, que se aplica desde logo (art. 3º do CPP); presunção de inocência, contraditório, ampla defesa e sistema acusatório pertencem a Sistemas e Princípios Processuais Penais.\"}, {\"tema_id\": 5509, \"pista\": \"A ressalva do art. 3º do CPP sobre a validade dos atos praticados sob a lei anterior marca transição temporal; exigência de prejuízo, instrumentalidade das formas e nulidade absoluta indicam Nulidades.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 1, \"artigo_final\": 3}, {\"norma_id\": \"decreto-lei:4657:1942\", \"artigo_inicial\": 1, \"artigo_final\": 2}, {\"norma_id\": \"decreto-lei:4657:1942\", \"artigo_inicial\": 4, \"artigo_final\": 5}]}, {\"tema_id\": 5506, \"termos_distintivos\": [\"território brasileiro\", \"território nacional\", \"territorialidade\", \"tratados e convenções\", \"regras de direito internacional\", \"carta rogatória\", \"atos processuais no estrangeiro\", \"via diplomática\", \"cooperação internacional\", \"jurisdição brasileira\"], \"nao_confundir_com\": [{\"tema_id\": 5480, \"pista\": \"Enunciado que afirma que o processo penal se rege pelo Código em todo o território brasileiro, ressalvados tratados e convenções (art. 1º do CPP), é este tema; fixar o juízo pelo lugar da infração ou por foro por prerrogativa é Competência.\"}, {\"tema_id\": 5487, \"pista\": \"Rogatória dirigida a autoridade estrangeira, por via diplomática, depende da aplicação da lei processual no espaço; cartas precatórias, rogatórias e de ordem entre juízes brasileiros, com prazos e suspensão do processo, são comunicação dos atos processuais.\"}, {\"tema_id\": 5507, \"pista\": \"Se o enunciado pergunta onde a norma processual atua ou como se pratica ato fora do país, é este tema; se pergunta quando a lei nova passa a reger o processo, é lei processual no tempo.\"}, {\"tema_id\": 5508, \"pista\": \"Território, estrangeiro e tratados revelam aplicação no espaço; interpretação extensiva e analogia (art. 2º do CPP) revelam interpretação da lei processual.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 1, \"artigo_final\": 1}]}, {\"tema_id\": 5507, \"termos_distintivos\": [\"aplicação imediata\", \"aplica-se desde logo\", \"tempus regit actum\", \"vacatio legis\", \"revogação tácita\", \"repristinação\", \"retroatividade\", \"ultratividade\", \"normas híbridas\", \"vigor e eficácia\", \"vigência da lei anterior\", \"direito intertemporal\", \"lei revogada\"], \"nao_confundir_com\": [{\"tema_id\": 5506, \"pista\": \"Menção a vigor, revogação ou aplicação desde logo (art. 3º do CPP) indica lei no tempo; território, estrangeiro e tratados indicam lei no espaço.\"}, {\"tema_id\": 5508, \"pista\": \"Enunciado sobre quando a norma incide é lei no tempo; sobre como extrair seu sentido (extensiva, restritiva, analógica) é interpretação da lei processual.\"}, {\"tema_id\": 5580, \"pista\": \"Aqui imediata qualifica a aplicação da lei processual nova (art. 3º do CPP); o princípio da imediatidade, ligado à oralidade e ao contato do juiz com a prova, pertence a Sistemas e Princípios Processuais Penais.\"}, {\"tema_id\": 5509, \"pista\": \"Preservar a validade dos atos praticados sob a lei anterior é regra de transição temporal (art. 3º do CPP); investigar prejuízo da parte e interdependência dos atos é Nulidades.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 3, \"artigo_final\": 3}, {\"norma_id\": \"decreto-lei:4657:1942\", \"artigo_inicial\": 1, \"artigo_final\": 2}]}, {\"tema_id\": 5508, \"termos_distintivos\": [\"interpretação extensiva\", \"aplicação analógica\", \"analogia legis\", \"analogia iuris\", \"interpretação restritiva\", \"interpretação gramatical\", \"interpretação teleológica\", \"interpretação sistemática\", \"interpretação autêntica\", \"princípios gerais do direito\", \"integração\", \"lei omissa\", \"costumes\"], \"nao_confundir_com\": [{\"tema_id\": 5506, \"pista\": \"Analogia e interpretação extensiva são modos de extrair sentido da norma (art. 2º do CPP); território, tratados e rogatórias internacionais são lei no espaço (art. 1º do CPP).\"}, {\"tema_id\": 5507, \"pista\": \"Enunciado sobre interpretação extensiva, analogia ou integração por princípios gerais é interpretação; sobre vacatio legis, revogação e imediatidade é lei processual no tempo.\"}, {\"tema_id\": 5487, \"pista\": \"Se a menção a citação ou intimação serve apenas de limite à analogia (art. 2º do CPP), o tema é interpretação; se o enunciado pergunta prazos, formas e falta da citação, é comunicação dos atos processuais.\"}, {\"tema_id\": 5509, \"pista\": \"A vedação de suprir ato de comunicação obrigatório pela analogia vem do art. 2º do CPP e testa interpretação; enunciados sobre nulidade absoluta, prejuízo e interdependência dos atos são de Nulidades.\"}, {\"tema_id\": 5580, \"pista\": \"Suprir omissão da lei processual com princípios gerais do direito é integração prevista no art. 2º do CPP e na Lei de Introdução às Normas do Direito Brasileiro; listar garantias como contraditório, ampla defesa e não autoincriminação é Sistemas e Princípios Processuais Penais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 2, \"artigo_final\": 2}, {\"norma_id\": \"decreto-lei:4657:1942\", \"artigo_inicial\": 4, \"artigo_final\": 5}]}]}",
+      "custo_lista_usd": 0.1468,
+      "prompt_sha256": "648244f3564889c545b9898ab1061d6559244a9a827b23b9ec21231fc68aa10d",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5505,
+      "termos_distintivos": [
+        "aplicação imediata",
+        "aplica-se desde logo",
+        "tempus regit actum",
+        "território brasileiro",
+        "territorialidade",
+        "tratados e convenções",
+        "regras de direito internacional",
+        "vacatio legis",
+        "repristinação",
+        "revogação tácita",
+        "interpretação extensiva",
+        "aplicação analógica",
+        "vigor e eficácia",
+        "normas híbridas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5480,
+          "pista": "Perguntar quando a norma processual passa a viger ou onde o Código de Processo Penal rege (território, tratados) é este tema; determinar o juízo competente pelo lugar do crime, por conexão ou por prerrogativa de função é Competência."
+        },
+        {
+          "tema_id": 5487,
+          "pista": "Menção à vigência imediata da lei processual ou ao território e aos tratados indica este tema; enunciados sobre formas, prazos e efeitos de citações, intimações e cartas entre juízes nacionais são de comunicação dos atos processuais."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Aqui a imediatidade é da lei processual, que se aplica desde logo (art. 3º do CPP); presunção de inocência, contraditório, ampla defesa e sistema acusatório pertencem a Sistemas e Princípios Processuais Penais."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "A ressalva do art. 3º do CPP sobre a validade dos atos praticados sob a lei anterior marca transição temporal; exigência de prejuízo, instrumentalidade das formas e nulidade absoluta indicam Nulidades."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 1,
+          "artigo_final": 3
+        },
+        {
+          "norma_id": "decreto-lei:4657:1942",
+          "artigo_inicial": 1,
+          "artigo_final": 2
+        },
+        {
+          "norma_id": "decreto-lei:4657:1942",
+          "artigo_inicial": 4,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5506,
+      "termos_distintivos": [
+        "território brasileiro",
+        "território nacional",
+        "territorialidade",
+        "tratados e convenções",
+        "regras de direito internacional",
+        "carta rogatória",
+        "atos processuais no estrangeiro",
+        "via diplomática",
+        "cooperação internacional",
+        "jurisdição brasileira"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5480,
+          "pista": "Enunciado que afirma que o processo penal se rege pelo Código em todo o território brasileiro, ressalvados tratados e convenções (art. 1º do CPP), é este tema; fixar o juízo pelo lugar da infração ou por foro por prerrogativa é Competência."
+        },
+        {
+          "tema_id": 5487,
+          "pista": "Rogatória dirigida a autoridade estrangeira, por via diplomática, depende da aplicação da lei processual no espaço; cartas precatórias, rogatórias e de ordem entre juízes brasileiros, com prazos e suspensão do processo, são comunicação dos atos processuais."
+        },
+        {
+          "tema_id": 5507,
+          "pista": "Se o enunciado pergunta onde a norma processual atua ou como se pratica ato fora do país, é este tema; se pergunta quando a lei nova passa a reger o processo, é lei processual no tempo."
+        },
+        {
+          "tema_id": 5508,
+          "pista": "Território, estrangeiro e tratados revelam aplicação no espaço; interpretação extensiva e analogia (art. 2º do CPP) revelam interpretação da lei processual."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        }
+      ]
+    },
+    {
+      "tema_id": 5507,
+      "termos_distintivos": [
+        "aplicação imediata",
+        "aplica-se desde logo",
+        "tempus regit actum",
+        "vacatio legis",
+        "revogação tácita",
+        "repristinação",
+        "retroatividade",
+        "ultratividade",
+        "normas híbridas",
+        "vigor e eficácia",
+        "vigência da lei anterior",
+        "direito intertemporal",
+        "lei revogada"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5506,
+          "pista": "Menção a vigor, revogação ou aplicação desde logo (art. 3º do CPP) indica lei no tempo; território, estrangeiro e tratados indicam lei no espaço."
+        },
+        {
+          "tema_id": 5508,
+          "pista": "Enunciado sobre quando a norma incide é lei no tempo; sobre como extrair seu sentido (extensiva, restritiva, analógica) é interpretação da lei processual."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Aqui imediata qualifica a aplicação da lei processual nova (art. 3º do CPP); o princípio da imediatidade, ligado à oralidade e ao contato do juiz com a prova, pertence a Sistemas e Princípios Processuais Penais."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Preservar a validade dos atos praticados sob a lei anterior é regra de transição temporal (art. 3º do CPP); investigar prejuízo da parte e interdependência dos atos é Nulidades."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 3,
+          "artigo_final": 3
+        },
+        {
+          "norma_id": "decreto-lei:4657:1942",
+          "artigo_inicial": 1,
+          "artigo_final": 2
+        }
+      ]
+    },
+    {
+      "tema_id": 5508,
+      "termos_distintivos": [
+        "interpretação extensiva",
+        "aplicação analógica",
+        "analogia legis",
+        "analogia iuris",
+        "interpretação restritiva",
+        "interpretação gramatical",
+        "interpretação teleológica",
+        "interpretação sistemática",
+        "interpretação autêntica",
+        "princípios gerais do direito",
+        "integração",
+        "lei omissa",
+        "costumes"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5506,
+          "pista": "Analogia e interpretação extensiva são modos de extrair sentido da norma (art. 2º do CPP); território, tratados e rogatórias internacionais são lei no espaço (art. 1º do CPP)."
+        },
+        {
+          "tema_id": 5507,
+          "pista": "Enunciado sobre interpretação extensiva, analogia ou integração por princípios gerais é interpretação; sobre vacatio legis, revogação e imediatidade é lei processual no tempo."
+        },
+        {
+          "tema_id": 5487,
+          "pista": "Se a menção a citação ou intimação serve apenas de limite à analogia (art. 2º do CPP), o tema é interpretação; se o enunciado pergunta prazos, formas e falta da citação, é comunicação dos atos processuais."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "A vedação de suprir ato de comunicação obrigatório pela analogia vem do art. 2º do CPP e testa interpretação; enunciados sobre nulidade absoluta, prejuízo e interdependência dos atos são de Nulidades."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Suprir omissão da lei processual com princípios gerais do direito é integração prevista no art. 2º do CPP e na Lei de Introdução às Normas do Direito Brasileiro; listar garantias como contraditório, ampla defesa e não autoincriminação é Sistemas e Princípios Processuais Penais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 2,
+          "artigo_final": 2
+        },
+        {
+          "norma_id": "decreto-lei:4657:1942",
+          "artigo_inicial": 4,
+          "artigo_final": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "tema_id": 5111,
+  "prompt_sha256": "7a2ed100871f3f9aa6f734cae18d87407a11bac3dedd5dfea7f95bb2af79ed3e",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae0313cffeiHB1wYaZaMKJEH",
+      "inicio_utc": "2026-12-17T17:49:43+00:00",
+      "segundos": 367.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1710,
+        "output": 2381,
+        "reasoning": 39542,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5111, \"termos_distintivos\": [\"bigamia\", \"contrair casamento\", \"erro essencial\", \"estado de filiação\", \"recém-nascido\", \"abandono material\", \"pensão alimentícia\", \"pátrio poder\", \"tutela\", \"curatela\", \"interdito\", \"subtração de incapazes\", \"menor de dezoito anos\", \"cônjuge\", \"família\"], \"nao_confundir_com\": [{\"tema_id\": 6722, \"pista\": \"Enunciado que invoca o Estatuto do Idoso, a Lei 10.741/2002, ou descreve vítima idosa com 60 anos ou mais aponta os crimes contra a pessoa idosa; quando a questão trata de bigamia, abandonos material, intelectual e moral, pensão alimentícia entre cônjuges e parentes ou subtração de incapazes do Código Penal, o tema é os crimes contra a família.\"}, {\"tema_id\": 5128, \"pista\": \"Constrangimento ilegal, ameaça, cárcere privado e sequestro tutelam a liberdade de ir e vir; a subtração de incapazes tutela a guarda derivada de lei ou ordem judicial e não exige privação de liberdade autônoma.\"}, {\"tema_id\": 5138, \"pista\": \"Abandono que expõe a vida ou a saúde a perigo concreto é crime contra a periclitação da vida e da saúde (art. 133 do Código Penal); os abandonos material, intelectual e moral punem o descumprimento de deveres de sustento, instrução e vigilância, sem exposição a perigo concreto.\"}, {\"tema_id\": 5116, \"pista\": \"Falsificar, adulterar ou usar certidão de casamento ou assentamento de registro civil aponta os crimes contra a fé pública; bigamia e induzimento a erro essencial consumam-se com a celebração do casamento, independentemente de falsificação documental.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 235, \"artigo_final\": 249}]}, {\"tema_id\": 5112, \"termos_distintivos\": [\"bigamia\", \"contrair casamento\", \"segundo casamento\", \"cônjuge\", \"contraente\", \"erro essencial\", \"ocultação de impedimento\", \"impedimento dirimente\", \"conhecimento prévio de impedimento\", \"nulidade do casamento\", \"adultério\", \"união estável\"], \"nao_confundir_com\": [{\"tema_id\": 5113, \"pista\": \"Recém-nascido, parto suposto, registro de nascimento e filho de outrem indicam os crimes contra o estado de filiação; o crime contra o casamento exige cerimônia, contraente e erro essencial ou impedimento matrimonial.\"}, {\"tema_id\": 5114, \"pista\": \"Deixar de prover a subsistência do cônjuge ou faltar ao pagamento de pensão alimentícia é abandono material, crime contra a assistência familiar; os crimes contra o casamento atacam a instituição matrimonial, como a bigamia e o conhecimento prévio de impedimento.\"}, {\"tema_id\": 5116, \"pista\": \"Adulterar assentamento ou falsificar certidão de casamento é crime contra a fé pública; contrair segundo casamento sendo casado, ou induzir o outro contraente em erro essencial, é crime contra o casamento que dispensa falsificação documental.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 235, \"artigo_final\": 237}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 240, \"artigo_final\": 240}]}, {\"tema_id\": 5113, \"termos_distintivos\": [\"estado de filiação\", \"recém-nascido\", \"parto suposto\", \"registro de nascimento inexistente\", \"registrar como seu o filho de outrem\", \"filho de outrem\", \"ocultar recém-nascido\", \"sonegação de estado de filiação\", \"supressão ou alteração de direito inerente ao estado civil\", \"adoção à brasileira\", \"simulação de gravidez\", \"estado civil do recém-nascido\"], \"nao_confundir_com\": [{\"tema_id\": 5112, \"pista\": \"Erro essencial do outro contraente, impedimento matrimonial e celebração de casamento indicam os crimes contra o casamento; registro de nascimento, parto suposto e filiação indicam os crimes contra o estado de filiação.\"}, {\"tema_id\": 5115, \"pista\": \"Ocultar o estado civil do recém-nascido de quem de direito, para prejudicar-lhe a filiação, é sonegação de estado de filiação; sonegar o próprio menor ou interdito de quem o tem legalmente sob guarda, em virtude de lei ou ordem judicial, é sonegação de incapazes, crime contra o pátrio poder, tutela e curatela.\"}, {\"tema_id\": 5116, \"pista\": \"Registrar nascimento inexistente, registrar como seu o filho de outrem e o parto suposto são figuras especiais dos crimes contra o estado de filiação; enunciados sobre insertir declaração falsa, adulterar assentamento ou usar documento falsificado apontam os crimes contra a fé pública.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 241, \"artigo_final\": 244}]}, {\"tema_id\": 5114, \"termos_distintivos\": [\"abandono material\", \"abandono intelectual\", \"abandono moral\", \"pensão alimentícia\", \"subsistência\", \"valetudinário\", \"inapto para o trabalho\", \"instrução primária\", \"idade escolar\", \"casa de jogo\", \"pessoa viciosa ou de má vida\", \"gravemente enfermo\", \"solvente\"], \"nao_confundir_com\": [{\"tema_id\": 5138, \"pista\": \"Abandono de incapaz que expõe a vida ou a saúde a perigo concreto, ou omissão de socorro, é crime contra a periclitação da vida e da saúde; o abandono material, intelectual e moral pune o inadimplemento dos deveres de sustento, instrução primária e vigilância, sem exigir risco concreto.\"}, {\"tema_id\": 5115, \"pista\": \"Induzir menor ou interdito à fuga, sonegá-lo ou subtraí-lo da guarda legal aponta os crimes contra o pátrio poder, tutela e curatela; deixar de prover subsistência ou instrução primária, ou permitir que o menor frequente casa de jogo, aponta a assistência familiar.\"}, {\"tema_id\": 6722, \"pista\": \"Enunciado que invoca o Estatuto do Idoso, a Lei 10.741/2002, ou descreve vítima idosa com 60 anos ou mais aponta os crimes contra a pessoa idosa; o abandono material do Código Penal alcança cônjuge, filho menor ou inapto e ascendente inválido ou valetudinário, sem estipular idade da vítima.\"}, {\"tema_id\": 5112, \"pista\": \"Bigamia, erro essencial e impedimentos conjugais dizem respeito à instituição do casamento; os deveres de sustento do cônjuge e dos filhos pertencem aos crimes contra a assistência familiar.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 245, \"artigo_final\": 247}]}, {\"tema_id\": 5115, \"termos_distintivos\": [\"pátrio poder\", \"poder familiar\", \"tutela\", \"curatela\", \"interdito\", \"menor de dezoito anos\", \"induzimento a fuga\", \"entrega arbitrária\", \"sonegação de incapazes\", \"subtração de incapazes\", \"ordem judicial\", \"sob sua guarda\"], \"nao_confundir_com\": [{\"tema_id\": 5114, \"pista\": \"Deixar de prover subsistência, instrução primária ou de vigiar o menor são os abandonos material, intelectual e moral, da assistência familiar; induzir à fuga, sonegar ou subtrair o incapaz da guarda legal é crime contra o pátrio poder, tutela e curatela.\"}, {\"tema_id\": 5113, \"pista\": \"Sonegar o próprio menor ou interdito de quem o tem sob guarda em virtude de lei ou ordem judicial é sonegação de incapazes; ocultar o estado civil do recém-nascido de quem de direito, para prejudicar-lhe a filiação, é sonegação de estado de filiação.\"}, {\"tema_id\": 5128, \"pista\": \"Cárcere privado, sequestro e constrangimento ilegal tutelam a liberdade de ir e vir; subtrair menor ou interdito contra a vontade de quem o tem sob guarda em virtude de lei ou ordem judicial tutela o pátrio poder, a tutela e a curatela, e independe de fim libidinoso.\"}, {\"tema_id\": 5138, \"pista\": \"Expor a perigo concreto a vida ou a saúde de criança ou incapaz sob guarda é crime contra a periclitação da vida e da saúde; retirar, sonegar ou subtrair o incapaz, sem exposição a perigo, é crime contra o pátrio poder, tutela e curatela.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 248, \"artigo_final\": 249}]}]}",
+      "custo_lista_usd": 0.18697,
+      "prompt_sha256": "7a2ed100871f3f9aa6f734cae18d87407a11bac3dedd5dfea7f95bb2af79ed3e",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5111,
+      "termos_distintivos": [
+        "bigamia",
+        "contrair casamento",
+        "erro essencial",
+        "estado de filiação",
+        "recém-nascido",
+        "abandono material",
+        "pensão alimentícia",
+        "pátrio poder",
+        "tutela",
+        "curatela",
+        "interdito",
+        "subtração de incapazes",
+        "menor de dezoito anos",
+        "cônjuge",
+        "família"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6722,
+          "pista": "Enunciado que invoca o Estatuto do Idoso, a Lei 10.741/2002, ou descreve vítima idosa com 60 anos ou mais aponta os crimes contra a pessoa idosa; quando a questão trata de bigamia, abandonos material, intelectual e moral, pensão alimentícia entre cônjuges e parentes ou subtração de incapazes do Código Penal, o tema é os crimes contra a família."
+        },
+        {
+          "tema_id": 5128,
+          "pista": "Constrangimento ilegal, ameaça, cárcere privado e sequestro tutelam a liberdade de ir e vir; a subtração de incapazes tutela a guarda derivada de lei ou ordem judicial e não exige privação de liberdade autônoma."
+        },
+        {
+          "tema_id": 5138,
+          "pista": "Abandono que expõe a vida ou a saúde a perigo concreto é crime contra a periclitação da vida e da saúde (art. 133 do Código Penal); os abandonos material, intelectual e moral punem o descumprimento de deveres de sustento, instrução e vigilância, sem exposição a perigo concreto."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "Falsificar, adulterar ou usar certidão de casamento ou assentamento de registro civil aponta os crimes contra a fé pública; bigamia e induzimento a erro essencial consumam-se com a celebração do casamento, independentemente de falsificação documental."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 235,
+          "artigo_final": 249
+        }
+      ]
+    },
+    {
+      "tema_id": 5112,
+      "termos_distintivos": [
+        "bigamia",
+        "contrair casamento",
+        "segundo casamento",
+        "cônjuge",
+        "contraente",
+        "erro essencial",
+        "ocultação de impedimento",
+        "impedimento dirimente",
+        "conhecimento prévio de impedimento",
+        "nulidade do casamento",
+        "adultério",
+        "união estável"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5113,
+          "pista": "Recém-nascido, parto suposto, registro de nascimento e filho de outrem indicam os crimes contra o estado de filiação; o crime contra o casamento exige cerimônia, contraente e erro essencial ou impedimento matrimonial."
+        },
+        {
+          "tema_id": 5114,
+          "pista": "Deixar de prover a subsistência do cônjuge ou faltar ao pagamento de pensão alimentícia é abandono material, crime contra a assistência familiar; os crimes contra o casamento atacam a instituição matrimonial, como a bigamia e o conhecimento prévio de impedimento."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "Adulterar assentamento ou falsificar certidão de casamento é crime contra a fé pública; contrair segundo casamento sendo casado, ou induzir o outro contraente em erro essencial, é crime contra o casamento que dispensa falsificação documental."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 235,
+          "artigo_final": 237
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 240,
+          "artigo_final": 240
+        }
+      ]
+    },
+    {
+      "tema_id": 5113,
+      "termos_distintivos": [
+        "estado de filiação",
+        "recém-nascido",
+        "parto suposto",
+        "registro de nascimento inexistente",
+        "registrar como seu o filho de outrem",
+        "filho de outrem",
+        "ocultar recém-nascido",
+        "sonegação de estado de filiação",
+        "supressão ou alteração de direito inerente ao estado civil",
+        "adoção à brasileira",
+        "simulação de gravidez",
+        "estado civil do recém-nascido"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5112,
+          "pista": "Erro essencial do outro contraente, impedimento matrimonial e celebração de casamento indicam os crimes contra o casamento; registro de nascimento, parto suposto e filiação indicam os crimes contra o estado de filiação."
+        },
+        {
+          "tema_id": 5115,
+          "pista": "Ocultar o estado civil do recém-nascido de quem de direito, para prejudicar-lhe a filiação, é sonegação de estado de filiação; sonegar o próprio menor ou interdito de quem o tem legalmente sob guarda, em virtude de lei ou ordem judicial, é sonegação de incapazes, crime contra o pátrio poder, tutela e curatela."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "Registrar nascimento inexistente, registrar como seu o filho de outrem e o parto suposto são figuras especiais dos crimes contra o estado de filiação; enunciados sobre insertir declaração falsa, adulterar assentamento ou usar documento falsificado apontam os crimes contra a fé pública."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 241,
+          "artigo_final": 244
+        }
+      ]
+    },
+    {
+      "tema_id": 5114,
+      "termos_distintivos": [
+        "abandono material",
+        "abandono intelectual",
+        "abandono moral",
+        "pensão alimentícia",
+        "subsistência",
+        "valetudinário",
+        "inapto para o trabalho",
+        "instrução primária",
+        "idade escolar",
+        "casa de jogo",
+        "pessoa viciosa ou de má vida",
+        "gravemente enfermo",
+        "solvente"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5138,
+          "pista": "Abandono de incapaz que expõe a vida ou a saúde a perigo concreto, ou omissão de socorro, é crime contra a periclitação da vida e da saúde; o abandono material, intelectual e moral pune o inadimplemento dos deveres de sustento, instrução primária e vigilância, sem exigir risco concreto."
+        },
+        {
+          "tema_id": 5115,
+          "pista": "Induzir menor ou interdito à fuga, sonegá-lo ou subtraí-lo da guarda legal aponta os crimes contra o pátrio poder, tutela e curatela; deixar de prover subsistência ou instrução primária, ou permitir que o menor frequente casa de jogo, aponta a assistência familiar."
+        },
+        {
+          "tema_id": 6722,
+          "pista": "Enunciado que invoca o Estatuto do Idoso, a Lei 10.741/2002, ou descreve vítima idosa com 60 anos ou mais aponta os crimes contra a pessoa idosa; o abandono material do Código Penal alcança cônjuge, filho menor ou inapto e ascendente inválido ou valetudinário, sem estipular idade da vítima."
+        },
+        {
+          "tema_id": 5112,
+          "pista": "Bigamia, erro essencial e impedimentos conjugais dizem respeito à instituição do casamento; os deveres de sustento do cônjuge e dos filhos pertencem aos crimes contra a assistência familiar."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 245,
+          "artigo_final": 247
+        }
+      ]
+    },
+    {
+      "tema_id": 5115,
+      "termos_distintivos": [
+        "pátrio poder",
+        "poder familiar",
+        "tutela",
+        "curatela",
+        "interdito",
+        "menor de dezoito anos",
+        "induzimento a fuga",
+        "entrega arbitrária",
+        "sonegação de incapazes",
+        "subtração de incapazes",
+        "ordem judicial",
+        "sob sua guarda"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5114,
+          "pista": "Deixar de prover subsistência, instrução primária ou de vigiar o menor são os abandonos material, intelectual e moral, da assistência familiar; induzir à fuga, sonegar ou subtrair o incapaz da guarda legal é crime contra o pátrio poder, tutela e curatela."
+        },
+        {
+          "tema_id": 5113,
+          "pista": "Sonegar o próprio menor ou interdito de quem o tem sob guarda em virtude de lei ou ordem judicial é sonegação de incapazes; ocultar o estado civil do recém-nascido de quem de direito, para prejudicar-lhe a filiação, é sonegação de estado de filiação."
+        },
+        {
+          "tema_id": 5128,
+          "pista": "Cárcere privado, sequestro e constrangimento ilegal tutelam a liberdade de ir e vir; subtrair menor ou interdito contra a vontade de quem o tem sob guarda em virtude de lei ou ordem judicial tutela o pátrio poder, a tutela e a curatela, e independe de fim libidinoso."
+        },
+        {
+          "tema_id": 5138,
+          "pista": "Expor a perigo concreto a vida ou a saúde de criança ou incapaz sob guarda é crime contra a periclitação da vida e da saúde; retirar, sonegar ou subtrair o incapaz, sem exposição a perigo, é crime contra o pátrio poder, tutela e curatela."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 248,
+          "artigo_final": 249
+        }
+      ]
+    }
+  ]
+}

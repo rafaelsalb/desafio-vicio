@@ -1,0 +1,185 @@
+{
+  "tema_id": 5487,
+  "prompt_sha256": "f4839e270497cb8a0ffe3207b9bc175c06c039ac34597ca9c4bc5bf2f620ba3d",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad01657ffej2qjthOUyjYbNk",
+      "inicio_utc": "2026-12-17T18:07:18+00:00",
+      "segundos": 215.2,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1622,
+        "output": 1352,
+        "reasoning": 25995,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5487, \"termos_distintivos\": [\"citação\", \"intimação\", \"notificação\", \"mandado\", \"carta precatória\", \"carta rogatória\", \"hora certa\", \"edital\", \"Diário da Justiça\", \"cientificação\", \"ciência dos atos\", \"meio eletrônico\", \"oficial de justiça\", \"escrivão\", \"comunicação dos atos processuais\"], \"nao_confundir_com\": [{\"tema_id\": 5509, \"pista\": \"O enunciado pergunta como cientificar as partes de um ato processual — citar por mandado, edital ou hora certa, intimar pelo Diário da Justiça —, e não se o vício na comunicação invalida o processo, matéria de nulidades.\"}, {\"tema_id\": 5530, \"pista\": \"O foco está no ato de comunicação e nos seus requisitos e destinatários (arts. 351 a 372 do CPP), e não na sequência de fases do rito comum, como resposta à acusação e audiência de instrução e julgamento.\"}, {\"tema_id\": 5583, \"pista\": \"O enunciado cobra o modo de dar ciência dos atos às partes, e não a identificação dos sujeitos processuais e seus poderes, garantias e deveres.\"}, {\"tema_id\": 5505, \"pista\": \"A carta precatória ou rogatória surge como espécie de citação ou intimação, e não como problema de vigência da lei penal ou processual no tempo e no espaço.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 351, \"artigo_final\": 372}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 798, \"artigo_final\": 799}]}, {\"tema_id\": 5488, \"termos_distintivos\": [\"citação\", \"citado\", \"mandado\", \"carta precatória\", \"carta rogatória\", \"hora certa\", \"edital\", \"réu não encontrado\", \"defensor dativo\", \"suspensão do processo\", \"comparecimento\", \"contagem do prazo\", \"termo inicial do prazo\", \"dia do começo\"], \"nao_confundir_com\": [{\"tema_id\": 5489, \"pista\": \"O enunciado cobra o chamamento inicial do acusado para responder à acusação, por mandado, precatória, hora certa ou edital, e não a ciência de despachos, decisões ou sentenças.\"}, {\"tema_id\": 5509, \"pista\": \"Interessa a espécie, a forma e os efeitos da citação em si; se o pedido é decretar invalidade do processo por falha no ato citatório, o tema é nulidades.\"}, {\"tema_id\": 5530, \"pista\": \"O ato de citar e seus requisitos são o foco; a ordem das fases e dos prazos do rito comum pertence ao procedimento ordinário.\"}, {\"tema_id\": 5505, \"pista\": \"A precatória ou rogatória aparece como meio de citar o réu que está em outra comarca ou no exterior, e não como questão de aplicação da lei no tempo e no espaço.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 351, \"artigo_final\": 372}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 798, \"artigo_final\": 799}]}, {\"tema_id\": 5489, \"termos_distintivos\": [\"intimação\", \"intimado\", \"notificação\", \"publicação\", \"Diário da Justiça\", \"defensor público\", \"intimação pessoal\", \"réu preso\", \"meio eletrônico\", \"vista dos autos\", \"ciência da decisão\", \"contagem do prazo\", \"termo inicial do prazo\"], \"nao_confundir_com\": [{\"tema_id\": 5488, \"pista\": \"O enunciado trata da ciência de atos e decisões às partes — publicação no Diário da Justiça, intimação pessoal, meio eletrônico —, e não do primeiro chamamento do réu para se defender da acusação.\"}, {\"tema_id\": 5509, \"pista\": \"Cobra-se o modo de cientificar as partes e seus requisitos; a invalidação do processo por falta ou vício de intimação pertence às nulidades.\"}, {\"tema_id\": 5512, \"pista\": \"A intimação é o ato de comunicação e a forma de realizá-lo; quando a pergunta é sobre prazo, cabimento ou requisitos para recorrer, o tema é parte geral dos recursos.\"}, {\"tema_id\": 5572, \"pista\": \"O ato de intimar — pessoalmente, pelo Diário da Justiça, por via eletrônica — é o foco; requisitos, classificação e efeitos da decisão final pertencem à sentença penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 370, \"artigo_final\": 370}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 391, \"artigo_final\": 392}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 798, \"artigo_final\": 799}]}]}",
+      "custo_lista_usd": 0.12271,
+      "prompt_sha256": "f4839e270497cb8a0ffe3207b9bc175c06c039ac34597ca9c4bc5bf2f620ba3d",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5487,
+      "termos_distintivos": [
+        "citação",
+        "intimação",
+        "notificação",
+        "mandado",
+        "carta precatória",
+        "carta rogatória",
+        "hora certa",
+        "edital",
+        "Diário da Justiça",
+        "cientificação",
+        "ciência dos atos",
+        "meio eletrônico",
+        "oficial de justiça",
+        "escrivão",
+        "comunicação dos atos processuais"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5509,
+          "pista": "O enunciado pergunta como cientificar as partes de um ato processual — citar por mandado, edital ou hora certa, intimar pelo Diário da Justiça —, e não se o vício na comunicação invalida o processo, matéria de nulidades."
+        },
+        {
+          "tema_id": 5530,
+          "pista": "O foco está no ato de comunicação e nos seus requisitos e destinatários (arts. 351 a 372 do CPP), e não na sequência de fases do rito comum, como resposta à acusação e audiência de instrução e julgamento."
+        },
+        {
+          "tema_id": 5583,
+          "pista": "O enunciado cobra o modo de dar ciência dos atos às partes, e não a identificação dos sujeitos processuais e seus poderes, garantias e deveres."
+        },
+        {
+          "tema_id": 5505,
+          "pista": "A carta precatória ou rogatória surge como espécie de citação ou intimação, e não como problema de vigência da lei penal ou processual no tempo e no espaço."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 351,
+          "artigo_final": 372
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 798,
+          "artigo_final": 799
+        }
+      ]
+    },
+    {
+      "tema_id": 5488,
+      "termos_distintivos": [
+        "citação",
+        "citado",
+        "mandado",
+        "carta precatória",
+        "carta rogatória",
+        "hora certa",
+        "edital",
+        "réu não encontrado",
+        "defensor dativo",
+        "suspensão do processo",
+        "comparecimento",
+        "contagem do prazo",
+        "termo inicial do prazo",
+        "dia do começo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5489,
+          "pista": "O enunciado cobra o chamamento inicial do acusado para responder à acusação, por mandado, precatória, hora certa ou edital, e não a ciência de despachos, decisões ou sentenças."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Interessa a espécie, a forma e os efeitos da citação em si; se o pedido é decretar invalidade do processo por falha no ato citatório, o tema é nulidades."
+        },
+        {
+          "tema_id": 5530,
+          "pista": "O ato de citar e seus requisitos são o foco; a ordem das fases e dos prazos do rito comum pertence ao procedimento ordinário."
+        },
+        {
+          "tema_id": 5505,
+          "pista": "A precatória ou rogatória aparece como meio de citar o réu que está em outra comarca ou no exterior, e não como questão de aplicação da lei no tempo e no espaço."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 351,
+          "artigo_final": 372
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 798,
+          "artigo_final": 799
+        }
+      ]
+    },
+    {
+      "tema_id": 5489,
+      "termos_distintivos": [
+        "intimação",
+        "intimado",
+        "notificação",
+        "publicação",
+        "Diário da Justiça",
+        "defensor público",
+        "intimação pessoal",
+        "réu preso",
+        "meio eletrônico",
+        "vista dos autos",
+        "ciência da decisão",
+        "contagem do prazo",
+        "termo inicial do prazo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5488,
+          "pista": "O enunciado trata da ciência de atos e decisões às partes — publicação no Diário da Justiça, intimação pessoal, meio eletrônico —, e não do primeiro chamamento do réu para se defender da acusação."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Cobra-se o modo de cientificar as partes e seus requisitos; a invalidação do processo por falta ou vício de intimação pertence às nulidades."
+        },
+        {
+          "tema_id": 5512,
+          "pista": "A intimação é o ato de comunicação e a forma de realizá-lo; quando a pergunta é sobre prazo, cabimento ou requisitos para recorrer, o tema é parte geral dos recursos."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "O ato de intimar — pessoalmente, pelo Diário da Justiça, por via eletrônica — é o foco; requisitos, classificação e efeitos da decisão final pertencem à sentença penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 370,
+          "artigo_final": 370
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 391,
+          "artigo_final": 392
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 798,
+          "artigo_final": 799
+        }
+      ]
+    }
+  ]
+}

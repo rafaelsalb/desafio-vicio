@@ -1,0 +1,148 @@
+{
+  "tema_id": 4380,
+  "prompt_sha256": "424bf7eb5b7838ff0e45d3a830438bed0edf017ea2159667d03d61e0396cb935",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b182af4ffeWzCDso58A7bMdF",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:48:32+00:00",
+      "segundos": 117.9,
+      "tokens": {
+        "input": 1564,
+        "output": 1394,
+        "reasoning": 14560,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4380, \"termos_distintivos\": [\"ciência empírica e interdisciplinar\", \"conceito de criminologia\", \"objeto da criminologia\", \"crime, criminoso, vítima e controle social\", \"ciência do ser\", \"ciência do dever ser\", \"etiologia criminal\", \"fenomenologia criminal\", \"autonomia científica\", \"conceito material de delito\", \"penologia\", \"criminalística\", \"interdisciplinaridade\"], \"nao_confundir_com\": [{\"tema_id\": 4371, \"pista\": \"Enunciado que pergunta o que é a criminologia, qual seu objeto e sua natureza de ciência, sem citar autores ou períodos, indica a teoria geral; menções a Lombroso, Garofalo, Ferri, Escola Clássica ou Escola Positiva indicam etapas evolutivas e escolas.\"}, {\"tema_id\": 4377, \"pista\": \"Se o enunciado trata de cifra negra ou oculta e de criminalização primária, secundária ou terciária, é processos de criminalização; se pergunta pela definição e pelo objeto da criminologia, é teoria geral.\"}, {\"tema_id\": 4385, \"pista\": \"Se a criminalidade é explicada por anomia, desorganização social, aprendizado ou rotulagem, é teoria sociológica; se o enunciado pergunta pela ciência criminológica como um todo, é teoria geral.\"}, {\"tema_id\": 4389, \"pista\": \"Se o foco é a vítima, sua tipologia ou sua conduta no fato delitivo, é vitimologia; na teoria geral a vítima só aparece como item da fórmula do objeto da criminologia.\"}, {\"tema_id\": 4384, \"pista\": \"Se o enunciado discute a finalidade ou a legitimidade da pena, como retribuição ou prevenção geral e especial, é teoria legitimadora da pena; se discute a ciência que estuda o crime, o criminoso, a vítima e o controle social, é teoria geral.\"}], \"artigos\": []}, {\"tema_id\": 4381, \"termos_distintivos\": [\"conceito de criminologia\", \"ciência empírica e interdisciplinar\", \"objeto de estudo da criminologia\", \"crime, criminoso, vítima e controle social\", \"etiologia criminal\", \"fenômeno social\", \"conceito material de delito\", \"conceito formal de delito\", \"ciência do ser\", \"autonomia científica\", \"conceito de criminalidade\"], \"nao_confundir_com\": [{\"tema_id\": 4382, \"pista\": \"Se pergunta o que a criminologia estuda e como se define, é conceito e objeto; se pergunta como ela estuda e para que serve, com método indutivo ou empírico e funções descritiva, explicativa e preventiva, é métodos e funções.\"}, {\"tema_id\": 4371, \"pista\": \"Menção a Lombroso, Garofalo, Ferri ou às Escolas Clássica e Positiva e às fases da criminologia indica etapas evolutivas; a definição da ciência e a enumeração de seu objeto, sem autores, indicam conceito e objeto.\"}, {\"tema_id\": 4377, \"pista\": \"Se o enunciado versa sobre cifra negra ou sobre as fases da criminalização, primária e secundária, é processos de criminalização e cifras criminais; se versa sobre os elementos do objeto da criminologia, é conceito e objeto.\"}, {\"tema_id\": 4385, \"pista\": \"Se atribui a criminalidade a fatores como anomia, conflito de classes ou associações diferenciais, é teoria sociológica explicativa; se apenas delimita o que a criminologia estuda, sem teoria específica, é conceito e objeto.\"}, {\"tema_id\": 4389, \"pista\": \"Se o enunciado classifica vítimas ou mede sua participação no fato, é vitimologia; se cita a vítima apenas como componente do objeto da criminologia, é conceito e objeto.\"}], \"artigos\": []}, {\"tema_id\": 4382, \"termos_distintivos\": [\"método indutivo\", \"método dedutivo\", \"método empírico\", \"método experimental\", \"interdisciplinaridade\", \"função descritiva\", \"função explicativa\", \"função preventiva\", \"função profilática\", \"função terapêutica\", \"estatística criminal\", \"ciência aplicada\"], \"nao_confundir_com\": [{\"tema_id\": 4381, \"pista\": \"Enunciado sobre o que a criminologia estuda, como crime, criminoso, vítima e controle social, indica conceito e objeto; enunciado sobre como ela investiga e para que serve indica métodos e funções.\"}, {\"tema_id\": 4371, \"pista\": \"Se o método dedutivo ou experimental é atribuído à Escola Clássica ou à Escola Positiva, com citação de Lombroso, é etapas evolutivas e escolas; a pergunta sobre o método e as funções da ciência criminológica em si indica métodos e funções.\"}, {\"tema_id\": 4368, \"pista\": \"Se o papel da criminologia é discutido em face das garantias e dos direitos humanos do Estado Democrático de Direito, é criminologia no Estado Democrático; se o enunciado apenas enumera métodos e funções da ciência, sem esse enquadramento, é métodos e funções.\"}, {\"tema_id\": 4374, \"pista\": \"Se o enunciado trata de diretrizes ao legislador criminal, criminalização e descriminalização, é política criminal; se trata do método e das funções da ciência criminológica, é métodos e funções.\"}], \"artigos\": []}]}",
+      "custo_lista_usd": 0.07239,
+      "prompt_sha256": "424bf7eb5b7838ff0e45d3a830438bed0edf017ea2159667d03d61e0396cb935",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4380,
+      "termos_distintivos": [
+        "ciência empírica e interdisciplinar",
+        "conceito de criminologia",
+        "objeto da criminologia",
+        "crime, criminoso, vítima e controle social",
+        "ciência do ser",
+        "ciência do dever ser",
+        "etiologia criminal",
+        "fenomenologia criminal",
+        "autonomia científica",
+        "conceito material de delito",
+        "penologia",
+        "criminalística",
+        "interdisciplinaridade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4371,
+          "pista": "Enunciado que pergunta o que é a criminologia, qual seu objeto e sua natureza de ciência, sem citar autores ou períodos, indica a teoria geral; menções a Lombroso, Garofalo, Ferri, Escola Clássica ou Escola Positiva indicam etapas evolutivas e escolas."
+        },
+        {
+          "tema_id": 4377,
+          "pista": "Se o enunciado trata de cifra negra ou oculta e de criminalização primária, secundária ou terciária, é processos de criminalização; se pergunta pela definição e pelo objeto da criminologia, é teoria geral."
+        },
+        {
+          "tema_id": 4385,
+          "pista": "Se a criminalidade é explicada por anomia, desorganização social, aprendizado ou rotulagem, é teoria sociológica; se o enunciado pergunta pela ciência criminológica como um todo, é teoria geral."
+        },
+        {
+          "tema_id": 4389,
+          "pista": "Se o foco é a vítima, sua tipologia ou sua conduta no fato delitivo, é vitimologia; na teoria geral a vítima só aparece como item da fórmula do objeto da criminologia."
+        },
+        {
+          "tema_id": 4384,
+          "pista": "Se o enunciado discute a finalidade ou a legitimidade da pena, como retribuição ou prevenção geral e especial, é teoria legitimadora da pena; se discute a ciência que estuda o crime, o criminoso, a vítima e o controle social, é teoria geral."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 4381,
+      "termos_distintivos": [
+        "conceito de criminologia",
+        "ciência empírica e interdisciplinar",
+        "objeto de estudo da criminologia",
+        "crime, criminoso, vítima e controle social",
+        "etiologia criminal",
+        "fenômeno social",
+        "conceito material de delito",
+        "conceito formal de delito",
+        "ciência do ser",
+        "autonomia científica",
+        "conceito de criminalidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4382,
+          "pista": "Se pergunta o que a criminologia estuda e como se define, é conceito e objeto; se pergunta como ela estuda e para que serve, com método indutivo ou empírico e funções descritiva, explicativa e preventiva, é métodos e funções."
+        },
+        {
+          "tema_id": 4371,
+          "pista": "Menção a Lombroso, Garofalo, Ferri ou às Escolas Clássica e Positiva e às fases da criminologia indica etapas evolutivas; a definição da ciência e a enumeração de seu objeto, sem autores, indicam conceito e objeto."
+        },
+        {
+          "tema_id": 4377,
+          "pista": "Se o enunciado versa sobre cifra negra ou sobre as fases da criminalização, primária e secundária, é processos de criminalização e cifras criminais; se versa sobre os elementos do objeto da criminologia, é conceito e objeto."
+        },
+        {
+          "tema_id": 4385,
+          "pista": "Se atribui a criminalidade a fatores como anomia, conflito de classes ou associações diferenciais, é teoria sociológica explicativa; se apenas delimita o que a criminologia estuda, sem teoria específica, é conceito e objeto."
+        },
+        {
+          "tema_id": 4389,
+          "pista": "Se o enunciado classifica vítimas ou mede sua participação no fato, é vitimologia; se cita a vítima apenas como componente do objeto da criminologia, é conceito e objeto."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 4382,
+      "termos_distintivos": [
+        "método indutivo",
+        "método dedutivo",
+        "método empírico",
+        "método experimental",
+        "interdisciplinaridade",
+        "função descritiva",
+        "função explicativa",
+        "função preventiva",
+        "função profilática",
+        "função terapêutica",
+        "estatística criminal",
+        "ciência aplicada"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4381,
+          "pista": "Enunciado sobre o que a criminologia estuda, como crime, criminoso, vítima e controle social, indica conceito e objeto; enunciado sobre como ela investiga e para que serve indica métodos e funções."
+        },
+        {
+          "tema_id": 4371,
+          "pista": "Se o método dedutivo ou experimental é atribuído à Escola Clássica ou à Escola Positiva, com citação de Lombroso, é etapas evolutivas e escolas; a pergunta sobre o método e as funções da ciência criminológica em si indica métodos e funções."
+        },
+        {
+          "tema_id": 4368,
+          "pista": "Se o papel da criminologia é discutido em face das garantias e dos direitos humanos do Estado Democrático de Direito, é criminologia no Estado Democrático; se o enunciado apenas enumera métodos e funções da ciência, sem esse enquadramento, é métodos e funções."
+        },
+        {
+          "tema_id": 4374,
+          "pista": "Se o enunciado trata de diretrizes ao legislador criminal, criminalização e descriminalização, é política criminal; se trata do método e das funções da ciência criminológica, é métodos e funções."
+        }
+      ],
+      "artigos": []
+    }
+  ]
+}

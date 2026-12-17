@@ -1,0 +1,86 @@
+{
+  "tema_id": 6722,
+  "prompt_sha256": "dde987e89dd3f434543037d47b09b8a7c5668ec2c93c3dad92730e90094d67e4",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7adbf548ffehHJQjSH7AE3NQG",
+      "inicio_utc": "2026-12-17T17:54:20+00:00",
+      "segundos": 200.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1660,
+        "output": 698,
+        "reasoning": 23151,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6722, \"termos_distintivos\": [\"Estatuto do Idoso\", \"idoso\", \"pessoa idosa\", \"idade igual ou superior a 60 anos\", \"maior de 65 anos\", \"discriminação de idoso\", \"abandono de idoso\", \"entidade de longa permanência\", \"casas de saúde\", \"cartão magnético\", \"outorgar procuração\", \"condições desumanas ou degradantes\", \"trabalhos excessivos ou inadequados\", \"informações ou imagens depreciativas\"], \"nao_confundir_com\": [{\"tema_id\": 5138, \"pista\": \"Abandono de incapaz, omissão de socorro e maus-tratos tipificados no Código Penal, sem menção à idade da vítima, caem na periclitação da vida e da saúde; se o enunciado qualifica a vítima como idosa ou cita o Estatuto do Idoso (Lei 10.741/2003), é este o tema.\"}, {\"tema_id\": 5120, \"pista\": \"Injúria, difamação e calúnia contra pessoa sem referência à idade regem-se pelos crimes contra a honra do Código Penal; veicular por qualquer meio de comunicação informações ou imagens depreciativas à pessoa idosa, com o fim de rebaixá-la ou degradar sua imagem, é crime próprio do Estatuto do Idoso.\"}, {\"tema_id\": 5157, \"pista\": \"Furto, roubo, extorsão e apropriação indébita contra vítima não qualificada pela idade caem em crimes contra o patrimônio; apropriar-se de bens, rendas ou pensão do idoso, induzi-lo a outorgar procuração e reter seu cartão magnético são tipos penais do Estatuto do Idoso.\"}, {\"tema_id\": 5063, \"pista\": \"Representação, requisição e queixa tratadas como categorias gerais da ação penal, sem menção a vítima idosa, pertencem ao tema Ação Penal; a regra que torna a ação penal pública incondicionada no crime de discriminação quando a vítima idosa é maior de 65 anos vem do Estatuto do Idoso.\"}, {\"tema_id\": 6724, \"pista\": \"Enunciado sobre violência doméstica e familiar contra a mulher, com medidas protetivas de urgência da Lei 11.340/2006, aponta a Lei Maria da Penha; os crimes do Estatuto do Idoso (Lei 10.741/2003) protegem a pessoa de 60 anos ou mais, de qualquer sexo.\"}], \"artigos\": [{\"norma_id\": \"lei:10741:2003\", \"artigo_inicial\": 94, \"artigo_final\": 108}, {\"norma_id\": \"lei:10741:2003\", \"artigo_inicial\": 1, \"artigo_final\": 1}]}]}",
+      "custo_lista_usd": 0.10738,
+      "prompt_sha256": "dde987e89dd3f434543037d47b09b8a7c5668ec2c93c3dad92730e90094d67e4",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6722,
+      "termos_distintivos": [
+        "Estatuto do Idoso",
+        "idoso",
+        "pessoa idosa",
+        "idade igual ou superior a 60 anos",
+        "maior de 65 anos",
+        "discriminação de idoso",
+        "abandono de idoso",
+        "entidade de longa permanência",
+        "casas de saúde",
+        "cartão magnético",
+        "outorgar procuração",
+        "condições desumanas ou degradantes",
+        "trabalhos excessivos ou inadequados",
+        "informações ou imagens depreciativas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5138,
+          "pista": "Abandono de incapaz, omissão de socorro e maus-tratos tipificados no Código Penal, sem menção à idade da vítima, caem na periclitação da vida e da saúde; se o enunciado qualifica a vítima como idosa ou cita o Estatuto do Idoso (Lei 10.741/2003), é este o tema."
+        },
+        {
+          "tema_id": 5120,
+          "pista": "Injúria, difamação e calúnia contra pessoa sem referência à idade regem-se pelos crimes contra a honra do Código Penal; veicular por qualquer meio de comunicação informações ou imagens depreciativas à pessoa idosa, com o fim de rebaixá-la ou degradar sua imagem, é crime próprio do Estatuto do Idoso."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Furto, roubo, extorsão e apropriação indébita contra vítima não qualificada pela idade caem em crimes contra o patrimônio; apropriar-se de bens, rendas ou pensão do idoso, induzi-lo a outorgar procuração e reter seu cartão magnético são tipos penais do Estatuto do Idoso."
+        },
+        {
+          "tema_id": 5063,
+          "pista": "Representação, requisição e queixa tratadas como categorias gerais da ação penal, sem menção a vítima idosa, pertencem ao tema Ação Penal; a regra que torna a ação penal pública incondicionada no crime de discriminação quando a vítima idosa é maior de 65 anos vem do Estatuto do Idoso."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "Enunciado sobre violência doméstica e familiar contra a mulher, com medidas protetivas de urgência da Lei 11.340/2006, aponta a Lei Maria da Penha; os crimes do Estatuto do Idoso (Lei 10.741/2003) protegem a pessoa de 60 anos ou mais, de qualquer sexo."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:10741:2003",
+          "artigo_inicial": 94,
+          "artigo_final": 108
+        },
+        {
+          "norma_id": "lei:10741:2003",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        }
+      ]
+    }
+  ]
+}

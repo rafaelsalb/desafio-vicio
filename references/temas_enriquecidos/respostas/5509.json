@@ -1,0 +1,175 @@
+{
+  "tema_id": 5509,
+  "prompt_sha256": "636bb4f7aacb56e4cd9112f211775ceae5e6a842c1a800aa1d5fbe5e4c21b27e",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7accceceffeC2N69XoDR3bEkr",
+      "inicio_utc": "2026-12-17T18:10:54+00:00",
+      "segundos": 174.9,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1355,
+        "output": 1577,
+        "reasoning": 22717,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5509, \"termos_distintivos\": [\"nulidade processual\", \"mera irregularidade\", \"princípio do prejuízo\", \"pas de nullité sans grief\", \"prejuízo à parte\", \"vício do ato processual\", \"atos dependentes\", \"instrumentalidade das formas\", \"conservação dos atos\", \"teoria da transcendência\", \"arguição da nulidade\", \"declaração de nulidade\"], \"nao_confundir_com\": [{\"tema_id\": 5466, \"pista\": \"Quem pode oferecer a denúncia, as condições e o início do exercício da ação penal indicam Ação Penal; a omissão formal da denúncia que impede o conhecimento da acusação, tratada como vício invalidante do processo, indica Nulidades (art. 564 do CPP).\"}, {\"tema_id\": 5480, \"pista\": \"Definir o órgão jurisdicional competente pela natureza da infração indica Competência; anular apenas os atos decisórios por incompetência do juízo e remeter os autos ao juiz competente indica Nulidades (art. 567 do CPP).\"}, {\"tema_id\": 5487, \"pista\": \"Formas, prazos e modalidades de realizar citação e intimação indicam Comunicação dos Atos; a falta ou o defeito desses atos como causa de invalidação do processo indica Nulidades.\"}, {\"tema_id\": 5490, \"pista\": \"Exceções de suspeição e incompetência arguidas em processo incidente próprio indicam Questões e Processos Incidentes; suspeição, incompetência e suborno do juiz listados como causas de nulidade indicam Nulidades (art. 564 do CPP).\"}, {\"tema_id\": 5572, \"pista\": \"Estrutura, requisitos e classificação da sentença indicam Sentença Penal; o defeito da decisão, como ausência de fundamentação, examinado como vício que invalida o julgado indica Nulidades.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 563, \"artigo_final\": 573}]}, {\"tema_id\": 5510, \"termos_distintivos\": [\"nulidade absoluta\", \"nulidade relativa\", \"prejuízo presumido\", \"demonstração de prejuízo\", \"pas de nullité sans grief\", \"teoria da transcendência\", \"preclusão\", \"reconhecimento de ofício\", \"insanável\", \"convalidação\", \"rol taxativo\", \"independentemente de prejuízo\"], \"nao_confundir_com\": [{\"tema_id\": 5511, \"pista\": \"Enunciado que discute o regime da nulidade, com prejuízo presumido, preclusão e reconhecimento de ofício, indica Nulidade Absoluta e Relativa; enunciado que nomeia o ato viciado, como falta de citação ou de intimação, indica Nulidades em Espécie.\"}, {\"tema_id\": 5580, \"pista\": \"Pergunta sobre princípios gerais do processo penal, como contraditório e juiz natural, indica Sistemas e Princípios Processuais Penais; aplicação do princípio do prejuízo à distinção entre nulidades indica Nulidade Absoluta e Relativa.\"}, {\"tema_id\": 5512, \"pista\": \"Requisitos, pressupostos e efeitos recursais em geral indicam Parte Geral dos Recursos; o momento de arguir nulidades em preliminar de recurso, sujeito a preclusão, indica Nulidade Absoluta e Relativa (art. 571 do CPP).\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 563, \"artigo_final\": 564}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 571, \"artigo_final\": 571}]}, {\"tema_id\": 5511, \"termos_distintivos\": [\"falta de citação\", \"citação inicial\", \"comparecimento espontâneo\", \"falta de interrogatório\", \"falta de intimação\", \"ausência de representação\", \"nulidade da denúncia\", \"individualização formal da pessoa do réu\", \"incompetência do juízo\", \"remessa ao juiz competente\", \"atos decisórios\", \"suborno do juiz\", \"ausência de fundamentação\", \"extensão da nulidade\"], \"nao_confundir_com\": [{\"tema_id\": 5510, \"pista\": \"Enunciado sobre regimes de invalidação, com prejuízo, preclusão e reconhecimento de ofício, indica Nulidade Absoluta e Relativa; enunciado que aponta vício concreto, como falta de interrogatório ou de citação, indica Nulidades em Espécie.\"}, {\"tema_id\": 5466, \"pista\": \"Requisitos da denúncia para o regular exercício da ação indicam Ação Penal; omissões formais da denúncia que impedem o conhecimento da acusação, tratadas como vício do processo, indicam Nulidades em Espécie (art. 564 do CPP).\"}, {\"tema_id\": 5480, \"pista\": \"Atribuição de jurisdição e fixação do foro competente indicam Competência; o efeito invalidante da incompetência, que atinge apenas os atos decisórios, indica Nulidades em Espécie (art. 567 do CPP).\"}, {\"tema_id\": 5487, \"pista\": \"Modos e formas de realizar citação e intimação indicam Comunicação dos Atos; a falta de citação suprida pelo comparecimento espontâneo do réu indica Nulidades em Espécie (art. 570 do CPP).\"}, {\"tema_id\": 5490, \"pista\": \"Arguição de suspeição por exceção processual indica Questões e Processos Incidentes; suspeição do juiz listada entre as causas de nulidade, junto de incompetência e suborno, indica Nulidades em Espécie (art. 564 do CPP).\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 564, \"artigo_final\": 573}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 93, \"artigo_final\": 93}]}]}",
+      "custo_lista_usd": 0.10891,
+      "prompt_sha256": "636bb4f7aacb56e4cd9112f211775ceae5e6a842c1a800aa1d5fbe5e4c21b27e",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5509,
+      "termos_distintivos": [
+        "nulidade processual",
+        "mera irregularidade",
+        "princípio do prejuízo",
+        "pas de nullité sans grief",
+        "prejuízo à parte",
+        "vício do ato processual",
+        "atos dependentes",
+        "instrumentalidade das formas",
+        "conservação dos atos",
+        "teoria da transcendência",
+        "arguição da nulidade",
+        "declaração de nulidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5466,
+          "pista": "Quem pode oferecer a denúncia, as condições e o início do exercício da ação penal indicam Ação Penal; a omissão formal da denúncia que impede o conhecimento da acusação, tratada como vício invalidante do processo, indica Nulidades (art. 564 do CPP)."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Definir o órgão jurisdicional competente pela natureza da infração indica Competência; anular apenas os atos decisórios por incompetência do juízo e remeter os autos ao juiz competente indica Nulidades (art. 567 do CPP)."
+        },
+        {
+          "tema_id": 5487,
+          "pista": "Formas, prazos e modalidades de realizar citação e intimação indicam Comunicação dos Atos; a falta ou o defeito desses atos como causa de invalidação do processo indica Nulidades."
+        },
+        {
+          "tema_id": 5490,
+          "pista": "Exceções de suspeição e incompetência arguidas em processo incidente próprio indicam Questões e Processos Incidentes; suspeição, incompetência e suborno do juiz listados como causas de nulidade indicam Nulidades (art. 564 do CPP)."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "Estrutura, requisitos e classificação da sentença indicam Sentença Penal; o defeito da decisão, como ausência de fundamentação, examinado como vício que invalida o julgado indica Nulidades."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 563,
+          "artigo_final": 573
+        }
+      ]
+    },
+    {
+      "tema_id": 5510,
+      "termos_distintivos": [
+        "nulidade absoluta",
+        "nulidade relativa",
+        "prejuízo presumido",
+        "demonstração de prejuízo",
+        "pas de nullité sans grief",
+        "teoria da transcendência",
+        "preclusão",
+        "reconhecimento de ofício",
+        "insanável",
+        "convalidação",
+        "rol taxativo",
+        "independentemente de prejuízo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5511,
+          "pista": "Enunciado que discute o regime da nulidade, com prejuízo presumido, preclusão e reconhecimento de ofício, indica Nulidade Absoluta e Relativa; enunciado que nomeia o ato viciado, como falta de citação ou de intimação, indica Nulidades em Espécie."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Pergunta sobre princípios gerais do processo penal, como contraditório e juiz natural, indica Sistemas e Princípios Processuais Penais; aplicação do princípio do prejuízo à distinção entre nulidades indica Nulidade Absoluta e Relativa."
+        },
+        {
+          "tema_id": 5512,
+          "pista": "Requisitos, pressupostos e efeitos recursais em geral indicam Parte Geral dos Recursos; o momento de arguir nulidades em preliminar de recurso, sujeito a preclusão, indica Nulidade Absoluta e Relativa (art. 571 do CPP)."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 563,
+          "artigo_final": 564
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 571,
+          "artigo_final": 571
+        }
+      ]
+    },
+    {
+      "tema_id": 5511,
+      "termos_distintivos": [
+        "falta de citação",
+        "citação inicial",
+        "comparecimento espontâneo",
+        "falta de interrogatório",
+        "falta de intimação",
+        "ausência de representação",
+        "nulidade da denúncia",
+        "individualização formal da pessoa do réu",
+        "incompetência do juízo",
+        "remessa ao juiz competente",
+        "atos decisórios",
+        "suborno do juiz",
+        "ausência de fundamentação",
+        "extensão da nulidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5510,
+          "pista": "Enunciado sobre regimes de invalidação, com prejuízo, preclusão e reconhecimento de ofício, indica Nulidade Absoluta e Relativa; enunciado que aponta vício concreto, como falta de interrogatório ou de citação, indica Nulidades em Espécie."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "Requisitos da denúncia para o regular exercício da ação indicam Ação Penal; omissões formais da denúncia que impedem o conhecimento da acusação, tratadas como vício do processo, indicam Nulidades em Espécie (art. 564 do CPP)."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Atribuição de jurisdição e fixação do foro competente indicam Competência; o efeito invalidante da incompetência, que atinge apenas os atos decisórios, indica Nulidades em Espécie (art. 567 do CPP)."
+        },
+        {
+          "tema_id": 5487,
+          "pista": "Modos e formas de realizar citação e intimação indicam Comunicação dos Atos; a falta de citação suprida pelo comparecimento espontâneo do réu indica Nulidades em Espécie (art. 570 do CPP)."
+        },
+        {
+          "tema_id": 5490,
+          "pista": "Arguição de suspeição por exceção processual indica Questões e Processos Incidentes; suspeição do juiz listada entre as causas de nulidade, junto de incompetência e suborno, indica Nulidades em Espécie (art. 564 do CPP)."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 564,
+          "artigo_final": 573
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 93,
+          "artigo_final": 93
+        }
+      ]
+    }
+  ]
+}

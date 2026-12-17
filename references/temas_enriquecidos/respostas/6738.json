@@ -1,0 +1,122 @@
+{
+  "tema_id": 6738,
+  "prompt_sha256": "4151974dd9f7faa2d50786c7bb870b20a343e79118c274ed8b10d3fbd2fa7f9f",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac5bd35ffe4NhTtr24pEBcde",
+      "inicio_utc": "2026-12-17T18:18:37+00:00",
+      "segundos": 225.4,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1347,
+        "output": 941,
+        "reasoning": 27757,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6738, \"termos_distintivos\": [\"emendatio libelli\", \"mutatio libelli\", \"nova definição jurídica do fato\", \"sentença absolutória\", \"sentença condenatória\", \"absolvição imprópria\", \"medida de segurança\", \"dosimetria\", \"circunstâncias judiciais\", \"pena-base\", \"regime inicial\", \"suspensão condicional da pena\", \"pena restritiva de direitos\", \"efeitos da condenação\", \"detração\"], \"nao_confundir_com\": [{\"tema_id\": 6737, \"pista\": \"Enunciado centrado em requisitos e forma da peça decisória, como relatório, fundamentação e dispositivo exigidos pelo art. 381 do Código de Processo Penal, indica a Parte 1; quando a questão envolve emendatio ou mutatio libelli, nova definição jurídica do fato, dosimetria ou efeitos da condenação, indica a Parte 2.\"}, {\"tema_id\": 5572, \"pista\": \"Questão genérica sobre conceito, classificação e publicação da sentença, sem tratar da fixação da pena, aponta para o tema amplo Sentença Penal; menção a emendatio, mutatio, regime inicial, detração ou efeitos da condenação desloca a questão para a Parte 2.\"}, {\"tema_id\": 5530, \"pista\": \"Se o enunciado percorre a sequência de atos que antecede o julgamento, como citação, resposta da defesa, audiência de instrução e julgamento e alegações finais em memoriais, indica o procedimento ordinário; se o foco recai no conteúdo do decidido, como absolvição, condenação e pena aplicada, indica a sentença.\"}, {\"tema_id\": 6734, \"pista\": \"Progressão e regressão de regime, remição e demais incidentes da execução indicam a Lei de Execução Penal; a fixação do regime inicial e da pena na sentença condenatória, com base no art. 387 do Código de Processo Penal e no art. 33 do Código Penal, indica a sentença.\"}, {\"tema_id\": 5509, \"pista\": \"Enunciado cujo eixo é o vício do ato e o prejuízo processual, como sentença sem fundamentação ou cerceamento de defesa, indica nulidades; enunciado sobre as hipóteses de absolvição, a nova definição jurídica do fato ou a pena fixada indica a sentença.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 383, \"artigo_final\": 387}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 33, \"artigo_final\": 36}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 42, \"artigo_final\": 42}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 43, \"artigo_final\": 47}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 59, \"artigo_final\": 68}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 69, \"artigo_final\": 71}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 76, \"artigo_final\": 83}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 91, \"artigo_final\": 92}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 96, \"artigo_final\": 99}]}]}",
+      "custo_lista_usd": 0.12827,
+      "prompt_sha256": "4151974dd9f7faa2d50786c7bb870b20a343e79118c274ed8b10d3fbd2fa7f9f",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6738,
+      "termos_distintivos": [
+        "emendatio libelli",
+        "mutatio libelli",
+        "nova definição jurídica do fato",
+        "sentença absolutória",
+        "sentença condenatória",
+        "absolvição imprópria",
+        "medida de segurança",
+        "dosimetria",
+        "circunstâncias judiciais",
+        "pena-base",
+        "regime inicial",
+        "suspensão condicional da pena",
+        "pena restritiva de direitos",
+        "efeitos da condenação",
+        "detração"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6737,
+          "pista": "Enunciado centrado em requisitos e forma da peça decisória, como relatório, fundamentação e dispositivo exigidos pelo art. 381 do Código de Processo Penal, indica a Parte 1; quando a questão envolve emendatio ou mutatio libelli, nova definição jurídica do fato, dosimetria ou efeitos da condenação, indica a Parte 2."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "Questão genérica sobre conceito, classificação e publicação da sentença, sem tratar da fixação da pena, aponta para o tema amplo Sentença Penal; menção a emendatio, mutatio, regime inicial, detração ou efeitos da condenação desloca a questão para a Parte 2."
+        },
+        {
+          "tema_id": 5530,
+          "pista": "Se o enunciado percorre a sequência de atos que antecede o julgamento, como citação, resposta da defesa, audiência de instrução e julgamento e alegações finais em memoriais, indica o procedimento ordinário; se o foco recai no conteúdo do decidido, como absolvição, condenação e pena aplicada, indica a sentença."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Progressão e regressão de regime, remição e demais incidentes da execução indicam a Lei de Execução Penal; a fixação do regime inicial e da pena na sentença condenatória, com base no art. 387 do Código de Processo Penal e no art. 33 do Código Penal, indica a sentença."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Enunciado cujo eixo é o vício do ato e o prejuízo processual, como sentença sem fundamentação ou cerceamento de defesa, indica nulidades; enunciado sobre as hipóteses de absolvição, a nova definição jurídica do fato ou a pena fixada indica a sentença."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 383,
+          "artigo_final": 387
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 33,
+          "artigo_final": 36
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 42,
+          "artigo_final": 42
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 43,
+          "artigo_final": 47
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 59,
+          "artigo_final": 68
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 69,
+          "artigo_final": 71
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 76,
+          "artigo_final": 83
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 91,
+          "artigo_final": 92
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 96,
+          "artigo_final": 99
+        }
+      ]
+    }
+  ]
+}

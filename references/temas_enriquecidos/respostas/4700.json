@@ -1,0 +1,81 @@
+{
+  "tema_id": 4700,
+  "prompt_sha256": "ce1a19a94c5d70659bc0b38a7e3a6b7167a467111ea8615bf24a8730f79154f6",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aee8efdffe8IzbmZSLSzl7wp",
+      "inicio_utc": "2026-12-17T17:34:01+00:00",
+      "segundos": 123.3,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1280,
+        "output": 614,
+        "reasoning": 14080,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4700, \"termos_distintivos\": [\"interceptação telefônica\", \"escuta telefônica\", \"gravação de conversa telefônica\", \"um dos interlocutores\", \"gravação ambiental\", \"comunicações telefônicas\", \"comunicações telemáticas\", \"informática ou telemática\", \"sigilo das comunicações\", \"sem autorização judicial\", \"interceptação ilegal\", \"degravação\", \"autos apartados\"], \"nao_confundir_com\": [{\"tema_id\": 4684, \"pista\": \"Enunciado sobre captação de comunicações telefônicas, de informática ou telemática para prova em investigação criminal, dependente de ordem judicial, pertence à Lei 9.296 de 1996; se o foco é punir agente público que grava ou divulga, sem autorização judicial, comunicação sigilosa de que tem ciência em razão da função, ou outra arbitrariedade de autoridade, o tema é abuso de autoridade.\"}, {\"tema_id\": 4705, \"pista\": \"Se a interceptação aparece apenas como um dos meios de obtenção de prova contra grupo de quatro ou mais pessoas com estrutura ordenada e divisão de tarefas, o tema é organizações criminosas (Lei 12.850 de 2013); a interceptação telefônica cobre requisitos próprios, como indícios razoáveis de autoria e a impossibilidade de produzir a prova por outros meios disponíveis.\"}, {\"tema_id\": 4708, \"pista\": \"Ação controlada, entrega vigiada ou infiltração de agente para flagrar tráfico indica a Lei 11.343 de 2006; quando o enunciado pergunta sobre captação judicial de diálogos e dados como meio de prova, com prazo e renovação previstos na Lei 9.296 de 1996, o tema é interceptação telefônica.\"}, {\"tema_id\": 4699, \"pista\": \"Coleta de datiloscopia, fotografia ou exame de DNA para identificação do investigado (Lei 12.037 de 2009) é identificação criminal; se o enunciado trata da captação de comunicações telefônicas e telemáticas por ordem judicial para prova, é interceptação telefônica.\"}], \"artigos\": [{\"norma_id\": \"lei:9296:1996\", \"artigo_inicial\": 1, \"artigo_final\": 10}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}]}",
+      "custo_lista_usd": 0.06656,
+      "prompt_sha256": "ce1a19a94c5d70659bc0b38a7e3a6b7167a467111ea8615bf24a8730f79154f6",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4700,
+      "termos_distintivos": [
+        "interceptação telefônica",
+        "escuta telefônica",
+        "gravação de conversa telefônica",
+        "um dos interlocutores",
+        "gravação ambiental",
+        "comunicações telefônicas",
+        "comunicações telemáticas",
+        "informática ou telemática",
+        "sigilo das comunicações",
+        "sem autorização judicial",
+        "interceptação ilegal",
+        "degravação",
+        "autos apartados"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4684,
+          "pista": "Enunciado sobre captação de comunicações telefônicas, de informática ou telemática para prova em investigação criminal, dependente de ordem judicial, pertence à Lei 9.296 de 1996; se o foco é punir agente público que grava ou divulga, sem autorização judicial, comunicação sigilosa de que tem ciência em razão da função, ou outra arbitrariedade de autoridade, o tema é abuso de autoridade."
+        },
+        {
+          "tema_id": 4705,
+          "pista": "Se a interceptação aparece apenas como um dos meios de obtenção de prova contra grupo de quatro ou mais pessoas com estrutura ordenada e divisão de tarefas, o tema é organizações criminosas (Lei 12.850 de 2013); a interceptação telefônica cobre requisitos próprios, como indícios razoáveis de autoria e a impossibilidade de produzir a prova por outros meios disponíveis."
+        },
+        {
+          "tema_id": 4708,
+          "pista": "Ação controlada, entrega vigiada ou infiltração de agente para flagrar tráfico indica a Lei 11.343 de 2006; quando o enunciado pergunta sobre captação judicial de diálogos e dados como meio de prova, com prazo e renovação previstos na Lei 9.296 de 1996, o tema é interceptação telefônica."
+        },
+        {
+          "tema_id": 4699,
+          "pista": "Coleta de datiloscopia, fotografia ou exame de DNA para identificação do investigado (Lei 12.037 de 2009) é identificação criminal; se o enunciado trata da captação de comunicações telefônicas e telemáticas por ordem judicial para prova, é interceptação telefônica."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9296:1996",
+          "artigo_inicial": 1,
+          "artigo_final": 10
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    }
+  ]
+}

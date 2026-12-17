@@ -1,0 +1,556 @@
+{
+  "tema_id": 5466,
+  "prompt_sha256": "9a5004a29bf329e13968f3decc3e8c818f87e636350a19914723f57b0cb4a33b",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad38141ffe6GqKMElDdl3kur",
+      "inicio_utc": "2026-12-17T18:03:34+00:00",
+      "segundos": 449.8,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1714,
+        "output": 5088,
+        "reasoning": 50556,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5466, \"termos_distintivos\": [\"ação penal\", \"denúncia\", \"queixa-crime\", \"representação\", \"requisição do Ministro da Justiça\", \"Ministério Público\", \"ofendido\", \"querelante\", \"condição de procedibilidade\", \"legitimidade ativa\", \"titularidade da ação penal\", \"perempção\", \"renúncia\", \"perdão do ofendido\", \"aditamento da queixa\"], \"nao_confundir_com\": [{\"tema_id\": 5498, \"pista\": \"Indica Inquérito Policial o enunciado sobre notitia criminis, diligências investigativas, indiciamento e prazo de conclusão da investigação; indica Ação Penal a pergunta sobre quem pode acusar em juízo, por denúncia ou queixa, e sob que condições de procedibilidade.\"}, {\"tema_id\": 5583, \"pista\": \"Indica Sujeitos do Processo o enunciado que pergunta pelas partes, seus procuradores e assistentes na relação processual; indica Ação Penal o enunciado sobre a iniciativa da acusação e sua titularidade, como a promoção privativa atribuída ao Ministério Público pelo art. 129 da Constituição.\"}, {\"tema_id\": 5509, \"pista\": \"Indica Nulidades o enunciado centrado em vícios processuais, prejuízo e aproveitamento dos atos; indica Ação Penal o enunciado sobre a escolha da peça acusatória, a representação, a decadência e a extinção da ação por renúncia ou perdão.\"}, {\"tema_id\": 5580, \"pista\": \"Indica Sistemas e Princípios Processuais Penais o enunciado sobre princípios gerais do processo, como contraditório, ampla defesa e juiz natural; indica Ação Penal o enunciado sobre obrigatoriedade da denúncia, representação, renúncia e perempção.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 24, \"artigo_final\": 60}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 395, \"artigo_final\": 395}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 129, \"artigo_final\": 129}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 100, \"artigo_final\": 100}]}, {\"tema_id\": 5467, \"termos_distintivos\": [\"condições da ação\", \"interesse de agir\", \"legitimidade das partes\", \"justa causa\", \"possibilidade jurídica do pedido\", \"condição de procedibilidade\", \"indisponibilidade\", \"disponibilidade da ação\", \"carência de ação\", \"ausência de justa causa\"], \"nao_confundir_com\": [{\"tema_id\": 5468, \"pista\": \"Indica Classificação da Ação Penal o enunciado que pede o enquadramento em espécie, como pública incondicionada ou privada; indica Características e Condições o exame de justa causa, interesse de agir e legitimidade como requisitos de exercício da ação.\"}, {\"tema_id\": 5469, \"pista\": \"Indica Princípios da Ação Penal o enunciado sobre obrigatoriedade, oportunidade e indivisibilidade; indica Condições da Ação Penal o enunciado sobre pressupostos de admissibilidade, como a justa causa exigida pelo art. 395 do Código de Processo Penal.\"}, {\"tema_id\": 5472, \"pista\": \"Indica Iniciativa Privada o enunciado sobre a titularidade do ofendido e seus atos de disponibilidade, como renúncia e perdão; indica Condições da Ação Penal o enunciado que discute legitimidade, interesse de agir e justa causa para acusar.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 395, \"artigo_final\": 395}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 24, \"artigo_final\": 24}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 38, \"artigo_final\": 38}]}, {\"tema_id\": 5468, \"termos_distintivos\": [\"espécies de ação penal\", \"classificação da ação penal\", \"ação penal pública\", \"ação penal privada\", \"ação pública incondicionada\", \"ação pública condicionada\", \"privada subsidiária da pública\", \"requisição do Ministro da Justiça\", \"titular da ação penal\", \"interesse tutelado\"], \"nao_confundir_com\": [{\"tema_id\": 5470, \"pista\": \"Indica Incondicionada o enunciado específico da denúncia ministerial que dispensa anuência da vítima; indica Classificação o enunciado que compara as espécies de ação penal e seus critérios de distinção.\"}, {\"tema_id\": 5471, \"pista\": \"Indica Condicionada o enunciado centrado na representação ou na requisição do Ministro da Justiça como pressuposto da denúncia; indica Classificação a pergunta geral sobre quais são as espécies de ação penal.\"}, {\"tema_id\": 5472, \"pista\": \"Indica Iniciativa Privada o enunciado sobre queixa, querelante e extinção da ação por renúncia ou perdão; indica Classificação o enunciado que apenas rotula a ação de um crime segundo o art. 100 do Código Penal.\"}, {\"tema_id\": 5467, \"pista\": \"Indica Condições da Ação Penal o enunciado sobre justa causa, interesse de agir e legitimidade; indica Classificação o enunciado que pergunta a espécie de ação cabível, nos termos dos arts. 24 e seguintes do Código de Processo Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 24, \"artigo_final\": 26}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 29, \"artigo_final\": 30}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 100, \"artigo_final\": 100}]}, {\"tema_id\": 5469, \"termos_distintivos\": [\"obrigatoriedade\", \"princípio da oportunidade\", \"discricionariedade regrada\", \"indisponibilidade\", \"oficialidade\", \"oficiosidade\", \"indivisibilidade\", \"temperamentos da obrigatoriedade\", \"titularidade do Ministério Público\", \"transação penal\"], \"nao_confundir_com\": [{\"tema_id\": 5580, \"pista\": \"Indica Sistemas e Princípios Processuais Penais o enunciado sobre princípios gerais do processo, como contraditório, ampla defesa e presunção de inocência; indica Princípios da Ação Penal o enunciado sobre obrigatoriedade, oportunidade e indivisibilidade do direito de acusar.\"}, {\"tema_id\": 5467, \"pista\": \"Indica Condições da Ação Penal o enunciado sobre justa causa, interesse de agir e legitimidade; indica Princípios o enunciado sobre se o titular deve ou pode exercer a ação, como no debate sobre transação penal.\"}, {\"tema_id\": 5468, \"pista\": \"Indica Classificação o enunciado que rotula a ação em espécie; indica Princípios o enunciado sobre diretrizes que regem o titular da acusação, como oficialidade e indisponibilidade.\"}, {\"tema_id\": 5470, \"pista\": \"Indica Incondicionada o enunciado concreto sobre a denúncia sem representação nem requisição; indica Princípios o enunciado sobre o dever de denunciar e seus abrandamentos, como o arquivamento judicial do art. 28 do Código de Processo Penal.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 129, \"artigo_final\": 129}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 24, \"artigo_final\": 24}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 28, \"artigo_final\": 28}, {\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 76, \"artigo_final\": 76}]}, {\"tema_id\": 5470, \"termos_distintivos\": [\"ação penal pública incondicionada\", \"denúncia\", \"órgão do Ministério Público\", \"titular exclusivo da ação penal\", \"independe de representação\", \"ofendido\", \"promotor de justiça\", \"Procurador-Geral de Justiça\", \"oferta da denúncia\", \"promoção da ação penal\"], \"nao_confundir_com\": [{\"tema_id\": 5471, \"pista\": \"Indica Condicionada o enunciado que exige representação do ofendido ou requisição do Ministro da Justiça antes da denúncia; indica Incondicionada o enunciado em que o Ministério Público pode denunciar de imediato, sem condição de procedibilidade.\"}, {\"tema_id\": 5472, \"pista\": \"Indica Iniciativa Privada o enunciado com queixa, querelante, renúncia e perdão; indica Incondicionada o enunciado da denúncia como promoção privativa do Ministério Público.\"}, {\"tema_id\": 5473, \"pista\": \"Indica Denúncia o enunciado sobre a forma, os requisitos e os vícios da peça; indica Incondicionada o enunciado sobre a espécie de ação e a titularidade da acusação.\"}, {\"tema_id\": 5468, \"pista\": \"Indica Classificação o enunciado que enumera as espécies de ação penal; indica Incondicionada o enunciado sobre a atuação ministerial em si, sem representação nem requisição.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 24, \"artigo_final\": 24}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 100, \"artigo_final\": 100}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 129, \"artigo_final\": 129}]}, {\"tema_id\": 5471, \"termos_distintivos\": [\"representação\", \"requisição do Ministro da Justiça\", \"condição de procedibilidade\", \"decadência\", \"ofendido\", \"vítima\", \"representante legal\", \"retratação da representação\", \"ação penal pública condicionada\", \"autoridade policial\"], \"nao_confundir_com\": [{\"tema_id\": 5470, \"pista\": \"Indica Incondicionada o enunciado em que a denúncia prescinde de qualquer manifestação da vítima; indica Condicionada a exigência prévia de representação, dirigida à autoridade policial ou ao Ministério Público, ou de requisição do Ministro da Justiça.\"}, {\"tema_id\": 5472, \"pista\": \"Indica Iniciativa Privada o enunciado em que o ofendido é o titular da acusação por queixa, com renúncia e perdão; indica Condicionada o enunciado em que a representação apenas habilita o Ministério Público a denunciar.\"}, {\"tema_id\": 5474, \"pista\": \"Indica Queixa-Crime o enunciado sobre a peça inaugural da ação privada, com procuração e querelante; indica Condicionada o enunciado sobre a representação como condição de procedibilidade da ação pública, sujeita à decadência.\"}, {\"tema_id\": 5467, \"pista\": \"Indica Condições da Ação Penal o enunciado genérico sobre justa causa e interesse de agir; indica Condicionada o enunciado que pergunta se, sem a representação, a denúncia deve ser rejeitada.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 24, \"artigo_final\": 24}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 38, \"artigo_final\": 39}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 38, \"artigo_final\": 38}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 145, \"artigo_final\": 145}]}, {\"tema_id\": 5472, \"termos_distintivos\": [\"ação penal privada\", \"ação penal privada subsidiária\", \"querelante\", \"querelado\", \"renúncia\", \"perdão do ofendido\", \"perempção\", \"decadência\", \"ofendido\", \"morte do ofendido\", \"titularidade do ofendido\"], \"nao_confundir_com\": [{\"tema_id\": 5474, \"pista\": \"Indica Queixa-Crime o enunciado sobre a forma, os requisitos e o aditamento da peça inicial; indica Iniciativa Privada o enunciado sobre a titularidade do ofendido, a subsidiária da pública e a extinção da ação por renúncia, perdão ou perempção.\"}, {\"tema_id\": 5470, \"pista\": \"Indica Incondicionada o enunciado da denúncia ministerial sem anuência da vítima; indica Iniciativa Privada o enunciado da queixa do ofendido e de seus sucessores.\"}, {\"tema_id\": 5471, \"pista\": \"Indica Condicionada o enunciado em que a representação apenas viabiliza a denúncia do Ministério Público; indica Iniciativa Privada o enunciado em que o próprio ofendido exerce a acusação em juízo.\"}, {\"tema_id\": 5467, \"pista\": \"Indica Condições da Ação Penal o enunciado sobre requisitos genéricos de exercício da ação; indica Iniciativa Privada o enunciado sobre a disponibilidade da ação pelo querelante, com renúncia e perdão.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 29, \"artigo_final\": 33}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 49, \"artigo_final\": 58}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 60, \"artigo_final\": 60}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 104, \"artigo_final\": 106}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 100, \"artigo_final\": 100}]}, {\"tema_id\": 5473, \"termos_distintivos\": [\"denúncia\", \"oferecimento da denúncia\", \"peça acusatória\", \"Ministério Público\", \"exposição do fato criminoso\", \"classificação do crime\", \"rol de testemunhas\", \"denúncia inepta\", \"rejeição da denúncia\", \"denúncia substitutiva\", \"denúncia genérica\", \"aditamento\"], \"nao_confundir_com\": [{\"tema_id\": 5474, \"pista\": \"Indica Queixa-Crime o enunciado em que a peça é do ofendido ou de seu procurador, com querelado e procuração; indica Denúncia o enunciado da peça ministerial, com exposição do fato e rol de testemunhas.\"}, {\"tema_id\": 5470, \"pista\": \"Indica Incondicionada o enunciado sobre a espécie e a titularidade da ação; indica Denúncia o enunciado sobre o conteúdo e a rejeição da peça acusatória, exigida pelo art. 41 do Código de Processo Penal.\"}, {\"tema_id\": 5471, \"pista\": \"Indica Condicionada o enunciado centrado na representação ou na requisição como pressuposto; indica Denúncia o enunciado centrado na peça e em seus vícios, como a denúncia genérica.\"}, {\"tema_id\": 5509, \"pista\": \"Indica Nulidades o enunciado sobre defeitos do processo, prejuízo e regeneração dos atos; indica Denúncia o enunciado sobre a inépcia e a rejeição da peça inicial pelo art. 395 do Código de Processo Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 41, \"artigo_final\": 41}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 395, \"artigo_final\": 395}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 24, \"artigo_final\": 24}]}, {\"tema_id\": 5474, \"termos_distintivos\": [\"queixa-crime\", \"queixa\", \"querelante\", \"querelado\", \"procuração com poderes especiais\", \"ofendido\", \"aditamento da queixa\", \"queixa inepta\", \"rejeição da queixa\"], \"nao_confundir_com\": [{\"tema_id\": 5473, \"pista\": \"Indica Denúncia o enunciado da peça acusatória do Ministério Público; indica Queixa-Crime o enunciado da peça do ofendido, que exige procuração com poderes especiais e menção ao fato criminoso.\"}, {\"tema_id\": 5472, \"pista\": \"Indica Iniciativa Privada o enunciado sobre a titularidade da ação e sua extinção por renúncia, perdão ou perempção; indica Queixa-Crime o enunciado sobre a forma, os requisitos e o aditamento da peça.\"}, {\"tema_id\": 5471, \"pista\": \"Indica Condicionada o enunciado em que a representação apenas autoriza a denúncia; indica Queixa-Crime o enunciado em que a iniciativa é do próprio ofendido como querelante.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 41, \"artigo_final\": 41}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 44, \"artigo_final\": 44}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 395, \"artigo_final\": 395}]}, {\"tema_id\": 5475, \"termos_distintivos\": [\"ação civil ex delicto\", \"reparação do dano\", \"sentença penal condenatória\", \"execução no juízo cível\", \"independência das esferas\", \"absolvição\", \"indenização\", \"título executivo\", \"vítima\", \"obrigação de indenizar\", \"coisa julgada penal\", \"eficácia civil da sentença\"], \"nao_confundir_com\": [{\"tema_id\": 5572, \"pista\": \"Indica Sentença Penal o enunciado sobre a estrutura, a classificação e a dosimetria da decisão condenatória ou absolutória; indica Ação Civil Ex Delicto o enunciado sobre o uso da condenação como título para a vítima obter reparação no juízo cível.\"}, {\"tema_id\": 5583, \"pista\": \"Indica Sujeitos do Processo o enunciado sobre a vítima habilitada como assistente de acusação dentro do processo penal; indica Ação Civil Ex Delicto o enunciado sobre a vítima que pleiteia indenização em razão do crime, regida pelos arts. 63 e seguintes do Código de Processo Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 63, \"artigo_final\": 70}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 387, \"artigo_final\": 387}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 91, \"artigo_final\": 91}, {\"norma_id\": \"lei:10406:2002\", \"artigo_inicial\": 935, \"artigo_final\": 935}]}]}",
+      "custo_lista_usd": 0.24735,
+      "prompt_sha256": "9a5004a29bf329e13968f3decc3e8c818f87e636350a19914723f57b0cb4a33b",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5466,
+      "termos_distintivos": [
+        "ação penal",
+        "denúncia",
+        "queixa-crime",
+        "representação",
+        "requisição do Ministro da Justiça",
+        "Ministério Público",
+        "ofendido",
+        "querelante",
+        "condição de procedibilidade",
+        "legitimidade ativa",
+        "titularidade da ação penal",
+        "perempção",
+        "renúncia",
+        "perdão do ofendido",
+        "aditamento da queixa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5498,
+          "pista": "Indica Inquérito Policial o enunciado sobre notitia criminis, diligências investigativas, indiciamento e prazo de conclusão da investigação; indica Ação Penal a pergunta sobre quem pode acusar em juízo, por denúncia ou queixa, e sob que condições de procedibilidade."
+        },
+        {
+          "tema_id": 5583,
+          "pista": "Indica Sujeitos do Processo o enunciado que pergunta pelas partes, seus procuradores e assistentes na relação processual; indica Ação Penal o enunciado sobre a iniciativa da acusação e sua titularidade, como a promoção privativa atribuída ao Ministério Público pelo art. 129 da Constituição."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Indica Nulidades o enunciado centrado em vícios processuais, prejuízo e aproveitamento dos atos; indica Ação Penal o enunciado sobre a escolha da peça acusatória, a representação, a decadência e a extinção da ação por renúncia ou perdão."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Indica Sistemas e Princípios Processuais Penais o enunciado sobre princípios gerais do processo, como contraditório, ampla defesa e juiz natural; indica Ação Penal o enunciado sobre obrigatoriedade da denúncia, representação, renúncia e perempção."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 24,
+          "artigo_final": 60
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 395,
+          "artigo_final": 395
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 129,
+          "artigo_final": 129
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 100,
+          "artigo_final": 100
+        }
+      ]
+    },
+    {
+      "tema_id": 5467,
+      "termos_distintivos": [
+        "condições da ação",
+        "interesse de agir",
+        "legitimidade das partes",
+        "justa causa",
+        "possibilidade jurídica do pedido",
+        "condição de procedibilidade",
+        "indisponibilidade",
+        "disponibilidade da ação",
+        "carência de ação",
+        "ausência de justa causa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5468,
+          "pista": "Indica Classificação da Ação Penal o enunciado que pede o enquadramento em espécie, como pública incondicionada ou privada; indica Características e Condições o exame de justa causa, interesse de agir e legitimidade como requisitos de exercício da ação."
+        },
+        {
+          "tema_id": 5469,
+          "pista": "Indica Princípios da Ação Penal o enunciado sobre obrigatoriedade, oportunidade e indivisibilidade; indica Condições da Ação Penal o enunciado sobre pressupostos de admissibilidade, como a justa causa exigida pelo art. 395 do Código de Processo Penal."
+        },
+        {
+          "tema_id": 5472,
+          "pista": "Indica Iniciativa Privada o enunciado sobre a titularidade do ofendido e seus atos de disponibilidade, como renúncia e perdão; indica Condições da Ação Penal o enunciado que discute legitimidade, interesse de agir e justa causa para acusar."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 395,
+          "artigo_final": 395
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 24,
+          "artigo_final": 24
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 38,
+          "artigo_final": 38
+        }
+      ]
+    },
+    {
+      "tema_id": 5468,
+      "termos_distintivos": [
+        "espécies de ação penal",
+        "classificação da ação penal",
+        "ação penal pública",
+        "ação penal privada",
+        "ação pública incondicionada",
+        "ação pública condicionada",
+        "privada subsidiária da pública",
+        "requisição do Ministro da Justiça",
+        "titular da ação penal",
+        "interesse tutelado"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5470,
+          "pista": "Indica Incondicionada o enunciado específico da denúncia ministerial que dispensa anuência da vítima; indica Classificação o enunciado que compara as espécies de ação penal e seus critérios de distinção."
+        },
+        {
+          "tema_id": 5471,
+          "pista": "Indica Condicionada o enunciado centrado na representação ou na requisição do Ministro da Justiça como pressuposto da denúncia; indica Classificação a pergunta geral sobre quais são as espécies de ação penal."
+        },
+        {
+          "tema_id": 5472,
+          "pista": "Indica Iniciativa Privada o enunciado sobre queixa, querelante e extinção da ação por renúncia ou perdão; indica Classificação o enunciado que apenas rotula a ação de um crime segundo o art. 100 do Código Penal."
+        },
+        {
+          "tema_id": 5467,
+          "pista": "Indica Condições da Ação Penal o enunciado sobre justa causa, interesse de agir e legitimidade; indica Classificação o enunciado que pergunta a espécie de ação cabível, nos termos dos arts. 24 e seguintes do Código de Processo Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 24,
+          "artigo_final": 26
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 29,
+          "artigo_final": 30
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 100,
+          "artigo_final": 100
+        }
+      ]
+    },
+    {
+      "tema_id": 5469,
+      "termos_distintivos": [
+        "obrigatoriedade",
+        "princípio da oportunidade",
+        "discricionariedade regrada",
+        "indisponibilidade",
+        "oficialidade",
+        "oficiosidade",
+        "indivisibilidade",
+        "temperamentos da obrigatoriedade",
+        "titularidade do Ministério Público",
+        "transação penal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5580,
+          "pista": "Indica Sistemas e Princípios Processuais Penais o enunciado sobre princípios gerais do processo, como contraditório, ampla defesa e presunção de inocência; indica Princípios da Ação Penal o enunciado sobre obrigatoriedade, oportunidade e indivisibilidade do direito de acusar."
+        },
+        {
+          "tema_id": 5467,
+          "pista": "Indica Condições da Ação Penal o enunciado sobre justa causa, interesse de agir e legitimidade; indica Princípios o enunciado sobre se o titular deve ou pode exercer a ação, como no debate sobre transação penal."
+        },
+        {
+          "tema_id": 5468,
+          "pista": "Indica Classificação o enunciado que rotula a ação em espécie; indica Princípios o enunciado sobre diretrizes que regem o titular da acusação, como oficialidade e indisponibilidade."
+        },
+        {
+          "tema_id": 5470,
+          "pista": "Indica Incondicionada o enunciado concreto sobre a denúncia sem representação nem requisição; indica Princípios o enunciado sobre o dever de denunciar e seus abrandamentos, como o arquivamento judicial do art. 28 do Código de Processo Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 129,
+          "artigo_final": 129
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 24,
+          "artigo_final": 24
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 28,
+          "artigo_final": 28
+        },
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 76,
+          "artigo_final": 76
+        }
+      ]
+    },
+    {
+      "tema_id": 5470,
+      "termos_distintivos": [
+        "ação penal pública incondicionada",
+        "denúncia",
+        "órgão do Ministério Público",
+        "titular exclusivo da ação penal",
+        "independe de representação",
+        "ofendido",
+        "promotor de justiça",
+        "Procurador-Geral de Justiça",
+        "oferta da denúncia",
+        "promoção da ação penal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5471,
+          "pista": "Indica Condicionada o enunciado que exige representação do ofendido ou requisição do Ministro da Justiça antes da denúncia; indica Incondicionada o enunciado em que o Ministério Público pode denunciar de imediato, sem condição de procedibilidade."
+        },
+        {
+          "tema_id": 5472,
+          "pista": "Indica Iniciativa Privada o enunciado com queixa, querelante, renúncia e perdão; indica Incondicionada o enunciado da denúncia como promoção privativa do Ministério Público."
+        },
+        {
+          "tema_id": 5473,
+          "pista": "Indica Denúncia o enunciado sobre a forma, os requisitos e os vícios da peça; indica Incondicionada o enunciado sobre a espécie de ação e a titularidade da acusação."
+        },
+        {
+          "tema_id": 5468,
+          "pista": "Indica Classificação o enunciado que enumera as espécies de ação penal; indica Incondicionada o enunciado sobre a atuação ministerial em si, sem representação nem requisição."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 24,
+          "artigo_final": 24
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 100,
+          "artigo_final": 100
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 129,
+          "artigo_final": 129
+        }
+      ]
+    },
+    {
+      "tema_id": 5471,
+      "termos_distintivos": [
+        "representação",
+        "requisição do Ministro da Justiça",
+        "condição de procedibilidade",
+        "decadência",
+        "ofendido",
+        "vítima",
+        "representante legal",
+        "retratação da representação",
+        "ação penal pública condicionada",
+        "autoridade policial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5470,
+          "pista": "Indica Incondicionada o enunciado em que a denúncia prescinde de qualquer manifestação da vítima; indica Condicionada a exigência prévia de representação, dirigida à autoridade policial ou ao Ministério Público, ou de requisição do Ministro da Justiça."
+        },
+        {
+          "tema_id": 5472,
+          "pista": "Indica Iniciativa Privada o enunciado em que o ofendido é o titular da acusação por queixa, com renúncia e perdão; indica Condicionada o enunciado em que a representação apenas habilita o Ministério Público a denunciar."
+        },
+        {
+          "tema_id": 5474,
+          "pista": "Indica Queixa-Crime o enunciado sobre a peça inaugural da ação privada, com procuração e querelante; indica Condicionada o enunciado sobre a representação como condição de procedibilidade da ação pública, sujeita à decadência."
+        },
+        {
+          "tema_id": 5467,
+          "pista": "Indica Condições da Ação Penal o enunciado genérico sobre justa causa e interesse de agir; indica Condicionada o enunciado que pergunta se, sem a representação, a denúncia deve ser rejeitada."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 24,
+          "artigo_final": 24
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 38,
+          "artigo_final": 39
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 38,
+          "artigo_final": 38
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 145,
+          "artigo_final": 145
+        }
+      ]
+    },
+    {
+      "tema_id": 5472,
+      "termos_distintivos": [
+        "ação penal privada",
+        "ação penal privada subsidiária",
+        "querelante",
+        "querelado",
+        "renúncia",
+        "perdão do ofendido",
+        "perempção",
+        "decadência",
+        "ofendido",
+        "morte do ofendido",
+        "titularidade do ofendido"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5474,
+          "pista": "Indica Queixa-Crime o enunciado sobre a forma, os requisitos e o aditamento da peça inicial; indica Iniciativa Privada o enunciado sobre a titularidade do ofendido, a subsidiária da pública e a extinção da ação por renúncia, perdão ou perempção."
+        },
+        {
+          "tema_id": 5470,
+          "pista": "Indica Incondicionada o enunciado da denúncia ministerial sem anuência da vítima; indica Iniciativa Privada o enunciado da queixa do ofendido e de seus sucessores."
+        },
+        {
+          "tema_id": 5471,
+          "pista": "Indica Condicionada o enunciado em que a representação apenas viabiliza a denúncia do Ministério Público; indica Iniciativa Privada o enunciado em que o próprio ofendido exerce a acusação em juízo."
+        },
+        {
+          "tema_id": 5467,
+          "pista": "Indica Condições da Ação Penal o enunciado sobre requisitos genéricos de exercício da ação; indica Iniciativa Privada o enunciado sobre a disponibilidade da ação pelo querelante, com renúncia e perdão."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 29,
+          "artigo_final": 33
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 49,
+          "artigo_final": 58
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 60,
+          "artigo_final": 60
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 104,
+          "artigo_final": 106
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 100,
+          "artigo_final": 100
+        }
+      ]
+    },
+    {
+      "tema_id": 5473,
+      "termos_distintivos": [
+        "denúncia",
+        "oferecimento da denúncia",
+        "peça acusatória",
+        "Ministério Público",
+        "exposição do fato criminoso",
+        "classificação do crime",
+        "rol de testemunhas",
+        "denúncia inepta",
+        "rejeição da denúncia",
+        "denúncia substitutiva",
+        "denúncia genérica",
+        "aditamento"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5474,
+          "pista": "Indica Queixa-Crime o enunciado em que a peça é do ofendido ou de seu procurador, com querelado e procuração; indica Denúncia o enunciado da peça ministerial, com exposição do fato e rol de testemunhas."
+        },
+        {
+          "tema_id": 5470,
+          "pista": "Indica Incondicionada o enunciado sobre a espécie e a titularidade da ação; indica Denúncia o enunciado sobre o conteúdo e a rejeição da peça acusatória, exigida pelo art. 41 do Código de Processo Penal."
+        },
+        {
+          "tema_id": 5471,
+          "pista": "Indica Condicionada o enunciado centrado na representação ou na requisição como pressuposto; indica Denúncia o enunciado centrado na peça e em seus vícios, como a denúncia genérica."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Indica Nulidades o enunciado sobre defeitos do processo, prejuízo e regeneração dos atos; indica Denúncia o enunciado sobre a inépcia e a rejeição da peça inicial pelo art. 395 do Código de Processo Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 41,
+          "artigo_final": 41
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 395,
+          "artigo_final": 395
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 24,
+          "artigo_final": 24
+        }
+      ]
+    },
+    {
+      "tema_id": 5474,
+      "termos_distintivos": [
+        "queixa-crime",
+        "queixa",
+        "querelante",
+        "querelado",
+        "procuração com poderes especiais",
+        "ofendido",
+        "aditamento da queixa",
+        "queixa inepta",
+        "rejeição da queixa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5473,
+          "pista": "Indica Denúncia o enunciado da peça acusatória do Ministério Público; indica Queixa-Crime o enunciado da peça do ofendido, que exige procuração com poderes especiais e menção ao fato criminoso."
+        },
+        {
+          "tema_id": 5472,
+          "pista": "Indica Iniciativa Privada o enunciado sobre a titularidade da ação e sua extinção por renúncia, perdão ou perempção; indica Queixa-Crime o enunciado sobre a forma, os requisitos e o aditamento da peça."
+        },
+        {
+          "tema_id": 5471,
+          "pista": "Indica Condicionada o enunciado em que a representação apenas autoriza a denúncia; indica Queixa-Crime o enunciado em que a iniciativa é do próprio ofendido como querelante."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 41,
+          "artigo_final": 41
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 44,
+          "artigo_final": 44
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 395,
+          "artigo_final": 395
+        }
+      ]
+    },
+    {
+      "tema_id": 5475,
+      "termos_distintivos": [
+        "ação civil ex delicto",
+        "reparação do dano",
+        "sentença penal condenatória",
+        "execução no juízo cível",
+        "independência das esferas",
+        "absolvição",
+        "indenização",
+        "título executivo",
+        "vítima",
+        "obrigação de indenizar",
+        "coisa julgada penal",
+        "eficácia civil da sentença"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5572,
+          "pista": "Indica Sentença Penal o enunciado sobre a estrutura, a classificação e a dosimetria da decisão condenatória ou absolutória; indica Ação Civil Ex Delicto o enunciado sobre o uso da condenação como título para a vítima obter reparação no juízo cível."
+        },
+        {
+          "tema_id": 5583,
+          "pista": "Indica Sujeitos do Processo o enunciado sobre a vítima habilitada como assistente de acusação dentro do processo penal; indica Ação Civil Ex Delicto o enunciado sobre a vítima que pleiteia indenização em razão do crime, regida pelos arts. 63 e seguintes do Código de Processo Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 63,
+          "artigo_final": 70
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 387,
+          "artigo_final": 387
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 91,
+          "artigo_final": 91
+        },
+        {
+          "norma_id": "lei:10406:2002",
+          "artigo_inicial": 935,
+          "artigo_final": 935
+        }
+      ]
+    }
+  ]
+}

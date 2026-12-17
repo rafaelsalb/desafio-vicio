@@ -1,0 +1,534 @@
+{
+  "tema_id": 5157,
+  "prompt_sha256": "6f49fa457d1cf09319817c3b97f829b0659a4326b68a868e66038aae42b145c3",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae2321affe1yKgIfW7r4hs69",
+      "inicio_utc": "2026-12-17T17:47:32+00:00",
+      "segundos": 407.6,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1805,
+        "output": 4995,
+        "reasoning": 47838,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5157, \"termos_distintivos\": [\"patrimônio\", \"furto\", \"roubo\", \"extorsão\", \"estelionato\", \"apropriação indébita\", \"receptação\", \"usurpação\", \"dano\", \"subtrair\", \"coisa alheia\", \"vantagem ilícita\", \"prejuízo alheio\", \"latrocínio\"], \"nao_confundir_com\": [{\"tema_id\": 5116, \"pista\": \"Enunciado cujo núcleo é a perda de coisa ou dinheiro por particular (subtrair, extorquir, apropriar-se, fraudar) indica este tema; se o núcleo é forjar, alterar ou usar como verdadeiro documento, moeda ou selo, é crime contra a fé pública, ainda que sirva de meio ao golpe.\"}, {\"tema_id\": 5087, \"pista\": \"Se quem lesa o patrimônio é particular contra coisa particular, é este tema; se o agente é funcionário público e a coisa é pública ou está sob sua guarda funcional, a figura migra para a administração pública, como o peculato do art. 312 do Código Penal.\"}, {\"tema_id\": 5149, \"pista\": \"A morte ligada à subtração configura latrocínio (roubo qualificado pelo resultado), que pertence a este título; homicídio dissociado de finalidade patrimonial é crime contra a vida.\"}, {\"tema_id\": 5128, \"pista\": \"Sequestrar para obter resgate ou vantagem econômica é extorsão mediante sequestro, crime patrimonial deste título; cárcere privado e constrangimento ilegal sem fim econômico pertencem à liberdade pessoal.\"}, {\"tema_id\": 6723, \"pista\": \"Adquirir, receber ou ocultar a própria coisa material produto de crime é receptação, deste título; ocultar ou dissimular a origem de valores ilícitos para devolvê-los ao circuito econômico é lavagem de dinheiro da Lei 9.613/1998.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 155, \"artigo_final\": 183}]}, {\"tema_id\": 5158, \"termos_distintivos\": [\"isenção de pena\", \"escusa absolutória\", \"imunidade absoluta\", \"imunidade relativa\", \"cônjuge\", \"sociedade conjugal\", \"ascendente\", \"descendente\", \"colateral\", \"queixa\", \"representação\"], \"nao_confundir_com\": [{\"tema_id\": 5063, \"pista\": \"Se a dúvida é a natureza da ação penal de crime patrimonial praticado contra cônjuge ou parente (queixa ou representação), valem as regras especiais das disposições gerais do título, não a teoria geral da ação penal.\"}, {\"tema_id\": 6722, \"pista\": \"Se o enunciado cuida de tipos próprios do Estatuto do Idoso (abandono, maus-tratos), é aquele tema; a idade igual ou superior a sessenta anos só comparece aqui para afastar a isenção de pena de crime patrimonial entre parentes.\"}, {\"tema_id\": 5191, \"pista\": \"A isenção de pena por crime contra o patrimônio de cônjuge ou parente próximo é escusa absolutória destas disposições gerais; se a pergunta é sobre extinção da punibilidade em geral (morte, prescrição, decadência), é punibilidade.\"}, {\"tema_id\": 5159, \"pista\": \"Se o enunciado pede tipificar a subtração e suas qualificadoras, é furto; se usa o parentesco entre autor e vítima para perguntar isenção de pena ou legitimidade da queixa, são as disposições gerais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 181, \"artigo_final\": 183}]}, {\"tema_id\": 5159, \"termos_distintivos\": [\"furto\", \"subtrair\", \"coisa alheia móvel\", \"escalada\", \"rompimento de obstáculo\", \"chave falsa\", \"repouso noturno\", \"pequeno valor\", \"furto de uso\", \"furto de coisa comum\", \"princípio da insignificância\"], \"nao_confundir_com\": [{\"tema_id\": 5160, \"pista\": \"Subtração executada sem violência nem grave ameaça à pessoa indica furto; a violência ou ameaça para vencer a resistência converte o fato em roubo.\"}, {\"tema_id\": 5165, \"pista\": \"No furto a coisa sai da esfera da vítima contra a sua vontade; se ela chegou licitamente às mãos do agente, que depois a toma para si, é apropriação indébita.\"}, {\"tema_id\": 5166, \"pista\": \"Se a vítima entrega a coisa porque foi ludibriada por artifício ou ardil, é estelionato; se o agente age ocultamente, sem enganá-la para obter a entrega, é furto, ainda que com fraude para facilitar a subtração.\"}, {\"tema_id\": 5163, \"pista\": \"Furto pressupõe coisa móvel; enunciado envolvendo limites de terra, marcos ou águas alheias indica usurpação, que recai sobre bens imóveis.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 155, \"artigo_final\": 156}]}, {\"tema_id\": 5160, \"termos_distintivos\": [\"roubo\", \"grave ameaça\", \"violência à pessoa\", \"latrocínio\", \"roubo impróprio\", \"arma de fogo\", \"violência física\", \"logo depois de subtraída a coisa\"], \"nao_confundir_com\": [{\"tema_id\": 5159, \"pista\": \"A violência ou grave ameaça contra a pessoa para subtrair indica roubo e afasta o furto.\"}, {\"tema_id\": 5161, \"pista\": \"No roubo o agente se apodera da coisa vencendo a resistência pela força; na extorsão a vítima é constrangida a satisfazer uma exigência, entregando ou fazendo algo, para que o agente obtenha vantagem.\"}, {\"tema_id\": 5149, \"pista\": \"A morte decorrente da subtração é latrocínio, roubo qualificado pelo resultado, tema deste título; homicídio sem conexão patrimonial é crime contra a vida.\"}, {\"tema_id\": 5066, \"pista\": \"Se o enunciado descreve a subtração mediante violência e pede a tipificação do crime, é roubo; se o foco é o regime de acumulação de penas ou crime único entre infrações em abstrato, é concurso de crimes.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 157, \"artigo_final\": 157}]}, {\"tema_id\": 5161, \"termos_distintivos\": [\"extorsão\", \"constranger\", \"grave ameaça\", \"vantagem econômica\", \"extorsão mediante sequestro\", \"sequestro\", \"resgate\", \"libertação da vítima\", \"vis compulsiva\"], \"nao_confundir_com\": [{\"tema_id\": 5160, \"pista\": \"Se a vítima, constrangida por violência ou grave ameaça, entrega a coisa ou pratica conduta exigida pelo agente, é extorsão; a subtração direta e imediata com violência é roubo.\"}, {\"tema_id\": 5128, \"pista\": \"O sequestro com o intuito de obter vantagem econômica (resgate) é extorsão mediante sequestro, contra o patrimônio; privar a liberdade sem essa finalidade patrimonial é cárcere privado, contra a liberdade pessoal.\"}, {\"tema_id\": 5166, \"pista\": \"Vantagem obtida mediante constrangimento violento à pessoa é extorsão; vantagem obtida por fraude que induz a vítima em erro é estelionato.\"}, {\"tema_id\": 5149, \"pista\": \"O resultado morte no sequestro extorsivo qualifica a extorsão mediante sequestro, deste título; o homicídio sem fim econômico é crime contra a vida.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 158, \"artigo_final\": 159}]}, {\"tema_id\": 5162, \"termos_distintivos\": [\"esbulho possessório\", \"esbulho imobiliário\", \"invadir\", \"terreno alheio\", \"edifício alheio\", \"tomada da posse\", \"fim de esbulho\", \"grave ameaça\", \"imissão na posse\"], \"nao_confundir_com\": [{\"tema_id\": 5163, \"pista\": \"Invadir terreno ou edifício alheio, com violência, grave ameaça ou em grupo, para fim de esbulho possessório, indica este tema; alterar limites, deslocar marcos ou represar e desviar águas alheias é usurpação em sentido estrito.\"}, {\"tema_id\": 5164, \"pista\": \"Se o agente destrói ou inutiliza a coisa alheia, é dano; se entra e desaloja o possuidor para tomar a posse, é esbulho.\"}, {\"tema_id\": 5079, \"pista\": \"Retomar pela força bem que o agente considera seu, em vez de recorrer à justiça, é exercício arbitrário das próprias razões, crime contra a administração da justiça; o esbulho imobiliário visa terreno ou edifício de outrem.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 161, \"artigo_final\": 161}]}, {\"tema_id\": 5163, \"termos_distintivos\": [\"usurpação\", \"alteração de limites\", \"limite de terra\", \"marcos\", \"usurpação de águas\", \"desvio de águas\", \"represamento\", \"águas alheias\", \"propriedade alheia\"], \"nao_confundir_com\": [{\"tema_id\": 5162, \"pista\": \"Alterar ou deslocar limites, suprimir marcos e desviar ou represar águas alheias indica usurpação; a invasão com violência ou grave ameaça de terreno ou edifício para tomar a posse é o esbulho imobiliário.\"}, {\"tema_id\": 5164, \"pista\": \"Destruir, inutilizar ou deteriorar coisa alheia é dano; mover limites, marcos ou águas para ampliar o próprio imóvel ou aproveitar-se do uso é usurpação.\"}, {\"tema_id\": 5159, \"pista\": \"O furto só recai sobre coisa móvel; enunciados sobre terra, limites, marcos ou águas apontam a usurpação, que tem por objeto bens imóveis.\"}, {\"tema_id\": 5125, \"pista\": \"Desviar ou represar águas alheias em proveito próprio é usurpação; provocar inundação que expõe a perigo comum pessoas ou bens é crime contra a incolumidade pública.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 161, \"artigo_final\": 162}]}, {\"tema_id\": 5164, \"termos_distintivos\": [\"dano\", \"destruir\", \"inutilizar\", \"deteriorar\", \"coisa alheia\", \"dano simples\", \"dano culposo\", \"dano qualificado\", \"motivo egoístico\"], \"nao_confundir_com\": [{\"tema_id\": 5159, \"pista\": \"Se o agente subtrai a coisa para si, é furto; se sua finalidade é destruir, inutilizar ou deteriorar, é dano.\"}, {\"tema_id\": 5125, \"pista\": \"Destruir bem determinado, sem expor perigo comum, é dano; incêndio, inundação ou explosão que põe em risco número indeterminado de pessoas é crime de perigo comum contra a incolumidade pública.\"}, {\"tema_id\": 5162, \"pista\": \"Se o fato é invadir e tomar a posse de terreno ou edifício alheio, é esbulho; destruir ou inutilizar a coisa alheia é dano.\"}, {\"tema_id\": 6717, \"pista\": \"Se o enunciado cuida de coisa particular (veículo, móvel, instalação), é dano do Código Penal; agressões à fauna, à flora e ao patrimônio natural pertencem aos crimes ambientais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 163, \"artigo_final\": 166}]}, {\"tema_id\": 5165, \"termos_distintivos\": [\"apropriação indébita\", \"apropriar-se\", \"título não translativo de propriedade\", \"apropriação de coisa havida por erro\", \"caso fortuito\", \"força da maior\", \"contribuições previdenciárias\", \"negativa de restituição\", \"apropriação indébita previdenciária\"], \"nao_confundir_com\": [{\"tema_id\": 5159, \"pista\": \"Se a coisa foi tomada sem qualquer entrega pela vítima, é furto; na apropriação indébita a coisa chegou licitamente ao agente, que depois dela se apropriou.\"}, {\"tema_id\": 5166, \"pista\": \"Se o engano provocado pelo agente foi essencial para que a vítima entregasse a coisa, é estelionato; se a entrega foi legítima e o dolo de apropriar-se surgiu depois, é apropriação indébita.\"}, {\"tema_id\": 5087, \"pista\": \"Funcionário público que se apropria de dinheiro ou bem público sob sua guarda comete peculato, crime contra a administração pública; a apropriação indébita do Código Penal pressupõe coisa particular entregue por título não translativo.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 168, \"artigo_final\": 169}]}, {\"tema_id\": 5166, \"termos_distintivos\": [\"estelionato\", \"artifício\", \"ardil\", \"meio fraudulento\", \"induzir ou manter em erro\", \"vantagem ilícita\", \"prejuízo alheio\", \"golpe\", \"pirâmide financeira\", \"cheque sem fundos\", \"fraude eletrônica\"], \"nao_confundir_com\": [{\"tema_id\": 5165, \"pista\": \"Se a vítima, induzida em erro por artifício ou ardil, entregou a coisa ao agente, é estelionato; coisa recebida licitamente e depois retida com dolo de apropriar-se é apropriação indébita.\"}, {\"tema_id\": 5159, \"pista\": \"Se a fraude apenas facilita a subtração oculta, sem que a vítima entregue a coisa, é furto mediante fraude; se a vítima, iludida, entrega ela mesma a coisa, é estelionato.\"}, {\"tema_id\": 5116, \"pista\": \"Se o enunciado se ocupa da falsidade em si (forjar, alterar ou usar como verdadeiro documento, moeda ou selo), é fé pública; o estelionato é a vantagem econômica obtida com o erro alheio, ainda que por meio de documento falso.\"}, {\"tema_id\": 5168, \"pista\": \"Obter vantagem econômica de vítima enganada em negócio comum é estelionato; o devedor que aliena ou onera bens para frustrar o credor já em execução pratica fraude à execução.\"}, {\"tema_id\": 5167, \"pista\": \"Se a pessoa ludibriada é capaz, é estelionato; o abuso de incapazes exige vítima interditada ou incapaz, induzida a outorgar ato jurídico que a lesa.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 171, \"artigo_final\": 171}]}, {\"tema_id\": 5167, \"termos_distintivos\": [\"abuso de incapazes\", \"incapaz\", \"interditado\", \"curatela\", \"ato jurídico\", \"outorgar\", \"induzir em erro\", \"fraude\", \"prejuízo\"], \"nao_confundir_com\": [{\"tema_id\": 5166, \"pista\": \"A vítima do estelionato é pessoa capaz enganada por artifício; aqui o traço próprio é a incapacidade da vítima, levada por fraude a outorgar ato jurídico lesivo.\"}, {\"tema_id\": 5138, \"pista\": \"Deixar sem assistência pessoa incapaz de cuidar de si é abandono de incapaz, crime contra a periclitação da vida e da saúde; aqui a conduta é fraudar o incapaz para lesar seu patrimônio.\"}, {\"tema_id\": 5111, \"pista\": \"Deixar de prestar alimentos a ascendente ou descendente é abandono material, crime contra a família; obter, mediante fraude, que o incapaz outorgue ato jurídico lesivo é abuso de incapazes.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 173, \"artigo_final\": 173}]}, {\"tema_id\": 5168, \"termos_distintivos\": [\"fraude à execução\", \"alienar\", \"onerar\", \"defraudar\", \"credores\", \"devedor\", \"execução\", \"alienação de bens\"], \"nao_confundir_com\": [{\"tema_id\": 5079, \"pista\": \"Simular ou ocultar estado de lugar, de direito ou de coisa para induzir em erro juiz ou perito é fraude processual, contra a administração da justiça; alienar, onerar ou defraudar bens para frustrar o credor em execução pendente é fraude à execução, contra o patrimônio.\"}, {\"tema_id\": 5166, \"pista\": \"Se o agente obtém da vítima, iludida, a vantagem econômica, é estelionato; na fraude à execução o agente já é devedor e se desfaz do próprio patrimônio para não satisfazer o crédito.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 179, \"artigo_final\": 179}]}, {\"tema_id\": 5169, \"termos_distintivos\": [\"receptação\", \"produto de crime\", \"adquirir\", \"receber\", \"transportar\", \"conduzir\", \"ocultar\", \"proveito próprio ou alheio\", \"coisa furtada\", \"receptação culposa\"], \"nao_confundir_com\": [{\"tema_id\": 5160, \"pista\": \"Se o enunciado cuida da subtração com violência ou ameaça, é roubo; quem apenas adquire, recebe ou oculta depois a coisa produto do roubo, sem participar dele, pratica receptação.\"}, {\"tema_id\": 5159, \"pista\": \"Subtrair para si coisa alheia é furto; adquirir, receber, transportar ou ocultar coisa que sabe ser produto de crime, sem participar da subtração, é receptação.\"}, {\"tema_id\": 6723, \"pista\": \"Comprar, receber ou ocultar a coisa material proveniente de furto ou roubo é receptação; ocultar ou dissimular a natureza, a origem e a disponibilidade de bens ou valores ilícitos, para inseri-los no circuito econômico, é lavagem de dinheiro da Lei 9.613/1998.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 180, \"artigo_final\": 180}]}]}",
+      "custo_lista_usd": 0.23511,
+      "prompt_sha256": "6f49fa457d1cf09319817c3b97f829b0659a4326b68a868e66038aae42b145c3",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5157,
+      "termos_distintivos": [
+        "patrimônio",
+        "furto",
+        "roubo",
+        "extorsão",
+        "estelionato",
+        "apropriação indébita",
+        "receptação",
+        "usurpação",
+        "dano",
+        "subtrair",
+        "coisa alheia",
+        "vantagem ilícita",
+        "prejuízo alheio",
+        "latrocínio"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5116,
+          "pista": "Enunciado cujo núcleo é a perda de coisa ou dinheiro por particular (subtrair, extorquir, apropriar-se, fraudar) indica este tema; se o núcleo é forjar, alterar ou usar como verdadeiro documento, moeda ou selo, é crime contra a fé pública, ainda que sirva de meio ao golpe."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "Se quem lesa o patrimônio é particular contra coisa particular, é este tema; se o agente é funcionário público e a coisa é pública ou está sob sua guarda funcional, a figura migra para a administração pública, como o peculato do art. 312 do Código Penal."
+        },
+        {
+          "tema_id": 5149,
+          "pista": "A morte ligada à subtração configura latrocínio (roubo qualificado pelo resultado), que pertence a este título; homicídio dissociado de finalidade patrimonial é crime contra a vida."
+        },
+        {
+          "tema_id": 5128,
+          "pista": "Sequestrar para obter resgate ou vantagem econômica é extorsão mediante sequestro, crime patrimonial deste título; cárcere privado e constrangimento ilegal sem fim econômico pertencem à liberdade pessoal."
+        },
+        {
+          "tema_id": 6723,
+          "pista": "Adquirir, receber ou ocultar a própria coisa material produto de crime é receptação, deste título; ocultar ou dissimular a origem de valores ilícitos para devolvê-los ao circuito econômico é lavagem de dinheiro da Lei 9.613/1998."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 155,
+          "artigo_final": 183
+        }
+      ]
+    },
+    {
+      "tema_id": 5158,
+      "termos_distintivos": [
+        "isenção de pena",
+        "escusa absolutória",
+        "imunidade absoluta",
+        "imunidade relativa",
+        "cônjuge",
+        "sociedade conjugal",
+        "ascendente",
+        "descendente",
+        "colateral",
+        "queixa",
+        "representação"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5063,
+          "pista": "Se a dúvida é a natureza da ação penal de crime patrimonial praticado contra cônjuge ou parente (queixa ou representação), valem as regras especiais das disposições gerais do título, não a teoria geral da ação penal."
+        },
+        {
+          "tema_id": 6722,
+          "pista": "Se o enunciado cuida de tipos próprios do Estatuto do Idoso (abandono, maus-tratos), é aquele tema; a idade igual ou superior a sessenta anos só comparece aqui para afastar a isenção de pena de crime patrimonial entre parentes."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "A isenção de pena por crime contra o patrimônio de cônjuge ou parente próximo é escusa absolutória destas disposições gerais; se a pergunta é sobre extinção da punibilidade em geral (morte, prescrição, decadência), é punibilidade."
+        },
+        {
+          "tema_id": 5159,
+          "pista": "Se o enunciado pede tipificar a subtração e suas qualificadoras, é furto; se usa o parentesco entre autor e vítima para perguntar isenção de pena ou legitimidade da queixa, são as disposições gerais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 181,
+          "artigo_final": 183
+        }
+      ]
+    },
+    {
+      "tema_id": 5159,
+      "termos_distintivos": [
+        "furto",
+        "subtrair",
+        "coisa alheia móvel",
+        "escalada",
+        "rompimento de obstáculo",
+        "chave falsa",
+        "repouso noturno",
+        "pequeno valor",
+        "furto de uso",
+        "furto de coisa comum",
+        "princípio da insignificância"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5160,
+          "pista": "Subtração executada sem violência nem grave ameaça à pessoa indica furto; a violência ou ameaça para vencer a resistência converte o fato em roubo."
+        },
+        {
+          "tema_id": 5165,
+          "pista": "No furto a coisa sai da esfera da vítima contra a sua vontade; se ela chegou licitamente às mãos do agente, que depois a toma para si, é apropriação indébita."
+        },
+        {
+          "tema_id": 5166,
+          "pista": "Se a vítima entrega a coisa porque foi ludibriada por artifício ou ardil, é estelionato; se o agente age ocultamente, sem enganá-la para obter a entrega, é furto, ainda que com fraude para facilitar a subtração."
+        },
+        {
+          "tema_id": 5163,
+          "pista": "Furto pressupõe coisa móvel; enunciado envolvendo limites de terra, marcos ou águas alheias indica usurpação, que recai sobre bens imóveis."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 155,
+          "artigo_final": 156
+        }
+      ]
+    },
+    {
+      "tema_id": 5160,
+      "termos_distintivos": [
+        "roubo",
+        "grave ameaça",
+        "violência à pessoa",
+        "latrocínio",
+        "roubo impróprio",
+        "arma de fogo",
+        "violência física",
+        "logo depois de subtraída a coisa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5159,
+          "pista": "A violência ou grave ameaça contra a pessoa para subtrair indica roubo e afasta o furto."
+        },
+        {
+          "tema_id": 5161,
+          "pista": "No roubo o agente se apodera da coisa vencendo a resistência pela força; na extorsão a vítima é constrangida a satisfazer uma exigência, entregando ou fazendo algo, para que o agente obtenha vantagem."
+        },
+        {
+          "tema_id": 5149,
+          "pista": "A morte decorrente da subtração é latrocínio, roubo qualificado pelo resultado, tema deste título; homicídio sem conexão patrimonial é crime contra a vida."
+        },
+        {
+          "tema_id": 5066,
+          "pista": "Se o enunciado descreve a subtração mediante violência e pede a tipificação do crime, é roubo; se o foco é o regime de acumulação de penas ou crime único entre infrações em abstrato, é concurso de crimes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 157,
+          "artigo_final": 157
+        }
+      ]
+    },
+    {
+      "tema_id": 5161,
+      "termos_distintivos": [
+        "extorsão",
+        "constranger",
+        "grave ameaça",
+        "vantagem econômica",
+        "extorsão mediante sequestro",
+        "sequestro",
+        "resgate",
+        "libertação da vítima",
+        "vis compulsiva"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5160,
+          "pista": "Se a vítima, constrangida por violência ou grave ameaça, entrega a coisa ou pratica conduta exigida pelo agente, é extorsão; a subtração direta e imediata com violência é roubo."
+        },
+        {
+          "tema_id": 5128,
+          "pista": "O sequestro com o intuito de obter vantagem econômica (resgate) é extorsão mediante sequestro, contra o patrimônio; privar a liberdade sem essa finalidade patrimonial é cárcere privado, contra a liberdade pessoal."
+        },
+        {
+          "tema_id": 5166,
+          "pista": "Vantagem obtida mediante constrangimento violento à pessoa é extorsão; vantagem obtida por fraude que induz a vítima em erro é estelionato."
+        },
+        {
+          "tema_id": 5149,
+          "pista": "O resultado morte no sequestro extorsivo qualifica a extorsão mediante sequestro, deste título; o homicídio sem fim econômico é crime contra a vida."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 158,
+          "artigo_final": 159
+        }
+      ]
+    },
+    {
+      "tema_id": 5162,
+      "termos_distintivos": [
+        "esbulho possessório",
+        "esbulho imobiliário",
+        "invadir",
+        "terreno alheio",
+        "edifício alheio",
+        "tomada da posse",
+        "fim de esbulho",
+        "grave ameaça",
+        "imissão na posse"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5163,
+          "pista": "Invadir terreno ou edifício alheio, com violência, grave ameaça ou em grupo, para fim de esbulho possessório, indica este tema; alterar limites, deslocar marcos ou represar e desviar águas alheias é usurpação em sentido estrito."
+        },
+        {
+          "tema_id": 5164,
+          "pista": "Se o agente destrói ou inutiliza a coisa alheia, é dano; se entra e desaloja o possuidor para tomar a posse, é esbulho."
+        },
+        {
+          "tema_id": 5079,
+          "pista": "Retomar pela força bem que o agente considera seu, em vez de recorrer à justiça, é exercício arbitrário das próprias razões, crime contra a administração da justiça; o esbulho imobiliário visa terreno ou edifício de outrem."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 161,
+          "artigo_final": 161
+        }
+      ]
+    },
+    {
+      "tema_id": 5163,
+      "termos_distintivos": [
+        "usurpação",
+        "alteração de limites",
+        "limite de terra",
+        "marcos",
+        "usurpação de águas",
+        "desvio de águas",
+        "represamento",
+        "águas alheias",
+        "propriedade alheia"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5162,
+          "pista": "Alterar ou deslocar limites, suprimir marcos e desviar ou represar águas alheias indica usurpação; a invasão com violência ou grave ameaça de terreno ou edifício para tomar a posse é o esbulho imobiliário."
+        },
+        {
+          "tema_id": 5164,
+          "pista": "Destruir, inutilizar ou deteriorar coisa alheia é dano; mover limites, marcos ou águas para ampliar o próprio imóvel ou aproveitar-se do uso é usurpação."
+        },
+        {
+          "tema_id": 5159,
+          "pista": "O furto só recai sobre coisa móvel; enunciados sobre terra, limites, marcos ou águas apontam a usurpação, que tem por objeto bens imóveis."
+        },
+        {
+          "tema_id": 5125,
+          "pista": "Desviar ou represar águas alheias em proveito próprio é usurpação; provocar inundação que expõe a perigo comum pessoas ou bens é crime contra a incolumidade pública."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 161,
+          "artigo_final": 162
+        }
+      ]
+    },
+    {
+      "tema_id": 5164,
+      "termos_distintivos": [
+        "dano",
+        "destruir",
+        "inutilizar",
+        "deteriorar",
+        "coisa alheia",
+        "dano simples",
+        "dano culposo",
+        "dano qualificado",
+        "motivo egoístico"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5159,
+          "pista": "Se o agente subtrai a coisa para si, é furto; se sua finalidade é destruir, inutilizar ou deteriorar, é dano."
+        },
+        {
+          "tema_id": 5125,
+          "pista": "Destruir bem determinado, sem expor perigo comum, é dano; incêndio, inundação ou explosão que põe em risco número indeterminado de pessoas é crime de perigo comum contra a incolumidade pública."
+        },
+        {
+          "tema_id": 5162,
+          "pista": "Se o fato é invadir e tomar a posse de terreno ou edifício alheio, é esbulho; destruir ou inutilizar a coisa alheia é dano."
+        },
+        {
+          "tema_id": 6717,
+          "pista": "Se o enunciado cuida de coisa particular (veículo, móvel, instalação), é dano do Código Penal; agressões à fauna, à flora e ao patrimônio natural pertencem aos crimes ambientais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 163,
+          "artigo_final": 166
+        }
+      ]
+    },
+    {
+      "tema_id": 5165,
+      "termos_distintivos": [
+        "apropriação indébita",
+        "apropriar-se",
+        "título não translativo de propriedade",
+        "apropriação de coisa havida por erro",
+        "caso fortuito",
+        "força da maior",
+        "contribuições previdenciárias",
+        "negativa de restituição",
+        "apropriação indébita previdenciária"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5159,
+          "pista": "Se a coisa foi tomada sem qualquer entrega pela vítima, é furto; na apropriação indébita a coisa chegou licitamente ao agente, que depois dela se apropriou."
+        },
+        {
+          "tema_id": 5166,
+          "pista": "Se o engano provocado pelo agente foi essencial para que a vítima entregasse a coisa, é estelionato; se a entrega foi legítima e o dolo de apropriar-se surgiu depois, é apropriação indébita."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "Funcionário público que se apropria de dinheiro ou bem público sob sua guarda comete peculato, crime contra a administração pública; a apropriação indébita do Código Penal pressupõe coisa particular entregue por título não translativo."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 168,
+          "artigo_final": 169
+        }
+      ]
+    },
+    {
+      "tema_id": 5166,
+      "termos_distintivos": [
+        "estelionato",
+        "artifício",
+        "ardil",
+        "meio fraudulento",
+        "induzir ou manter em erro",
+        "vantagem ilícita",
+        "prejuízo alheio",
+        "golpe",
+        "pirâmide financeira",
+        "cheque sem fundos",
+        "fraude eletrônica"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5165,
+          "pista": "Se a vítima, induzida em erro por artifício ou ardil, entregou a coisa ao agente, é estelionato; coisa recebida licitamente e depois retida com dolo de apropriar-se é apropriação indébita."
+        },
+        {
+          "tema_id": 5159,
+          "pista": "Se a fraude apenas facilita a subtração oculta, sem que a vítima entregue a coisa, é furto mediante fraude; se a vítima, iludida, entrega ela mesma a coisa, é estelionato."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "Se o enunciado se ocupa da falsidade em si (forjar, alterar ou usar como verdadeiro documento, moeda ou selo), é fé pública; o estelionato é a vantagem econômica obtida com o erro alheio, ainda que por meio de documento falso."
+        },
+        {
+          "tema_id": 5168,
+          "pista": "Obter vantagem econômica de vítima enganada em negócio comum é estelionato; o devedor que aliena ou onera bens para frustrar o credor já em execução pratica fraude à execução."
+        },
+        {
+          "tema_id": 5167,
+          "pista": "Se a pessoa ludibriada é capaz, é estelionato; o abuso de incapazes exige vítima interditada ou incapaz, induzida a outorgar ato jurídico que a lesa."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 171,
+          "artigo_final": 171
+        }
+      ]
+    },
+    {
+      "tema_id": 5167,
+      "termos_distintivos": [
+        "abuso de incapazes",
+        "incapaz",
+        "interditado",
+        "curatela",
+        "ato jurídico",
+        "outorgar",
+        "induzir em erro",
+        "fraude",
+        "prejuízo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5166,
+          "pista": "A vítima do estelionato é pessoa capaz enganada por artifício; aqui o traço próprio é a incapacidade da vítima, levada por fraude a outorgar ato jurídico lesivo."
+        },
+        {
+          "tema_id": 5138,
+          "pista": "Deixar sem assistência pessoa incapaz de cuidar de si é abandono de incapaz, crime contra a periclitação da vida e da saúde; aqui a conduta é fraudar o incapaz para lesar seu patrimônio."
+        },
+        {
+          "tema_id": 5111,
+          "pista": "Deixar de prestar alimentos a ascendente ou descendente é abandono material, crime contra a família; obter, mediante fraude, que o incapaz outorgue ato jurídico lesivo é abuso de incapazes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 173,
+          "artigo_final": 173
+        }
+      ]
+    },
+    {
+      "tema_id": 5168,
+      "termos_distintivos": [
+        "fraude à execução",
+        "alienar",
+        "onerar",
+        "defraudar",
+        "credores",
+        "devedor",
+        "execução",
+        "alienação de bens"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5079,
+          "pista": "Simular ou ocultar estado de lugar, de direito ou de coisa para induzir em erro juiz ou perito é fraude processual, contra a administração da justiça; alienar, onerar ou defraudar bens para frustrar o credor em execução pendente é fraude à execução, contra o patrimônio."
+        },
+        {
+          "tema_id": 5166,
+          "pista": "Se o agente obtém da vítima, iludida, a vantagem econômica, é estelionato; na fraude à execução o agente já é devedor e se desfaz do próprio patrimônio para não satisfazer o crédito."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 179,
+          "artigo_final": 179
+        }
+      ]
+    },
+    {
+      "tema_id": 5169,
+      "termos_distintivos": [
+        "receptação",
+        "produto de crime",
+        "adquirir",
+        "receber",
+        "transportar",
+        "conduzir",
+        "ocultar",
+        "proveito próprio ou alheio",
+        "coisa furtada",
+        "receptação culposa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5160,
+          "pista": "Se o enunciado cuida da subtração com violência ou ameaça, é roubo; quem apenas adquire, recebe ou oculta depois a coisa produto do roubo, sem participar dele, pratica receptação."
+        },
+        {
+          "tema_id": 5159,
+          "pista": "Subtrair para si coisa alheia é furto; adquirir, receber, transportar ou ocultar coisa que sabe ser produto de crime, sem participar da subtração, é receptação."
+        },
+        {
+          "tema_id": 6723,
+          "pista": "Comprar, receber ou ocultar a coisa material proveniente de furto ou roubo é receptação; ocultar ou dissimular a natureza, a origem e a disponibilidade de bens ou valores ilícitos, para inseri-los no circuito econômico, é lavagem de dinheiro da Lei 9.613/1998."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 180,
+          "artigo_final": 180
+        }
+      ]
+    }
+  ]
+}

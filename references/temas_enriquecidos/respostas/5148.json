@@ -1,0 +1,87 @@
+{
+  "tema_id": 5148,
+  "prompt_sha256": "24307254af49fc915ac8813518ee3cb9337076ed39cbb69b4535a10792b3a42f",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7add6145ffeaYxGuXm70EK1Us",
+      "inicio_utc": "2026-12-17T17:52:47+00:00",
+      "segundos": 387.8,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1659,
+        "output": 682,
+        "reasoning": 46558,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5148, \"termos_distintivos\": [\"instituições democráticas\", \"Lei 14.197/2021\", \"organização paramilitar\", \"mercenarismo\", \"violentação das instituições\", \"abuso de poder econômico\", \"vontade popular\", \"abuso religioso\", \"direitos políticos\", \"Forças Armadas\", \"discriminação por motivação política ou ideológica\", \"calúnia contra instituições\", \"fraude eleitoral\", \"sigilo do voto\", \"sufrágio\"], \"nao_confundir_com\": [{\"tema_id\": 5155, \"pista\": \"Enunciado que percorre o conjunto do Título II da Parte Especial do Código Penal (Lei 14.197/2021), abrangendo organização paramilitar, mercenarismo, apologia à violentação das instituições, crimes eleitorais conexos e violação do sigilo do voto, aponta este tema; a menção a terrorismo (Lei 13.260/2016) ou ao capítulo dos crimes contra o Estado Democrático de Direito e a Administração Pública Democrática aponta o vizinho.\"}, {\"tema_id\": 6725, \"pista\": \"Associação de quatro ou mais pessoas com estrutura ordenada e divisão de tarefas para praticar crimes (organização criminosa, Lei 12.850/2013) indica o vizinho; grupo com estrutura, disciplina ou hierarquia de natureza militar e emprego de armas para tomar o poder ou exercer coerção pública indica este tema.\"}, {\"tema_id\": 5120, \"pista\": \"Calúnia, difamação ou injúria contra pessoa determinada aponta o vizinho; calúnia ou difamação contra instituições e órgãos públicos, bem como difamação ou calúnia com fim eleitoral, apontam este tema.\"}, {\"tema_id\": 5144, \"pista\": \"Quadrilha ou bando (associação de três ou mais pessoas para cometer crimes), apologia de fato criminoso ou de autor de crime e incitação ao crime indicam o vizinho; organização paramilitar, mercenarismo e apologia à violentação das instituições indicam este tema.\"}, {\"tema_id\": 5134, \"pista\": \"Impedir ou perturbar cerimônia ou prática de culto e ultraje a objeto de culto apontam o vizinho; o abuso de sentimento religioso ou de constrangimento para impedir ou anular a livre manifestação da vontade popular aponta este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 359, \"artigo_final\": 359}, {\"norma_id\": \"lei:14197:2021\", \"artigo_inicial\": 1, \"artigo_final\": 1}]}]}",
+      "custo_lista_usd": 0.2103,
+      "prompt_sha256": "24307254af49fc915ac8813518ee3cb9337076ed39cbb69b4535a10792b3a42f",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5148,
+      "termos_distintivos": [
+        "instituições democráticas",
+        "Lei 14.197/2021",
+        "organização paramilitar",
+        "mercenarismo",
+        "violentação das instituições",
+        "abuso de poder econômico",
+        "vontade popular",
+        "abuso religioso",
+        "direitos políticos",
+        "Forças Armadas",
+        "discriminação por motivação política ou ideológica",
+        "calúnia contra instituições",
+        "fraude eleitoral",
+        "sigilo do voto",
+        "sufrágio"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5155,
+          "pista": "Enunciado que percorre o conjunto do Título II da Parte Especial do Código Penal (Lei 14.197/2021), abrangendo organização paramilitar, mercenarismo, apologia à violentação das instituições, crimes eleitorais conexos e violação do sigilo do voto, aponta este tema; a menção a terrorismo (Lei 13.260/2016) ou ao capítulo dos crimes contra o Estado Democrático de Direito e a Administração Pública Democrática aponta o vizinho."
+        },
+        {
+          "tema_id": 6725,
+          "pista": "Associação de quatro ou mais pessoas com estrutura ordenada e divisão de tarefas para praticar crimes (organização criminosa, Lei 12.850/2013) indica o vizinho; grupo com estrutura, disciplina ou hierarquia de natureza militar e emprego de armas para tomar o poder ou exercer coerção pública indica este tema."
+        },
+        {
+          "tema_id": 5120,
+          "pista": "Calúnia, difamação ou injúria contra pessoa determinada aponta o vizinho; calúnia ou difamação contra instituições e órgãos públicos, bem como difamação ou calúnia com fim eleitoral, apontam este tema."
+        },
+        {
+          "tema_id": 5144,
+          "pista": "Quadrilha ou bando (associação de três ou mais pessoas para cometer crimes), apologia de fato criminoso ou de autor de crime e incitação ao crime indicam o vizinho; organização paramilitar, mercenarismo e apologia à violentação das instituições indicam este tema."
+        },
+        {
+          "tema_id": 5134,
+          "pista": "Impedir ou perturbar cerimônia ou prática de culto e ultraje a objeto de culto apontam o vizinho; o abuso de sentimento religioso ou de constrangimento para impedir ou anular a livre manifestação da vontade popular aponta este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 359,
+          "artigo_final": 359
+        },
+        {
+          "norma_id": "lei:14197:2021",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        }
+      ]
+    }
+  ]
+}

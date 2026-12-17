@@ -1,0 +1,205 @@
+{
+  "tema_id": 5116,
+  "prompt_sha256": "ed3859b49db513b0acbbaf2c234b3374d976363247203d44bb0a50bb34c37d2b",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae71f69ffehZ6s6HdjrdvsHu",
+      "inicio_utc": "2026-12-17T17:42:09+00:00",
+      "segundos": 322.9,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1688,
+        "output": 1740,
+        "reasoning": 38798,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5116, \"termos_distintivos\": [\"fé pública\", \"moeda falsa\", \"falsificação de moeda\", \"uso de moeda falsa\", \"falsificação de documento público\", \"falsificação de documento particular\", \"falsidade ideológica\", \"falsidade material\", \"documento falso\", \"uso de documento falso\", \"falsa identidade\", \"supressão de documento\", \"atestado\", \"certidão\", \"estampilha\"], \"nao_confundir_com\": [{\"tema_id\": 5157, \"pista\": \"Se o núcleo do enunciado é induzir alguém em erro para obter vantagem ilícita em detrimento alheio, o crime é estelionato, contra o patrimônio; forjar, alterar ou usar documento falso em si mesmo é crime contra a fé pública.\"}, {\"tema_id\": 5087, \"pista\": \"Reconhecer firma falsa, dar certidão ou atestado faltando à verdade no exercício de função pública e falsificar documento valendo-se do cargo são crimes contra a fé pública; exigir vantagem indevida ou apropriar-se de bens pelo funcionário aponta a administração pública.\"}, {\"tema_id\": 5079, \"pista\": \"Mentir sobre fato relevante em depoimento, perícia ou interpretação em processo é crime contra a administração judicial; atribuir-se falsa identidade ou usar documento falso é crime contra a fé pública.\"}, {\"tema_id\": 5111, \"pista\": \"Registrar como seu o filho de outrem aponta crime contra a família; omitir ou inserir declaração falsa em documento, em geral, é falsidade ideológica do Código Penal.\"}, {\"tema_id\": 6723, \"pista\": \"Ocultar ou dissimular a origem de bens, direitos ou valores provenientes de crime antecedente é lavagem de dinheiro; fabricar, guardar ou meter em circulação moeda falsa é crime contra a fé pública.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 289, \"artigo_final\": 311}]}, {\"tema_id\": 5117, \"termos_distintivos\": [\"fé pública\", \"moeda falsa\", \"falsificação de moeda\", \"papel-moeda\", \"moeda metálica\", \"curso legal\", \"uso de moeda falsa\", \"petrechos\", \"crimes assemelhados\", \"estampilha\", \"papel selado\", \"falsário\"], \"nao_confundir_com\": [{\"tema_id\": 5118, \"pista\": \"Enunciado sobre falsificar, adulterar, suprimir ou usar documento público ou particular pertence à falsidade documental; moeda falsa e selos e estampilhas falsos pertencem aos demais capítulos dos crimes contra a fé pública.\"}, {\"tema_id\": 5119, \"pista\": \"Falsa identidade, uso de documento de identidade alheio e adulteração de sinal identificador de veículo são outras falsidades; moeda, selo e estampilha falsos ficam fora desse capítulo.\"}, {\"tema_id\": 5157, \"pista\": \"Meter em circulação ou guardar moeda falsa conhecendo a falsidade é uso de moeda falsa; obter vantagem ilícita mediante erro da vítima é estelionato, do patrimônio.\"}, {\"tema_id\": 6723, \"pista\": \"Dinheiro cuja origem criminosa se oculta ou dissimula configura lavagem; moeda falsa é a fabricada ou alterada em imitação da moeda verdadeira.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 289, \"artigo_final\": 295}]}, {\"tema_id\": 5118, \"termos_distintivos\": [\"falsificação de documento público\", \"falsificação de documento particular\", \"falsidade ideológica\", \"falsidade material\", \"documento falso\", \"declaração falsa\", \"omitir declaração\", \"alterar documento\", \"uso de documento falso\", \"supressão de documento\", \"atestado\", \"certidão\"], \"nao_confundir_com\": [{\"tema_id\": 5117, \"pista\": \"Falsificar moeda, selo, estampilha ou papel selado pertence aos capítulos da moeda falsa e da falsidade de selos; forjar, adulterar ou usar documento público ou particular é falsidade documental.\"}, {\"tema_id\": 5157, \"pista\": \"Induzir alguém em erro para obter vantagem ilícita é estelionato, do patrimônio; quando o documento falso é apenas meio de execução, prevalece o estelionato, e a pergunta sobre confecção, alteração ou supressão do documento indica falsidade documental.\"}, {\"tema_id\": 5087, \"pista\": \"Funcionário que falsifica documento público prevalecendo-se do cargo comete falsidade documental com pena majorada; se o enunciado exige vantagem indevida ou apropriação em razão da função, é crime contra a administração pública.\"}, {\"tema_id\": 5111, \"pista\": \"Questão sobre registrar como seu o filho de outrem aponta crime contra a família; a falsidade ideológica genérica é omitir ou inserir declaração falsa em documento público ou particular.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 296, \"artigo_final\": 305}]}, {\"tema_id\": 5119, \"termos_distintivos\": [\"falsa identidade\", \"documento de identidade alheio\", \"falso reconhecimento de firma\", \"firma ou letra\", \"certidão, atestado ou certificado falso\", \"atestado médico\", \"veículo automotor\", \"sinal identificador\", \"adulteração de sinal identificador\"], \"nao_confundir_com\": [{\"tema_id\": 5118, \"pista\": \"Forjar, adulterar ou usar documento é falsidade documental; falsa identidade, uso de documento de identidade alheio, falso reconhecimento de firma e adulteração de sinal identificador de veículo são outras falsidades.\"}, {\"tema_id\": 5079, \"pista\": \"Mentir sobre fato relevante como testemunha, perito ou intérprete em processo é crime contra a administração judicial; atribuir-se falsa identidade perante autoridade é outra falsidade.\"}, {\"tema_id\": 5087, \"pista\": \"O funcionário que reconhece firma falsa ou certifica fato que não ocorreu comete crime contra a fé pública; se o enunciado exige vantagem indevida em razão do cargo, é crime contra a administração pública.\"}, {\"tema_id\": 5157, \"pista\": \"Usar, como próprio, documento de identidade alheio, por si, é outra falsidade; obter vantagem ilícita induzindo erro da vítima é estelionato, contra o patrimônio.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 306, \"artigo_final\": 311}]}]}",
+      "custo_lista_usd": 0.18085,
+      "prompt_sha256": "ed3859b49db513b0acbbaf2c234b3374d976363247203d44bb0a50bb34c37d2b",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5116,
+      "termos_distintivos": [
+        "fé pública",
+        "moeda falsa",
+        "falsificação de moeda",
+        "uso de moeda falsa",
+        "falsificação de documento público",
+        "falsificação de documento particular",
+        "falsidade ideológica",
+        "falsidade material",
+        "documento falso",
+        "uso de documento falso",
+        "falsa identidade",
+        "supressão de documento",
+        "atestado",
+        "certidão",
+        "estampilha"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5157,
+          "pista": "Se o núcleo do enunciado é induzir alguém em erro para obter vantagem ilícita em detrimento alheio, o crime é estelionato, contra o patrimônio; forjar, alterar ou usar documento falso em si mesmo é crime contra a fé pública."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "Reconhecer firma falsa, dar certidão ou atestado faltando à verdade no exercício de função pública e falsificar documento valendo-se do cargo são crimes contra a fé pública; exigir vantagem indevida ou apropriar-se de bens pelo funcionário aponta a administração pública."
+        },
+        {
+          "tema_id": 5079,
+          "pista": "Mentir sobre fato relevante em depoimento, perícia ou interpretação em processo é crime contra a administração judicial; atribuir-se falsa identidade ou usar documento falso é crime contra a fé pública."
+        },
+        {
+          "tema_id": 5111,
+          "pista": "Registrar como seu o filho de outrem aponta crime contra a família; omitir ou inserir declaração falsa em documento, em geral, é falsidade ideológica do Código Penal."
+        },
+        {
+          "tema_id": 6723,
+          "pista": "Ocultar ou dissimular a origem de bens, direitos ou valores provenientes de crime antecedente é lavagem de dinheiro; fabricar, guardar ou meter em circulação moeda falsa é crime contra a fé pública."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 289,
+          "artigo_final": 311
+        }
+      ]
+    },
+    {
+      "tema_id": 5117,
+      "termos_distintivos": [
+        "fé pública",
+        "moeda falsa",
+        "falsificação de moeda",
+        "papel-moeda",
+        "moeda metálica",
+        "curso legal",
+        "uso de moeda falsa",
+        "petrechos",
+        "crimes assemelhados",
+        "estampilha",
+        "papel selado",
+        "falsário"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5118,
+          "pista": "Enunciado sobre falsificar, adulterar, suprimir ou usar documento público ou particular pertence à falsidade documental; moeda falsa e selos e estampilhas falsos pertencem aos demais capítulos dos crimes contra a fé pública."
+        },
+        {
+          "tema_id": 5119,
+          "pista": "Falsa identidade, uso de documento de identidade alheio e adulteração de sinal identificador de veículo são outras falsidades; moeda, selo e estampilha falsos ficam fora desse capítulo."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Meter em circulação ou guardar moeda falsa conhecendo a falsidade é uso de moeda falsa; obter vantagem ilícita mediante erro da vítima é estelionato, do patrimônio."
+        },
+        {
+          "tema_id": 6723,
+          "pista": "Dinheiro cuja origem criminosa se oculta ou dissimula configura lavagem; moeda falsa é a fabricada ou alterada em imitação da moeda verdadeira."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 289,
+          "artigo_final": 295
+        }
+      ]
+    },
+    {
+      "tema_id": 5118,
+      "termos_distintivos": [
+        "falsificação de documento público",
+        "falsificação de documento particular",
+        "falsidade ideológica",
+        "falsidade material",
+        "documento falso",
+        "declaração falsa",
+        "omitir declaração",
+        "alterar documento",
+        "uso de documento falso",
+        "supressão de documento",
+        "atestado",
+        "certidão"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5117,
+          "pista": "Falsificar moeda, selo, estampilha ou papel selado pertence aos capítulos da moeda falsa e da falsidade de selos; forjar, adulterar ou usar documento público ou particular é falsidade documental."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Induzir alguém em erro para obter vantagem ilícita é estelionato, do patrimônio; quando o documento falso é apenas meio de execução, prevalece o estelionato, e a pergunta sobre confecção, alteração ou supressão do documento indica falsidade documental."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "Funcionário que falsifica documento público prevalecendo-se do cargo comete falsidade documental com pena majorada; se o enunciado exige vantagem indevida ou apropriação em razão da função, é crime contra a administração pública."
+        },
+        {
+          "tema_id": 5111,
+          "pista": "Questão sobre registrar como seu o filho de outrem aponta crime contra a família; a falsidade ideológica genérica é omitir ou inserir declaração falsa em documento público ou particular."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 296,
+          "artigo_final": 305
+        }
+      ]
+    },
+    {
+      "tema_id": 5119,
+      "termos_distintivos": [
+        "falsa identidade",
+        "documento de identidade alheio",
+        "falso reconhecimento de firma",
+        "firma ou letra",
+        "certidão, atestado ou certificado falso",
+        "atestado médico",
+        "veículo automotor",
+        "sinal identificador",
+        "adulteração de sinal identificador"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5118,
+          "pista": "Forjar, adulterar ou usar documento é falsidade documental; falsa identidade, uso de documento de identidade alheio, falso reconhecimento de firma e adulteração de sinal identificador de veículo são outras falsidades."
+        },
+        {
+          "tema_id": 5079,
+          "pista": "Mentir sobre fato relevante como testemunha, perito ou intérprete em processo é crime contra a administração judicial; atribuir-se falsa identidade perante autoridade é outra falsidade."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "O funcionário que reconhece firma falsa ou certifica fato que não ocorreu comete crime contra a fé pública; se o enunciado exige vantagem indevida em razão do cargo, é crime contra a administração pública."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Usar, como próprio, documento de identidade alheio, por si, é outra falsidade; obter vantagem ilícita induzindo erro da vítima é estelionato, contra o patrimônio."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 306,
+          "artigo_final": 311
+        }
+      ]
+    }
+  ]
+}

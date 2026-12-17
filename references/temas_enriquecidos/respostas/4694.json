@@ -1,0 +1,87 @@
+{
+  "tema_id": 4694,
+  "prompt_sha256": "bfd9835d40f1aef8b1147cfced08a3ed95d39d84acb8e32b47bfc731a57c4ba7",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aef9a11ffeYEUnDT92cgqV4U",
+      "inicio_utc": "2026-12-17T17:32:53+00:00",
+      "segundos": 202.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1283,
+        "output": 680,
+        "reasoning": 22094,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4694, \"termos_distintivos\": [\"relações de consumo\", \"Código de Defesa do Consumidor\", \"fornecedor\", \"consumidor\", \"aumentar injustificadamente o preço\", \"nocividade ou periculosidade\", \"recall\", \"afirmação falsa ou enganosa\", \"publicidade enganosa\", \"desconformidade com a oferta\", \"espoliação fraudulenta\", \"cobrança abusiva de dívidas\", \"contrapropaganda\", \"rótulos e embalagens\", \"vantagem manifestamente excessiva\"], \"nao_confundir_com\": [{\"tema_id\": 4687, \"pista\": \"Se o enunciado menciona o Código de Defesa do Consumidor ou a relação entre fornecedor e consumidor (crimes dos arts. 61 a 76 da Lei 8.078/1990), é este tema; se cita a Lei de Economia Popular com condutas como especulação, açambarcamento ou usura, é aquele.\"}, {\"tema_id\": 4695, \"pista\": \"Se o enunciado trata de sonegação, fraude fiscal ou supressão de tributo (arts. 1º e 2º da Lei 8.137/1990), é aquele tema; se a conduta lesa o consumidor, como majoração injustificada de preço, publicidade enganosa ou exigência de vantagem manifestamente excessiva, é este.\"}, {\"tema_id\": 4689, \"pista\": \"Se o enunciado envolve diretores, gerentes ou instituições financeiras e condutas típicas da Lei 7.492/1986, é aquele tema; se envolve fornecedor de produtos ou serviços em prejuízo do consumidor, é este.\"}, {\"tema_id\": 4688, \"pista\": \"Se o enunciado trata de poluição, degradação ou dano ambiental sob a Lei 9.605/1998, é aquele tema; a omissão de alertas sobre nocividade ou periculosidade em rótulos e embalagens (art. 63 do CDC) e a falta de comunicação de periculosidade (art. 64 do CDC) protegem o consumidor e indicam este.\"}, {\"tema_id\": 4701, \"pista\": \"Se o enunciado pergunta sobre transação penal, composição civil de danos ou procedimento da Lei 9.099/1995, é aquele tema; se pergunta sobre a tipificação das condutas contra as relações de consumo na Lei 8.078/1990, é este.\"}], \"artigos\": [{\"norma_id\": \"lei:8078:1990\", \"artigo_inicial\": 61, \"artigo_final\": 76}, {\"norma_id\": \"lei:8137:1990\", \"artigo_inicial\": 4, \"artigo_final\": 4}]}]}",
+      "custo_lista_usd": 0.10212,
+      "prompt_sha256": "bfd9835d40f1aef8b1147cfced08a3ed95d39d84acb8e32b47bfc731a57c4ba7",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4694,
+      "termos_distintivos": [
+        "relações de consumo",
+        "Código de Defesa do Consumidor",
+        "fornecedor",
+        "consumidor",
+        "aumentar injustificadamente o preço",
+        "nocividade ou periculosidade",
+        "recall",
+        "afirmação falsa ou enganosa",
+        "publicidade enganosa",
+        "desconformidade com a oferta",
+        "espoliação fraudulenta",
+        "cobrança abusiva de dívidas",
+        "contrapropaganda",
+        "rótulos e embalagens",
+        "vantagem manifestamente excessiva"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4687,
+          "pista": "Se o enunciado menciona o Código de Defesa do Consumidor ou a relação entre fornecedor e consumidor (crimes dos arts. 61 a 76 da Lei 8.078/1990), é este tema; se cita a Lei de Economia Popular com condutas como especulação, açambarcamento ou usura, é aquele."
+        },
+        {
+          "tema_id": 4695,
+          "pista": "Se o enunciado trata de sonegação, fraude fiscal ou supressão de tributo (arts. 1º e 2º da Lei 8.137/1990), é aquele tema; se a conduta lesa o consumidor, como majoração injustificada de preço, publicidade enganosa ou exigência de vantagem manifestamente excessiva, é este."
+        },
+        {
+          "tema_id": 4689,
+          "pista": "Se o enunciado envolve diretores, gerentes ou instituições financeiras e condutas típicas da Lei 7.492/1986, é aquele tema; se envolve fornecedor de produtos ou serviços em prejuízo do consumidor, é este."
+        },
+        {
+          "tema_id": 4688,
+          "pista": "Se o enunciado trata de poluição, degradação ou dano ambiental sob a Lei 9.605/1998, é aquele tema; a omissão de alertas sobre nocividade ou periculosidade em rótulos e embalagens (art. 63 do CDC) e a falta de comunicação de periculosidade (art. 64 do CDC) protegem o consumidor e indicam este."
+        },
+        {
+          "tema_id": 4701,
+          "pista": "Se o enunciado pergunta sobre transação penal, composição civil de danos ou procedimento da Lei 9.099/1995, é aquele tema; se pergunta sobre a tipificação das condutas contra as relações de consumo na Lei 8.078/1990, é este."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:8078:1990",
+          "artigo_inicial": 61,
+          "artigo_final": 76
+        },
+        {
+          "norma_id": "lei:8137:1990",
+          "artigo_inicial": 4,
+          "artigo_final": 4
+        }
+      ]
+    }
+  ]
+}

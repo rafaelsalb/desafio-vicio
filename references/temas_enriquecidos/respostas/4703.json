@@ -1,0 +1,107 @@
+{
+  "tema_id": 4703,
+  "prompt_sha256": "68a45a87d27829fdeb2fda02c783106bad286b3a5c018536a3f50642157df53d",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aed3efaffe6FLqzvIAGqz3q4",
+      "inicio_utc": "2026-12-17T17:35:28+00:00",
+      "segundos": 365.0,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1278,
+        "output": 788,
+        "reasoning": 41449,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4703, \"termos_distintivos\": [\"execução penal\", \"remição\", \"saída temporária\", \"regime disciplinar diferenciado\", \"falta disciplinar grave\", \"comissão técnica de classificação\", \"exame criminológico\", \"juiz da execução\", \"estabelecimento penal\", \"penitenciária\", \"cadeia pública\", \"casa do albergado\", \"hospital de custódia e tratamento psiquiátrico\", \"patronato\", \"conselho da comunidade\"], \"nao_confundir_com\": [{\"tema_id\": 4693, \"pista\": \"Se o enunciado pergunta como se cumpre a pena em abstrato, com progressão, regressão, remição ou atuação do juízo da execução, é LEP; se a restrição decorre da natureza do crime hediondo, como regime inicial fechado e vedação de anistia, graça e indulto, é Crimes Hediondos (Lei 8.072/1990).\"}, {\"tema_id\": 4708, \"pista\": \"Se o enunciado cita tráfico de drogas, regime inicial fixado para o traficante ou causa especial de diminuição de pena prevista na Lei 11.343/2006, é Tráfico de Drogas; a LEP regula a execução de qualquer condenação, sem vinculação a crime-tipo.\"}, {\"tema_id\": 4707, \"pista\": \"Se o enunciado descreve condutas de torturar alguém ou o regime inicial fixado para o crime de tortura, é Tortura (Lei 9.455/1997); a LEP cuida do cumprimento da pena já imposta, com estabelecimentos penais, benefícios e disciplina prisional.\"}, {\"tema_id\": 4701, \"pista\": \"Se o enunciado menciona transação penal, suspensão condicional do processo ou composição civil dos danos, é Juizado Especial Criminal (Lei 9.099/1995); se trata da execução da condenação definitiva, com progressão, remição e incidentes da execução, é LEP.\"}, {\"tema_id\": 4684, \"pista\": \"Se o enunciado descreve crime cometido por agente público contra pessoa sob custódia, é Abuso de Autoridade (Lei 13.869/2019); a LEP não define crimes, apenas organiza o cumprimento da pena, com deveres e direitos do preso.\"}], \"artigos\": [{\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 1, \"artigo_final\": 3}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 10, \"artigo_final\": 26}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 39, \"artigo_final\": 45}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 52, \"artigo_final\": 52}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 66, \"artigo_final\": 66}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 112, \"artigo_final\": 118}]}]}",
+      "custo_lista_usd": 0.18775,
+      "prompt_sha256": "68a45a87d27829fdeb2fda02c783106bad286b3a5c018536a3f50642157df53d",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4703,
+      "termos_distintivos": [
+        "execução penal",
+        "remição",
+        "saída temporária",
+        "regime disciplinar diferenciado",
+        "falta disciplinar grave",
+        "comissão técnica de classificação",
+        "exame criminológico",
+        "juiz da execução",
+        "estabelecimento penal",
+        "penitenciária",
+        "cadeia pública",
+        "casa do albergado",
+        "hospital de custódia e tratamento psiquiátrico",
+        "patronato",
+        "conselho da comunidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4693,
+          "pista": "Se o enunciado pergunta como se cumpre a pena em abstrato, com progressão, regressão, remição ou atuação do juízo da execução, é LEP; se a restrição decorre da natureza do crime hediondo, como regime inicial fechado e vedação de anistia, graça e indulto, é Crimes Hediondos (Lei 8.072/1990)."
+        },
+        {
+          "tema_id": 4708,
+          "pista": "Se o enunciado cita tráfico de drogas, regime inicial fixado para o traficante ou causa especial de diminuição de pena prevista na Lei 11.343/2006, é Tráfico de Drogas; a LEP regula a execução de qualquer condenação, sem vinculação a crime-tipo."
+        },
+        {
+          "tema_id": 4707,
+          "pista": "Se o enunciado descreve condutas de torturar alguém ou o regime inicial fixado para o crime de tortura, é Tortura (Lei 9.455/1997); a LEP cuida do cumprimento da pena já imposta, com estabelecimentos penais, benefícios e disciplina prisional."
+        },
+        {
+          "tema_id": 4701,
+          "pista": "Se o enunciado menciona transação penal, suspensão condicional do processo ou composição civil dos danos, é Juizado Especial Criminal (Lei 9.099/1995); se trata da execução da condenação definitiva, com progressão, remição e incidentes da execução, é LEP."
+        },
+        {
+          "tema_id": 4684,
+          "pista": "Se o enunciado descreve crime cometido por agente público contra pessoa sob custódia, é Abuso de Autoridade (Lei 13.869/2019); a LEP não define crimes, apenas organiza o cumprimento da pena, com deveres e direitos do preso."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 1,
+          "artigo_final": 3
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 10,
+          "artigo_final": 26
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 39,
+          "artigo_final": 45
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 52,
+          "artigo_final": 52
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 66,
+          "artigo_final": 66
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 112,
+          "artigo_final": 118
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "tema_id": 5524,
+  "prompt_sha256": "6c3055a3d185f379be2c3ce7f6837828970b903709814d421adb9fb636674e09",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac9a3f4ffeFLWtEft8FhNer1",
+      "inicio_utc": "2026-12-17T18:14:21+00:00",
+      "segundos": 324.5,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1438,
+        "output": 2562,
+        "reasoning": 40437,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5524, \"termos_distintivos\": [\"Tribunal do Júri\", \"conselho de sentença\", \"jurados\", \"crimes dolosos contra a vida\", \"pronúncia\", \"plenário\", \"quesitos\", \"veredicto\", \"desaforamento\", \"juiz presidente\", \"sorteio de jurados\", \"plenitude de defesa\", \"soberania dos veredictos\", \"judicium accusationis\", \"judicium causae\"], \"nao_confundir_com\": [{\"tema_id\": 5530, \"pista\": \"Enunciado com pronúncia, conselho de sentença, quesitos ou julgamento popular em crime doloso contra a vida indica o procedimento do Tribunal do Júri; descrição da audiência una e dos atos do rito comum aplicável aos demais crimes indica o procedimento ordinário.\"}, {\"tema_id\": 5538, \"pista\": \"Se a questão acompanha o feito de crime doloso contra a vida da denúncia ao plenário, indica o júri; se pergunta sobre a forma simplificada dos procedimentos comuns prevista no art. 394 do CPP, indica o sumário.\"}, {\"tema_id\": 5539, \"pista\": \"Menção a Termo Circunstanciado, transação penal e juizados especiais da Lei 9.099 indica o sumaríssimo; menção a jurados, plenário e veredicto indica o júri.\"}, {\"tema_id\": 5480, \"pista\": \"Se o enunciado discute qual órgão julga determinado crime ou critérios de fixação do foro, indica competência; se trata do rito que conduz o feito até o julgamento pelo conselho de sentença, indica o procedimento do júri.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 406, \"artigo_final\": 497}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5525, \"termos_distintivos\": [\"plenitude de defesa\", \"sigilo das votações\", \"soberania dos veredictos\", \"competência mínima\", \"cláusula pétrea\", \"instituição do Tribunal do Júri\", \"veredicto\", \"votação secreta\", \"julgamento popular\", \"jurados\"], \"nao_confundir_com\": [{\"tema_id\": 5580, \"pista\": \"Enunciado que pede plenitude de defesa, sigilo das votações, soberania dos veredictos e competência mínima indica os princípios constitucionais do júri; menção a contraditório, ampla defesa, juiz natural e demais princípios válidos para qualquer feito indica os princípios processuais gerais.\"}, {\"tema_id\": 5526, \"pista\": \"Se a questão pergunta pela divisão do rito em fase de acusação e fase de julgamento, indica o procedimento bifásico; se pergunta pelas garantias constitucionais reservadas à instituição do júri, indica seus princípios.\"}, {\"tema_id\": 5529, \"pista\": \"Se o pedido é enumerar as garantias do júri previstas na Constituição, indica os princípios constitucionais; se o pedido é o conteúdo e os efeitos da decisão proferida após o veredicto dos jurados, indica a sentença do júri.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5526, \"termos_distintivos\": [\"judicium accusationis\", \"judicium causae\", \"procedimento bifásico\", \"primeira fase do júri\", \"segunda fase do júri\", \"instrução preliminar\", \"audiência una\", \"alegações orais\", \"crimes dolosos contra a vida\", \"juiz presidente do Tribunal do Júri\"], \"nao_confundir_com\": [{\"tema_id\": 5527, \"pista\": \"Enunciado que cobra requisitos e efeitos das decisões de pronúncia, impronúncia, absolvição sumária ou desclassificação indica as decisões da primeira fase; o que cobra a estrutura dividida em juízo de acusação e juízo de causa indica o procedimento bifásico.\"}, {\"tema_id\": 5528, \"pista\": \"Sorteio de jurados, lista anual e atos do plenário indicam organização e sessão; a existência de instrução prévia seguida de julgamento popular em momentos distintos indica o bifásico.\"}, {\"tema_id\": 5530, \"pista\": \"Enunciado sobre a audiência una de instrução e julgamento do rito comum indica o procedimento ordinário; só o júri se divide em fase de instrução com pronúncia e fase de julgamento pelo conselho de sentença.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 406, \"artigo_final\": 421}]}, {\"tema_id\": 5527, \"termos_distintivos\": [\"pronúncia\", \"impronúncia\", \"absolvição sumária\", \"desclassificação\", \"materialidade do fato\", \"indícios de autoria\", \"nova denúncia\", \"remessa a outro juízo\", \"excludente de ilicitude\", \"inimputabilidade penal\", \"julgamento de mérito\", \"crime conexo\"], \"nao_confundir_com\": [{\"tema_id\": 5526, \"pista\": \"Se a questão cobra as decisões de pronúncia, impronúncia, absolvição sumária e desclassificação e seus efeitos, reguladas nos arts. 412 a 419 do CPP, indica este subtema; se cobra a existência de duas fases no rito, indica o procedimento bifásico.\"}, {\"tema_id\": 5529, \"pista\": \"Decisões proferidas pelo juiz togado antes do plenário indicam este subtema; veredicto dos jurados e decisão decorrente da quesitação indicam a sentença do júri.\"}, {\"tema_id\": 5560, \"pista\": \"Se o foco é o cabimento do recurso em sentido estrito contra a pronúncia, indica recursos em espécie; se o foco são a materialidade e os indícios de autoria exigidos para pronunciar, indica este subtema.\"}, {\"tema_id\": 5572, \"pista\": \"Pronúncia e afins são decisões da primeira fase do rito do júri; discussão sobre relatório, fundamentação e demais requisitos gerais de qualquer decisão final indica sentença penal em geral.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 412, \"artigo_final\": 419}]}, {\"tema_id\": 5528, \"termos_distintivos\": [\"lista de jurados\", \"sorteio de jurados\", \"conselho de sentença\", \"incomunicabilidade\", \"recusa peremptória\", \"escusa de jurado\", \"adiamento da sessão\", \"desaforamento\", \"jurado suplente\", \"imparcialidade dos jurados\", \"pauta de julgamento\", \"jurado impedido\"], \"nao_confundir_com\": [{\"tema_id\": 5529, \"pista\": \"Enunciado sobre veredicto, quesitos e sentença em plenário indica a sentença do júri; sobre convocação e sorteio de jurados e atos que antecedem os debates indica organização e sessão.\"}, {\"tema_id\": 5527, \"pista\": \"Pronúncia, impronúncia e absolvição sumária ocorrem antes da formação do conselho de sentença; lista de jurados, sorteio e sessão de julgamento pertencem à segunda fase.\"}, {\"tema_id\": 5480, \"pista\": \"Pergunta sobre o foro ou a prerrogativa de função para julgar indica competência; desaforamento, que apenas desloca a sessão de julgamento por dúvida sobre a imparcialidade dos jurados, previsto no art. 427 do CPP, indica este subtema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 425, \"artigo_final\": 478}]}, {\"tema_id\": 5529, \"termos_distintivos\": [\"veredicto\", \"quesitos\", \"quesitação\", \"apuração dos votos\", \"soberania dos veredictos\", \"sentença proferida em plenário\", \"respostas dos jurados\", \"quesito sobre materialidade\", \"quesito de autoria\", \"dosimetria pelo juiz presidente\", \"absolvição pelo conselho de sentença\"], \"nao_confundir_com\": [{\"tema_id\": 5525, \"pista\": \"Se a questão pede a enumeração das garantias constitucionais do júri, indica os princípios; se pede o que o juiz presidente pode decidir após as respostas dos jurados, indica a sentença do júri.\"}, {\"tema_id\": 5527, \"pista\": \"Absolvição sumária concedida pelo juiz togado na primeira fase indica pronúncia e afins; absolvição decorrente de respostas negativas dos jurados na quesitação indica a sentença do júri.\"}, {\"tema_id\": 5528, \"pista\": \"Atos preparatórios e debates do plenário indicam organização e sessão; quesitação, apuração dos votos e a decisão que segue o veredicto indicam este subtema.\"}, {\"tema_id\": 5572, \"pista\": \"Discussão sobre requisitos gerais da sentença penal sem menção a jurados indica sentença penal; menção a quesitos obrigatórios e fundamentação nas respostas dos jurados indica a sentença do júri.\"}, {\"tema_id\": 5560, \"pista\": \"Se o enunciado pergunta quando cabe apelação contra decisão do conselho de sentença e em que hipóteses se realiza novo julgamento, indica recursos em espécie; se pergunta o conteúdo e os efeitos da decisão proferida em plenário, indica este subtema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 482, \"artigo_final\": 497}]}]}",
+      "custo_lista_usd": 0.19133,
+      "prompt_sha256": "6c3055a3d185f379be2c3ce7f6837828970b903709814d421adb9fb636674e09",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5524,
+      "termos_distintivos": [
+        "Tribunal do Júri",
+        "conselho de sentença",
+        "jurados",
+        "crimes dolosos contra a vida",
+        "pronúncia",
+        "plenário",
+        "quesitos",
+        "veredicto",
+        "desaforamento",
+        "juiz presidente",
+        "sorteio de jurados",
+        "plenitude de defesa",
+        "soberania dos veredictos",
+        "judicium accusationis",
+        "judicium causae"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5530,
+          "pista": "Enunciado com pronúncia, conselho de sentença, quesitos ou julgamento popular em crime doloso contra a vida indica o procedimento do Tribunal do Júri; descrição da audiência una e dos atos do rito comum aplicável aos demais crimes indica o procedimento ordinário."
+        },
+        {
+          "tema_id": 5538,
+          "pista": "Se a questão acompanha o feito de crime doloso contra a vida da denúncia ao plenário, indica o júri; se pergunta sobre a forma simplificada dos procedimentos comuns prevista no art. 394 do CPP, indica o sumário."
+        },
+        {
+          "tema_id": 5539,
+          "pista": "Menção a Termo Circunstanciado, transação penal e juizados especiais da Lei 9.099 indica o sumaríssimo; menção a jurados, plenário e veredicto indica o júri."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Se o enunciado discute qual órgão julga determinado crime ou critérios de fixação do foro, indica competência; se trata do rito que conduz o feito até o julgamento pelo conselho de sentença, indica o procedimento do júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 406,
+          "artigo_final": 497
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5525,
+      "termos_distintivos": [
+        "plenitude de defesa",
+        "sigilo das votações",
+        "soberania dos veredictos",
+        "competência mínima",
+        "cláusula pétrea",
+        "instituição do Tribunal do Júri",
+        "veredicto",
+        "votação secreta",
+        "julgamento popular",
+        "jurados"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5580,
+          "pista": "Enunciado que pede plenitude de defesa, sigilo das votações, soberania dos veredictos e competência mínima indica os princípios constitucionais do júri; menção a contraditório, ampla defesa, juiz natural e demais princípios válidos para qualquer feito indica os princípios processuais gerais."
+        },
+        {
+          "tema_id": 5526,
+          "pista": "Se a questão pergunta pela divisão do rito em fase de acusação e fase de julgamento, indica o procedimento bifásico; se pergunta pelas garantias constitucionais reservadas à instituição do júri, indica seus princípios."
+        },
+        {
+          "tema_id": 5529,
+          "pista": "Se o pedido é enumerar as garantias do júri previstas na Constituição, indica os princípios constitucionais; se o pedido é o conteúdo e os efeitos da decisão proferida após o veredicto dos jurados, indica a sentença do júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5526,
+      "termos_distintivos": [
+        "judicium accusationis",
+        "judicium causae",
+        "procedimento bifásico",
+        "primeira fase do júri",
+        "segunda fase do júri",
+        "instrução preliminar",
+        "audiência una",
+        "alegações orais",
+        "crimes dolosos contra a vida",
+        "juiz presidente do Tribunal do Júri"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5527,
+          "pista": "Enunciado que cobra requisitos e efeitos das decisões de pronúncia, impronúncia, absolvição sumária ou desclassificação indica as decisões da primeira fase; o que cobra a estrutura dividida em juízo de acusação e juízo de causa indica o procedimento bifásico."
+        },
+        {
+          "tema_id": 5528,
+          "pista": "Sorteio de jurados, lista anual e atos do plenário indicam organização e sessão; a existência de instrução prévia seguida de julgamento popular em momentos distintos indica o bifásico."
+        },
+        {
+          "tema_id": 5530,
+          "pista": "Enunciado sobre a audiência una de instrução e julgamento do rito comum indica o procedimento ordinário; só o júri se divide em fase de instrução com pronúncia e fase de julgamento pelo conselho de sentença."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 406,
+          "artigo_final": 421
+        }
+      ]
+    },
+    {
+      "tema_id": 5527,
+      "termos_distintivos": [
+        "pronúncia",
+        "impronúncia",
+        "absolvição sumária",
+        "desclassificação",
+        "materialidade do fato",
+        "indícios de autoria",
+        "nova denúncia",
+        "remessa a outro juízo",
+        "excludente de ilicitude",
+        "inimputabilidade penal",
+        "julgamento de mérito",
+        "crime conexo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5526,
+          "pista": "Se a questão cobra as decisões de pronúncia, impronúncia, absolvição sumária e desclassificação e seus efeitos, reguladas nos arts. 412 a 419 do CPP, indica este subtema; se cobra a existência de duas fases no rito, indica o procedimento bifásico."
+        },
+        {
+          "tema_id": 5529,
+          "pista": "Decisões proferidas pelo juiz togado antes do plenário indicam este subtema; veredicto dos jurados e decisão decorrente da quesitação indicam a sentença do júri."
+        },
+        {
+          "tema_id": 5560,
+          "pista": "Se o foco é o cabimento do recurso em sentido estrito contra a pronúncia, indica recursos em espécie; se o foco são a materialidade e os indícios de autoria exigidos para pronunciar, indica este subtema."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "Pronúncia e afins são decisões da primeira fase do rito do júri; discussão sobre relatório, fundamentação e demais requisitos gerais de qualquer decisão final indica sentença penal em geral."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 412,
+          "artigo_final": 419
+        }
+      ]
+    },
+    {
+      "tema_id": 5528,
+      "termos_distintivos": [
+        "lista de jurados",
+        "sorteio de jurados",
+        "conselho de sentença",
+        "incomunicabilidade",
+        "recusa peremptória",
+        "escusa de jurado",
+        "adiamento da sessão",
+        "desaforamento",
+        "jurado suplente",
+        "imparcialidade dos jurados",
+        "pauta de julgamento",
+        "jurado impedido"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5529,
+          "pista": "Enunciado sobre veredicto, quesitos e sentença em plenário indica a sentença do júri; sobre convocação e sorteio de jurados e atos que antecedem os debates indica organização e sessão."
+        },
+        {
+          "tema_id": 5527,
+          "pista": "Pronúncia, impronúncia e absolvição sumária ocorrem antes da formação do conselho de sentença; lista de jurados, sorteio e sessão de julgamento pertencem à segunda fase."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Pergunta sobre o foro ou a prerrogativa de função para julgar indica competência; desaforamento, que apenas desloca a sessão de julgamento por dúvida sobre a imparcialidade dos jurados, previsto no art. 427 do CPP, indica este subtema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 425,
+          "artigo_final": 478
+        }
+      ]
+    },
+    {
+      "tema_id": 5529,
+      "termos_distintivos": [
+        "veredicto",
+        "quesitos",
+        "quesitação",
+        "apuração dos votos",
+        "soberania dos veredictos",
+        "sentença proferida em plenário",
+        "respostas dos jurados",
+        "quesito sobre materialidade",
+        "quesito de autoria",
+        "dosimetria pelo juiz presidente",
+        "absolvição pelo conselho de sentença"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5525,
+          "pista": "Se a questão pede a enumeração das garantias constitucionais do júri, indica os princípios; se pede o que o juiz presidente pode decidir após as respostas dos jurados, indica a sentença do júri."
+        },
+        {
+          "tema_id": 5527,
+          "pista": "Absolvição sumária concedida pelo juiz togado na primeira fase indica pronúncia e afins; absolvição decorrente de respostas negativas dos jurados na quesitação indica a sentença do júri."
+        },
+        {
+          "tema_id": 5528,
+          "pista": "Atos preparatórios e debates do plenário indicam organização e sessão; quesitação, apuração dos votos e a decisão que segue o veredicto indicam este subtema."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "Discussão sobre requisitos gerais da sentença penal sem menção a jurados indica sentença penal; menção a quesitos obrigatórios e fundamentação nas respostas dos jurados indica a sentença do júri."
+        },
+        {
+          "tema_id": 5560,
+          "pista": "Se o enunciado pergunta quando cabe apelação contra decisão do conselho de sentença e em que hipóteses se realiza novo julgamento, indica recursos em espécie; se pergunta o conteúdo e os efeitos da decisão proferida em plenário, indica este subtema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 482,
+          "artigo_final": 497
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "tema_id": 6723,
+  "prompt_sha256": "1840143a06e45409a28fc194909589ae5cb1d9a9b5d5b98de0dd64a0fbe3381c",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad8f234ffe5Mvo3DULPrbts6",
+      "inicio_utc": "2026-12-17T17:57:38+00:00",
+      "segundos": 205.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1653,
+        "output": 714,
+        "reasoning": 23718,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6723, \"termos_distintivos\": [\"lavagem de dinheiro\", \"ocultar ou dissimular\", \"crime antecedente\", \"bens, direitos ou valores\", \"COAF\", \"Unidade de Inteligência Financeira\", \"operações suspeitas\", \"sigilo bancário\", \"Lei 9.613/98\", \"autolavagem\", \"offshore\", \"pessoa exposta politicamente\"], \"nao_confundir_com\": [{\"tema_id\": 6725, \"pista\": \"Indica lavagem de dinheiro o enunciado que exige ocultar, dissimular ou negociar bens, direitos ou valores provenientes de crime antecedente, conforme a Lei 9.613/98; se a dúvida é sobre associação de quatro ou mais pessoas estruturalmente ordenada e caracterizada por divisão de tarefas para praticar crimes graves com fim de vantagem, o tema é organizações criminosas, da Lei 12.850/2013.\"}, {\"tema_id\": 6728, \"pista\": \"Indica lavagem de dinheiro o enunciado em que o tráfico surge apenas como origem do dinheiro e a conduta exigida é ocultar ou dissimular valores provenientes de crime antecedente; se a conduta descrita é vender, oferecer, preparar ou trazer entorpecente para venda, típica da Lei 11.343/2006, o tema é tráfico de drogas.\"}, {\"tema_id\": 5087, \"pista\": \"Indica lavagem de dinheiro o enunciado em que a corrupção é apenas o crime antecedente e o núcleo é ocultar ou dissimular a origem de valores, sem exigir a qualidade de funcionário público; se a conduta é o próprio funcionário público pedir ou receber vantagem indevida em razão do cargo, o tema é crime contra a administração pública.\"}, {\"tema_id\": 5157, \"pista\": \"Indica lavagem de dinheiro o enunciado que exige dissimular a natureza, a origem ou a localização de bens provenientes de crime antecedente, típico da Lei 9.613/98; se basta adquirir, receber ou ter em depósito coisa que se sabe produto de crime, sem ocultar sua origem, trata-se de receptação, do art. 180 do Código Penal.\"}, {\"tema_id\": 5066, \"pista\": \"Indica lavagem de dinheiro o enunciado voltado ao crime de ocultação de bens em si, seus núcleos e seu regime próprio; se a pergunta é sobre regras gerais de cômputo e unificação de penas entre infrações distintas, como tratar o crime antecedente junto à lavagem, o tema é concurso de crimes.\"}], \"artigos\": [{\"norma_id\": \"lei:9613:1998\", \"artigo_inicial\": 1, \"artigo_final\": 2}, {\"norma_id\": \"lei:9613:1998\", \"artigo_inicial\": 9, \"artigo_final\": 16}]}]}",
+      "custo_lista_usd": 0.10993,
+      "prompt_sha256": "1840143a06e45409a28fc194909589ae5cb1d9a9b5d5b98de0dd64a0fbe3381c",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6723,
+      "termos_distintivos": [
+        "lavagem de dinheiro",
+        "ocultar ou dissimular",
+        "crime antecedente",
+        "bens, direitos ou valores",
+        "COAF",
+        "Unidade de Inteligência Financeira",
+        "operações suspeitas",
+        "sigilo bancário",
+        "Lei 9.613/98",
+        "autolavagem",
+        "offshore",
+        "pessoa exposta politicamente"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6725,
+          "pista": "Indica lavagem de dinheiro o enunciado que exige ocultar, dissimular ou negociar bens, direitos ou valores provenientes de crime antecedente, conforme a Lei 9.613/98; se a dúvida é sobre associação de quatro ou mais pessoas estruturalmente ordenada e caracterizada por divisão de tarefas para praticar crimes graves com fim de vantagem, o tema é organizações criminosas, da Lei 12.850/2013."
+        },
+        {
+          "tema_id": 6728,
+          "pista": "Indica lavagem de dinheiro o enunciado em que o tráfico surge apenas como origem do dinheiro e a conduta exigida é ocultar ou dissimular valores provenientes de crime antecedente; se a conduta descrita é vender, oferecer, preparar ou trazer entorpecente para venda, típica da Lei 11.343/2006, o tema é tráfico de drogas."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "Indica lavagem de dinheiro o enunciado em que a corrupção é apenas o crime antecedente e o núcleo é ocultar ou dissimular a origem de valores, sem exigir a qualidade de funcionário público; se a conduta é o próprio funcionário público pedir ou receber vantagem indevida em razão do cargo, o tema é crime contra a administração pública."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Indica lavagem de dinheiro o enunciado que exige dissimular a natureza, a origem ou a localização de bens provenientes de crime antecedente, típico da Lei 9.613/98; se basta adquirir, receber ou ter em depósito coisa que se sabe produto de crime, sem ocultar sua origem, trata-se de receptação, do art. 180 do Código Penal."
+        },
+        {
+          "tema_id": 5066,
+          "pista": "Indica lavagem de dinheiro o enunciado voltado ao crime de ocultação de bens em si, seus núcleos e seu regime próprio; se a pergunta é sobre regras gerais de cômputo e unificação de penas entre infrações distintas, como tratar o crime antecedente junto à lavagem, o tema é concurso de crimes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9613:1998",
+          "artigo_inicial": 1,
+          "artigo_final": 2
+        },
+        {
+          "norma_id": "lei:9613:1998",
+          "artigo_inicial": 9,
+          "artigo_final": 16
+        }
+      ]
+    }
+  ]
+}

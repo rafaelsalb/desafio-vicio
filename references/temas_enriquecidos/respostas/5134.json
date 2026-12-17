@@ -1,0 +1,231 @@
+{
+  "tema_id": 5134,
+  "prompt_sha256": "3bded1a8dd599f86d768b8410463c54431966e7202225cf23bf3361852278e21",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7adfc141ffeKxVUJNM3O503eI",
+      "inicio_utc": "2026-12-17T17:50:12+00:00",
+      "segundos": 446.6,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1716,
+        "output": 2003,
+        "reasoning": 56776,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5134, \"termos_distintivos\": [\"organização do trabalho\", \"liberdade de trabalho\", \"sindicato\", \"greve\", \"propriedade imaterial\", \"violação de direito autoral\", \"obra intelectual\", \"patente\", \"marca registrada\", \"sentimento religioso\", \"ultraje a culto\", \"cerimônia funerária\", \"vilipêndio a cadáver\", \"sepultura\", \"respeito aos mortos\"], \"nao_confundir_com\": [{\"tema_id\": 5157, \"pista\": \"Enunciados sobre furto, roubo, extorsão, estelionato ou dano a coisas materiais indicam crimes contra o patrimônio, ao passo que violação de direito autoral, ultraje a culto e constrangimento ligado a emprego ou sindicato indicam este tema.\"}, {\"tema_id\": 5116, \"pista\": \"Falsificar moeda ou documento, ou usar documento falso, aponta para os crimes contra a fé pública, enquanto reproduzir obra sem autorização ou imitar marca e patente alheia aponta para a propriedade imaterial deste tema.\"}, {\"tema_id\": 5120, \"pista\": \"Injúria, difamação ou calúnia sem nexo com religião indicam crimes contra a honra, mas escárnio por motivo de crença e vilipêndio de ato ou objeto de culto indicam o ultraje a culto deste tema (art. 208 do Código Penal).\"}, {\"tema_id\": 5128, \"pista\": \"Ameaça e constrangimento ilegal (art. 146 do Código Penal) sem finalidade trabalhista indicam os crimes contra a liberdade pessoal, enquanto constranger alguém a exercer ou não exercer profissão ou a filiar-se a sindicato indica este tema (art. 197 do Código Penal).\"}, {\"tema_id\": 5156, \"pista\": \"Paralisação de trabalho, invasão de estabelecimento industrial e frustração de direitos trabalhistas pressupõem nexo com relação de emprego e indicam este tema, diferentemente de enunciados sobre interrupção de serviços públicos essenciais sem relação com trabalho, próprios do tema do funcionamento dos serviços essenciais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 184, \"artigo_final\": 196}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 197, \"artigo_final\": 207}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 208, \"artigo_final\": 212}, {\"norma_id\": \"lei:9279:1996\", \"artigo_inicial\": 183, \"artigo_final\": 184}, {\"norma_id\": \"lei:9609:1998\", \"artigo_inicial\": 12, \"artigo_final\": 12}]}, {\"tema_id\": 5135, \"termos_distintivos\": [\"organização do trabalho\", \"atentado contra a liberdade de trabalho\", \"arte, ofício, profissão ou indústria\", \"contrato de trabalho\", \"liberdade de associação\", \"sindicato\", \"greve\", \"paralisação de trabalho\", \"interesse coletivo\", \"invasão de estabelecimento industrial\", \"frustração de direito assegurado por lei trabalhista\", \"nacionalização do trabalho\", \"exercício arbitrário das próprias razões\", \"esbulho possessório\", \"serviço telegráfico ou telefônico\"], \"nao_confundir_com\": [{\"tema_id\": 5128, \"pista\": \"Constranger alguém mediante violência ou grave ameaça sem finalidade trabalhista indica constrangimento ilegal (art. 146 do Código Penal), da liberdade pessoal, mas se o fim é impor ou impedir o exercício de arte, ofício, profissão ou indústria, ou a filiação sindical, o enunciado indica este tema (art. 197 do Código Penal).\"}, {\"tema_id\": 5157, \"pista\": \"Esbulhar, danificar ou subtrair com intuito de proveito indica crimes contra o patrimônio, mas o mesmo fato praticado para fazer valer direito que o agente julga possuir indica o exercício arbitrário das próprias razões deste tema (art. 205 do Código Penal).\"}, {\"tema_id\": 5156, \"pista\": \"Enunciados que envolvam greve, sindicato, contrato de trabalho ou frustração de direitos trabalhistas indicam este tema, ao contrário dos que tratem apenas de interrupção de serviços públicos essenciais sem relação com trabalho, próprios do tema do funcionamento dos serviços essenciais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 197, \"artigo_final\": 207}]}, {\"tema_id\": 5136, \"termos_distintivos\": [\"propriedade imaterial\", \"violação de direito autoral\", \"direitos autorais\", \"direitos conexos\", \"obra intelectual\", \"reprodução de obra\", \"plágio\", \"expor à venda\", \"pirataria\", \"programa de computador\", \"patente\", \"marca registrada\", \"propriedade industrial\", \"concorrência desleal\", \"invenção\"], \"nao_confundir_com\": [{\"tema_id\": 5116, \"pista\": \"Falsificação ou adulteração de documento, moeda ou selo e uso de documento falso indicam os crimes contra a fé pública, enquanto reprodução indevida de obra, usurpação de autoria e imitação de marca ou patente indicam este tema (art. 184 do Código Penal e Lei 9.279 de 1996).\"}, {\"tema_id\": 5157, \"pista\": \"Furto, roubo e estelionato pressupõem coisa material alheia, próprios do patrimônio, enquanto direito autoral, patente, marca e programa de computador são bens imateriais cuja violação caracteriza este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 184, \"artigo_final\": 196}, {\"norma_id\": \"lei:9279:1996\", \"artigo_inicial\": 183, \"artigo_final\": 184}, {\"norma_id\": \"lei:9609:1998\", \"artigo_inicial\": 12, \"artigo_final\": 12}]}, {\"tema_id\": 5137, \"termos_distintivos\": [\"sentimento religioso\", \"ultraje a culto\", \"crença\", \"função religiosa\", \"escarnecer\", \"objeto de culto\", \"cerimônia funerária\", \"vilipêndio a cadáver\", \"profanar\", \"cinzas\", \"violar sepultura\", \"urna funerária\", \"subtração de cadáver\", \"ocultação de cadáver\", \"respeito aos mortos\"], \"nao_confundir_com\": [{\"tema_id\": 5120, \"pista\": \"Se o escárnio ou a ofensa não guarda relação com crença ou função religiosa, o enunciado indica crime contra a honra, mas se decorre de motivo de crença ou atinge ato ou objeto de culto, indica o ultraje a culto deste tema (art. 208 do Código Penal).\"}, {\"tema_id\": 5157, \"pista\": \"Subtrair coisa móvel alheia para proveito indica furto, do patrimônio, mas subtrair, destruir ou ocultar cadáver, ou violar sepultura ou urna funerária, indica este tema (arts. 210 e 211 do Código Penal).\"}, {\"tema_id\": 5149, \"pista\": \"Enunciado centrado em matar alguém indica crimes contra a vida, enquanto profanar cadáver, perturbar cerimônia funerária ou impedir culto, sem morte provocada pelo agente, indica este tema, que tutela o sentimento religioso e o respeito aos mortos.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 208, \"artigo_final\": 212}]}]}",
+      "custo_lista_usd": 0.26115,
+      "prompt_sha256": "3bded1a8dd599f86d768b8410463c54431966e7202225cf23bf3361852278e21",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5134,
+      "termos_distintivos": [
+        "organização do trabalho",
+        "liberdade de trabalho",
+        "sindicato",
+        "greve",
+        "propriedade imaterial",
+        "violação de direito autoral",
+        "obra intelectual",
+        "patente",
+        "marca registrada",
+        "sentimento religioso",
+        "ultraje a culto",
+        "cerimônia funerária",
+        "vilipêndio a cadáver",
+        "sepultura",
+        "respeito aos mortos"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5157,
+          "pista": "Enunciados sobre furto, roubo, extorsão, estelionato ou dano a coisas materiais indicam crimes contra o patrimônio, ao passo que violação de direito autoral, ultraje a culto e constrangimento ligado a emprego ou sindicato indicam este tema."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "Falsificar moeda ou documento, ou usar documento falso, aponta para os crimes contra a fé pública, enquanto reproduzir obra sem autorização ou imitar marca e patente alheia aponta para a propriedade imaterial deste tema."
+        },
+        {
+          "tema_id": 5120,
+          "pista": "Injúria, difamação ou calúnia sem nexo com religião indicam crimes contra a honra, mas escárnio por motivo de crença e vilipêndio de ato ou objeto de culto indicam o ultraje a culto deste tema (art. 208 do Código Penal)."
+        },
+        {
+          "tema_id": 5128,
+          "pista": "Ameaça e constrangimento ilegal (art. 146 do Código Penal) sem finalidade trabalhista indicam os crimes contra a liberdade pessoal, enquanto constranger alguém a exercer ou não exercer profissão ou a filiar-se a sindicato indica este tema (art. 197 do Código Penal)."
+        },
+        {
+          "tema_id": 5156,
+          "pista": "Paralisação de trabalho, invasão de estabelecimento industrial e frustração de direitos trabalhistas pressupõem nexo com relação de emprego e indicam este tema, diferentemente de enunciados sobre interrupção de serviços públicos essenciais sem relação com trabalho, próprios do tema do funcionamento dos serviços essenciais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 184,
+          "artigo_final": 196
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 197,
+          "artigo_final": 207
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 208,
+          "artigo_final": 212
+        },
+        {
+          "norma_id": "lei:9279:1996",
+          "artigo_inicial": 183,
+          "artigo_final": 184
+        },
+        {
+          "norma_id": "lei:9609:1998",
+          "artigo_inicial": 12,
+          "artigo_final": 12
+        }
+      ]
+    },
+    {
+      "tema_id": 5135,
+      "termos_distintivos": [
+        "organização do trabalho",
+        "atentado contra a liberdade de trabalho",
+        "arte, ofício, profissão ou indústria",
+        "contrato de trabalho",
+        "liberdade de associação",
+        "sindicato",
+        "greve",
+        "paralisação de trabalho",
+        "interesse coletivo",
+        "invasão de estabelecimento industrial",
+        "frustração de direito assegurado por lei trabalhista",
+        "nacionalização do trabalho",
+        "exercício arbitrário das próprias razões",
+        "esbulho possessório",
+        "serviço telegráfico ou telefônico"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5128,
+          "pista": "Constranger alguém mediante violência ou grave ameaça sem finalidade trabalhista indica constrangimento ilegal (art. 146 do Código Penal), da liberdade pessoal, mas se o fim é impor ou impedir o exercício de arte, ofício, profissão ou indústria, ou a filiação sindical, o enunciado indica este tema (art. 197 do Código Penal)."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Esbulhar, danificar ou subtrair com intuito de proveito indica crimes contra o patrimônio, mas o mesmo fato praticado para fazer valer direito que o agente julga possuir indica o exercício arbitrário das próprias razões deste tema (art. 205 do Código Penal)."
+        },
+        {
+          "tema_id": 5156,
+          "pista": "Enunciados que envolvam greve, sindicato, contrato de trabalho ou frustração de direitos trabalhistas indicam este tema, ao contrário dos que tratem apenas de interrupção de serviços públicos essenciais sem relação com trabalho, próprios do tema do funcionamento dos serviços essenciais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 197,
+          "artigo_final": 207
+        }
+      ]
+    },
+    {
+      "tema_id": 5136,
+      "termos_distintivos": [
+        "propriedade imaterial",
+        "violação de direito autoral",
+        "direitos autorais",
+        "direitos conexos",
+        "obra intelectual",
+        "reprodução de obra",
+        "plágio",
+        "expor à venda",
+        "pirataria",
+        "programa de computador",
+        "patente",
+        "marca registrada",
+        "propriedade industrial",
+        "concorrência desleal",
+        "invenção"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5116,
+          "pista": "Falsificação ou adulteração de documento, moeda ou selo e uso de documento falso indicam os crimes contra a fé pública, enquanto reprodução indevida de obra, usurpação de autoria e imitação de marca ou patente indicam este tema (art. 184 do Código Penal e Lei 9.279 de 1996)."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Furto, roubo e estelionato pressupõem coisa material alheia, próprios do patrimônio, enquanto direito autoral, patente, marca e programa de computador são bens imateriais cuja violação caracteriza este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 184,
+          "artigo_final": 196
+        },
+        {
+          "norma_id": "lei:9279:1996",
+          "artigo_inicial": 183,
+          "artigo_final": 184
+        },
+        {
+          "norma_id": "lei:9609:1998",
+          "artigo_inicial": 12,
+          "artigo_final": 12
+        }
+      ]
+    },
+    {
+      "tema_id": 5137,
+      "termos_distintivos": [
+        "sentimento religioso",
+        "ultraje a culto",
+        "crença",
+        "função religiosa",
+        "escarnecer",
+        "objeto de culto",
+        "cerimônia funerária",
+        "vilipêndio a cadáver",
+        "profanar",
+        "cinzas",
+        "violar sepultura",
+        "urna funerária",
+        "subtração de cadáver",
+        "ocultação de cadáver",
+        "respeito aos mortos"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5120,
+          "pista": "Se o escárnio ou a ofensa não guarda relação com crença ou função religiosa, o enunciado indica crime contra a honra, mas se decorre de motivo de crença ou atinge ato ou objeto de culto, indica o ultraje a culto deste tema (art. 208 do Código Penal)."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Subtrair coisa móvel alheia para proveito indica furto, do patrimônio, mas subtrair, destruir ou ocultar cadáver, ou violar sepultura ou urna funerária, indica este tema (arts. 210 e 211 do Código Penal)."
+        },
+        {
+          "tema_id": 5149,
+          "pista": "Enunciado centrado em matar alguém indica crimes contra a vida, enquanto profanar cadáver, perturbar cerimônia funerária ou impedir culto, sem morte provocada pelo agente, indica este tema, que tutela o sentimento religioso e o respeito aos mortos."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 208,
+          "artigo_final": 212
+        }
+      ]
+    }
+  ]
+}

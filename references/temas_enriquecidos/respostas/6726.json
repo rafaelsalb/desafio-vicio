@@ -1,0 +1,127 @@
+{
+  "tema_id": 6726,
+  "prompt_sha256": "b29a6f635704db1e39cdb75e53e8085940209ecba06a8d9e7cb6cf86bed56aa7",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad5c7c9ffeUYUbzQbMk9OMEC",
+      "inicio_utc": "2026-12-17T18:01:05+00:00",
+      "segundos": 135.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1662,
+        "output": 807,
+        "reasoning": 15563,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6726, \"termos_distintivos\": [\"espécies de pena\", \"reclusão\", \"detenção\", \"regime fechado\", \"regime semiaberto\", \"regime aberto\", \"progressão de regime\", \"regressão de regime\", \"detração penal\", \"penas restritivas de direitos\", \"substituição da pena privativa de liberdade\", \"prestação pecuniária\", \"prestação de serviços à comunidade\", \"limitação de fim de semana\", \"dias-multa\"], \"nao_confundir_com\": [{\"tema_id\": 6727, \"pista\": \"Enunciado sobre as espécies de pena, os regimes fechado, semiaberto e aberto, as restritivas de direitos e a multa calculada em dias-multa indica a Parte 1; dosimetria, agravantes e atenuantes, sursis, livramento condicional, efeitos da condenação e reabilitação indicam a Parte 2.\"}, {\"tema_id\": 5199, \"pista\": \"Questão que pergunta pelas espécies de pena e por suas regras de substituição e cumprimento (arts. 32 a 58 do Código Penal) cai na Parte 1; o tema genérico Teoria da Pena abrange todo o conjunto da matéria, incluindo aplicação da pena e institutos como sursis e livramento condicional.\"}, {\"tema_id\": 5184, \"pista\": \"Enunciado sobre penas aplicáveis ao imputável (reclusão, detenção, restritivas de direitos, multa) indica a Parte 1; menções a internação, tratamento ambulatorial, periculosidade e inimputabilidade apontam para Medida de Segurança.\"}, {\"tema_id\": 5066, \"pista\": \"Enunciado que trata da natureza e das espécies de pena isoladamente indica a Parte 1; cúmulo material, exasperação, concurso formal e crime continuado, que tratam da unificação de penas de vários crimes, pertencem a Concurso de Crimes.\"}, {\"tema_id\": 5191, \"pista\": \"Perguntas sobre quais penas podem ser impostas, substituídas e cumpridas caem na Parte 1; causas de extinção da punibilidade, como anistia e abolitio criminis, caem em Punibilidade.\"}, {\"tema_id\": 5170, \"pista\": \"Enunciado que pergunta pelo conteúdo dos arts. 32 a 58 do Código Penal indica a Parte 1; questões sobre o conceito de Direito Penal, seus princípios e garantias constitucionais (como a vedação de pena de morte, salvo em guerra declarada) pertencem à Introdução ao Estudo do Direito Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 32, \"artigo_final\": 42}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 43, \"artigo_final\": 48}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 49, \"artigo_final\": 52}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 53, \"artigo_final\": 58}]}]}",
+      "custo_lista_usd": 0.07447,
+      "prompt_sha256": "b29a6f635704db1e39cdb75e53e8085940209ecba06a8d9e7cb6cf86bed56aa7",
+      "erros": [
+        "tema 6726: 6 itens em nao_confundir_com, fora de 1 a 5"
+      ]
+    },
+    {
+      "session_id": "ses_d7ad3b6faffeAb2fB5OuGM4C3M",
+      "inicio_utc": "2026-12-17T18:03:21+00:00",
+      "segundos": 270.4,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1708,
+        "output": 728,
+        "reasoning": 31538,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6726, \"termos_distintivos\": [\"penas privativas de liberdade\", \"reclusão\", \"detenção\", \"regime fechado\", \"regime semiaberto\", \"regime aberto\", \"progressão de regime\", \"regressão de regime\", \"remição\", \"detração\", \"penas restritivas de direitos\", \"prestação pecuniária\", \"limitação de fim de semana\", \"interdição temporária de direitos\", \"dias-multa\"], \"nao_confundir_com\": [{\"tema_id\": 6727, \"pista\": \"Enunciado sobre reclusão, detenção, regimes prisionais, progressão, remição ou espécies de restritivas de direitos e de multa indica a Parte 1; circunstâncias judiciais do art. 59 do Código Penal, fixação da pena-base, sursis, livramento condicional e efeitos da condenação indicam a Parte 2.\"}, {\"tema_id\": 5199, \"pista\": \"Enunciado que pergunta pelas espécies de sanção e pelos regimes de cumprimento indica a Parte 1; questões genéricas sobre finalidade da pena ou que percorrem ao mesmo tempo espécies, dosimetria e benefícios indicam o tema Teoria da Pena.\"}, {\"tema_id\": 5184, \"pista\": \"Enunciado sobre penas aplicáveis a imputáveis, como reclusão, detenção, restritivas de direitos e multa, indica a Parte 1; periculosidade, inimputabilidade, internação e tratamento ambulatorial obrigatório indicam Medida de Segurança.\"}, {\"tema_id\": 5191, \"pista\": \"Enunciado sobre substituição da pena privativa de liberdade por restritivas de direitos, nos arts. 43 e 44 do Código Penal, indica a Parte 1; renúncia, perdão, perdão judicial e demais causas extintivas da punibilidade do art. 107 do Código Penal indicam Punibilidade.\"}, {\"tema_id\": 5170, \"pista\": \"Enunciado sobre espécies de sanção, regimes prisionais e penas substitutivas indica a Parte 1; conceitos de crime, tipicidade, ilicitude e escolas penais indicam Introdução ao Estudo do Direito Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 32, \"artigo_final\": 42}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 43, \"artigo_final\": 48}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 49, \"artigo_final\": 51}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 112, \"artigo_final\": 126}]}]}",
+      "custo_lista_usd": 0.14448,
+      "prompt_sha256": "a209b260c036799ea5117ed0d18ddc7ca6ea74554a37e7df61a636e3d689ebd3",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6726,
+      "termos_distintivos": [
+        "penas privativas de liberdade",
+        "reclusão",
+        "detenção",
+        "regime fechado",
+        "regime semiaberto",
+        "regime aberto",
+        "progressão de regime",
+        "regressão de regime",
+        "remição",
+        "detração",
+        "penas restritivas de direitos",
+        "prestação pecuniária",
+        "limitação de fim de semana",
+        "interdição temporária de direitos",
+        "dias-multa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6727,
+          "pista": "Enunciado sobre reclusão, detenção, regimes prisionais, progressão, remição ou espécies de restritivas de direitos e de multa indica a Parte 1; circunstâncias judiciais do art. 59 do Código Penal, fixação da pena-base, sursis, livramento condicional e efeitos da condenação indicam a Parte 2."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Enunciado que pergunta pelas espécies de sanção e pelos regimes de cumprimento indica a Parte 1; questões genéricas sobre finalidade da pena ou que percorrem ao mesmo tempo espécies, dosimetria e benefícios indicam o tema Teoria da Pena."
+        },
+        {
+          "tema_id": 5184,
+          "pista": "Enunciado sobre penas aplicáveis a imputáveis, como reclusão, detenção, restritivas de direitos e multa, indica a Parte 1; periculosidade, inimputabilidade, internação e tratamento ambulatorial obrigatório indicam Medida de Segurança."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Enunciado sobre substituição da pena privativa de liberdade por restritivas de direitos, nos arts. 43 e 44 do Código Penal, indica a Parte 1; renúncia, perdão, perdão judicial e demais causas extintivas da punibilidade do art. 107 do Código Penal indicam Punibilidade."
+        },
+        {
+          "tema_id": 5170,
+          "pista": "Enunciado sobre espécies de sanção, regimes prisionais e penas substitutivas indica a Parte 1; conceitos de crime, tipicidade, ilicitude e escolas penais indicam Introdução ao Estudo do Direito Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 32,
+          "artigo_final": 42
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 43,
+          "artigo_final": 48
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 49,
+          "artigo_final": 51
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 112,
+          "artigo_final": 126
+        }
+      ]
+    }
+  ]
+}

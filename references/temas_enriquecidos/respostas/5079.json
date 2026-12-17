@@ -1,0 +1,348 @@
+{
+  "tema_id": 5079,
+  "prompt_sha256": "5e653a939662f70004f6091840101442f098e99f98460f0f3c26b4a26fcafaaf",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae80733ffexXvyujlMMLI9Ev",
+      "inicio_utc": "2026-12-17T17:41:09+00:00",
+      "segundos": 542.1,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1795,
+        "output": 3967,
+        "reasoning": 60650,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5079, \"termos_distintivos\": [\"crimes contra a administração da justiça\", \"administração da justiça\", \"denunciação caluniosa\", \"comunicação falsa de crime\", \"autoacusação falsa\", \"falso testemunho\", \"falsa perícia\", \"exercício arbitrário das próprias razões\", \"fraude processual\", \"favorecimento pessoal\", \"favorecimento real\", \"exercício arbitrário ou abuso de poder\", \"motim de presos\"], \"nao_confundir_com\": [{\"tema_id\": 5087, \"pista\": \"Peculato, corrupção passiva, concussão e prevaricação exigem funcionário público e protegem a Administração Pública em geral; enunciados sobre denunciação caluniosa, falso testemunho, fraude processual, favorecimento, fuga de preso ou prisão ilegal apontam os crimes contra a administração da justiça.\"}, {\"tema_id\": 5116, \"pista\": \"Falsificar, adulterar ou usar documento falso pertence aos crimes contra a fé pública; a mentira prestada como testemunha, perito, tradutor ou intérprete, em processo judicial, policial ou administrativo, é falso testemunho ou falsa perícia, crime contra a administração da justiça.\"}, {\"tema_id\": 5120, \"pista\": \"Imputar falsamente crime a alguém, perante terceiros, para ofender sua honra é calúnia; dar causa à instauração de investigação policial ou de processo contra pessoa sabidamente inocente é denunciação caluniosa (art. 339 do Código Penal).\"}, {\"tema_id\": 6716, \"pista\": \"Enunciados que invocam a Lei 13.869/2019 tratam de abuso de autoridade; a prisão sem requisição escrita da autoridade competente ou com excesso de prazo, tipificada no art. 350 do Código Penal, é exercício arbitrário ou abuso de poder, crime contra a administração da justiça.\"}, {\"tema_id\": 5157, \"pista\": \"Estelionato, extorsão e receptação ofendem o patrimônio; fazer justiça pelas próprias mãos para reaver o que julga seu (art. 345 do Código Penal) ou auxiliar o criminoso a evadir-se (arts. 348 e 349 do Código Penal) ofende a administração da justiça.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 339, \"artigo_final\": 359}]}, {\"tema_id\": 5080, \"termos_distintivos\": [\"denunciação caluniosa\", \"comunicação falsa de crime\", \"comunicação falsa de contravenção\", \"autoacusação falsa\", \"auto-acusação falsa\", \"dar causa à instauração de investigação policial\", \"imputando-lhe crime de que o sabe inocente\", \"provocar a ação de autoridade pública\", \"sabe não cometido\", \"atribuir a si mesmo crime que não cometeu\", \"imputação falsa de crime\", \"inquérito civil ou ação de improbidade administrativa\"], \"nao_confundir_com\": [{\"tema_id\": 5120, \"pista\": \"Se a imputação falsa de crime é dirigida a terceiros para atacar a honra da vítima, o crime é calúnia (art. 138 do Código Penal); se ela dá causa à instauração de investigação policial, inquérito civil ou ação de improbidade contra quem o agente sabe inocente, é denunciação caluniosa (art. 339 do Código Penal).\"}, {\"tema_id\": 5081, \"pista\": \"A mentira cometida na qualidade de testemunha ou perito, no depoimento ou no laudo, é falso testemunho ou falsa perícia; a mentira que provoca a instauração de persecução contra alguém é denunciação caluniosa, comunicação falsa de crime ou autoacusação falsa.\"}, {\"tema_id\": 5083, \"pista\": \"Comunicar à autoridade crime ou contravenção que sabe não cometido é comunicação falsa; alterar artificiosamente o estado de lugar, coisa ou pessoa, na pendência de processo civil ou administrativo, para enganar o juiz ou o perito é fraude processual.\"}, {\"tema_id\": 5084, \"pista\": \"Informações falsas prestadas à autoridade policial para desviar a busca de criminoso foragido configuram favorecimento real; a comunicação falsa de crime provoca a autoridade contra fato que o agente sabe inexistente, sem proteger criminoso em fuga.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 339, \"artigo_final\": 341}]}, {\"tema_id\": 5081, \"termos_distintivos\": [\"falso testemunho\", \"falsa perícia\", \"corrupção ativa de testemunha ou perito\", \"faltar com a verdade\", \"negar ou calar a verdade\", \"testemunha\", \"perito\", \"tradutor ou intérprete\", \"juízo arbitral\", \"laudo pericial\", \"oferecer ou prometer vantagem indevida\", \"processo judicial, policial ou administrativo\"], \"nao_confundir_com\": [{\"tema_id\": 5080, \"pista\": \"Declarar, negar ou calar a verdade na qualidade de testemunha, perito, tradutor ou intérprete, em processo judicial, policial ou administrativo, é falso testemunho ou falsa perícia; a falsidade que dá causa à abertura de investigação ou processo contra inocente é denunciação caluniosa ou comunicação falsa de crime.\"}, {\"tema_id\": 5116, \"pista\": \"A mentira como prova oral, no depoimento ou na perícia, configura falso testemunho ou falsa perícia; falsificar, adulterar ou emitir documento com declaração mentirosa configura crime contra a fé pública, como a falsidade ideológica.\"}, {\"tema_id\": 5087, \"pista\": \"Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar ato de ofício, é corrupção ativa (art. 333 do Código Penal); se a vantagem é oferecida a testemunha ou perito para faltar com a verdade, o crime é corrupção ativa de testemunha ou perito (art. 343 do Código Penal).\"}, {\"tema_id\": 5086, \"pista\": \"Constranger parte, testemunha ou perito mediante ameaça, no curso do processo, é coação no curso do processo; quem mente sob a condição de testemunha ou perito comete falso testemunho ou falsa perícia, e quem oferece vantagem para tanto incorre em corrupção ativa de testemunha ou perito.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 342, \"artigo_final\": 343}]}, {\"tema_id\": 5082, \"termos_distintivos\": [\"exercício arbitrário das próprias razões\", \"fazer justiça pelas próprias mãos\", \"autotutela\", \"justiça privada\", \"pretensão que poderia ser satisfeita judicialmente\", \"desforço imediato\", \"reaver o próprio bem\", \"esbulho possessório\"], \"nao_confundir_com\": [{\"tema_id\": 5157, \"pista\": \"Se o agente emprega violência ou grave ameaça para obter vantagem econômica indevida, o crime é extorsão (art. 158 do Código Penal); se a pretensão é legítima e poderia ser satisfeita judicialmente, mas ele a impõe pelas próprias mãos, é exercício arbitrário das próprias razões (art. 345 do Código Penal).\"}, {\"tema_id\": 5085, \"pista\": \"Fazer justiça pelas próprias mãos para satisfazer pretensão particular é exercício arbitrário das próprias razões (art. 345 do Código Penal); ordenar ou executar medida privativa de liberdade sem requisição escrita da autoridade competente é exercício arbitrário ou abuso de poder (art. 350 do Código Penal), que pressupõe autoridade.\"}, {\"tema_id\": 5083, \"pista\": \"Impor pela força, fora dos autos, a própria pretensão é exercício arbitrário das próprias razões; inovar artificiosamente o estado de lugar, coisa ou pessoa, na pendência de processo, para induzir juiz ou perito em erro é fraude processual.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 345, \"artigo_final\": 345}]}, {\"tema_id\": 5083, \"termos_distintivos\": [\"fraude processual\", \"inovar artificiosamente\", \"estado de lugar, de coisa ou de pessoa\", \"pendência de processo civil ou administrativo\", \"induzir em erro o juiz ou o perito\", \"inovação artificiosa do estado de coisas\"], \"nao_confundir_com\": [{\"tema_id\": 5081, \"pista\": \"Mentir em depoimento ou em laudo pericial é falso testemunho ou falsa perícia; alterar artificiosamente o estado de lugar, de coisa ou de pessoa, na pendência de processo civil ou administrativo, para enganar o juiz ou o perito, é fraude processual (art. 346 do Código Penal).\"}, {\"tema_id\": 5116, \"pista\": \"A fraude processual não falsifica documento: muda o estado de coisas no processo pendente para enganar o juiz; falsificar ou adulterar documento público ou particular pertence aos crimes contra a fé pública.\"}, {\"tema_id\": 5082, \"pista\": \"O enunciado em que o agente usa violência para satisfazer interesse próprio, sem processo pendente, aponta exercício arbitrário das próprias razões; a alteração ardilosa do estado de coisas durante processo civil ou administrativo aponta fraude processual.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 346, \"artigo_final\": 346}]}, {\"tema_id\": 5084, \"termos_distintivos\": [\"favorecimento pessoal\", \"favorecimento real\", \"auxiliar o autor do crime a fugir\", \"depois de consumado o crime\", \"ascendente, descendente, cônjuge ou irmão\", \"informações falsas ou puramente fictícias\", \"elidir a ação da autoridade\"], \"nao_confundir_com\": [{\"tema_id\": 5071, \"pista\": \"O auxílio prestado depois de consumado o crime, sem prévio ajuste, configura favorecimento pessoal; se houve ajuste, instigação ou auxílio anterior ou concomitante à execução, o agente responde pelo crime antecedente, em concurso de pessoas.\"}, {\"tema_id\": 5086, \"pista\": \"Ajudar quem ainda não foi preso a escapar da ação da autoridade é favorecimento; promover ou facilitar a fuga de pessoa legalmente presa ou detida, mediante emprego de violência contra a pessoa, é evasão mediante violência contra a pessoa, um dos demais crimes contra a administração da justiça.\"}, {\"tema_id\": 5080, \"pista\": \"Prestar à autoridade policial informações falsas sobre o paradeiro de criminoso que foge é favorecimento real; comunicar à autoridade crime ou contravenção que sabe não cometida, ou dar causa à persecução contra inocente, é comunicação falsa de crime ou denunciação caluniosa.\"}, {\"tema_id\": 5157, \"pista\": \"Quem recebe, adquire ou oculta produto de crime, visando proveito próprio, comete receptação (art. 180 do Código Penal); quem auxilia o autor do crime a evadir-se, sem intuito de proveito material, comete favorecimento pessoal ou real.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 348, \"artigo_final\": 349}]}, {\"tema_id\": 5085, \"termos_distintivos\": [\"exercício arbitrário ou abuso de poder\", \"ordenar ou executar medida privativa de liberdade\", \"medida privativa de liberdade\", \"sem requisição escrita da autoridade competente\", \"excesso de prazo\", \"inobservância das formalidades legais\", \"prisão ilegal\", \"prisão sem ordem judicial\"], \"nao_confundir_com\": [{\"tema_id\": 6716, \"pista\": \"Enunciados que citam a Lei 13.869/2019 (Lei de Abuso de Autoridade) tratam de abuso de autoridade; a prisão sem requisição escrita da autoridade competente, com excesso de prazo ou com inobservância das formalidades legais é o crime de exercício arbitrário ou abuso de poder do Código Penal (art. 350).\"}, {\"tema_id\": 5082, \"pista\": \"Se o enunciado retrata particular que, com violência, impõe pretensão própria em vez de recorrer à Justiça, o crime é exercício arbitrário das próprias razões; se retrata autoridade ordenando ou executando prisão fora das hipóteses legais, é exercício arbitrário ou abuso de poder.\"}, {\"tema_id\": 5128, \"pista\": \"O constrangimento ilegal (art. 146 do Código Penal) pode ser praticado por qualquer pessoa e protege a liberdade individual; ordenar ou executar medida privativa de liberdade sem requisição escrita da autoridade competente pressupõe autoridade e ofende a administração da justiça.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 350, \"artigo_final\": 350}]}, {\"tema_id\": 5086, \"termos_distintivos\": [\"coação no curso do processo\", \"motim de presos\", \"arrebatamento de preso\", \"evasão mediante violência contra a pessoa\", \"patrocínio infiel\", \"exploração de prestígio\", \"advogado ou defensor\"], \"nao_confundir_com\": [{\"tema_id\": 5081, \"pista\": \"Quem mente no depoimento ou no laudo comete falso testemunho ou falsa perícia, e quem oferece vantagem à testemunha ou ao perito comete corrupção ativa de testemunha ou perito; quem exerce ameaça ou violência contra quem atua no processo, no seu curso, comete coação no curso do processo.\"}, {\"tema_id\": 5084, \"pista\": \"Auxiliar o autor do crime a evadir-se é favorecimento pessoal ou real; promover ou facilitar a fuga de pessoa legalmente presa ou detida, mediante violência contra a pessoa, é evasão mediante violência contra a pessoa, incluída nos demais crimes do capítulo.\"}, {\"tema_id\": 5128, \"pista\": \"Ameaça ou constrangimento alheios ao processo judicial pertencem aos crimes contra a liberdade pessoal; a coação exercida no curso de processo contra quem nele atua, e o motim ou o arrebatamento de presos, são crimes contra a administração da justiça.\"}, {\"tema_id\": 5157, \"pista\": \"Obter vantagem ilícita mediante ardil que engana a vítima é estelionato (art. 171 do Código Penal); solicitar ou receber dinheiro ou utilidade a pretexto de influir junto a juiz, jurado ou autoridade, em favor do interessado, é exploração de prestígio, crime contra a administração da justiça.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 344, \"artigo_final\": 344}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 347, \"artigo_final\": 347}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 351, \"artigo_final\": 359}]}]}",
+      "custo_lista_usd": 0.28694,
+      "prompt_sha256": "5e653a939662f70004f6091840101442f098e99f98460f0f3c26b4a26fcafaaf",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5079,
+      "termos_distintivos": [
+        "crimes contra a administração da justiça",
+        "administração da justiça",
+        "denunciação caluniosa",
+        "comunicação falsa de crime",
+        "autoacusação falsa",
+        "falso testemunho",
+        "falsa perícia",
+        "exercício arbitrário das próprias razões",
+        "fraude processual",
+        "favorecimento pessoal",
+        "favorecimento real",
+        "exercício arbitrário ou abuso de poder",
+        "motim de presos"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5087,
+          "pista": "Peculato, corrupção passiva, concussão e prevaricação exigem funcionário público e protegem a Administração Pública em geral; enunciados sobre denunciação caluniosa, falso testemunho, fraude processual, favorecimento, fuga de preso ou prisão ilegal apontam os crimes contra a administração da justiça."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "Falsificar, adulterar ou usar documento falso pertence aos crimes contra a fé pública; a mentira prestada como testemunha, perito, tradutor ou intérprete, em processo judicial, policial ou administrativo, é falso testemunho ou falsa perícia, crime contra a administração da justiça."
+        },
+        {
+          "tema_id": 5120,
+          "pista": "Imputar falsamente crime a alguém, perante terceiros, para ofender sua honra é calúnia; dar causa à instauração de investigação policial ou de processo contra pessoa sabidamente inocente é denunciação caluniosa (art. 339 do Código Penal)."
+        },
+        {
+          "tema_id": 6716,
+          "pista": "Enunciados que invocam a Lei 13.869/2019 tratam de abuso de autoridade; a prisão sem requisição escrita da autoridade competente ou com excesso de prazo, tipificada no art. 350 do Código Penal, é exercício arbitrário ou abuso de poder, crime contra a administração da justiça."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Estelionato, extorsão e receptação ofendem o patrimônio; fazer justiça pelas próprias mãos para reaver o que julga seu (art. 345 do Código Penal) ou auxiliar o criminoso a evadir-se (arts. 348 e 349 do Código Penal) ofende a administração da justiça."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 339,
+          "artigo_final": 359
+        }
+      ]
+    },
+    {
+      "tema_id": 5080,
+      "termos_distintivos": [
+        "denunciação caluniosa",
+        "comunicação falsa de crime",
+        "comunicação falsa de contravenção",
+        "autoacusação falsa",
+        "auto-acusação falsa",
+        "dar causa à instauração de investigação policial",
+        "imputando-lhe crime de que o sabe inocente",
+        "provocar a ação de autoridade pública",
+        "sabe não cometido",
+        "atribuir a si mesmo crime que não cometeu",
+        "imputação falsa de crime",
+        "inquérito civil ou ação de improbidade administrativa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5120,
+          "pista": "Se a imputação falsa de crime é dirigida a terceiros para atacar a honra da vítima, o crime é calúnia (art. 138 do Código Penal); se ela dá causa à instauração de investigação policial, inquérito civil ou ação de improbidade contra quem o agente sabe inocente, é denunciação caluniosa (art. 339 do Código Penal)."
+        },
+        {
+          "tema_id": 5081,
+          "pista": "A mentira cometida na qualidade de testemunha ou perito, no depoimento ou no laudo, é falso testemunho ou falsa perícia; a mentira que provoca a instauração de persecução contra alguém é denunciação caluniosa, comunicação falsa de crime ou autoacusação falsa."
+        },
+        {
+          "tema_id": 5083,
+          "pista": "Comunicar à autoridade crime ou contravenção que sabe não cometido é comunicação falsa; alterar artificiosamente o estado de lugar, coisa ou pessoa, na pendência de processo civil ou administrativo, para enganar o juiz ou o perito é fraude processual."
+        },
+        {
+          "tema_id": 5084,
+          "pista": "Informações falsas prestadas à autoridade policial para desviar a busca de criminoso foragido configuram favorecimento real; a comunicação falsa de crime provoca a autoridade contra fato que o agente sabe inexistente, sem proteger criminoso em fuga."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 339,
+          "artigo_final": 341
+        }
+      ]
+    },
+    {
+      "tema_id": 5081,
+      "termos_distintivos": [
+        "falso testemunho",
+        "falsa perícia",
+        "corrupção ativa de testemunha ou perito",
+        "faltar com a verdade",
+        "negar ou calar a verdade",
+        "testemunha",
+        "perito",
+        "tradutor ou intérprete",
+        "juízo arbitral",
+        "laudo pericial",
+        "oferecer ou prometer vantagem indevida",
+        "processo judicial, policial ou administrativo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5080,
+          "pista": "Declarar, negar ou calar a verdade na qualidade de testemunha, perito, tradutor ou intérprete, em processo judicial, policial ou administrativo, é falso testemunho ou falsa perícia; a falsidade que dá causa à abertura de investigação ou processo contra inocente é denunciação caluniosa ou comunicação falsa de crime."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "A mentira como prova oral, no depoimento ou na perícia, configura falso testemunho ou falsa perícia; falsificar, adulterar ou emitir documento com declaração mentirosa configura crime contra a fé pública, como a falsidade ideológica."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar ato de ofício, é corrupção ativa (art. 333 do Código Penal); se a vantagem é oferecida a testemunha ou perito para faltar com a verdade, o crime é corrupção ativa de testemunha ou perito (art. 343 do Código Penal)."
+        },
+        {
+          "tema_id": 5086,
+          "pista": "Constranger parte, testemunha ou perito mediante ameaça, no curso do processo, é coação no curso do processo; quem mente sob a condição de testemunha ou perito comete falso testemunho ou falsa perícia, e quem oferece vantagem para tanto incorre em corrupção ativa de testemunha ou perito."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 342,
+          "artigo_final": 343
+        }
+      ]
+    },
+    {
+      "tema_id": 5082,
+      "termos_distintivos": [
+        "exercício arbitrário das próprias razões",
+        "fazer justiça pelas próprias mãos",
+        "autotutela",
+        "justiça privada",
+        "pretensão que poderia ser satisfeita judicialmente",
+        "desforço imediato",
+        "reaver o próprio bem",
+        "esbulho possessório"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5157,
+          "pista": "Se o agente emprega violência ou grave ameaça para obter vantagem econômica indevida, o crime é extorsão (art. 158 do Código Penal); se a pretensão é legítima e poderia ser satisfeita judicialmente, mas ele a impõe pelas próprias mãos, é exercício arbitrário das próprias razões (art. 345 do Código Penal)."
+        },
+        {
+          "tema_id": 5085,
+          "pista": "Fazer justiça pelas próprias mãos para satisfazer pretensão particular é exercício arbitrário das próprias razões (art. 345 do Código Penal); ordenar ou executar medida privativa de liberdade sem requisição escrita da autoridade competente é exercício arbitrário ou abuso de poder (art. 350 do Código Penal), que pressupõe autoridade."
+        },
+        {
+          "tema_id": 5083,
+          "pista": "Impor pela força, fora dos autos, a própria pretensão é exercício arbitrário das próprias razões; inovar artificiosamente o estado de lugar, coisa ou pessoa, na pendência de processo, para induzir juiz ou perito em erro é fraude processual."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 345,
+          "artigo_final": 345
+        }
+      ]
+    },
+    {
+      "tema_id": 5083,
+      "termos_distintivos": [
+        "fraude processual",
+        "inovar artificiosamente",
+        "estado de lugar, de coisa ou de pessoa",
+        "pendência de processo civil ou administrativo",
+        "induzir em erro o juiz ou o perito",
+        "inovação artificiosa do estado de coisas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5081,
+          "pista": "Mentir em depoimento ou em laudo pericial é falso testemunho ou falsa perícia; alterar artificiosamente o estado de lugar, de coisa ou de pessoa, na pendência de processo civil ou administrativo, para enganar o juiz ou o perito, é fraude processual (art. 346 do Código Penal)."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "A fraude processual não falsifica documento: muda o estado de coisas no processo pendente para enganar o juiz; falsificar ou adulterar documento público ou particular pertence aos crimes contra a fé pública."
+        },
+        {
+          "tema_id": 5082,
+          "pista": "O enunciado em que o agente usa violência para satisfazer interesse próprio, sem processo pendente, aponta exercício arbitrário das próprias razões; a alteração ardilosa do estado de coisas durante processo civil ou administrativo aponta fraude processual."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 346,
+          "artigo_final": 346
+        }
+      ]
+    },
+    {
+      "tema_id": 5084,
+      "termos_distintivos": [
+        "favorecimento pessoal",
+        "favorecimento real",
+        "auxiliar o autor do crime a fugir",
+        "depois de consumado o crime",
+        "ascendente, descendente, cônjuge ou irmão",
+        "informações falsas ou puramente fictícias",
+        "elidir a ação da autoridade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5071,
+          "pista": "O auxílio prestado depois de consumado o crime, sem prévio ajuste, configura favorecimento pessoal; se houve ajuste, instigação ou auxílio anterior ou concomitante à execução, o agente responde pelo crime antecedente, em concurso de pessoas."
+        },
+        {
+          "tema_id": 5086,
+          "pista": "Ajudar quem ainda não foi preso a escapar da ação da autoridade é favorecimento; promover ou facilitar a fuga de pessoa legalmente presa ou detida, mediante emprego de violência contra a pessoa, é evasão mediante violência contra a pessoa, um dos demais crimes contra a administração da justiça."
+        },
+        {
+          "tema_id": 5080,
+          "pista": "Prestar à autoridade policial informações falsas sobre o paradeiro de criminoso que foge é favorecimento real; comunicar à autoridade crime ou contravenção que sabe não cometida, ou dar causa à persecução contra inocente, é comunicação falsa de crime ou denunciação caluniosa."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Quem recebe, adquire ou oculta produto de crime, visando proveito próprio, comete receptação (art. 180 do Código Penal); quem auxilia o autor do crime a evadir-se, sem intuito de proveito material, comete favorecimento pessoal ou real."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 348,
+          "artigo_final": 349
+        }
+      ]
+    },
+    {
+      "tema_id": 5085,
+      "termos_distintivos": [
+        "exercício arbitrário ou abuso de poder",
+        "ordenar ou executar medida privativa de liberdade",
+        "medida privativa de liberdade",
+        "sem requisição escrita da autoridade competente",
+        "excesso de prazo",
+        "inobservância das formalidades legais",
+        "prisão ilegal",
+        "prisão sem ordem judicial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6716,
+          "pista": "Enunciados que citam a Lei 13.869/2019 (Lei de Abuso de Autoridade) tratam de abuso de autoridade; a prisão sem requisição escrita da autoridade competente, com excesso de prazo ou com inobservância das formalidades legais é o crime de exercício arbitrário ou abuso de poder do Código Penal (art. 350)."
+        },
+        {
+          "tema_id": 5082,
+          "pista": "Se o enunciado retrata particular que, com violência, impõe pretensão própria em vez de recorrer à Justiça, o crime é exercício arbitrário das próprias razões; se retrata autoridade ordenando ou executando prisão fora das hipóteses legais, é exercício arbitrário ou abuso de poder."
+        },
+        {
+          "tema_id": 5128,
+          "pista": "O constrangimento ilegal (art. 146 do Código Penal) pode ser praticado por qualquer pessoa e protege a liberdade individual; ordenar ou executar medida privativa de liberdade sem requisição escrita da autoridade competente pressupõe autoridade e ofende a administração da justiça."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 350,
+          "artigo_final": 350
+        }
+      ]
+    },
+    {
+      "tema_id": 5086,
+      "termos_distintivos": [
+        "coação no curso do processo",
+        "motim de presos",
+        "arrebatamento de preso",
+        "evasão mediante violência contra a pessoa",
+        "patrocínio infiel",
+        "exploração de prestígio",
+        "advogado ou defensor"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5081,
+          "pista": "Quem mente no depoimento ou no laudo comete falso testemunho ou falsa perícia, e quem oferece vantagem à testemunha ou ao perito comete corrupção ativa de testemunha ou perito; quem exerce ameaça ou violência contra quem atua no processo, no seu curso, comete coação no curso do processo."
+        },
+        {
+          "tema_id": 5084,
+          "pista": "Auxiliar o autor do crime a evadir-se é favorecimento pessoal ou real; promover ou facilitar a fuga de pessoa legalmente presa ou detida, mediante violência contra a pessoa, é evasão mediante violência contra a pessoa, incluída nos demais crimes do capítulo."
+        },
+        {
+          "tema_id": 5128,
+          "pista": "Ameaça ou constrangimento alheios ao processo judicial pertencem aos crimes contra a liberdade pessoal; a coação exercida no curso de processo contra quem nele atua, e o motim ou o arrebatamento de presos, são crimes contra a administração da justiça."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Obter vantagem ilícita mediante ardil que engana a vítima é estelionato (art. 171 do Código Penal); solicitar ou receber dinheiro ou utilidade a pretexto de influir junto a juiz, jurado ou autoridade, em favor do interessado, é exploração de prestígio, crime contra a administração da justiça."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 344,
+          "artigo_final": 344
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 347,
+          "artigo_final": 347
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 351,
+          "artigo_final": 359
+        }
+      ]
+    }
+  ]
+}

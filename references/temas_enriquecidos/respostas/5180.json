@@ -1,0 +1,197 @@
+{
+  "tema_id": 5180,
+  "prompt_sha256": "46877efd6ad648f80b75ad86cbd5fa2ec8fe7e2bbb7139b3e6d8256c3de52bec",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad7ca93ffefys40kvWvD1Orm",
+      "inicio_utc": "2026-12-17T17:58:54+00:00",
+      "segundos": 142.9,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1689,
+        "output": 1801,
+        "reasoning": 13637,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5180, \"termos_distintivos\": [\"retroatividade\", \"ultratividade\", \"lei mais benéfica\", \"abolitio criminis\", \"novatio legis\", \"tempo do crime\", \"lugar do crime\", \"territorialidade\", \"extraterritorialidade\", \"território por extensão\", \"lei temporária\", \"sentença estrangeira\", \"extradição\"], \"nao_confundir_com\": [{\"tema_id\": 5170, \"pista\": \"Enunciado que pergunta quando e onde a lei penal se aplica ao fato (retroatividade, tempo do crime, fato no estrangeiro) indica Lei Penal no Tempo e no Espaço; se menciona apenas princípios gerais do direito penal como legalidade, intervenção mínima ou lesividade, sem sucessão de leis, indica Introdução ao Estudo do Direito Penal.\"}, {\"tema_id\": 5066, \"pista\": \"Se o enunciado trata da aplicação da lei penal ao fato no tempo ou no espaço, com retroatividade, tempo ou lugar do crime, é este tema; se trata da soma de penas por vários crimes efetivamente praticados (concurso material, formal ou continuado), é Concurso de Crimes.\"}, {\"tema_id\": 5191, \"pista\": \"Retroatividade da lei mais benéfica e abolitio criminis apontam para este tema; questões sobre as demais causas extintivas da punibilidade, como morte do agente, decadência ou perdão, apontam para Punibilidade.\"}, {\"tema_id\": 5185, \"pista\": \"Se a passagem do tempo é invocada como causa de perda da pretensão punitiva com prazos e marcos próprios, é Prescrição; se o enunciado pergunta qual lei se aplica a fato pretérito ou onde a lei brasileira incide, é Lei Penal no Tempo e no Espaço.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 2, \"artigo_final\": 9}]}, {\"tema_id\": 5181, \"termos_distintivos\": [\"retroatividade\", \"irretroatividade\", \"abolitio criminis\", \"novatio legis\", \"lex mitior\", \"ultratividade\", \"lei temporária\", \"lei excepcional\", \"teoria da atividade\", \"tempo do crime\", \"momento do crime\", \"lei intermediária\", \"combinação de leis\", \"repristinação\"], \"nao_confundir_com\": [{\"tema_id\": 5182, \"pista\": \"Se o enunciado gira em torno de lei nova e fato pretérito, com retroatividade, abolitio criminis ou momento do crime, é Lei penal no Tempo; se versa sobre fato cometido no estrangeiro, em navio ou aeronave, ou sobre homologação de sentença estrangeira, é Lei penal no Espaço.\"}, {\"tema_id\": 5183, \"pista\": \"Escolha entre normas simultaneamente vigentes que descrevem o mesmo fato, por especialidade, subsidiariedade ou consunção, é Conflito Aparente de Normas; escolha entre lei antiga e lei nova para o mesmo fato é Lei penal no Tempo.\"}, {\"tema_id\": 5170, \"pista\": \"A exigência de lei anterior à prática do fato como condição de incriminação pertence à Introdução ao Estudo do Direito Penal; o efeito da lei superveniente sobre fato já praticado, com retroatividade ou abolitio criminis, pertence à Lei penal no Tempo.\"}, {\"tema_id\": 5191, \"pista\": \"Se a pergunta é o efeito temporal da lei nova, como abolir o crime ou abrandar a resposta penal sobre fatos anteriores, é Lei penal no Tempo; se pergunta sobre causas extintivas da punibilidade em geral e seus efeitos, é Punibilidade.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 2, \"artigo_final\": 4}]}, {\"tema_id\": 5182, \"termos_distintivos\": [\"territorialidade\", \"território nacional\", \"território por extensão\", \"extraterritorialidade\", \"lugar do crime\", \"teoria da ubiquidade\", \"alto-mar\", \"mar territorial\", \"espaço aéreo\", \"extradição\", \"homologação de sentença estrangeira\", \"pena cumprida no estrangeiro\", \"princípio da defesa\", \"princípio da personalidade\", \"universalidade\"], \"nao_confundir_com\": [{\"tema_id\": 5181, \"pista\": \"Crime cometido no estrangeiro, território por extensão, extradição e homologação de sentença estrangeira indicam Lei penal no Espaço; retroatividade de lei nova sobre fato pretérito e tempo do crime indicam Lei penal no Tempo.\"}, {\"tema_id\": 5183, \"pista\": \"Territorialidade e extraterritorialidade nada têm com especialidade, subsidiariedade ou consunção; enunciados que discutem esses princímetros de escolha entre normas pertencem ao Conflito Aparente de Normas.\"}, {\"tema_id\": 5184, \"pista\": \"A possibilidade de homologar sentença estrangeira para sujeitar o condenado a medida de segurança decorre do art. 9º do Código Penal e pertence à Lei penal no Espaço; se o enunciado discute periculosidade, desinternação ou duração da medida de segurança aplicada no Brasil, é Medida de Segurança.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 5, \"artigo_final\": 9}]}, {\"tema_id\": 5183, \"termos_distintivos\": [\"conflito aparente de normas\", \"concurso aparente\", \"princípio da especialidade\", \"subsidiariedade\", \"consunção\", \"alternatividade\", \"lex specialis derogat legi generali\", \"norma subsidiária\", \"crime progressivo\", \"crime meio\", \"crime fim\", \"fato posterior impunível\"], \"nao_confundir_com\": [{\"tema_id\": 5066, \"pista\": \"Normas que disputam a aplicação a um único fato, com emprego de uma só delas, é Conflito Aparente de Normas; pluralidade real de crimes a reprimir, em concurso material, formal ou continuado, com cumprimento de várias penas, é Concurso de Crimes.\"}, {\"tema_id\": 5181, \"pista\": \"Se o problema é qual norma vigente melhor descreve o fato, a especial ou a subsidiária, é Conflito Aparente de Normas; se é a lei aplicável a fato anterior à nova lei, com retroatividade ou abolitio criminis, é Lei penal no Tempo.\"}, {\"tema_id\": 5182, \"pista\": \"A escolha entre normas por especialidade, subsidiariedade ou consunção independe do lugar do fato; enunciados sobre território, navios, extradição e sentença estrangeira pertencem à Lei penal no Espaço.\"}, {\"tema_id\": 5175, \"pista\": \"No crime progressivo, condutas menos graves como a lesão são absorvidas pelo homicídio, o que é Conflito Aparente de Normas; se a pergunta é sobre a delimitação entre atos preparatórios e executórios do mesmo delito, é Iter Criminis.\"}], \"artigos\": []}]}",
+      "custo_lista_usd": 0.07041,
+      "prompt_sha256": "46877efd6ad648f80b75ad86cbd5fa2ec8fe7e2bbb7139b3e6d8256c3de52bec",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5180,
+      "termos_distintivos": [
+        "retroatividade",
+        "ultratividade",
+        "lei mais benéfica",
+        "abolitio criminis",
+        "novatio legis",
+        "tempo do crime",
+        "lugar do crime",
+        "territorialidade",
+        "extraterritorialidade",
+        "território por extensão",
+        "lei temporária",
+        "sentença estrangeira",
+        "extradição"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5170,
+          "pista": "Enunciado que pergunta quando e onde a lei penal se aplica ao fato (retroatividade, tempo do crime, fato no estrangeiro) indica Lei Penal no Tempo e no Espaço; se menciona apenas princípios gerais do direito penal como legalidade, intervenção mínima ou lesividade, sem sucessão de leis, indica Introdução ao Estudo do Direito Penal."
+        },
+        {
+          "tema_id": 5066,
+          "pista": "Se o enunciado trata da aplicação da lei penal ao fato no tempo ou no espaço, com retroatividade, tempo ou lugar do crime, é este tema; se trata da soma de penas por vários crimes efetivamente praticados (concurso material, formal ou continuado), é Concurso de Crimes."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Retroatividade da lei mais benéfica e abolitio criminis apontam para este tema; questões sobre as demais causas extintivas da punibilidade, como morte do agente, decadência ou perdão, apontam para Punibilidade."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "Se a passagem do tempo é invocada como causa de perda da pretensão punitiva com prazos e marcos próprios, é Prescrição; se o enunciado pergunta qual lei se aplica a fato pretérito ou onde a lei brasileira incide, é Lei Penal no Tempo e no Espaço."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 2,
+          "artigo_final": 9
+        }
+      ]
+    },
+    {
+      "tema_id": 5181,
+      "termos_distintivos": [
+        "retroatividade",
+        "irretroatividade",
+        "abolitio criminis",
+        "novatio legis",
+        "lex mitior",
+        "ultratividade",
+        "lei temporária",
+        "lei excepcional",
+        "teoria da atividade",
+        "tempo do crime",
+        "momento do crime",
+        "lei intermediária",
+        "combinação de leis",
+        "repristinação"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5182,
+          "pista": "Se o enunciado gira em torno de lei nova e fato pretérito, com retroatividade, abolitio criminis ou momento do crime, é Lei penal no Tempo; se versa sobre fato cometido no estrangeiro, em navio ou aeronave, ou sobre homologação de sentença estrangeira, é Lei penal no Espaço."
+        },
+        {
+          "tema_id": 5183,
+          "pista": "Escolha entre normas simultaneamente vigentes que descrevem o mesmo fato, por especialidade, subsidiariedade ou consunção, é Conflito Aparente de Normas; escolha entre lei antiga e lei nova para o mesmo fato é Lei penal no Tempo."
+        },
+        {
+          "tema_id": 5170,
+          "pista": "A exigência de lei anterior à prática do fato como condição de incriminação pertence à Introdução ao Estudo do Direito Penal; o efeito da lei superveniente sobre fato já praticado, com retroatividade ou abolitio criminis, pertence à Lei penal no Tempo."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Se a pergunta é o efeito temporal da lei nova, como abolir o crime ou abrandar a resposta penal sobre fatos anteriores, é Lei penal no Tempo; se pergunta sobre causas extintivas da punibilidade em geral e seus efeitos, é Punibilidade."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 2,
+          "artigo_final": 4
+        }
+      ]
+    },
+    {
+      "tema_id": 5182,
+      "termos_distintivos": [
+        "territorialidade",
+        "território nacional",
+        "território por extensão",
+        "extraterritorialidade",
+        "lugar do crime",
+        "teoria da ubiquidade",
+        "alto-mar",
+        "mar territorial",
+        "espaço aéreo",
+        "extradição",
+        "homologação de sentença estrangeira",
+        "pena cumprida no estrangeiro",
+        "princípio da defesa",
+        "princípio da personalidade",
+        "universalidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5181,
+          "pista": "Crime cometido no estrangeiro, território por extensão, extradição e homologação de sentença estrangeira indicam Lei penal no Espaço; retroatividade de lei nova sobre fato pretérito e tempo do crime indicam Lei penal no Tempo."
+        },
+        {
+          "tema_id": 5183,
+          "pista": "Territorialidade e extraterritorialidade nada têm com especialidade, subsidiariedade ou consunção; enunciados que discutem esses princímetros de escolha entre normas pertencem ao Conflito Aparente de Normas."
+        },
+        {
+          "tema_id": 5184,
+          "pista": "A possibilidade de homologar sentença estrangeira para sujeitar o condenado a medida de segurança decorre do art. 9º do Código Penal e pertence à Lei penal no Espaço; se o enunciado discute periculosidade, desinternação ou duração da medida de segurança aplicada no Brasil, é Medida de Segurança."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 5,
+          "artigo_final": 9
+        }
+      ]
+    },
+    {
+      "tema_id": 5183,
+      "termos_distintivos": [
+        "conflito aparente de normas",
+        "concurso aparente",
+        "princípio da especialidade",
+        "subsidiariedade",
+        "consunção",
+        "alternatividade",
+        "lex specialis derogat legi generali",
+        "norma subsidiária",
+        "crime progressivo",
+        "crime meio",
+        "crime fim",
+        "fato posterior impunível"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5066,
+          "pista": "Normas que disputam a aplicação a um único fato, com emprego de uma só delas, é Conflito Aparente de Normas; pluralidade real de crimes a reprimir, em concurso material, formal ou continuado, com cumprimento de várias penas, é Concurso de Crimes."
+        },
+        {
+          "tema_id": 5181,
+          "pista": "Se o problema é qual norma vigente melhor descreve o fato, a especial ou a subsidiária, é Conflito Aparente de Normas; se é a lei aplicável a fato anterior à nova lei, com retroatividade ou abolitio criminis, é Lei penal no Tempo."
+        },
+        {
+          "tema_id": 5182,
+          "pista": "A escolha entre normas por especialidade, subsidiariedade ou consunção independe do lugar do fato; enunciados sobre território, navios, extradição e sentença estrangeira pertencem à Lei penal no Espaço."
+        },
+        {
+          "tema_id": 5175,
+          "pista": "No crime progressivo, condutas menos graves como a lesão são absorvidas pelo homicídio, o que é Conflito Aparente de Normas; se a pergunta é sobre a delimitação entre atos preparatórios e executórios do mesmo delito, é Iter Criminis."
+        }
+      ],
+      "artigos": []
+    }
+  ]
+}

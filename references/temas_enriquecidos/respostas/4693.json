@@ -1,0 +1,96 @@
+{
+  "tema_id": 4693,
+  "prompt_sha256": "d4600e898141e4f0d54f6e7cebf6847da3d65134490202fcab368ff7bbcf798b",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b15d0f6ffezkFRzZOcacUxJa",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:51:08+00:00",
+      "segundos": 171.0,
+      "tokens": {
+        "input": 1277,
+        "output": 763,
+        "reasoning": 20495,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4693, \"termos_distintivos\": [\"crime hediondo\", \"crimes assemelhados aos hediondos\", \"Lei dos Crimes Hediondos\", \"homicídio qualificado\", \"grupo de extermínio\", \"latrocínio\", \"extorsão mediante sequestro\", \"epidemia com resultado morte\", \"envenenamento de água potável\", \"regime integralmente fechado\", \"regime inicialmente fechado\", \"progressão de regime\", \"inafiançável\", \"liberdade provisória\", \"indulto\"], \"nao_confundir_com\": [{\"tema_id\": 4707, \"pista\": \"Enunciado que cita a Lei 8.072/1990, seu rol de delitos ou as vedações de fiança e benefícios aponta crimes hediondos; a definição da conduta de tortura, suas penas e agravantes regem-se pela Lei 9.455/1997, que a equipara a hediondo sem incluí-la no rol.\"}, {\"tema_id\": 4708, \"pista\": \"Se a questão pergunta pelo rol ou pelas consequências comuns da Lei 8.072/1990, é crimes hediondos; se define condutas com drogas, como o tráfico do art. 33 da Lei 11.343/2006, ou sua dosimetria, é tráfico de drogas, cuja lei apenas sujeita o delito às disposições sobre hediondos.\"}, {\"tema_id\": 4706, \"pista\": \"Enunciado sobre o rol e as vedações da Lei 8.072/1990 indica crimes hediondos; a definição do terrorismo e suas causas de aumento estão na Lei 13.260/2016, pois o terrorismo é equiparado a hediondo e não figura no rol daquela lei.\"}, {\"tema_id\": 4698, \"pista\": \"Enunciado que pergunta quais crimes a Lei 8.072/1990 considera hediondos e quais benefícios veda aponta crimes hediondos; a definição do genocídio, com o dolo de destruir grupo nacional, étnico, racial ou religioso, e suas penas estão na Lei 2.889/1956.\"}, {\"tema_id\": 4703, \"pista\": \"Enunciado sobre regime inicial fechado e progressão de regime dos crimes da Lei 8.072/1990 aponta crimes hediondos; questões sobre a disciplina geral da execução penal, como remição, saída temporária e incidentes da execução, pertencem à Lei de Execução Penal (Lei 7.210/1984).\"}], \"artigos\": [{\"norma_id\": \"lei:8072:1990\", \"artigo_inicial\": 1, \"artigo_final\": 4}, {\"norma_id\": \"lei:8930:1994\", \"artigo_inicial\": 1, \"artigo_final\": 1}, {\"norma_id\": \"lei:11464:2007\", \"artigo_inicial\": 1, \"artigo_final\": 1}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}]}",
+      "custo_lista_usd": 0.09544,
+      "prompt_sha256": "d4600e898141e4f0d54f6e7cebf6847da3d65134490202fcab368ff7bbcf798b",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4693,
+      "termos_distintivos": [
+        "crime hediondo",
+        "crimes assemelhados aos hediondos",
+        "Lei dos Crimes Hediondos",
+        "homicídio qualificado",
+        "grupo de extermínio",
+        "latrocínio",
+        "extorsão mediante sequestro",
+        "epidemia com resultado morte",
+        "envenenamento de água potável",
+        "regime integralmente fechado",
+        "regime inicialmente fechado",
+        "progressão de regime",
+        "inafiançável",
+        "liberdade provisória",
+        "indulto"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4707,
+          "pista": "Enunciado que cita a Lei 8.072/1990, seu rol de delitos ou as vedações de fiança e benefícios aponta crimes hediondos; a definição da conduta de tortura, suas penas e agravantes regem-se pela Lei 9.455/1997, que a equipara a hediondo sem incluí-la no rol."
+        },
+        {
+          "tema_id": 4708,
+          "pista": "Se a questão pergunta pelo rol ou pelas consequências comuns da Lei 8.072/1990, é crimes hediondos; se define condutas com drogas, como o tráfico do art. 33 da Lei 11.343/2006, ou sua dosimetria, é tráfico de drogas, cuja lei apenas sujeita o delito às disposições sobre hediondos."
+        },
+        {
+          "tema_id": 4706,
+          "pista": "Enunciado sobre o rol e as vedações da Lei 8.072/1990 indica crimes hediondos; a definição do terrorismo e suas causas de aumento estão na Lei 13.260/2016, pois o terrorismo é equiparado a hediondo e não figura no rol daquela lei."
+        },
+        {
+          "tema_id": 4698,
+          "pista": "Enunciado que pergunta quais crimes a Lei 8.072/1990 considera hediondos e quais benefícios veda aponta crimes hediondos; a definição do genocídio, com o dolo de destruir grupo nacional, étnico, racial ou religioso, e suas penas estão na Lei 2.889/1956."
+        },
+        {
+          "tema_id": 4703,
+          "pista": "Enunciado sobre regime inicial fechado e progressão de regime dos crimes da Lei 8.072/1990 aponta crimes hediondos; questões sobre a disciplina geral da execução penal, como remição, saída temporária e incidentes da execução, pertencem à Lei de Execução Penal (Lei 7.210/1984)."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:8072:1990",
+          "artigo_inicial": 1,
+          "artigo_final": 4
+        },
+        {
+          "norma_id": "lei:8930:1994",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        },
+        {
+          "norma_id": "lei:11464:2007",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    }
+  ]
+}

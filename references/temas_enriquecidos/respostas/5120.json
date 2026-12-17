@@ -1,0 +1,249 @@
+{
+  "tema_id": 5120,
+  "prompt_sha256": "d26d3b154e28b660a473620563b5dd7cdb441228c89cf6dfeb96ccef4ae6be77",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae6f983ffeQRmzc01rIRkaFi",
+      "inicio_utc": "2026-12-17T17:42:19+00:00",
+      "segundos": 239.3,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1690,
+        "output": 2245,
+        "reasoning": 28208,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5120, \"termos_distintivos\": [\"honra objetiva\", \"honra subjetiva\", \"reputação\", \"dignidade\", \"decoro\", \"calúnia\", \"difamação\", \"injúria\", \"imputação de fato\", \"retratação\", \"exceção da verdade\", \"ofendido\", \"queixa-crime\"], \"nao_confundir_com\": [{\"tema_id\": 5063, \"pista\": \"Pergunta sobre forma, legitimidade ou prazo da ação penal de crime em geral pertence ao tema Ação Penal; quando a queixa, a representação ou a requisição do Ministro da Justiça aparece vinculada a calúnia, difamação ou injúria, o enunciado é dos crimes contra a honra.\"}, {\"tema_id\": 5087, \"pista\": \"Se o enunciado enfatiza o desprezo ao funcionário público no exercício da função, como no desacato, o crime é contra a administração pública; se o foco é a honra da vítima, com institutos próprios como retratação e exceção da verdade, é crime contra a honra.\"}, {\"tema_id\": 6716, \"pista\": \"A conduta do agente público que abusa de suas funções, inclusive ofendendo a dignidade da vítima, examina-se como abuso de autoridade; calúnia, difamação e injúria são tipos do Código Penal que não dependem dessa qualidade funcional, e sua menção indica crime contra a honra.\"}, {\"tema_id\": 5102, \"pista\": \"Enunciado que descreve conduta de conteúdo sexual, como constrangimento ou assédio, indica crime contra a dignidade sexual; ofensa à reputação ou ao decoro, sem ato sexual, é crime contra a honra.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 138, \"artigo_final\": 145}]}, {\"tema_id\": 5122, \"termos_distintivos\": [\"calúnia\", \"imputar falsamente\", \"fato definido como crime\", \"falsidade da imputação\", \"propalação ou divulgação\", \"caluniado\", \"querelado\", \"querelante\", \"notícia-crime\", \"exceção da verdade\", \"prova da verdade\"], \"nao_confundir_com\": [{\"tema_id\": 5123, \"pista\": \"Se o fato imputado, seja verdadeiro ou falso, não é definido como crime, é difamação; a calúnia exige imputação falsa de fato definido como crime.\"}, {\"tema_id\": 5124, \"pista\": \"Sem fato concreto imputado, quando há só xingamento ou juízo negativo sobre a pessoa, é injúria; a calúnia exige fato criminoso atribuído falsamente a alguém.\"}, {\"tema_id\": 5121, \"pista\": \"Pergunta sobre aumento de pena, retratação, cabimento de exceção da verdade ou ação penal comuns aos três delitos é das disposições gerais; quando o enunciado descreve a conduta de acusar falsamente alguém de crime, o tema é a calúnia.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 138, \"artigo_final\": 138}]}, {\"tema_id\": 5123, \"termos_distintivos\": [\"difamação\", \"fato ofensivo à reputação\", \"honra objetiva\", \"reputação\", \"imputação de fato\", \"fato não definido como crime\", \"difamado\", \"retratação\"], \"nao_confundir_com\": [{\"tema_id\": 5122, \"pista\": \"Fato atribuído à vítima definido como crime, com imputação falsa, configura calúnia; a difamação imputa fato desonroso, mas não criminoso.\"}, {\"tema_id\": 5124, \"pista\": \"A difamação pressupõe imputação de fato determinado, ofensivo à reputação; a injúria é juízo negativo direto sobre a pessoa, sem fato imputado.\"}, {\"tema_id\": 5121, \"pista\": \"Se a pergunta é sobre regras comuns aos crimes contra a honra, como a exceção da verdade ou a retratação, o enunciado cai nas disposições gerais; a tipificação da imputação de fato ofensivo à reputação é a difamação.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 139, \"artigo_final\": 139}]}, {\"tema_id\": 5121, \"termos_distintivos\": [\"retratação\", \"exceção da verdade\", \"aumento de pena\", \"conceito desfavorável\", \"opinião desfavorável\", \"crítica literária, artística ou científica\", \"advogado\", \"Presidente da República\", \"chefe de governo estrangeiro\", \"funcionário público\", \"requisição do Ministro da Justiça\", \"representação\", \"presença de várias pessoas\", \"meio que facilite a divulgação\", \"queixa\"], \"nao_confundir_com\": [{\"tema_id\": 5122, \"pista\": \"Se o enunciado descreve alguém imputando falsamente a outrem fato definido como crime, a questão é de calúnia; as disposições comuns só entram quando se pergunta por regras compartilhadas, como as do art. 141 e do art. 142 do Código Penal.\"}, {\"tema_id\": 5123, \"pista\": \"A tipificação do fato ofensivo à reputação é a difamação; se a pergunta recai sobre o regime comum, como cabimento de exceção da verdade ou de retratação, o enunciado cai nas disposições gerais.\"}, {\"tema_id\": 5124, \"pista\": \"A definição da conduta que viola a dignidade ou o decoro, sem imputação de fato, é injúria; quando a questão reúne os crimes contra a honra e pergunta por majorantes, causas de exclusão ou forma de ação penal, o tema são as disposições comuns.\"}, {\"tema_id\": 5063, \"pista\": \"Questão sobre ação penal de crime em geral, regida pelo Código de Processo Penal, pertence ao tema Ação Penal; as regras de queixa e de ação pública condicionada à requisição do Ministro da Justiça ou à representação, fixadas no art. 145 do Código Penal, indicam as disposições comuns dos crimes contra a honra.\"}, {\"tema_id\": 5087, \"pista\": \"Ofender funcionário público no exercício da função, em desprezo à autoridade, é desacato, crime contra a administração pública; quando o funcionário aparece só como vítima em razão de suas funções, com aumento de pena e ação condicionada, o enunciado segue nas disposições dos crimes contra a honra.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 141, \"artigo_final\": 145}]}, {\"tema_id\": 5124, \"termos_distintivos\": [\"injúria\", \"dignidade ou decoro\", \"honra subjetiva\", \"juízo de valor\", \"xingamento\", \"injúria real\", \"violência ou vias de fato\", \"aviltamento\", \"injúria racial\", \"injúria preconceituosa\", \"raça, cor, etnia, religião ou origem\", \"pessoa idosa\", \"portadora de deficiência\", \"retorsão imediata\"], \"nao_confundir_com\": [{\"tema_id\": 5123, \"pista\": \"Havendo imputação de fato determinado à vítima, o crime é difamação; a injúria ofende a dignidade ou o decoro sem atribuir fato concreto.\"}, {\"tema_id\": 5122, \"pista\": \"Imputação falsa de fato definido como crime configura calúnia; a injúria não imputa fato, apenas emite juízo ofensivo sobre a pessoa.\"}, {\"tema_id\": 5121, \"pista\": \"A definição da conduta ofensiva à dignidade é injúria; majorantes, causas de exclusão do crime e demais regras comuns do capítulo pertencem às disposições gerais.\"}, {\"tema_id\": 5077, \"pista\": \"Na injúria real, a violência ou as vias de fato servem para aviltar a vítima; se o enunciado destaca o dano à integridade corporal resultante da agressão, a questão é de lesões corporais.\"}, {\"tema_id\": 6722, \"pista\": \"Injúria contra pessoa idosa com pena própria, prevista na Lei 10.741, é crime do Estatuto do Idoso; a injúria do Código Penal é o tipo comum, em que a condição de idoso apenas majora a pena.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 140, \"artigo_final\": 140}, {\"norma_id\": \"lei:10741:2003\", \"artigo_inicial\": 96, \"artigo_final\": 96}]}]}",
+      "custo_lista_usd": 0.13648,
+      "prompt_sha256": "d26d3b154e28b660a473620563b5dd7cdb441228c89cf6dfeb96ccef4ae6be77",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5120,
+      "termos_distintivos": [
+        "honra objetiva",
+        "honra subjetiva",
+        "reputação",
+        "dignidade",
+        "decoro",
+        "calúnia",
+        "difamação",
+        "injúria",
+        "imputação de fato",
+        "retratação",
+        "exceção da verdade",
+        "ofendido",
+        "queixa-crime"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5063,
+          "pista": "Pergunta sobre forma, legitimidade ou prazo da ação penal de crime em geral pertence ao tema Ação Penal; quando a queixa, a representação ou a requisição do Ministro da Justiça aparece vinculada a calúnia, difamação ou injúria, o enunciado é dos crimes contra a honra."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "Se o enunciado enfatiza o desprezo ao funcionário público no exercício da função, como no desacato, o crime é contra a administração pública; se o foco é a honra da vítima, com institutos próprios como retratação e exceção da verdade, é crime contra a honra."
+        },
+        {
+          "tema_id": 6716,
+          "pista": "A conduta do agente público que abusa de suas funções, inclusive ofendendo a dignidade da vítima, examina-se como abuso de autoridade; calúnia, difamação e injúria são tipos do Código Penal que não dependem dessa qualidade funcional, e sua menção indica crime contra a honra."
+        },
+        {
+          "tema_id": 5102,
+          "pista": "Enunciado que descreve conduta de conteúdo sexual, como constrangimento ou assédio, indica crime contra a dignidade sexual; ofensa à reputação ou ao decoro, sem ato sexual, é crime contra a honra."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 138,
+          "artigo_final": 145
+        }
+      ]
+    },
+    {
+      "tema_id": 5122,
+      "termos_distintivos": [
+        "calúnia",
+        "imputar falsamente",
+        "fato definido como crime",
+        "falsidade da imputação",
+        "propalação ou divulgação",
+        "caluniado",
+        "querelado",
+        "querelante",
+        "notícia-crime",
+        "exceção da verdade",
+        "prova da verdade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5123,
+          "pista": "Se o fato imputado, seja verdadeiro ou falso, não é definido como crime, é difamação; a calúnia exige imputação falsa de fato definido como crime."
+        },
+        {
+          "tema_id": 5124,
+          "pista": "Sem fato concreto imputado, quando há só xingamento ou juízo negativo sobre a pessoa, é injúria; a calúnia exige fato criminoso atribuído falsamente a alguém."
+        },
+        {
+          "tema_id": 5121,
+          "pista": "Pergunta sobre aumento de pena, retratação, cabimento de exceção da verdade ou ação penal comuns aos três delitos é das disposições gerais; quando o enunciado descreve a conduta de acusar falsamente alguém de crime, o tema é a calúnia."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 138,
+          "artigo_final": 138
+        }
+      ]
+    },
+    {
+      "tema_id": 5123,
+      "termos_distintivos": [
+        "difamação",
+        "fato ofensivo à reputação",
+        "honra objetiva",
+        "reputação",
+        "imputação de fato",
+        "fato não definido como crime",
+        "difamado",
+        "retratação"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5122,
+          "pista": "Fato atribuído à vítima definido como crime, com imputação falsa, configura calúnia; a difamação imputa fato desonroso, mas não criminoso."
+        },
+        {
+          "tema_id": 5124,
+          "pista": "A difamação pressupõe imputação de fato determinado, ofensivo à reputação; a injúria é juízo negativo direto sobre a pessoa, sem fato imputado."
+        },
+        {
+          "tema_id": 5121,
+          "pista": "Se a pergunta é sobre regras comuns aos crimes contra a honra, como a exceção da verdade ou a retratação, o enunciado cai nas disposições gerais; a tipificação da imputação de fato ofensivo à reputação é a difamação."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 139,
+          "artigo_final": 139
+        }
+      ]
+    },
+    {
+      "tema_id": 5121,
+      "termos_distintivos": [
+        "retratação",
+        "exceção da verdade",
+        "aumento de pena",
+        "conceito desfavorável",
+        "opinião desfavorável",
+        "crítica literária, artística ou científica",
+        "advogado",
+        "Presidente da República",
+        "chefe de governo estrangeiro",
+        "funcionário público",
+        "requisição do Ministro da Justiça",
+        "representação",
+        "presença de várias pessoas",
+        "meio que facilite a divulgação",
+        "queixa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5122,
+          "pista": "Se o enunciado descreve alguém imputando falsamente a outrem fato definido como crime, a questão é de calúnia; as disposições comuns só entram quando se pergunta por regras compartilhadas, como as do art. 141 e do art. 142 do Código Penal."
+        },
+        {
+          "tema_id": 5123,
+          "pista": "A tipificação do fato ofensivo à reputação é a difamação; se a pergunta recai sobre o regime comum, como cabimento de exceção da verdade ou de retratação, o enunciado cai nas disposições gerais."
+        },
+        {
+          "tema_id": 5124,
+          "pista": "A definição da conduta que viola a dignidade ou o decoro, sem imputação de fato, é injúria; quando a questão reúne os crimes contra a honra e pergunta por majorantes, causas de exclusão ou forma de ação penal, o tema são as disposições comuns."
+        },
+        {
+          "tema_id": 5063,
+          "pista": "Questão sobre ação penal de crime em geral, regida pelo Código de Processo Penal, pertence ao tema Ação Penal; as regras de queixa e de ação pública condicionada à requisição do Ministro da Justiça ou à representação, fixadas no art. 145 do Código Penal, indicam as disposições comuns dos crimes contra a honra."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "Ofender funcionário público no exercício da função, em desprezo à autoridade, é desacato, crime contra a administração pública; quando o funcionário aparece só como vítima em razão de suas funções, com aumento de pena e ação condicionada, o enunciado segue nas disposições dos crimes contra a honra."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 141,
+          "artigo_final": 145
+        }
+      ]
+    },
+    {
+      "tema_id": 5124,
+      "termos_distintivos": [
+        "injúria",
+        "dignidade ou decoro",
+        "honra subjetiva",
+        "juízo de valor",
+        "xingamento",
+        "injúria real",
+        "violência ou vias de fato",
+        "aviltamento",
+        "injúria racial",
+        "injúria preconceituosa",
+        "raça, cor, etnia, religião ou origem",
+        "pessoa idosa",
+        "portadora de deficiência",
+        "retorsão imediata"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5123,
+          "pista": "Havendo imputação de fato determinado à vítima, o crime é difamação; a injúria ofende a dignidade ou o decoro sem atribuir fato concreto."
+        },
+        {
+          "tema_id": 5122,
+          "pista": "Imputação falsa de fato definido como crime configura calúnia; a injúria não imputa fato, apenas emite juízo ofensivo sobre a pessoa."
+        },
+        {
+          "tema_id": 5121,
+          "pista": "A definição da conduta ofensiva à dignidade é injúria; majorantes, causas de exclusão do crime e demais regras comuns do capítulo pertencem às disposições gerais."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Na injúria real, a violência ou as vias de fato servem para aviltar a vítima; se o enunciado destaca o dano à integridade corporal resultante da agressão, a questão é de lesões corporais."
+        },
+        {
+          "tema_id": 6722,
+          "pista": "Injúria contra pessoa idosa com pena própria, prevista na Lei 10.741, é crime do Estatuto do Idoso; a injúria do Código Penal é o tipo comum, em que a condição de idoso apenas majora a pena."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 140,
+          "artigo_final": 140
+        },
+        {
+          "norma_id": "lei:10741:2003",
+          "artigo_inicial": 96,
+          "artigo_final": 96
+        }
+      ]
+    }
+  ]
+}

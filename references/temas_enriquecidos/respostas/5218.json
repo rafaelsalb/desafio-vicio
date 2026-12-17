@@ -1,0 +1,448 @@
+{
+  "tema_id": 5218,
+  "prompt_sha256": "d76601e1b86d11e3fca46c19b60a985da949ab1083419c807c54fb8e89a5e9c5",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad483feffekjGaWH5Y5nouoL",
+      "inicio_utc": "2026-12-17T18:02:28+00:00",
+      "segundos": 289.9,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1776,
+        "output": 3501,
+        "reasoning": 32564,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\":[{\"tema_id\":5218,\"termos_distintivos\":[\"fato típico\",\"conduta\",\"resultado\",\"nexo causal\",\"tipicidade\",\"dolo\",\"culpa\",\"erro de tipo\",\"omissão imprópria\",\"imputação objetiva\",\"sujeito ativo\",\"objeto jurídico\",\"adequação típica\",\"dolo eventual\",\"risco permitido\"],\"nao_confundir_com\":[{\"tema_id\":5228,\"pista\":\"Enunciado que pergunta por conduta, resultado, nexo causal, dolo, culpa ou erro sobre o fato aponta ao fato típico; quando a questão gira em torno de legítima defesa, estado de necessidade, estrito cumprimento de dever legal ou exercício regular de direito, é ilicitude.\"},{\"tema_id\":5211,\"pista\":\"Perguntas sobre imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa indicam culpabilidade; a discussão dos elementos objetivos e subjetivos do fato típico indica este tema.\"},{\"tema_id\":5170,\"pista\":\"Enunciados sobre princípios, conceitos e fontes introdutórios do direito penal indicam introdução ao estudo do direito penal; quando a questão desce aos elementos que formam o fato típico, é este tema.\"},{\"tema_id\":5175,\"pista\":\"Fases do crime, da cogitação à consumação, tentativa e desistência voluntária indicam iter criminis; a análise de conduta, resultado, nexo causal e tipicidade indica este tema.\"}],\"artigos\":[{\"norma_id\":\"decreto-lei:2848:1940\",\"artigo_inicial\":13,\"artigo_final\":20}]},{\"tema_id\":5219,\"termos_distintivos\":[\"sujeito ativo\",\"sujeito passivo\",\"objeto jurídico\",\"objeto material\",\"crime próprio\",\"crime comum\",\"crime de mão própria\",\"crime vago\",\"conceito analítico de crime\",\"conceito material de crime\",\"conceito formal de crime\",\"vítima indeterminada\",\"bem jurídico tutelado\"],\"nao_confundir_com\":[{\"tema_id\":5170,\"pista\":\"Questão sobre princípios, escolas e fontes do direito penal indica introdução; quando o enunciado pergunta quem é o autor e a vítima, o que o crime protege e sobre o que a conduta incide, é este tema.\"},{\"tema_id\":5220,\"pista\":\"Enumerar conduta, resultado, nexo causal e tipicidade indica fato típico; identificar sujeito ativo, sujeito passivo, objeto jurídico e objeto material, ou o conceito analítico de crime, indica este tema.\"},{\"tema_id\":5227,\"pista\":\"Subsunção da conduta ao tipo e tipicidade formal, material ou conglobante indicam tipicidade; a noção de crime próprio, crime comum e de sujeito e objeto do delito em abstrato indica este tema.\"}],\"artigos\":[]},{\"tema_id\":5221,\"termos_distintivos\":[\"conduta\",\"teoria causal da ação\",\"teoria finalista da ação\",\"teoria social da ação\",\"finalidade da ação\",\"voluntariedade\",\"movimento corporal involuntário\",\"ato reflexo\",\"força física irresistível\",\"estado de inconsciência\",\"sonambulismo\",\"hipnose\",\"ação humana\"],\"nao_confundir_com\":[{\"tema_id\":5226,\"pista\":\"Pergunta sobre a ligação entre conduta e resultado, com conditio sine qua non, causalidade adequada ou imputação objetiva, indica nexo causal; quando o enunciado discute o que é a ação humana e as teorias causal, finalista e social, é conduta.\"},{\"tema_id\":5223,\"pista\":\"Foco no dever de agir e na posição de garantidor indica crimes omissivos; quando a pergunta é sobre a voluntariedade do comportamento e sobre atos reflexos e estados de inconsciência, é conduta.\"},{\"tema_id\":5222,\"pista\":\"Pergunta direta sobre dolo direto, dolo eventual ou modalidades de culpa indica crime doloso e culposo; a definição da conduta como ação humana voluntária indica este tema.\"},{\"tema_id\":5220,\"pista\":\"Enunciado que enumera os quatro elementos do fato típico indica fato típico; quando o foco é exclusivamente o conceito de conduta e as teorias que a explicam, é este tema.\"}],\"artigos\":[{\"norma_id\":\"decreto-lei:2848:1940\",\"artigo_inicial\":13,\"artigo_final\":13}]},{\"tema_id\":5222,\"termos_distintivos\":[\"dolo\",\"dolo direto\",\"dolo eventual\",\"dolo geral\",\"culpa consciente\",\"culpa inconsciente\",\"culpa imprópria\",\"imprudência\",\"negligência\",\"imperícia\",\"crime preterdoloso\",\"teoria da vontade\",\"teoria do assentimento\",\"previsibilidade\"],\"nao_confundir_com\":[{\"tema_id\":5224,\"pista\":\"Engano sobre elementar ou circunstância do tipo, com discussão sobre erro evitável ou inevitável, indica erro de tipo; perguntas sobre dolo direto, dolo eventual, culpa consciente e modalidades de culpa indicam este tema.\"},{\"tema_id\":5211,\"pista\":\"Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa indicam culpabilidade; dolo e culpa como elementos subjetivos do fato típico indicam este tema.\"},{\"tema_id\":5226,\"pista\":\"Desvio causal, concausas e juízo de imputação objetiva indicam nexo causal; a pergunta sobre o elemento subjetivo do agente, inclusive no crime preterdoloso, indica este tema.\"}],\"artigos\":[{\"norma_id\":\"decreto-lei:2848:1940\",\"artigo_inicial\":18,\"artigo_final\":18}]},{\"tema_id\":5223,\"termos_distintivos\":[\"crime omissivo\",\"crime omissivo próprio\",\"crime omissivo impróprio\",\"comissivo por omissão\",\"dever de agir\",\"posição de garantidor\",\"garantidor\",\"omissão de socorro\",\"ingerência\",\"assunção de responsabilidade\",\"dever legal de cuidado\",\"relevância penal da omissão\",\"crime comissivo\"],\"nao_confundir_com\":[{\"tema_id\":5226,\"pista\":\"Teorias da causalidade e risco permitido indicam nexo causal e imputação objetiva; o foco no dever jurídico de agir e no garantidor indica crimes omissivos.\"},{\"tema_id\":5221,\"pista\":\"Pergunta sobre o conceito de ação e suas teorias indica conduta; quando o enunciado pergunta quando a omissão é penalmente relevante e quem devia e podia agir, é este tema.\"},{\"tema_id\":5149,\"pista\":\"Enunciado sobre as elementares e consequências do crime de omissão de socorro em si indica crimes contra a vida; a menção à omissão de socorro apenas como exemplo de crime omissivo próprio indica este tema.\"}],\"artigos\":[{\"norma_id\":\"decreto-lei:2848:1940\",\"artigo_inicial\":13,\"artigo_final\":13}]},{\"tema_id\":5224,\"termos_distintivos\":[\"erro de tipo\",\"erro essencial\",\"erro acidental\",\"erro sobre o objeto\",\"erro sobre a pessoa\",\"error in persona\",\"aberratio ictus\",\"aberratio criminis\",\"erro evitável\",\"erro inevitável\",\"descriminante putativa\",\"erro mandamental\",\"erro plenamente justificado pelas circunstâncias\"],\"nao_confundir_com\":[{\"tema_id\":5222,\"pista\":\"Pergunta sobre dolo eventual, culpa consciente e modalidades de culpa indica crime doloso e culposo; quando o agente se engana sobre circunstância fática do tipo, é erro de tipo.\"},{\"tema_id\":5211,\"pista\":\"Ignorância ou errada compreensão da lei penal indica erro de proibição, matéria de culpabilidade; o engano sobre elementar ou circunstância do tipo, previsto no art. 20 do Código Penal, indica erro de tipo.\"},{\"tema_id\":5228,\"pista\":\"Excludentes reais, como legítima defesa e estado de necessidade, excluem a ilicitude; quando o agente apenas imagina a excludente, por erro de tipo, trata-se de descriminante putativa, matéria de erro.\"},{\"tema_id\":5226,\"pista\":\"Erro sobre a pessoa, erro na execução e resultado diverso do pretendido, disciplinados nos arts. 73 e 74 do Código Penal, indicam erro; teorias da causalidade e imputação objetiva indicam nexo causal.\"}],\"artigos\":[{\"norma_id\":\"decreto-lei:2848:1940\",\"artigo_inicial\":20,\"artigo_final\":20},{\"norma_id\":\"decreto-lei:2848:1940\",\"artigo_inicial\":73,\"artigo_final\":74}]},{\"tema_id\":5220,\"termos_distintivos\":[\"fato típico\",\"elementos do fato típico\",\"tipo penal\",\"tipo objetivo\",\"tipo subjetivo\",\"tipicidade objetiva\",\"tipicidade subjetiva\",\"elementos descritivos do tipo\",\"elementos normativos do tipo\",\"subsunção\",\"tipo fundamental\",\"tipo derivado\",\"tipo qualificado\",\"tipo privilegiado\",\"adequação típica\"],\"nao_confundir_com\":[{\"tema_id\":5227,\"pista\":\"Tipicidade formal, material e conglobante e princípio da insignificância indicam tipicidade; a enumeração dos elementos objetivos e subjetivos do tipo indica fato típico.\"},{\"tema_id\":5219,\"pista\":\"Conceito de crime e identificação de autor, vítima e bem protegido indicam sujeito e objeto do crime; a estrutura interna do tipo penal indica fato típico.\"},{\"tema_id\":5228,\"pista\":\"Legítima defesa, estado de necessidade, estrito cumprimento de dever legal e exercício regular de direito indicam ilicitude; o enunciado sobre a moldura típica e seus elementos indica fato típico.\"},{\"tema_id\":5226,\"pista\":\"Pergunta sobre conditio sine qua non, causalidade adequada e risco permitido indica nexo causal; a enumeração de conduta, resultado, nexo causal e tipicidade como elementos do fato típico indica este tema.\"},{\"tema_id\":5211,\"pista\":\"Imputabilidade, potencial consciência da ilicitude e exigibilidade indicam culpabilidade; dolo e culpa como conteúdo do tipo objetivo e subjetivo indicam fato típico.\"}],\"artigos\":[{\"norma_id\":\"decreto-lei:2848:1940\",\"artigo_inicial\":13,\"artigo_final\":20}]},{\"tema_id\":5226,\"termos_distintivos\":[\"nexo causal\",\"relação de causalidade\",\"conditio sine qua non\",\"equivalência dos antecedentes causais\",\"causalidade adequada\",\"imputação objetiva\",\"risco permitido\",\"criação de risco\",\"princípio da confiança\",\"fim de proteção da norma\",\"desvio causal\",\"concausa\",\"aumento do risco\"],\"nao_confundir_com\":[{\"tema_id\":5225,\"pista\":\"Pergunta sobre o que é resultado naturalístico e a classificação entre crime material, formal e de mera conduta indica resultado; o vínculo entre conduta e resultado indica nexo causal.\"},{\"tema_id\":5223,\"pista\":\"Foco no dever de agir e na posição de garantidor indica crimes omissivos; conditio sine qua non, causalidade adequada, risco permitido e fim de proteção da norma indicam nexo causal.\"},{\"tema_id\":5224,\"pista\":\"Erro sobre a pessoa e erro na execução indicam erro de tipo; quando o enunciado discute a causalidade em si, com concausas e desvio causal, é nexo causal.\"},{\"tema_id\":5222,\"pista\":\"Modalidades de dolo e culpa indicam crime doloso e culposo; a imputação do resultado ao autor, pela criação de risco não permitido, indica este tema.\"}],\"artigos\":[{\"norma_id\":\"decreto-lei:2848:1940\",\"artigo_inicial\":13,\"artigo_final\":13}]},{\"tema_id\":5225,\"termos_distintivos\":[\"resultado naturalístico\",\"resultado normativo\",\"crime material\",\"crime formal\",\"crime de mera conduta\",\"crimes de dano\",\"crimes de perigo\",\"perigo concreto\",\"perigo abstrato\",\"lesão ao bem jurídico\",\"exaurimento\",\"crime de resultado cortado\",\"crime de resultado\"],\"nao_confundir_com\":[{\"tema_id\":5226,\"pista\":\"Causalidade e imputação objetiva indicam nexo causal; quando o enunciado pergunta se o crime exige ou não resultado naturalístico e o classifica em material, formal ou de mera conduta, é resultado.\"},{\"tema_id\":5227,\"pista\":\"Princípio da insignificância e tipicidade conglobante indicam tipicidade; a distinção entre crimes de dano e de perigo e entre crime material e formal indica resultado.\"},{\"tema_id\":5175,\"pista\":\"Fases do iter criminis, tentativa e desistência voluntária indicam iter criminis; a classificação do delito quanto ao resultado indica este tema.\"},{\"tema_id\":5223,\"pista\":\"O foco no dever de agir e no garantidor indica crimes omissivos; a pergunta sobre a exigência de resultado naturalístico na classificação do crime indica resultado.\"}],\"artigos\":[]},{\"tema_id\":5227,\"termos_distintivos\":[\"tipicidade\",\"tipicidade formal\",\"tipicidade material\",\"tipicidade conglobante\",\"princípio da insignificância\",\"bagatela\",\"ofensividade\",\"atipicidade\",\"adequação social\",\"tipo aberto\",\"tipo fechado\",\"bem jurídico\",\"juízo de tipicidade\",\"tipicidade substancial\"],\"nao_confundir_com\":[{\"tema_id\":5220,\"pista\":\"Enumeração dos elementos do fato típico e do tipo objetivo e subjetivo indica fato típico; o juízo de subsunção e as espécies de tipicidade formal, material e conglobante indicam tipicidade.\"},{\"tema_id\":5228,\"pista\":\"Excludentes reais, como legítima defesa e estado de necessidade, indicam ilicitude; tipicidade conglobante e princípio da insignificância, que afastam a própria tipicidade, indicam este tema.\"},{\"tema_id\":5225,\"pista\":\"Crime material, formal e de mera conduta, conforme a exigência de resultado naturalístico, indicam resultado; ofensividade, bagatela e tipicidade material indicam este tema.\"},{\"tema_id\":5219,\"pista\":\"Pergunta sobre o bem jurídico tutelado por um tipo em abstrato indica sujeito e objeto do crime; a aferição da lesão ou do perigo ao bem jurídico no caso concreto indica este tema.\"}],\"artigos\":[]}]}",
+      "custo_lista_usd": 0.16129,
+      "prompt_sha256": "d76601e1b86d11e3fca46c19b60a985da949ab1083419c807c54fb8e89a5e9c5",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5218,
+      "termos_distintivos": [
+        "fato típico",
+        "conduta",
+        "resultado",
+        "nexo causal",
+        "tipicidade",
+        "dolo",
+        "culpa",
+        "erro de tipo",
+        "omissão imprópria",
+        "imputação objetiva",
+        "sujeito ativo",
+        "objeto jurídico",
+        "adequação típica",
+        "dolo eventual",
+        "risco permitido"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5228,
+          "pista": "Enunciado que pergunta por conduta, resultado, nexo causal, dolo, culpa ou erro sobre o fato aponta ao fato típico; quando a questão gira em torno de legítima defesa, estado de necessidade, estrito cumprimento de dever legal ou exercício regular de direito, é ilicitude."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Perguntas sobre imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa indicam culpabilidade; a discussão dos elementos objetivos e subjetivos do fato típico indica este tema."
+        },
+        {
+          "tema_id": 5170,
+          "pista": "Enunciados sobre princípios, conceitos e fontes introdutórios do direito penal indicam introdução ao estudo do direito penal; quando a questão desce aos elementos que formam o fato típico, é este tema."
+        },
+        {
+          "tema_id": 5175,
+          "pista": "Fases do crime, da cogitação à consumação, tentativa e desistência voluntária indicam iter criminis; a análise de conduta, resultado, nexo causal e tipicidade indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 13,
+          "artigo_final": 20
+        }
+      ]
+    },
+    {
+      "tema_id": 5219,
+      "termos_distintivos": [
+        "sujeito ativo",
+        "sujeito passivo",
+        "objeto jurídico",
+        "objeto material",
+        "crime próprio",
+        "crime comum",
+        "crime de mão própria",
+        "crime vago",
+        "conceito analítico de crime",
+        "conceito material de crime",
+        "conceito formal de crime",
+        "vítima indeterminada",
+        "bem jurídico tutelado"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5170,
+          "pista": "Questão sobre princípios, escolas e fontes do direito penal indica introdução; quando o enunciado pergunta quem é o autor e a vítima, o que o crime protege e sobre o que a conduta incide, é este tema."
+        },
+        {
+          "tema_id": 5220,
+          "pista": "Enumerar conduta, resultado, nexo causal e tipicidade indica fato típico; identificar sujeito ativo, sujeito passivo, objeto jurídico e objeto material, ou o conceito analítico de crime, indica este tema."
+        },
+        {
+          "tema_id": 5227,
+          "pista": "Subsunção da conduta ao tipo e tipicidade formal, material ou conglobante indicam tipicidade; a noção de crime próprio, crime comum e de sujeito e objeto do delito em abstrato indica este tema."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 5221,
+      "termos_distintivos": [
+        "conduta",
+        "teoria causal da ação",
+        "teoria finalista da ação",
+        "teoria social da ação",
+        "finalidade da ação",
+        "voluntariedade",
+        "movimento corporal involuntário",
+        "ato reflexo",
+        "força física irresistível",
+        "estado de inconsciência",
+        "sonambulismo",
+        "hipnose",
+        "ação humana"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5226,
+          "pista": "Pergunta sobre a ligação entre conduta e resultado, com conditio sine qua non, causalidade adequada ou imputação objetiva, indica nexo causal; quando o enunciado discute o que é a ação humana e as teorias causal, finalista e social, é conduta."
+        },
+        {
+          "tema_id": 5223,
+          "pista": "Foco no dever de agir e na posição de garantidor indica crimes omissivos; quando a pergunta é sobre a voluntariedade do comportamento e sobre atos reflexos e estados de inconsciência, é conduta."
+        },
+        {
+          "tema_id": 5222,
+          "pista": "Pergunta direta sobre dolo direto, dolo eventual ou modalidades de culpa indica crime doloso e culposo; a definição da conduta como ação humana voluntária indica este tema."
+        },
+        {
+          "tema_id": 5220,
+          "pista": "Enunciado que enumera os quatro elementos do fato típico indica fato típico; quando o foco é exclusivamente o conceito de conduta e as teorias que a explicam, é este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 13,
+          "artigo_final": 13
+        }
+      ]
+    },
+    {
+      "tema_id": 5222,
+      "termos_distintivos": [
+        "dolo",
+        "dolo direto",
+        "dolo eventual",
+        "dolo geral",
+        "culpa consciente",
+        "culpa inconsciente",
+        "culpa imprópria",
+        "imprudência",
+        "negligência",
+        "imperícia",
+        "crime preterdoloso",
+        "teoria da vontade",
+        "teoria do assentimento",
+        "previsibilidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5224,
+          "pista": "Engano sobre elementar ou circunstância do tipo, com discussão sobre erro evitável ou inevitável, indica erro de tipo; perguntas sobre dolo direto, dolo eventual, culpa consciente e modalidades de culpa indicam este tema."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa indicam culpabilidade; dolo e culpa como elementos subjetivos do fato típico indicam este tema."
+        },
+        {
+          "tema_id": 5226,
+          "pista": "Desvio causal, concausas e juízo de imputação objetiva indicam nexo causal; a pergunta sobre o elemento subjetivo do agente, inclusive no crime preterdoloso, indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 18,
+          "artigo_final": 18
+        }
+      ]
+    },
+    {
+      "tema_id": 5223,
+      "termos_distintivos": [
+        "crime omissivo",
+        "crime omissivo próprio",
+        "crime omissivo impróprio",
+        "comissivo por omissão",
+        "dever de agir",
+        "posição de garantidor",
+        "garantidor",
+        "omissão de socorro",
+        "ingerência",
+        "assunção de responsabilidade",
+        "dever legal de cuidado",
+        "relevância penal da omissão",
+        "crime comissivo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5226,
+          "pista": "Teorias da causalidade e risco permitido indicam nexo causal e imputação objetiva; o foco no dever jurídico de agir e no garantidor indica crimes omissivos."
+        },
+        {
+          "tema_id": 5221,
+          "pista": "Pergunta sobre o conceito de ação e suas teorias indica conduta; quando o enunciado pergunta quando a omissão é penalmente relevante e quem devia e podia agir, é este tema."
+        },
+        {
+          "tema_id": 5149,
+          "pista": "Enunciado sobre as elementares e consequências do crime de omissão de socorro em si indica crimes contra a vida; a menção à omissão de socorro apenas como exemplo de crime omissivo próprio indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 13,
+          "artigo_final": 13
+        }
+      ]
+    },
+    {
+      "tema_id": 5224,
+      "termos_distintivos": [
+        "erro de tipo",
+        "erro essencial",
+        "erro acidental",
+        "erro sobre o objeto",
+        "erro sobre a pessoa",
+        "error in persona",
+        "aberratio ictus",
+        "aberratio criminis",
+        "erro evitável",
+        "erro inevitável",
+        "descriminante putativa",
+        "erro mandamental",
+        "erro plenamente justificado pelas circunstâncias"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5222,
+          "pista": "Pergunta sobre dolo eventual, culpa consciente e modalidades de culpa indica crime doloso e culposo; quando o agente se engana sobre circunstância fática do tipo, é erro de tipo."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Ignorância ou errada compreensão da lei penal indica erro de proibição, matéria de culpabilidade; o engano sobre elementar ou circunstância do tipo, previsto no art. 20 do Código Penal, indica erro de tipo."
+        },
+        {
+          "tema_id": 5228,
+          "pista": "Excludentes reais, como legítima defesa e estado de necessidade, excluem a ilicitude; quando o agente apenas imagina a excludente, por erro de tipo, trata-se de descriminante putativa, matéria de erro."
+        },
+        {
+          "tema_id": 5226,
+          "pista": "Erro sobre a pessoa, erro na execução e resultado diverso do pretendido, disciplinados nos arts. 73 e 74 do Código Penal, indicam erro; teorias da causalidade e imputação objetiva indicam nexo causal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 20,
+          "artigo_final": 20
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 73,
+          "artigo_final": 74
+        }
+      ]
+    },
+    {
+      "tema_id": 5220,
+      "termos_distintivos": [
+        "fato típico",
+        "elementos do fato típico",
+        "tipo penal",
+        "tipo objetivo",
+        "tipo subjetivo",
+        "tipicidade objetiva",
+        "tipicidade subjetiva",
+        "elementos descritivos do tipo",
+        "elementos normativos do tipo",
+        "subsunção",
+        "tipo fundamental",
+        "tipo derivado",
+        "tipo qualificado",
+        "tipo privilegiado",
+        "adequação típica"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5227,
+          "pista": "Tipicidade formal, material e conglobante e princípio da insignificância indicam tipicidade; a enumeração dos elementos objetivos e subjetivos do tipo indica fato típico."
+        },
+        {
+          "tema_id": 5219,
+          "pista": "Conceito de crime e identificação de autor, vítima e bem protegido indicam sujeito e objeto do crime; a estrutura interna do tipo penal indica fato típico."
+        },
+        {
+          "tema_id": 5228,
+          "pista": "Legítima defesa, estado de necessidade, estrito cumprimento de dever legal e exercício regular de direito indicam ilicitude; o enunciado sobre a moldura típica e seus elementos indica fato típico."
+        },
+        {
+          "tema_id": 5226,
+          "pista": "Pergunta sobre conditio sine qua non, causalidade adequada e risco permitido indica nexo causal; a enumeração de conduta, resultado, nexo causal e tipicidade como elementos do fato típico indica este tema."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Imputabilidade, potencial consciência da ilicitude e exigibilidade indicam culpabilidade; dolo e culpa como conteúdo do tipo objetivo e subjetivo indicam fato típico."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 13,
+          "artigo_final": 20
+        }
+      ]
+    },
+    {
+      "tema_id": 5226,
+      "termos_distintivos": [
+        "nexo causal",
+        "relação de causalidade",
+        "conditio sine qua non",
+        "equivalência dos antecedentes causais",
+        "causalidade adequada",
+        "imputação objetiva",
+        "risco permitido",
+        "criação de risco",
+        "princípio da confiança",
+        "fim de proteção da norma",
+        "desvio causal",
+        "concausa",
+        "aumento do risco"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5225,
+          "pista": "Pergunta sobre o que é resultado naturalístico e a classificação entre crime material, formal e de mera conduta indica resultado; o vínculo entre conduta e resultado indica nexo causal."
+        },
+        {
+          "tema_id": 5223,
+          "pista": "Foco no dever de agir e na posição de garantidor indica crimes omissivos; conditio sine qua non, causalidade adequada, risco permitido e fim de proteção da norma indicam nexo causal."
+        },
+        {
+          "tema_id": 5224,
+          "pista": "Erro sobre a pessoa e erro na execução indicam erro de tipo; quando o enunciado discute a causalidade em si, com concausas e desvio causal, é nexo causal."
+        },
+        {
+          "tema_id": 5222,
+          "pista": "Modalidades de dolo e culpa indicam crime doloso e culposo; a imputação do resultado ao autor, pela criação de risco não permitido, indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 13,
+          "artigo_final": 13
+        }
+      ]
+    },
+    {
+      "tema_id": 5225,
+      "termos_distintivos": [
+        "resultado naturalístico",
+        "resultado normativo",
+        "crime material",
+        "crime formal",
+        "crime de mera conduta",
+        "crimes de dano",
+        "crimes de perigo",
+        "perigo concreto",
+        "perigo abstrato",
+        "lesão ao bem jurídico",
+        "exaurimento",
+        "crime de resultado cortado",
+        "crime de resultado"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5226,
+          "pista": "Causalidade e imputação objetiva indicam nexo causal; quando o enunciado pergunta se o crime exige ou não resultado naturalístico e o classifica em material, formal ou de mera conduta, é resultado."
+        },
+        {
+          "tema_id": 5227,
+          "pista": "Princípio da insignificância e tipicidade conglobante indicam tipicidade; a distinção entre crimes de dano e de perigo e entre crime material e formal indica resultado."
+        },
+        {
+          "tema_id": 5175,
+          "pista": "Fases do iter criminis, tentativa e desistência voluntária indicam iter criminis; a classificação do delito quanto ao resultado indica este tema."
+        },
+        {
+          "tema_id": 5223,
+          "pista": "O foco no dever de agir e no garantidor indica crimes omissivos; a pergunta sobre a exigência de resultado naturalístico na classificação do crime indica resultado."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 5227,
+      "termos_distintivos": [
+        "tipicidade",
+        "tipicidade formal",
+        "tipicidade material",
+        "tipicidade conglobante",
+        "princípio da insignificância",
+        "bagatela",
+        "ofensividade",
+        "atipicidade",
+        "adequação social",
+        "tipo aberto",
+        "tipo fechado",
+        "bem jurídico",
+        "juízo de tipicidade",
+        "tipicidade substancial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5220,
+          "pista": "Enumeração dos elementos do fato típico e do tipo objetivo e subjetivo indica fato típico; o juízo de subsunção e as espécies de tipicidade formal, material e conglobante indicam tipicidade."
+        },
+        {
+          "tema_id": 5228,
+          "pista": "Excludentes reais, como legítima defesa e estado de necessidade, indicam ilicitude; tipicidade conglobante e princípio da insignificância, que afastam a própria tipicidade, indicam este tema."
+        },
+        {
+          "tema_id": 5225,
+          "pista": "Crime material, formal e de mera conduta, conforme a exigência de resultado naturalístico, indicam resultado; ofensividade, bagatela e tipicidade material indicam este tema."
+        },
+        {
+          "tema_id": 5219,
+          "pista": "Pergunta sobre o bem jurídico tutelado por um tipo em abstrato indica sujeito e objeto do crime; a aferição da lesão ou do perigo ao bem jurídico no caso concreto indica este tema."
+        }
+      ],
+      "artigos": []
+    }
+  ]
+}

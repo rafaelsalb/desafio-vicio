@@ -1,0 +1,85 @@
+{
+  "tema_id": 4686,
+  "prompt_sha256": "c8c21ea9c26cd7d04b527ddbd612444cc9ad415cfd941edeec8e572b819baee6",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b16451fffe6A8N61TQVu8RU2",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:50:38+00:00",
+      "segundos": 200.0,
+      "tokens": {
+        "input": 1730,
+        "output": 674,
+        "reasoning": 21129,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4686, \"termos_distintivos\": [\"contravenção penal\", \"contraventor\", \"Lei de Contravenções Penais\", \"prisão simples\", \"liberdade vigiada\", \"vadiagem\", \"mendicância\", \"vias de fato\", \"perigo de contágio venéreo\", \"jogo de azar\", \"jogo do bicho\", \"perturbação do sossego\", \"crime anão\", \"tentativa de contravenção\"], \"nao_confundir_com\": [{\"tema_id\": 4701, \"pista\": \"Indica Contravenções Penais a menção à Lei de Contravenções Penais, a figuras como vadiagem, vias de fato ou jogo de azar, ou a pontos da parte geral do Decreto-Lei 3.688 de 1941, como a impunibilidade da tentativa; transação penal, composição civil dos danos, suspensão condicional do processo e rito sumaríssimo apontam Juizado Especial Criminal.\"}, {\"tema_id\": 4697, \"pista\": \"Indica Contravenções Penais o enunciado sobre contraventor, prisão simples ou contravenções típicas; porte e disparo de arma de fogo apontam o Estatuto do Desarmamento, pois a contravenção de andar armado sem licença foi revogada.\"}, {\"tema_id\": 4691, \"pista\": \"Indica Contravenções Penais o foco em vadiagem, mendicância ou perturbação do sossego; homicídio culposo na direção de veículo e embriaguez ao volante apontam Crimes de Trânsito do Código de Trânsito Brasileiro, que inclusive revogou as contravenções de tráfego da LCP.\"}, {\"tema_id\": 4708, \"pista\": \"Indica Contravenções Penais a referência ao Decreto-Lei 3.688 de 1941 e a suas figuras típicas; porte de entorpecente para consumo aponta Tráfico de Drogas, pois a antiga contravenção de uso de tóxico foi revogada pela legislação de tóxicos.\"}, {\"tema_id\": 4705, \"pista\": \"Indica Contravenções Penais o enunciado centrado no jogo de azar como contravenção, a exemplo do jogo do bicho; associação estruturalmente ordenada de quatro ou mais pessoas para a prática de infrações aponta Organizações Criminosas.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3688:1941\", \"artigo_inicial\": 1, \"artigo_final\": 42}, {\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 61, \"artigo_final\": 61}]}]}",
+      "custo_lista_usd": 0.09836,
+      "prompt_sha256": "c8c21ea9c26cd7d04b527ddbd612444cc9ad415cfd941edeec8e572b819baee6",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4686,
+      "termos_distintivos": [
+        "contravenção penal",
+        "contraventor",
+        "Lei de Contravenções Penais",
+        "prisão simples",
+        "liberdade vigiada",
+        "vadiagem",
+        "mendicância",
+        "vias de fato",
+        "perigo de contágio venéreo",
+        "jogo de azar",
+        "jogo do bicho",
+        "perturbação do sossego",
+        "crime anão",
+        "tentativa de contravenção"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4701,
+          "pista": "Indica Contravenções Penais a menção à Lei de Contravenções Penais, a figuras como vadiagem, vias de fato ou jogo de azar, ou a pontos da parte geral do Decreto-Lei 3.688 de 1941, como a impunibilidade da tentativa; transação penal, composição civil dos danos, suspensão condicional do processo e rito sumaríssimo apontam Juizado Especial Criminal."
+        },
+        {
+          "tema_id": 4697,
+          "pista": "Indica Contravenções Penais o enunciado sobre contraventor, prisão simples ou contravenções típicas; porte e disparo de arma de fogo apontam o Estatuto do Desarmamento, pois a contravenção de andar armado sem licença foi revogada."
+        },
+        {
+          "tema_id": 4691,
+          "pista": "Indica Contravenções Penais o foco em vadiagem, mendicância ou perturbação do sossego; homicídio culposo na direção de veículo e embriaguez ao volante apontam Crimes de Trânsito do Código de Trânsito Brasileiro, que inclusive revogou as contravenções de tráfego da LCP."
+        },
+        {
+          "tema_id": 4708,
+          "pista": "Indica Contravenções Penais a referência ao Decreto-Lei 3.688 de 1941 e a suas figuras típicas; porte de entorpecente para consumo aponta Tráfico de Drogas, pois a antiga contravenção de uso de tóxico foi revogada pela legislação de tóxicos."
+        },
+        {
+          "tema_id": 4705,
+          "pista": "Indica Contravenções Penais o enunciado centrado no jogo de azar como contravenção, a exemplo do jogo do bicho; associação estruturalmente ordenada de quatro ou mais pessoas para a prática de infrações aponta Organizações Criminosas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3688:1941",
+          "artigo_inicial": 1,
+          "artigo_final": 42
+        },
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 61,
+          "artigo_final": 61
+        }
+      ]
+    }
+  ]
+}

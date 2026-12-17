@@ -1,0 +1,190 @@
+{
+  "tema_id": 4385,
+  "prompt_sha256": "a66f26eb291fbf3d0df9459446b3a34463603e3ce0e8a64044129d5023e92665",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b176ea2ffe5ZcXpNMz4hsLRm",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:49:23+00:00",
+      "segundos": 150.7,
+      "tokens": {
+        "input": 1132,
+        "output": 1562,
+        "reasoning": 14829,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4385, \"termos_distintivos\": [\"explicação sociológica da criminalidade\", \"fatores mesológicos\", \"Escola de Chicago\", \"desorganização social\", \"anomia\", \"associação diferencial\", \"conflito cultural\", \"subcultura criminal\", \"labelling approach\", \"controle social\", \"janelas quebradas\", \"Durkheim\", \"Sutherland\", \"Merton\", \"criminalidade como fenômeno social\"], \"nao_confundir_com\": [{\"tema_id\": 4371, \"pista\": \"Enunciado que explica a criminalidade por fatores sociais, citando anomia, associação diferencial ou desorganização social, indica este tema; menções às escolas Clássica e Positiva e às fases de evolução da criminologia indicam o outro.\"}, {\"tema_id\": 4380, \"pista\": \"Enunciado que pergunta por teorias sociológicas específicas da criminalidade indica este tema; definições de criminologia, seu objeto e seus métodos indicam o outro.\"}, {\"tema_id\": 4384, \"pista\": \"Enunciado sobre as causas sociais da conduta criminosa indica este tema; discussão sobre a finalidade e a justificativa da pena, como retribuição e prevenção, indica o outro.\"}, {\"tema_id\": 4377, \"pista\": \"Enunciado que explica o fenômeno da criminalidade indica este tema; criminalização primária e secundária, cifra oculta e cifra negra indicam o outro.\"}, {\"tema_id\": 4367, \"pista\": \"Enunciado que explica a criminalidade por meio de teorias sociológicas indica este tema; tipologias de delinquentes, como o criminoso habitual ou profissional, indicam o outro.\"}], \"artigos\": []}, {\"tema_id\": 4388, \"termos_distintivos\": [\"criminologia consensual\", \"criminologia conflitual\", \"teorias etiológicas\", \"teorias reativas\", \"interacionismo simbólico\", \"labelling approach\", \"etiquetamento\", \"estigmatização\", \"desvio primário\", \"desvio secundário\", \"janelas quebradas\", \"tolerância zero\", \"teoria integrada\", \"sociologia do desvio\"], \"nao_confundir_com\": [{\"tema_id\": 4386, \"pista\": \"Enunciado que classifica as teorias em espécies, como etiológicas e reativas, ou descreve corrente como o etiquetamento indica este subtema; teorias de aprendizagem criminal e de vínculos do indivíduo indicam o outro.\"}, {\"tema_id\": 4387, \"pista\": \"Enunciado que identifica a espécie de teoria e sua classificação geral indica este subtema; teorias que explicam diferenças de taxas de criminalidade entre comunidades, como a desorganização social, indicam o outro.\"}, {\"tema_id\": 4371, \"pista\": \"Atribuição de uma teoria específica a seu autor, como o etiquetamento ao interacionismo simbólico, indica este subtema; escolas Clássica e Positiva e o percurso histórico da criminologia indicam o outro.\"}, {\"tema_id\": 4380, \"pista\": \"Descrição de uma teoria criminológica em espécie indica este subtema; noções introdutórias como objeto, método e conceito de criminologia indicam o outro.\"}], \"artigos\": []}, {\"tema_id\": 4386, \"termos_distintivos\": [\"nível individual\", \"associação diferencial\", \"Sutherland\", \"aprendizagem do crime\", \"reforço diferencial\", \"Akers\", \"teoria do controle social\", \"Hirschi\", \"vínculos sociais\", \"teoria da contenção\", \"Reckless\", \"técnicas de neutralização\", \"Sykes e Matza\", \"escolha racional\"], \"nao_confundir_com\": [{\"tema_id\": 4387, \"pista\": \"Enunciado que pergunta por que o indivíduo comete crimes, com aprendizagem criminal, vínculos sociais ou contenção, indica este subtema; enunciado que compara taxas de criminalidade entre grupos e comunidades indica o outro.\"}, {\"tema_id\": 4388, \"pista\": \"Menção a teoria do nível individual, como associação diferencial, reforço diferencial ou técnicas de neutralização, indica este subtema; classificação geral das teorias em consensuais e conflituais indica o outro.\"}, {\"tema_id\": 4371, \"pista\": \"Explicação do comportamento criminal individual por aprendizagem ou controle indica este subtema; menções a atavismo, criminoso nato e antropologia criminal indicam o outro.\"}, {\"tema_id\": 4367, \"pista\": \"Enunciado que explica a conduta do indivíduo por uma teoria indica este subtema; tipologias e classificação dos criminosos indicam o outro.\"}], \"artigos\": []}, {\"tema_id\": 4387, \"termos_distintivos\": [\"nível sociológico\", \"taxas de criminalidade\", \"Escola de Chicago\", \"ecologia humana\", \"desorganização social\", \"áreas de transição\", \"Shaw e McKay\", \"anomia\", \"Durkheim\", \"Merton\", \"meios institucionalizados\", \"subcultura delinquente\", \"oportunidades ilegítimas\", \"conflito cultural\", \"atividades rotineiras\"], \"nao_confundir_com\": [{\"tema_id\": 4386, \"pista\": \"Enunciado que explica a criminalidade pela estrutura e organização da sociedade, como anomia e desorganização social, indica este subtema; teorias de nível individual, como associação diferencial e escolha racional, indicam o outro.\"}, {\"tema_id\": 4388, \"pista\": \"Menção a teorias macro-sociológicas e seus autores indica este subtema; classificação das teorias em espécies e teorias reativas, como o etiquetamento, indicam o outro.\"}, {\"tema_id\": 4371, \"pista\": \"Enunciado que descreve uma teoria sociológica específica, como a anomia de Merton, indica este subtema; fases históricas da criminologia, como a fase sociológica, indicam o outro.\"}, {\"tema_id\": 4374, \"pista\": \"Enunciado que explica por que determinada sociedade apresenta mais criminalidade indica este subtema; escolhas do Estado sobre prevenção e repressão do crime indicam o outro.\"}], \"artigos\": []}]}",
+      "custo_lista_usd": 0.07382,
+      "prompt_sha256": "a66f26eb291fbf3d0df9459446b3a34463603e3ce0e8a64044129d5023e92665",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4385,
+      "termos_distintivos": [
+        "explicação sociológica da criminalidade",
+        "fatores mesológicos",
+        "Escola de Chicago",
+        "desorganização social",
+        "anomia",
+        "associação diferencial",
+        "conflito cultural",
+        "subcultura criminal",
+        "labelling approach",
+        "controle social",
+        "janelas quebradas",
+        "Durkheim",
+        "Sutherland",
+        "Merton",
+        "criminalidade como fenômeno social"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4371,
+          "pista": "Enunciado que explica a criminalidade por fatores sociais, citando anomia, associação diferencial ou desorganização social, indica este tema; menções às escolas Clássica e Positiva e às fases de evolução da criminologia indicam o outro."
+        },
+        {
+          "tema_id": 4380,
+          "pista": "Enunciado que pergunta por teorias sociológicas específicas da criminalidade indica este tema; definições de criminologia, seu objeto e seus métodos indicam o outro."
+        },
+        {
+          "tema_id": 4384,
+          "pista": "Enunciado sobre as causas sociais da conduta criminosa indica este tema; discussão sobre a finalidade e a justificativa da pena, como retribuição e prevenção, indica o outro."
+        },
+        {
+          "tema_id": 4377,
+          "pista": "Enunciado que explica o fenômeno da criminalidade indica este tema; criminalização primária e secundária, cifra oculta e cifra negra indicam o outro."
+        },
+        {
+          "tema_id": 4367,
+          "pista": "Enunciado que explica a criminalidade por meio de teorias sociológicas indica este tema; tipologias de delinquentes, como o criminoso habitual ou profissional, indicam o outro."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 4388,
+      "termos_distintivos": [
+        "criminologia consensual",
+        "criminologia conflitual",
+        "teorias etiológicas",
+        "teorias reativas",
+        "interacionismo simbólico",
+        "labelling approach",
+        "etiquetamento",
+        "estigmatização",
+        "desvio primário",
+        "desvio secundário",
+        "janelas quebradas",
+        "tolerância zero",
+        "teoria integrada",
+        "sociologia do desvio"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4386,
+          "pista": "Enunciado que classifica as teorias em espécies, como etiológicas e reativas, ou descreve corrente como o etiquetamento indica este subtema; teorias de aprendizagem criminal e de vínculos do indivíduo indicam o outro."
+        },
+        {
+          "tema_id": 4387,
+          "pista": "Enunciado que identifica a espécie de teoria e sua classificação geral indica este subtema; teorias que explicam diferenças de taxas de criminalidade entre comunidades, como a desorganização social, indicam o outro."
+        },
+        {
+          "tema_id": 4371,
+          "pista": "Atribuição de uma teoria específica a seu autor, como o etiquetamento ao interacionismo simbólico, indica este subtema; escolas Clássica e Positiva e o percurso histórico da criminologia indicam o outro."
+        },
+        {
+          "tema_id": 4380,
+          "pista": "Descrição de uma teoria criminológica em espécie indica este subtema; noções introdutórias como objeto, método e conceito de criminologia indicam o outro."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 4386,
+      "termos_distintivos": [
+        "nível individual",
+        "associação diferencial",
+        "Sutherland",
+        "aprendizagem do crime",
+        "reforço diferencial",
+        "Akers",
+        "teoria do controle social",
+        "Hirschi",
+        "vínculos sociais",
+        "teoria da contenção",
+        "Reckless",
+        "técnicas de neutralização",
+        "Sykes e Matza",
+        "escolha racional"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4387,
+          "pista": "Enunciado que pergunta por que o indivíduo comete crimes, com aprendizagem criminal, vínculos sociais ou contenção, indica este subtema; enunciado que compara taxas de criminalidade entre grupos e comunidades indica o outro."
+        },
+        {
+          "tema_id": 4388,
+          "pista": "Menção a teoria do nível individual, como associação diferencial, reforço diferencial ou técnicas de neutralização, indica este subtema; classificação geral das teorias em consensuais e conflituais indica o outro."
+        },
+        {
+          "tema_id": 4371,
+          "pista": "Explicação do comportamento criminal individual por aprendizagem ou controle indica este subtema; menções a atavismo, criminoso nato e antropologia criminal indicam o outro."
+        },
+        {
+          "tema_id": 4367,
+          "pista": "Enunciado que explica a conduta do indivíduo por uma teoria indica este subtema; tipologias e classificação dos criminosos indicam o outro."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 4387,
+      "termos_distintivos": [
+        "nível sociológico",
+        "taxas de criminalidade",
+        "Escola de Chicago",
+        "ecologia humana",
+        "desorganização social",
+        "áreas de transição",
+        "Shaw e McKay",
+        "anomia",
+        "Durkheim",
+        "Merton",
+        "meios institucionalizados",
+        "subcultura delinquente",
+        "oportunidades ilegítimas",
+        "conflito cultural",
+        "atividades rotineiras"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4386,
+          "pista": "Enunciado que explica a criminalidade pela estrutura e organização da sociedade, como anomia e desorganização social, indica este subtema; teorias de nível individual, como associação diferencial e escolha racional, indicam o outro."
+        },
+        {
+          "tema_id": 4388,
+          "pista": "Menção a teorias macro-sociológicas e seus autores indica este subtema; classificação das teorias em espécies e teorias reativas, como o etiquetamento, indicam o outro."
+        },
+        {
+          "tema_id": 4371,
+          "pista": "Enunciado que descreve uma teoria sociológica específica, como a anomia de Merton, indica este subtema; fases históricas da criminologia, como a fase sociológica, indicam o outro."
+        },
+        {
+          "tema_id": 4374,
+          "pista": "Enunciado que explica por que determinada sociedade apresenta mais criminalidade indica este subtema; escolhas do Estado sobre prevenção e repressão do crime indicam o outro."
+        }
+      ],
+      "artigos": []
+    }
+  ]
+}

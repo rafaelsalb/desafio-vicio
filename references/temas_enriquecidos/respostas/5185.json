@@ -1,0 +1,321 @@
+{
+  "tema_id": 5185,
+  "prompt_sha256": "1d38c2331c9afe0930676bb6f49055c597b85b2a8396d3e10c6a29d9d58408ce",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad77946ffeJm38LM5S03dNEy",
+      "inicio_utc": "2026-12-17T17:59:14+00:00",
+      "segundos": 338.2,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1982,
+        "output": 3190,
+        "reasoning": 34234,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5185, \"termos_distintivos\": [\"prescrição penal\", \"prescrição da punibilidade\", \"extinção da punibilidade\", \"pretensão punitiva\", \"pretensão executória\", \"prescrição retroativa\", \"prescrição intercorrente\", \"lapso prescricional\", \"decurso do tempo\", \"pena em abstrato\", \"pena em concreto\", \"termo inicial\", \"causa interruptiva\", \"redução pela metade\", \"data do fato\"], \"nao_confundir_com\": [{\"tema_id\": 5191, \"pista\": \"Enunciado que exige cálculo de lapso temporal para fulminar o direito de punir, com base na pena e em marcos processuais, indica prescrição; se o foco é o rol de causas extintivas em geral do art. 107 do Código Penal, como morte do agente, anistia, abolitio criminis e perdão, sem eixo temporal, é punibilidade.\"}, {\"tema_id\": 5063, \"pista\": \"Prazo decadencial para representação ou queixa, renúncia e condições de procedibilidade indicam ação penal; quando o tempo decorrido importa como lapso que extingue o ius puniendi, regulado nos arts. 109 a 117 do Código Penal, é prescrição.\"}, {\"tema_id\": 5199, \"pista\": \"Perguntas de dosimetria, como fixação da pena-base, agravantes e regime inicial, pertencem à teoria da pena; na prescrição a pena aparece apenas como parâmetro para medir o prazo extintivo.\"}, {\"tema_id\": 5180, \"pista\": \"Tempo do crime, retroatividade da lei mais benéfica e lugar do delito indicam lei penal no tempo e no espaço; a perda do poder de punir pelo decurso de prazo regulado no Código Penal indica prescrição.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 107, \"artigo_final\": 119}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 61, \"artigo_final\": 61}]}, {\"tema_id\": 5186, \"termos_distintivos\": [\"extinção da punibilidade\", \"ius puniendi\", \"direito de punir do Estado\", \"imprescritibilidade\", \"crime imprescritível\", \"racismo\", \"segurança jurídica\", \"decurso do tempo\", \"lapso prescricional\", \"prescritibilidade\", \"natureza jurídica da prescrição\", \"ordem pública\"], \"nao_confundir_com\": [{\"tema_id\": 5191, \"pista\": \"Enunciado que pergunta pela natureza da prescrição como causa extintiva ligada ao decurso do lapso e à perda do ius puniendi indica o conceito de prescrição; se a questão percorre outras causas de extinção da punibilidade, como anistia, indulto e abolitio criminis, sem lapso, é punibilidade.\"}, {\"tema_id\": 5170, \"pista\": \"Perguntas sobre princípios e garantias do direito penal, sem lapso temporal, indicam introdução ao estudo do direito penal; quando o enunciado aborda fundamentos da perda do direito de punir pelo tempo, ou crimes imprescritíveis como o racismo, é o conceito de prescrição.\"}, {\"tema_id\": 5187, \"pista\": \"Se o enunciado pede quando começa, quando se interrompe ou quando não corre o prazo, com menção a marcos como o recebimento da denúncia, é contagem dos prazos; no conceito e regras gerais a pergunta é o que é prescrição, que fundamentos a sustentam e quando não há.\"}, {\"tema_id\": 5188, \"pista\": \"Perguntas operacionais sobre pretensão punitiva, retroativa ou intercorrente indicam o subtema específico; quando o enunciado cobre noções basilares, como ius puniendi e a prescrição como causa extintiva de punibilidade, é o conceito e as regras gerais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 107, \"artigo_final\": 119}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5187, \"termos_distintivos\": [\"termo inicial\", \"termo a quo\", \"dia do fato\", \"recebimento da denúncia\", \"pronúncia\", \"decisão confirmatória da pronúncia\", \"publicação da sentença condenatória\", \"interrupção da prescrição\", \"recomeço do prazo\", \"suspensão da prescrição\", \"suspensão condicional do processo\", \"questão prejudicial\", \"reincidência\", \"crime permanente\", \"crime tentado\"], \"nao_confundir_com\": [{\"tema_id\": 5188, \"pista\": \"Pergunta sobre qual pretensão está fulminada antes do trânsito em julgado da condenação pertence à pretensão punitiva; quando o enunciado pergunta quando começa a correr o lapso, o que o suspende ou o que o interrompe, é contagem dos prazos.\"}, {\"tema_id\": 5189, \"pista\": \"Enunciado sobre execução da pena imposta em sentença transitada para a acusação indica pretensão executória; pergunta sobre termo inicial e causas interruptivas, como pronúncia e publicação da sentença, indica contagem dos prazos.\"}, {\"tema_id\": 5199, \"pista\": \"Reincidência e maus antecedentes na dosimetria pertencem à teoria da pena; quando a reincidência aparece como fato que interrompe o lapso prescricional, é contagem dos prazos, nos termos do art. 117 do Código Penal.\"}, {\"tema_id\": 5175, \"pista\": \"Desistência voluntária e arrependimento no caminho do delito indicam iter criminis; se a tentativa é citada apenas para fixar quando começa o prazo, no dia em que cessou a atividade criminosa, é contagem dos prazos, conforme o art. 111 do Código Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 109, \"artigo_final\": 118}]}, {\"tema_id\": 5188, \"termos_distintivos\": [\"pretensão punitiva\", \"prescrição da pretensão punitiva\", \"prescrição da punibilidade\", \"prescrição retroativa\", \"prescrição superveniente\", \"prescrição intercorrente\", \"pena in abstrato\", \"pena máxima em tese\", \"antes do trânsito em julgado\", \"trânsito em julgado para a acusação\", \"réu solto\"], \"nao_confundir_com\": [{\"tema_id\": 5189, \"pista\": \"Depois do trânsito em julgado para a acusação, o que se perde é a pretensão executória; antes dele, fulminada pela pena máxima em tese, é pretensão punitiva, de modo que o enunciado que fala de pena em abstrato antes da condenação definitiva indica este subtema.\"}, {\"tema_id\": 5187, \"pista\": \"Se a questão pede o termo inicial ou os marcos interruptivos do lapso, é contagem dos prazos; quando pergunta pela pretensão fulminada antes do trânsito em julgado, inclusive nas modalidades retroativa e intercorrente, é pretensão punitiva.\"}, {\"tema_id\": 5190, \"pista\": \"Perguntas sobre prescrição da pena de multa, da medida de segurança ou de lapso estimado em tese, em perspectiva, indicam outras prescrições; o enunciado que opõe pretensão punitiva à fase anterior ao trânsito em julgado indica pretensão punitiva.\"}, {\"tema_id\": 5063, \"pista\": \"Decadência, representação e queixa indicam ação penal; quando o objeto é o lapso que extingue o direito de punir, regulado nos arts. 109 e seguintes do Código Penal, é prescrição da pretensão punitiva.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 110, \"artigo_final\": 110}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 111, \"artigo_final\": 111}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 113, \"artigo_final\": 113}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 115, \"artigo_final\": 115}]}, {\"tema_id\": 5189, \"termos_distintivos\": [\"pretensão executória\", \"prescrição da pretensão executória\", \"execução da pena\", \"pena aplicada\", \"trânsito em julgado para a acusação\", \"evasão do condenado\", \"revogação do livramento condicional\", \"condenado foragido\", \"juízo da execução\", \"cumprimento da pena\"], \"nao_confundir_com\": [{\"tema_id\": 5188, \"pista\": \"Antes do trânsito em julgado para a acusação o que se extingue é a pretensão punitiva, regida pela pena em tese; depois dele, pela pena aplicada, é a pretensão executória, como quando o enunciado menciona execução da pena imposta e condenado revel ou foragido.\"}, {\"tema_id\": 5199, \"pista\": \"Progressão de regime, remição e livramento condicional como institutos da execução pertencem à teoria da pena; quando o enunciado pergunta se o Estado perdeu, pelo tempo decorrido, o poder de executar a pena imposta, é prescrição da pretensão executória.\"}, {\"tema_id\": 5184, \"pista\": \"Pressupostos, execução e prazo da medida de segurança pertencem ao tema medida de segurança; a extinção, pelo decurso do lapso, do poder de executar a pena privativa de liberdade imposta indica pretensão executória.\"}, {\"tema_id\": 5190, \"pista\": \"Pergunta sobre pena de multa, medida de segurança ou lapso em perspectiva são outras prescrições; quando o enunciado trata da pena privativa de liberdade aplicada, com termo no trânsito em julgado para a acusação, é pretensão executória.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 109, \"artigo_final\": 110}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 118, \"artigo_final\": 118}]}, {\"tema_id\": 5190, \"termos_distintivos\": [\"prescrição em perspectiva\", \"prescrição virtual\", \"pena de multa\", \"prescrição da pena de multa\", \"pena exclusiva de multa\", \"medida de segurança\", \"prescrição da medida de segurança\", \"dívida de valor\", \"prescrição no concurso de crimes\", \"execução da multa\"], \"nao_confundir_com\": [{\"tema_id\": 5188, \"pista\": \"Prescrição antes do trânsito em julgado da condenação, com termo no fato ou no recebimento da denúncia, é pretensão punitiva; enunciados sobre lapso em perspectiva, pena de multa ou prescrição no concurso de crimes são outras prescrições.\"}, {\"tema_id\": 5189, \"pista\": \"Se a pergunta é a perda do poder de executar a pena privativa de liberdade aplicada em sentença transitada para a acusação, é pretensão executória; quando o objeto é a pena pecuniária, a medida de segurança ou o lapso estimado em tese, são outras prescrições.\"}, {\"tema_id\": 5184, \"pista\": \"Aplicação, execução e duração da medida de segurança indicam o tema medida de segurança; só quando a medida aparece para discutir sua sujeição a lapso extintivo é o subtema de outras prescrições.\"}, {\"tema_id\": 5066, \"pista\": \"Cúmulo material, crime continuado e conflito aparente de normas pertencem ao concurso de crimes; quando o concurso é citado apenas para definir a pena que baliza o lapso extintivo, é prescrição, conforme o art. 119 do Código Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 114, \"artigo_final\": 114}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 119, \"artigo_final\": 119}]}]}",
+      "custo_lista_usd": 0.16756,
+      "prompt_sha256": "1d38c2331c9afe0930676bb6f49055c597b85b2a8396d3e10c6a29d9d58408ce",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5185,
+      "termos_distintivos": [
+        "prescrição penal",
+        "prescrição da punibilidade",
+        "extinção da punibilidade",
+        "pretensão punitiva",
+        "pretensão executória",
+        "prescrição retroativa",
+        "prescrição intercorrente",
+        "lapso prescricional",
+        "decurso do tempo",
+        "pena em abstrato",
+        "pena em concreto",
+        "termo inicial",
+        "causa interruptiva",
+        "redução pela metade",
+        "data do fato"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5191,
+          "pista": "Enunciado que exige cálculo de lapso temporal para fulminar o direito de punir, com base na pena e em marcos processuais, indica prescrição; se o foco é o rol de causas extintivas em geral do art. 107 do Código Penal, como morte do agente, anistia, abolitio criminis e perdão, sem eixo temporal, é punibilidade."
+        },
+        {
+          "tema_id": 5063,
+          "pista": "Prazo decadencial para representação ou queixa, renúncia e condições de procedibilidade indicam ação penal; quando o tempo decorrido importa como lapso que extingue o ius puniendi, regulado nos arts. 109 a 117 do Código Penal, é prescrição."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Perguntas de dosimetria, como fixação da pena-base, agravantes e regime inicial, pertencem à teoria da pena; na prescrição a pena aparece apenas como parâmetro para medir o prazo extintivo."
+        },
+        {
+          "tema_id": 5180,
+          "pista": "Tempo do crime, retroatividade da lei mais benéfica e lugar do delito indicam lei penal no tempo e no espaço; a perda do poder de punir pelo decurso de prazo regulado no Código Penal indica prescrição."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 107,
+          "artigo_final": 119
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 61,
+          "artigo_final": 61
+        }
+      ]
+    },
+    {
+      "tema_id": 5186,
+      "termos_distintivos": [
+        "extinção da punibilidade",
+        "ius puniendi",
+        "direito de punir do Estado",
+        "imprescritibilidade",
+        "crime imprescritível",
+        "racismo",
+        "segurança jurídica",
+        "decurso do tempo",
+        "lapso prescricional",
+        "prescritibilidade",
+        "natureza jurídica da prescrição",
+        "ordem pública"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5191,
+          "pista": "Enunciado que pergunta pela natureza da prescrição como causa extintiva ligada ao decurso do lapso e à perda do ius puniendi indica o conceito de prescrição; se a questão percorre outras causas de extinção da punibilidade, como anistia, indulto e abolitio criminis, sem lapso, é punibilidade."
+        },
+        {
+          "tema_id": 5170,
+          "pista": "Perguntas sobre princípios e garantias do direito penal, sem lapso temporal, indicam introdução ao estudo do direito penal; quando o enunciado aborda fundamentos da perda do direito de punir pelo tempo, ou crimes imprescritíveis como o racismo, é o conceito de prescrição."
+        },
+        {
+          "tema_id": 5187,
+          "pista": "Se o enunciado pede quando começa, quando se interrompe ou quando não corre o prazo, com menção a marcos como o recebimento da denúncia, é contagem dos prazos; no conceito e regras gerais a pergunta é o que é prescrição, que fundamentos a sustentam e quando não há."
+        },
+        {
+          "tema_id": 5188,
+          "pista": "Perguntas operacionais sobre pretensão punitiva, retroativa ou intercorrente indicam o subtema específico; quando o enunciado cobre noções basilares, como ius puniendi e a prescrição como causa extintiva de punibilidade, é o conceito e as regras gerais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 107,
+          "artigo_final": 119
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5187,
+      "termos_distintivos": [
+        "termo inicial",
+        "termo a quo",
+        "dia do fato",
+        "recebimento da denúncia",
+        "pronúncia",
+        "decisão confirmatória da pronúncia",
+        "publicação da sentença condenatória",
+        "interrupção da prescrição",
+        "recomeço do prazo",
+        "suspensão da prescrição",
+        "suspensão condicional do processo",
+        "questão prejudicial",
+        "reincidência",
+        "crime permanente",
+        "crime tentado"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5188,
+          "pista": "Pergunta sobre qual pretensão está fulminada antes do trânsito em julgado da condenação pertence à pretensão punitiva; quando o enunciado pergunta quando começa a correr o lapso, o que o suspende ou o que o interrompe, é contagem dos prazos."
+        },
+        {
+          "tema_id": 5189,
+          "pista": "Enunciado sobre execução da pena imposta em sentença transitada para a acusação indica pretensão executória; pergunta sobre termo inicial e causas interruptivas, como pronúncia e publicação da sentença, indica contagem dos prazos."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Reincidência e maus antecedentes na dosimetria pertencem à teoria da pena; quando a reincidência aparece como fato que interrompe o lapso prescricional, é contagem dos prazos, nos termos do art. 117 do Código Penal."
+        },
+        {
+          "tema_id": 5175,
+          "pista": "Desistência voluntária e arrependimento no caminho do delito indicam iter criminis; se a tentativa é citada apenas para fixar quando começa o prazo, no dia em que cessou a atividade criminosa, é contagem dos prazos, conforme o art. 111 do Código Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 109,
+          "artigo_final": 118
+        }
+      ]
+    },
+    {
+      "tema_id": 5188,
+      "termos_distintivos": [
+        "pretensão punitiva",
+        "prescrição da pretensão punitiva",
+        "prescrição da punibilidade",
+        "prescrição retroativa",
+        "prescrição superveniente",
+        "prescrição intercorrente",
+        "pena in abstrato",
+        "pena máxima em tese",
+        "antes do trânsito em julgado",
+        "trânsito em julgado para a acusação",
+        "réu solto"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5189,
+          "pista": "Depois do trânsito em julgado para a acusação, o que se perde é a pretensão executória; antes dele, fulminada pela pena máxima em tese, é pretensão punitiva, de modo que o enunciado que fala de pena em abstrato antes da condenação definitiva indica este subtema."
+        },
+        {
+          "tema_id": 5187,
+          "pista": "Se a questão pede o termo inicial ou os marcos interruptivos do lapso, é contagem dos prazos; quando pergunta pela pretensão fulminada antes do trânsito em julgado, inclusive nas modalidades retroativa e intercorrente, é pretensão punitiva."
+        },
+        {
+          "tema_id": 5190,
+          "pista": "Perguntas sobre prescrição da pena de multa, da medida de segurança ou de lapso estimado em tese, em perspectiva, indicam outras prescrições; o enunciado que opõe pretensão punitiva à fase anterior ao trânsito em julgado indica pretensão punitiva."
+        },
+        {
+          "tema_id": 5063,
+          "pista": "Decadência, representação e queixa indicam ação penal; quando o objeto é o lapso que extingue o direito de punir, regulado nos arts. 109 e seguintes do Código Penal, é prescrição da pretensão punitiva."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 110,
+          "artigo_final": 110
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 111,
+          "artigo_final": 111
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 113,
+          "artigo_final": 113
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 115,
+          "artigo_final": 115
+        }
+      ]
+    },
+    {
+      "tema_id": 5189,
+      "termos_distintivos": [
+        "pretensão executória",
+        "prescrição da pretensão executória",
+        "execução da pena",
+        "pena aplicada",
+        "trânsito em julgado para a acusação",
+        "evasão do condenado",
+        "revogação do livramento condicional",
+        "condenado foragido",
+        "juízo da execução",
+        "cumprimento da pena"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5188,
+          "pista": "Antes do trânsito em julgado para a acusação o que se extingue é a pretensão punitiva, regida pela pena em tese; depois dele, pela pena aplicada, é a pretensão executória, como quando o enunciado menciona execução da pena imposta e condenado revel ou foragido."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Progressão de regime, remição e livramento condicional como institutos da execução pertencem à teoria da pena; quando o enunciado pergunta se o Estado perdeu, pelo tempo decorrido, o poder de executar a pena imposta, é prescrição da pretensão executória."
+        },
+        {
+          "tema_id": 5184,
+          "pista": "Pressupostos, execução e prazo da medida de segurança pertencem ao tema medida de segurança; a extinção, pelo decurso do lapso, do poder de executar a pena privativa de liberdade imposta indica pretensão executória."
+        },
+        {
+          "tema_id": 5190,
+          "pista": "Pergunta sobre pena de multa, medida de segurança ou lapso em perspectiva são outras prescrições; quando o enunciado trata da pena privativa de liberdade aplicada, com termo no trânsito em julgado para a acusação, é pretensão executória."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 109,
+          "artigo_final": 110
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 118,
+          "artigo_final": 118
+        }
+      ]
+    },
+    {
+      "tema_id": 5190,
+      "termos_distintivos": [
+        "prescrição em perspectiva",
+        "prescrição virtual",
+        "pena de multa",
+        "prescrição da pena de multa",
+        "pena exclusiva de multa",
+        "medida de segurança",
+        "prescrição da medida de segurança",
+        "dívida de valor",
+        "prescrição no concurso de crimes",
+        "execução da multa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5188,
+          "pista": "Prescrição antes do trânsito em julgado da condenação, com termo no fato ou no recebimento da denúncia, é pretensão punitiva; enunciados sobre lapso em perspectiva, pena de multa ou prescrição no concurso de crimes são outras prescrições."
+        },
+        {
+          "tema_id": 5189,
+          "pista": "Se a pergunta é a perda do poder de executar a pena privativa de liberdade aplicada em sentença transitada para a acusação, é pretensão executória; quando o objeto é a pena pecuniária, a medida de segurança ou o lapso estimado em tese, são outras prescrições."
+        },
+        {
+          "tema_id": 5184,
+          "pista": "Aplicação, execução e duração da medida de segurança indicam o tema medida de segurança; só quando a medida aparece para discutir sua sujeição a lapso extintivo é o subtema de outras prescrições."
+        },
+        {
+          "tema_id": 5066,
+          "pista": "Cúmulo material, crime continuado e conflito aparente de normas pertencem ao concurso de crimes; quando o concurso é citado apenas para definir a pena que baliza o lapso extintivo, é prescrição, conforme o art. 119 do Código Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 114,
+          "artigo_final": 114
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 119,
+          "artigo_final": 119
+        }
+      ]
+    }
+  ]
+}

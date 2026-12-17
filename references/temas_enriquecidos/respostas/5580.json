@@ -1,0 +1,218 @@
+{
+  "tema_id": 5580,
+  "prompt_sha256": "c82980080414d1acc56771184bcdba935917c486a0c8307dd72063c94e1ef3bd",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac50e4dffe9HP9gH5mHz3A4a",
+      "inicio_utc": "2026-12-17T18:19:21+00:00",
+      "segundos": 173.2,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1366,
+        "output": 1669,
+        "reasoning": 21839,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\":[{\"tema_id\":5580,\"termos_distintivos\":[\"sistema acusatório\",\"sistema inquisitivo\",\"sistema misto\",\"juiz das garantias\",\"presunção de inocência\",\"estado de inocência\",\"contraditório\",\"ampla defesa\",\"juiz natural\",\"tribunal de exceção\",\"devido processo legal\",\"verdade real\",\"igualdade de armas\",\"nemo iudex sine actore\",\"duração razoável do processo\"],\"nao_confundir_com\":[{\"tema_id\":5498,\"pista\":\"Enunciado que pergunta pelo inquérito em si (indiciamento, sigilo, atos do delegado, valor dos elementos informativos) indica Inquérito Policial; quando a pergunta é pelo modelo do processo ou pelas garantias que o regem, indica Sistemas e Princípios.\"},{\"tema_id\":5466,\"pista\":\"Quando a questão gira em torno de condições da ação, titularidade e prazos da denúncia e da queixa, indica Ação Penal, ainda que invoque o princípio da oficialidade; a distinção entre modelos e garantias do processo indica Sistemas e Princípios.\"},{\"tema_id\":5583,\"pista\":\"Enunciado que pergunta quem são as partes e o que cada uma pode fazer (assistente da acusação, defensor, curador) indica Sujeitos do Processo; a organização das funções de acusar, defender e julgar indica Sistemas e Princípios.\"},{\"tema_id\":5505,\"pista\":\"Quando o enunciado trata da vigência e da aplicação imediata ou retroativa da norma processual, indica Lei Processual no Tempo e no Espaço, e não o modelo ou as garantias do processo.\"},{\"tema_id\":5509,\"pista\":\"Quando a pergunta é o que fica invalidado pela violação de formalidade e quem sofreu o prejuízo, indica Nulidades, ainda que o vício seja de contraditório ou de fundamentação.\"}],\"artigos\":[{\"norma_id\":\"constituicao:0:1988\",\"artigo_inicial\":5,\"artigo_final\":5},{\"norma_id\":\"constituicao:0:1988\",\"artigo_inicial\":93,\"artigo_final\":93},{\"norma_id\":\"constituicao:0:1988\",\"artigo_inicial\":129,\"artigo_final\":129},{\"norma_id\":\"decreto-lei:3689:1941\",\"artigo_inicial\":3,\"artigo_final\":3},{\"norma_id\":\"decreto-lei:3689:1941\",\"artigo_inicial\":155,\"artigo_final\":156}]},{\"tema_id\":5581,\"termos_distintivos\":[\"sistema acusatório\",\"sistema inquisitivo\",\"sistema inquisitorial\",\"sistema misto\",\"modelo acusatório\",\"funções de acusar, defender e julgar\",\"nemo iudex sine actore\",\"ne procedat iudex ex officio\",\"princípio dispositivo\",\"instrução secreta\",\"juiz das garantias\",\"iniciativa probatória do juiz\",\"poderes instrutórios do juiz\"],\"nao_confundir_com\":[{\"tema_id\":5582,\"pista\":\"Quando o enunciado pergunta qual modelo estrutura o processo brasileiro (acusatório, inquisitivo ou misto) e a separação entre as funções de acusar e julgar, indica Sistemas; quando pergunta por garantias como contraditório, ampla defesa e presunção de inocência, indica Princípios.\"},{\"tema_id\":5498,\"pista\":\"Quando a pergunta é sobre o procedimento e as características do inquérito (sigilo, dispensa de contraditório, atos do delegado), indica Inquérito Policial, ainda que se afirme que ele tem feição inquisitiva.\"},{\"tema_id\":5466,\"pista\":\"Quando o enunciado pergunta quem pode propor a ação penal, suas condições e seus prazos, indica Ação Penal, ainda que a máxima nemo iudex sine actore apareça como fundamento.\"},{\"tema_id\":5583,\"pista\":\"Quando a questão pergunta pelas atribuições de cada sujeito (juiz, membro do Ministério Público, assistente, defensor), indica Sujeitos do Processo, e não o modelo estrutural do processo.\"},{\"tema_id\":5530,\"pista\":\"Enunciado que pergunta pela atuação do juiz das garantias na sequência do rito comum indica Procedimento Ordinário; a pergunta pelo modelo que o inspirou (sistema acusatório) indica Sistemas.\"}],\"artigos\":[{\"norma_id\":\"constituicao:0:1988\",\"artigo_inicial\":129,\"artigo_final\":129},{\"norma_id\":\"decreto-lei:3689:1941\",\"artigo_inicial\":3,\"artigo_final\":3},{\"norma_id\":\"decreto-lei:3689:1941\",\"artigo_inicial\":155,\"artigo_final\":156}]},{\"tema_id\":5582,\"termos_distintivos\":[\"presunção de inocência\",\"estado de inocência\",\"devido processo legal\",\"contraditório\",\"ampla defesa\",\"defesa técnica\",\"autodefesa\",\"juiz natural\",\"tribunal de exceção\",\"verdade real\",\"duração razoável do processo\",\"fundamentação das decisões\",\"publicidade dos atos processuais\",\"ne bis in idem\",\"igualdade de armas\"],\"nao_confundir_com\":[{\"tema_id\":5581,\"pista\":\"Quando a pergunta é pela distinção entre os modelos acusatório, inquisitivo e misto, indica Sistemas Processuais; quando pergunta por garantias aplicáveis ao processo (juiz natural, fundamentação, prazo razoável), indica Princípios.\"},{\"tema_id\":5498,\"pista\":\"Quando o enunciado pergunta se o inquérito deve ser sigiloso e se dispensa contraditório, indica Inquérito Policial; o contraditório e a ampla defesa como garantias do processo judicial indicam Princípios.\"},{\"tema_id\":5466,\"pista\":\"Quando a questão pergunta pelos princípios que regem o exercício da ação penal (obrigatoriedade, oficialidade, oportunidade), indica Ação Penal, e não Princípios do Processo.\"},{\"tema_id\":5480,\"pista\":\"Quando o enunciado pergunta qual foro julga a causa (território, prerrogativa de função, conexão), indica Competência; a vedação a juízo ou tribunal de exceção como garantia geral do art. 5º da Constituição indica Princípios.\"},{\"tema_id\":5509,\"pista\":\"Quando a pergunta é se a falta gera invalidade e qual prejuízo advém, indica Nulidades; a exigência da garantia em si (contraditório, fundamentação) indica Princípios.\"}],\"artigos\":[{\"norma_id\":\"constituicao:0:1988\",\"artigo_inicial\":5,\"artigo_final\":5},{\"norma_id\":\"constituicao:0:1988\",\"artigo_inicial\":93,\"artigo_final\":93},{\"norma_id\":\"decreto-lei:3689:1941\",\"artigo_inicial\":155,\"artigo_final\":156}]}]}",
+      "custo_lista_usd": 0.10546,
+      "prompt_sha256": "c82980080414d1acc56771184bcdba935917c486a0c8307dd72063c94e1ef3bd",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5580,
+      "termos_distintivos": [
+        "sistema acusatório",
+        "sistema inquisitivo",
+        "sistema misto",
+        "juiz das garantias",
+        "presunção de inocência",
+        "estado de inocência",
+        "contraditório",
+        "ampla defesa",
+        "juiz natural",
+        "tribunal de exceção",
+        "devido processo legal",
+        "verdade real",
+        "igualdade de armas",
+        "nemo iudex sine actore",
+        "duração razoável do processo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5498,
+          "pista": "Enunciado que pergunta pelo inquérito em si (indiciamento, sigilo, atos do delegado, valor dos elementos informativos) indica Inquérito Policial; quando a pergunta é pelo modelo do processo ou pelas garantias que o regem, indica Sistemas e Princípios."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "Quando a questão gira em torno de condições da ação, titularidade e prazos da denúncia e da queixa, indica Ação Penal, ainda que invoque o princípio da oficialidade; a distinção entre modelos e garantias do processo indica Sistemas e Princípios."
+        },
+        {
+          "tema_id": 5583,
+          "pista": "Enunciado que pergunta quem são as partes e o que cada uma pode fazer (assistente da acusação, defensor, curador) indica Sujeitos do Processo; a organização das funções de acusar, defender e julgar indica Sistemas e Princípios."
+        },
+        {
+          "tema_id": 5505,
+          "pista": "Quando o enunciado trata da vigência e da aplicação imediata ou retroativa da norma processual, indica Lei Processual no Tempo e no Espaço, e não o modelo ou as garantias do processo."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Quando a pergunta é o que fica invalidado pela violação de formalidade e quem sofreu o prejuízo, indica Nulidades, ainda que o vício seja de contraditório ou de fundamentação."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 93,
+          "artigo_final": 93
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 129,
+          "artigo_final": 129
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 3,
+          "artigo_final": 3
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 155,
+          "artigo_final": 156
+        }
+      ]
+    },
+    {
+      "tema_id": 5581,
+      "termos_distintivos": [
+        "sistema acusatório",
+        "sistema inquisitivo",
+        "sistema inquisitorial",
+        "sistema misto",
+        "modelo acusatório",
+        "funções de acusar, defender e julgar",
+        "nemo iudex sine actore",
+        "ne procedat iudex ex officio",
+        "princípio dispositivo",
+        "instrução secreta",
+        "juiz das garantias",
+        "iniciativa probatória do juiz",
+        "poderes instrutórios do juiz"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5582,
+          "pista": "Quando o enunciado pergunta qual modelo estrutura o processo brasileiro (acusatório, inquisitivo ou misto) e a separação entre as funções de acusar e julgar, indica Sistemas; quando pergunta por garantias como contraditório, ampla defesa e presunção de inocência, indica Princípios."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "Quando a pergunta é sobre o procedimento e as características do inquérito (sigilo, dispensa de contraditório, atos do delegado), indica Inquérito Policial, ainda que se afirme que ele tem feição inquisitiva."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "Quando o enunciado pergunta quem pode propor a ação penal, suas condições e seus prazos, indica Ação Penal, ainda que a máxima nemo iudex sine actore apareça como fundamento."
+        },
+        {
+          "tema_id": 5583,
+          "pista": "Quando a questão pergunta pelas atribuições de cada sujeito (juiz, membro do Ministério Público, assistente, defensor), indica Sujeitos do Processo, e não o modelo estrutural do processo."
+        },
+        {
+          "tema_id": 5530,
+          "pista": "Enunciado que pergunta pela atuação do juiz das garantias na sequência do rito comum indica Procedimento Ordinário; a pergunta pelo modelo que o inspirou (sistema acusatório) indica Sistemas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 129,
+          "artigo_final": 129
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 3,
+          "artigo_final": 3
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 155,
+          "artigo_final": 156
+        }
+      ]
+    },
+    {
+      "tema_id": 5582,
+      "termos_distintivos": [
+        "presunção de inocência",
+        "estado de inocência",
+        "devido processo legal",
+        "contraditório",
+        "ampla defesa",
+        "defesa técnica",
+        "autodefesa",
+        "juiz natural",
+        "tribunal de exceção",
+        "verdade real",
+        "duração razoável do processo",
+        "fundamentação das decisões",
+        "publicidade dos atos processuais",
+        "ne bis in idem",
+        "igualdade de armas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5581,
+          "pista": "Quando a pergunta é pela distinção entre os modelos acusatório, inquisitivo e misto, indica Sistemas Processuais; quando pergunta por garantias aplicáveis ao processo (juiz natural, fundamentação, prazo razoável), indica Princípios."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "Quando o enunciado pergunta se o inquérito deve ser sigiloso e se dispensa contraditório, indica Inquérito Policial; o contraditório e a ampla defesa como garantias do processo judicial indicam Princípios."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "Quando a questão pergunta pelos princípios que regem o exercício da ação penal (obrigatoriedade, oficialidade, oportunidade), indica Ação Penal, e não Princípios do Processo."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Quando o enunciado pergunta qual foro julga a causa (território, prerrogativa de função, conexão), indica Competência; a vedação a juízo ou tribunal de exceção como garantia geral do art. 5º da Constituição indica Princípios."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Quando a pergunta é se a falta gera invalidade e qual prejuízo advém, indica Nulidades; a exigência da garantia em si (contraditório, fundamentação) indica Princípios."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 93,
+          "artigo_final": 93
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 155,
+          "artigo_final": 156
+        }
+      ]
+    }
+  ]
+}

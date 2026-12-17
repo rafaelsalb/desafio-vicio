@@ -1,0 +1,262 @@
+{
+  "tema_id": 5170,
+  "prompt_sha256": "49bbcada540bfb1a79291061db661e466d345f5659d11f6f7260e19fe9ec426e",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ada9631ffemu4AFd5fJpd3lf",
+      "inicio_utc": "2026-12-17T17:55:51+00:00",
+      "segundos": 186.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1707,
+        "output": 2247,
+        "reasoning": 23844,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5170, \"termos_distintivos\": [\"conceito de direito penal\", \"objeto do direito penal\", \"finalidade do direito penal\", \"bem jurídico\", \"política criminal\", \"criminologia\", \"dogmática penal\", \"ciência do direito penal\", \"relação jurídica penal\", \"ramo do direito público\", \"sistema penal\"], \"nao_confundir_com\": [{\"tema_id\": 5218, \"pista\": \"Enunciado que discute o que é o direito penal, sua função, seu objeto e sua relação com a criminologia e a política criminal indica introdução; a análise de conduta, resultado, nexo causal e tipicidade de um fato concreto indica teoria do crime.\"}, {\"tema_id\": 5180, \"pista\": \"Se o enunciado pergunta quando e onde a norma penal vale (vigência, revogação, retroatividade, territorialidade, lugar do crime), é lei penal no tempo e no espaço; se pergunta o que é e para que serve o direito penal, é introdução.\"}, {\"tema_id\": 5199, \"pista\": \"Questões sobre espécies, dosimetria e execução da sanção penal indicam teoria da pena; a introdução pergunta pela finalidade do conjunto de normas penais, não pela pena aplicada ao caso.\"}], \"artigos\": []}, {\"tema_id\": 5171, \"termos_distintivos\": [\"fontes do direito penal\", \"fonte material\", \"fonte formal\", \"fonte imediata\", \"fonte mediata\", \"costume\", \"costume contra legem\", \"princípios gerais do direito\", \"tratado internacional\", \"jurisprudência\", \"doutrina\", \"ius puniendi\", \"direito penal objetivo\", \"direito penal subjetivo\"], \"nao_confundir_com\": [{\"tema_id\": 5172, \"pista\": \"Se o enunciado pergunta de onde provém a norma penal e como se define o direito penal (lei, costume, tratados, princípios gerais), é conceito e fontes; se discute legalidade, intervenção mínima, insignificância e outros limites do poder punitivo, é princípios.\"}, {\"tema_id\": 5173, \"pista\": \"Se o enunciado pergunta pelos meios de descobrir ou completar o sentido da norma (interpretação gramatical, analogia, norma penal em branco), é interpretação; se pergunta qual norma vale como fonte formal e material, é conceito e fontes.\"}, {\"tema_id\": 5174, \"pista\": \"Se o enunciado rotula espécies de infração (crime próprio, permanente, formal), é classificações dos crimes; se discute o conceito do direito penal e a origem de suas normas, é conceito e fontes.\"}, {\"tema_id\": 5180, \"pista\": \"A pergunta pela fonte formal imediata e pela competência da União para legislar em matéria penal cabe nas fontes; vigência, revogação e aplicação espacial da norma pertencem à lei penal no tempo e no espaço.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 22, \"artigo_final\": 22}]}, {\"tema_id\": 5172, \"termos_distintivos\": [\"princípio da legalidade\", \"intervenção mínima\", \"fragmentariedade\", \"subsidiariedade\", \"ofensividade\", \"lesividade\", \"adequação social\", \"responsabilidade pessoal\", \"individualização da pena\", \"dignidade da pessoa humana\", \"insignificância\", \"bagatela\", \"ultima ratio\", \"garantismo\", \"taxatividade\"], \"nao_confundir_com\": [{\"tema_id\": 5171, \"pista\": \"Enunciado sobre legalidade, intervenção mínima, ofensividade e demais limites do ius puniendi indica princípios; se pergunta pelas fontes (lei, costume, tratados) e pelo conceito do direito penal, é conceito e fontes.\"}, {\"tema_id\": 5173, \"pista\": \"A vedação à analogia em prejuízo do réu como corolário da legalidade aparece nos princípios; se o enunciado pergunta pelos meios e espécies de interpretação e pela integração de lacunas, é interpretação da norma penal.\"}, {\"tema_id\": 5174, \"pista\": \"Se o enunciado distribui crimes em espécies (próprio, complexo, permanente), é classificações dos crimes; se limita o poder de punir (legalidade, insignificância, responsabilidade pessoal), é princípios.\"}, {\"tema_id\": 5211, \"pista\": \"Se o enunciado examina imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa, é teoria do crime (culpabilidade); a culpabilidade como garantia, que veda a responsabilidade objetiva e por fato de outrem, é princípio do direito penal.\"}, {\"tema_id\": 5180, \"pista\": \"A garantia de não haver crime sem lei anterior que o defina, consagrada no art. 1º do Código Penal, indica princípios; retroatividade benéfica, novatio legis e revogação da lei penal pertencem à lei penal no tempo.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 1, \"artigo_final\": 1}]}, {\"tema_id\": 5173, \"termos_distintivos\": [\"interpretação da norma penal\", \"interpretação autêntica\", \"interpretação gramatical\", \"interpretação teleológica\", \"interpretação sistemática\", \"interpretação histórica\", \"interpretação extensiva\", \"interpretação restritiva\", \"interpretação doutrinária\", \"interpretação judicial\", \"analogia\", \"analogia in malam partem\", \"integração da norma penal\", \"norma penal em branco\", \"lacuna\"], \"nao_confundir_com\": [{\"tema_id\": 5172, \"pista\": \"Se o enunciado pergunta como se extrai o sentido da norma ou se se pode suprir lacuna, é interpretação; se pergunta pelos limites do direito de punir, é princípios.\"}, {\"tema_id\": 5171, \"pista\": \"Analogia, norma penal em branco e espécies de interpretação indicam interpretação da norma; se a pergunta é pela validade das fontes e pelo conceito do direito penal, é conceito e fontes.\"}, {\"tema_id\": 5174, \"pista\": \"Se o enunciado classifica crimes em espécies, é classificações dos crimes; se busca o significado e o alcance da norma penal, é interpretação.\"}, {\"tema_id\": 5180, \"pista\": \"Se a questão cuida de vigência, revogação, retroatividade ou lugar do crime, é lei penal no tempo e no espaço; a busca do sentido e do alcance da norma é interpretação.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 327, \"artigo_final\": 327}]}, {\"tema_id\": 5174, \"termos_distintivos\": [\"conceito analítico de crime\", \"conceito material de crime\", \"crime comum\", \"crime próprio\", \"crime de mão própria\", \"preterdoloso\", \"crime material\", \"crime formal\", \"mera conduta\", \"crime omissivo\", \"crime de dano\", \"crime de perigo\", \"crime instantâneo\", \"crime permanente\", \"crime complexo\"], \"nao_confundir_com\": [{\"tema_id\": 5175, \"pista\": \"Se o enunciado percorre o caminho do crime (cogitação, atos preparatórios, execução, consumação) ou trata de tentativa e desistência, é iter criminis; se apenas rotula o crime por suas características (próprio, permanente, complexo), é classificações.\"}, {\"tema_id\": 5066, \"pista\": \"O crime habitual é crime único praticado por reiteração de atos e pertence às classificações; pluralidade de crimes com unificação de penas (concurso material, formal e continuado) pertence ao concurso de crimes.\"}, {\"tema_id\": 5218, \"pista\": \"Se o enunciado analisa os elementos do fato típico de um crime (conduta dolosa, resultado, nexo causal), é teoria do crime; se apenas distribui os crimes em espécies segundo critérios classificatórios, é classificações.\"}, {\"tema_id\": 5171, \"pista\": \"Se a pergunta é o que é o direito penal e de onde vêm suas normas, é conceito e fontes; se a pergunta é quais são as espécies de crime, é classificações dos crimes.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 14, \"artigo_final\": 14}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 18, \"artigo_final\": 18}]}]}",
+      "custo_lista_usd": 0.11731,
+      "prompt_sha256": "49bbcada540bfb1a79291061db661e466d345f5659d11f6f7260e19fe9ec426e",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5170,
+      "termos_distintivos": [
+        "conceito de direito penal",
+        "objeto do direito penal",
+        "finalidade do direito penal",
+        "bem jurídico",
+        "política criminal",
+        "criminologia",
+        "dogmática penal",
+        "ciência do direito penal",
+        "relação jurídica penal",
+        "ramo do direito público",
+        "sistema penal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5218,
+          "pista": "Enunciado que discute o que é o direito penal, sua função, seu objeto e sua relação com a criminologia e a política criminal indica introdução; a análise de conduta, resultado, nexo causal e tipicidade de um fato concreto indica teoria do crime."
+        },
+        {
+          "tema_id": 5180,
+          "pista": "Se o enunciado pergunta quando e onde a norma penal vale (vigência, revogação, retroatividade, territorialidade, lugar do crime), é lei penal no tempo e no espaço; se pergunta o que é e para que serve o direito penal, é introdução."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Questões sobre espécies, dosimetria e execução da sanção penal indicam teoria da pena; a introdução pergunta pela finalidade do conjunto de normas penais, não pela pena aplicada ao caso."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 5171,
+      "termos_distintivos": [
+        "fontes do direito penal",
+        "fonte material",
+        "fonte formal",
+        "fonte imediata",
+        "fonte mediata",
+        "costume",
+        "costume contra legem",
+        "princípios gerais do direito",
+        "tratado internacional",
+        "jurisprudência",
+        "doutrina",
+        "ius puniendi",
+        "direito penal objetivo",
+        "direito penal subjetivo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5172,
+          "pista": "Se o enunciado pergunta de onde provém a norma penal e como se define o direito penal (lei, costume, tratados, princípios gerais), é conceito e fontes; se discute legalidade, intervenção mínima, insignificância e outros limites do poder punitivo, é princípios."
+        },
+        {
+          "tema_id": 5173,
+          "pista": "Se o enunciado pergunta pelos meios de descobrir ou completar o sentido da norma (interpretação gramatical, analogia, norma penal em branco), é interpretação; se pergunta qual norma vale como fonte formal e material, é conceito e fontes."
+        },
+        {
+          "tema_id": 5174,
+          "pista": "Se o enunciado rotula espécies de infração (crime próprio, permanente, formal), é classificações dos crimes; se discute o conceito do direito penal e a origem de suas normas, é conceito e fontes."
+        },
+        {
+          "tema_id": 5180,
+          "pista": "A pergunta pela fonte formal imediata e pela competência da União para legislar em matéria penal cabe nas fontes; vigência, revogação e aplicação espacial da norma pertencem à lei penal no tempo e no espaço."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 22,
+          "artigo_final": 22
+        }
+      ]
+    },
+    {
+      "tema_id": 5172,
+      "termos_distintivos": [
+        "princípio da legalidade",
+        "intervenção mínima",
+        "fragmentariedade",
+        "subsidiariedade",
+        "ofensividade",
+        "lesividade",
+        "adequação social",
+        "responsabilidade pessoal",
+        "individualização da pena",
+        "dignidade da pessoa humana",
+        "insignificância",
+        "bagatela",
+        "ultima ratio",
+        "garantismo",
+        "taxatividade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5171,
+          "pista": "Enunciado sobre legalidade, intervenção mínima, ofensividade e demais limites do ius puniendi indica princípios; se pergunta pelas fontes (lei, costume, tratados) e pelo conceito do direito penal, é conceito e fontes."
+        },
+        {
+          "tema_id": 5173,
+          "pista": "A vedação à analogia em prejuízo do réu como corolário da legalidade aparece nos princípios; se o enunciado pergunta pelos meios e espécies de interpretação e pela integração de lacunas, é interpretação da norma penal."
+        },
+        {
+          "tema_id": 5174,
+          "pista": "Se o enunciado distribui crimes em espécies (próprio, complexo, permanente), é classificações dos crimes; se limita o poder de punir (legalidade, insignificância, responsabilidade pessoal), é princípios."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Se o enunciado examina imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa, é teoria do crime (culpabilidade); a culpabilidade como garantia, que veda a responsabilidade objetiva e por fato de outrem, é princípio do direito penal."
+        },
+        {
+          "tema_id": 5180,
+          "pista": "A garantia de não haver crime sem lei anterior que o defina, consagrada no art. 1º do Código Penal, indica princípios; retroatividade benéfica, novatio legis e revogação da lei penal pertencem à lei penal no tempo."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        }
+      ]
+    },
+    {
+      "tema_id": 5173,
+      "termos_distintivos": [
+        "interpretação da norma penal",
+        "interpretação autêntica",
+        "interpretação gramatical",
+        "interpretação teleológica",
+        "interpretação sistemática",
+        "interpretação histórica",
+        "interpretação extensiva",
+        "interpretação restritiva",
+        "interpretação doutrinária",
+        "interpretação judicial",
+        "analogia",
+        "analogia in malam partem",
+        "integração da norma penal",
+        "norma penal em branco",
+        "lacuna"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5172,
+          "pista": "Se o enunciado pergunta como se extrai o sentido da norma ou se se pode suprir lacuna, é interpretação; se pergunta pelos limites do direito de punir, é princípios."
+        },
+        {
+          "tema_id": 5171,
+          "pista": "Analogia, norma penal em branco e espécies de interpretação indicam interpretação da norma; se a pergunta é pela validade das fontes e pelo conceito do direito penal, é conceito e fontes."
+        },
+        {
+          "tema_id": 5174,
+          "pista": "Se o enunciado classifica crimes em espécies, é classificações dos crimes; se busca o significado e o alcance da norma penal, é interpretação."
+        },
+        {
+          "tema_id": 5180,
+          "pista": "Se a questão cuida de vigência, revogação, retroatividade ou lugar do crime, é lei penal no tempo e no espaço; a busca do sentido e do alcance da norma é interpretação."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 327,
+          "artigo_final": 327
+        }
+      ]
+    },
+    {
+      "tema_id": 5174,
+      "termos_distintivos": [
+        "conceito analítico de crime",
+        "conceito material de crime",
+        "crime comum",
+        "crime próprio",
+        "crime de mão própria",
+        "preterdoloso",
+        "crime material",
+        "crime formal",
+        "mera conduta",
+        "crime omissivo",
+        "crime de dano",
+        "crime de perigo",
+        "crime instantâneo",
+        "crime permanente",
+        "crime complexo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5175,
+          "pista": "Se o enunciado percorre o caminho do crime (cogitação, atos preparatórios, execução, consumação) ou trata de tentativa e desistência, é iter criminis; se apenas rotula o crime por suas características (próprio, permanente, complexo), é classificações."
+        },
+        {
+          "tema_id": 5066,
+          "pista": "O crime habitual é crime único praticado por reiteração de atos e pertence às classificações; pluralidade de crimes com unificação de penas (concurso material, formal e continuado) pertence ao concurso de crimes."
+        },
+        {
+          "tema_id": 5218,
+          "pista": "Se o enunciado analisa os elementos do fato típico de um crime (conduta dolosa, resultado, nexo causal), é teoria do crime; se apenas distribui os crimes em espécies segundo critérios classificatórios, é classificações."
+        },
+        {
+          "tema_id": 5171,
+          "pista": "Se a pergunta é o que é o direito penal e de onde vêm suas normas, é conceito e fontes; se a pergunta é quais são as espécies de crime, é classificações dos crimes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 14,
+          "artigo_final": 14
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 18,
+          "artigo_final": 18
+        }
+      ]
+    }
+  ]
+}

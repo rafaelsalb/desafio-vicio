@@ -1,0 +1,78 @@
+{
+  "tema_id": 4691,
+  "prompt_sha256": "efe3db39ff33482da39995df0d81c7933eb1d506f48b10aba44d0e0d4454c0f7",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aef963fffezeERpvC6nW1obP",
+      "inicio_utc": "2026-12-17T17:32:53+00:00",
+      "segundos": 155.1,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1279,
+        "output": 641,
+        "reasoning": 16871,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4691, \"termos_distintivos\": [\"veículo automotor\", \"Código de Trânsito Brasileiro\", \"acidente de trânsito\", \"homicídio culposo no trânsito\", \"lesão corporal culposa\", \"omissão de socorro\", \"embriaguez ao volante\", \"capacidade psicomotora alterada\", \"bafômetro\", \"Lei Seca\", \"racha\", \"concentração de álcool por litro de sangue\", \"velocidade superior à máxima permitida\", \"dirigir sem habilitação\", \"direção perigosa\"], \"nao_confundir_com\": [{\"tema_id\": 4701, \"pista\": \"Se o enunciado cita condutor, veículo automotor, embriaguez ao volante, racha ou acidente de trânsito, regidos pelo Código de Trânsito Brasileiro, é crime de trânsito; se discute apenas transação penal, composição civil dos danos ou suspensão condicional do processo como institutos gerais da Lei 9.099, é Juizado Especial Criminal.\"}, {\"tema_id\": 4686, \"pista\": \"Se a conduta envolve a direção de veículo automotor em via pública (embriaguez ao volante, excesso de velocidade, dirigir sem habilitação), é crime de trânsito do Código de Trânsito Brasileiro; se o enunciado remete ao Decreto-Lei 3.688/1941 e a condutas como embriaguez em via pública sem envolver a direção, jogo ou vadiagem, é Contravenções Penais.\"}, {\"tema_id\": 4693, \"pista\": \"Se o enunciado trata de morte ou lesão decorrente da direção de veículo automotor, culposa ou com dolo eventual, é crime de trânsito; se pergunta pelo rol taxativo da Lei 8.072/1990, vedação de fiança, de liberdade provisória ou regime inicial fechado, é Crimes Hediondos.\"}, {\"tema_id\": 4708, \"pista\": \"Se o enunciado cuida de condutor com capacidade psicomotora alterada por álcool ou outra substância psicoativa, é crime de trânsito do Código de Trânsito Brasileiro; se cuida de porte, tráfico ou associação para o tráfico de entorpecentes sob a Lei 11.343/2006, é Tráfico de Drogas.\"}], \"artigos\": [{\"norma_id\": \"lei:9503:1997\", \"artigo_inicial\": 291, \"artigo_final\": 312}]}]}",
+      "custo_lista_usd": 0.07896,
+      "prompt_sha256": "efe3db39ff33482da39995df0d81c7933eb1d506f48b10aba44d0e0d4454c0f7",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4691,
+      "termos_distintivos": [
+        "veículo automotor",
+        "Código de Trânsito Brasileiro",
+        "acidente de trânsito",
+        "homicídio culposo no trânsito",
+        "lesão corporal culposa",
+        "omissão de socorro",
+        "embriaguez ao volante",
+        "capacidade psicomotora alterada",
+        "bafômetro",
+        "Lei Seca",
+        "racha",
+        "concentração de álcool por litro de sangue",
+        "velocidade superior à máxima permitida",
+        "dirigir sem habilitação",
+        "direção perigosa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4701,
+          "pista": "Se o enunciado cita condutor, veículo automotor, embriaguez ao volante, racha ou acidente de trânsito, regidos pelo Código de Trânsito Brasileiro, é crime de trânsito; se discute apenas transação penal, composição civil dos danos ou suspensão condicional do processo como institutos gerais da Lei 9.099, é Juizado Especial Criminal."
+        },
+        {
+          "tema_id": 4686,
+          "pista": "Se a conduta envolve a direção de veículo automotor em via pública (embriaguez ao volante, excesso de velocidade, dirigir sem habilitação), é crime de trânsito do Código de Trânsito Brasileiro; se o enunciado remete ao Decreto-Lei 3.688/1941 e a condutas como embriaguez em via pública sem envolver a direção, jogo ou vadiagem, é Contravenções Penais."
+        },
+        {
+          "tema_id": 4693,
+          "pista": "Se o enunciado trata de morte ou lesão decorrente da direção de veículo automotor, culposa ou com dolo eventual, é crime de trânsito; se pergunta pelo rol taxativo da Lei 8.072/1990, vedação de fiança, de liberdade provisória ou regime inicial fechado, é Crimes Hediondos."
+        },
+        {
+          "tema_id": 4708,
+          "pista": "Se o enunciado cuida de condutor com capacidade psicomotora alterada por álcool ou outra substância psicoativa, é crime de trânsito do Código de Trânsito Brasileiro; se cuida de porte, tráfico ou associação para o tráfico de entorpecentes sob a Lei 11.343/2006, é Tráfico de Drogas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9503:1997",
+          "artigo_inicial": 291,
+          "artigo_final": 312
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "tema_id": 6717,
+  "prompt_sha256": "e5a610b36b3610f932c1738bec93441966132eac5ea9b001e7bb6b48d06a5a0b",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae9f221ffeSdNibS1WXtZcln",
+      "inicio_utc": "2026-12-17T17:39:04+00:00",
+      "segundos": 185.3,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1655,
+        "output": 833,
+        "reasoning": 22934,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6717, \"termos_distintivos\": [\"fauna silvestre\", \"caça\", \"pesca\", \"maus-tratos a animais\", \"espécie ameaçada de extinção\", \"flora\", \"desmatamento\", \"área de preservação permanente\", \"unidade de conservação\", \"poluição\", \"poluição sonora\", \"licença ambiental\", \"incêndio em floresta\", \"soltar balões\", \"bem tombado\"], \"nao_confundir_com\": [{\"tema_id\": 5125, \"pista\": \"Incêndio, explosão ou inundação como perigo comum a pessoas e bens, sem qualquer elemento ecológico, pertence ao Código Penal; se o enunciado menciona mata, floresta, vegetação nativa ou soltar balões que possam causar incêndio em área verde, trata-se da Lei 9.605/1998.\"}, {\"tema_id\": 5144, \"pista\": \"Corromper ou poluir água potável de consumo, envenenar gênero alimentício ou adulterar substância medicinal é crime contra a saúde pública do Código Penal; lançar poluentes, efluentes, resíduos ou ruídos em rios, solo ou ar, causando dano difuso ao ecossistema, é o crime de poluição da Lei 9.605/1998 (art. 54).\"}, {\"tema_id\": 5138, \"pista\": \"Expor a vida ou a saúde de pessoa determinada a perigo direto e iminente é periclitação do Código Penal; a poluição da Lei 9.605/1998 tutela bem jurídico difuso e pressupõe condutas como emissão de poluentes ou resíduos em níveis lesivos ao meio ambiente.\"}, {\"tema_id\": 5087, \"pista\": \"Corrupção passiva, peculato e concussão sem ligação com o meio ambiente pertencem ao Código Penal; funcionário que concede licença, autorização ou permissão em desacordo com as normas ambientais, e quem dificulta a ação da fiscalização ambiental, incorre em crimes da Lei 9.605/1998.\"}, {\"tema_id\": 5157, \"pista\": \"Destruir ou danificar coisa alheia comum é dano patrimonial do Código Penal; se o objeto é bem tombado, local especialmente protegido por lei ou monumento público pichado, a conduta se tipifica como crime ambiental da Lei 9.605/1998.\"}], \"artigos\": [{\"norma_id\": \"lei:9605:1998\", \"artigo_inicial\": 1, \"artigo_final\": 4}, {\"norma_id\": \"lei:9605:1998\", \"artigo_inicial\": 29, \"artigo_final\": 37}, {\"norma_id\": \"lei:9605:1998\", \"artigo_inicial\": 38, \"artigo_final\": 53}, {\"norma_id\": \"lei:9605:1998\", \"artigo_inicial\": 54, \"artigo_final\": 61}, {\"norma_id\": \"lei:9605:1998\", \"artigo_inicial\": 62, \"artigo_final\": 65}, {\"norma_id\": \"lei:9605:1998\", \"artigo_inicial\": 66, \"artigo_final\": 69}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 225, \"artigo_final\": 225}]}]}",
+      "custo_lista_usd": 0.10701,
+      "prompt_sha256": "e5a610b36b3610f932c1738bec93441966132eac5ea9b001e7bb6b48d06a5a0b",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6717,
+      "termos_distintivos": [
+        "fauna silvestre",
+        "caça",
+        "pesca",
+        "maus-tratos a animais",
+        "espécie ameaçada de extinção",
+        "flora",
+        "desmatamento",
+        "área de preservação permanente",
+        "unidade de conservação",
+        "poluição",
+        "poluição sonora",
+        "licença ambiental",
+        "incêndio em floresta",
+        "soltar balões",
+        "bem tombado"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5125,
+          "pista": "Incêndio, explosão ou inundação como perigo comum a pessoas e bens, sem qualquer elemento ecológico, pertence ao Código Penal; se o enunciado menciona mata, floresta, vegetação nativa ou soltar balões que possam causar incêndio em área verde, trata-se da Lei 9.605/1998."
+        },
+        {
+          "tema_id": 5144,
+          "pista": "Corromper ou poluir água potável de consumo, envenenar gênero alimentício ou adulterar substância medicinal é crime contra a saúde pública do Código Penal; lançar poluentes, efluentes, resíduos ou ruídos em rios, solo ou ar, causando dano difuso ao ecossistema, é o crime de poluição da Lei 9.605/1998 (art. 54)."
+        },
+        {
+          "tema_id": 5138,
+          "pista": "Expor a vida ou a saúde de pessoa determinada a perigo direto e iminente é periclitação do Código Penal; a poluição da Lei 9.605/1998 tutela bem jurídico difuso e pressupõe condutas como emissão de poluentes ou resíduos em níveis lesivos ao meio ambiente."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "Corrupção passiva, peculato e concussão sem ligação com o meio ambiente pertencem ao Código Penal; funcionário que concede licença, autorização ou permissão em desacordo com as normas ambientais, e quem dificulta a ação da fiscalização ambiental, incorre em crimes da Lei 9.605/1998."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Destruir ou danificar coisa alheia comum é dano patrimonial do Código Penal; se o objeto é bem tombado, local especialmente protegido por lei ou monumento público pichado, a conduta se tipifica como crime ambiental da Lei 9.605/1998."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9605:1998",
+          "artigo_inicial": 1,
+          "artigo_final": 4
+        },
+        {
+          "norma_id": "lei:9605:1998",
+          "artigo_inicial": 29,
+          "artigo_final": 37
+        },
+        {
+          "norma_id": "lei:9605:1998",
+          "artigo_inicial": 38,
+          "artigo_final": 53
+        },
+        {
+          "norma_id": "lei:9605:1998",
+          "artigo_inicial": 54,
+          "artigo_final": 61
+        },
+        {
+          "norma_id": "lei:9605:1998",
+          "artigo_inicial": 62,
+          "artigo_final": 65
+        },
+        {
+          "norma_id": "lei:9605:1998",
+          "artigo_inicial": 66,
+          "artigo_final": 69
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 225,
+          "artigo_final": 225
+        }
+      ]
+    }
+  ]
+}

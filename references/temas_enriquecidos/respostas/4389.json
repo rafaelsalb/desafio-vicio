@@ -1,0 +1,116 @@
+{
+  "tema_id": 4389,
+  "prompt_sha256": "05de044158ef7b7f8438c7f1ff320ff58da90818972c66a70c70cf132b0b388b",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b16922fffetzNVBZjmKAb1CQ",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:50:19+00:00",
+      "segundos": 182.3,
+      "tokens": {
+        "input": 1093,
+        "output": 1084,
+        "reasoning": 19222,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4389, \"termos_distintivos\": [\"vitimologia\", \"vitimodogmática\", \"Benjamin Mendelsohn\", \"Hans von Hentig\", \"vitimologia penal\", \"vitimologia geral\", \"estudo científico da vítima\", \"papel da vítima na dinâmica criminal\", \"consentimento do ofendido\", \"autocolocação em risco\", \"indenização da vítima\", \"reparação do dano à vítima\", \"direitos da vítima\"], \"nao_confundir_com\": [{\"tema_id\": 4366, \"pista\": \"Enunciado que agrupa as vítimas em inocente, parcialmente culpável, tão culpável quanto o agente, mais culpável que o agente ou imaginária indica classificação das vítimas; vitimologia é o estudo geral da vítima, de seu papel na interação com o criminoso e de seus direitos e da reparação de seus danos.\"}, {\"tema_id\": 4383, \"pista\": \"Síndrome de Estocolmo, síndrome da mulher maltratada e outras explicações clínicas do comportamento da vítima indicam as teorias e síndromes com enfoque nas vítimas; a origem do estudo científico da vítima com Mendelsohn e von Hentig, a vitimodogmática e os direitos da vítima indicam vitimologia.\"}, {\"tema_id\": 4377, \"pista\": \"Criminalização primária, secundária e terciária, cifra negra e cifra dourada cuidam da seleção do criminoso pelo Estado e pelo controle social; quando o foco é quem sofreu o delito, com vitimização, danos e proteção da vítima, o tema é vitimologia.\"}, {\"tema_id\": 4380, \"pista\": \"Enunciado sobre o conceito de criminologia como ciência, seu objeto, seus métodos e suas funções indica teoria geral da criminologia; se a vítima é o centro do estudo, com sua história e seus direitos, o tema é vitimologia.\"}], \"artigos\": []}, {\"tema_id\": 4390, \"termos_distintivos\": [\"vitimização primária\", \"vitimização secundária\", \"vitimização terciária\", \"vitimização quaternária\", \"revitimização\", \"co-vítima\", \"vítimas diretas e indiretas\", \"trauma da vítima\", \"escuta especializada\", \"depoimento especial\", \"acolhimento da vítima\", \"entrevista forense\"], \"nao_confundir_com\": [{\"tema_id\": 4377, \"pista\": \"As etapas de criminalização (primária pela lei penal, secundária pelas agências de polícia e Justiça, terciária pelo cárcere) descrevem a rotulação do criminoso; vitimização primária, secundária e terciária descrevem os danos sofridos pela vítima, inclusive a revitimização pelas próprias instituições e o alcance de familiares e próximos.\"}, {\"tema_id\": 4366, \"pista\": \"Pedir como Mendelsohn classifica as vítimas (inocente, mais culpável, imaginária) indica classificação das vítimas; descrever a sucessão de danos, do impacto direto do delito ao tratamento inadequado pela polícia e pela Justiça, indica processo de vitimização.\"}, {\"tema_id\": 4383, \"pista\": \"Explicações clínicas como síndrome de Estocolmo e síndrome da mulher maltratada indicam as teorias e síndromes com enfoque nas vítimas; o caminho de danos da vítima, com revitimização institucional e instrumentos como a escuta e o depoimento especial previstos na Lei 13.431, indica processo de vitimização.\"}, {\"tema_id\": 4380, \"pista\": \"Enunciado sobre o conceito, o objeto e as funções da criminologia indica teoria geral da criminologia; enunciado sobre as fases da vitimização e sobre normas de proteção à vítima, como o Código de Processo Penal, art. 400, indica processo de vitimização.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 400, \"artigo_final\": 400}, {\"norma_id\": \"lei:13431:2017\", \"artigo_inicial\": 11, \"artigo_final\": 12}]}]}",
+      "custo_lista_usd": 0.09099,
+      "prompt_sha256": "05de044158ef7b7f8438c7f1ff320ff58da90818972c66a70c70cf132b0b388b",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4389,
+      "termos_distintivos": [
+        "vitimologia",
+        "vitimodogmática",
+        "Benjamin Mendelsohn",
+        "Hans von Hentig",
+        "vitimologia penal",
+        "vitimologia geral",
+        "estudo científico da vítima",
+        "papel da vítima na dinâmica criminal",
+        "consentimento do ofendido",
+        "autocolocação em risco",
+        "indenização da vítima",
+        "reparação do dano à vítima",
+        "direitos da vítima"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4366,
+          "pista": "Enunciado que agrupa as vítimas em inocente, parcialmente culpável, tão culpável quanto o agente, mais culpável que o agente ou imaginária indica classificação das vítimas; vitimologia é o estudo geral da vítima, de seu papel na interação com o criminoso e de seus direitos e da reparação de seus danos."
+        },
+        {
+          "tema_id": 4383,
+          "pista": "Síndrome de Estocolmo, síndrome da mulher maltratada e outras explicações clínicas do comportamento da vítima indicam as teorias e síndromes com enfoque nas vítimas; a origem do estudo científico da vítima com Mendelsohn e von Hentig, a vitimodogmática e os direitos da vítima indicam vitimologia."
+        },
+        {
+          "tema_id": 4377,
+          "pista": "Criminalização primária, secundária e terciária, cifra negra e cifra dourada cuidam da seleção do criminoso pelo Estado e pelo controle social; quando o foco é quem sofreu o delito, com vitimização, danos e proteção da vítima, o tema é vitimologia."
+        },
+        {
+          "tema_id": 4380,
+          "pista": "Enunciado sobre o conceito de criminologia como ciência, seu objeto, seus métodos e suas funções indica teoria geral da criminologia; se a vítima é o centro do estudo, com sua história e seus direitos, o tema é vitimologia."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 4390,
+      "termos_distintivos": [
+        "vitimização primária",
+        "vitimização secundária",
+        "vitimização terciária",
+        "vitimização quaternária",
+        "revitimização",
+        "co-vítima",
+        "vítimas diretas e indiretas",
+        "trauma da vítima",
+        "escuta especializada",
+        "depoimento especial",
+        "acolhimento da vítima",
+        "entrevista forense"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4377,
+          "pista": "As etapas de criminalização (primária pela lei penal, secundária pelas agências de polícia e Justiça, terciária pelo cárcere) descrevem a rotulação do criminoso; vitimização primária, secundária e terciária descrevem os danos sofridos pela vítima, inclusive a revitimização pelas próprias instituições e o alcance de familiares e próximos."
+        },
+        {
+          "tema_id": 4366,
+          "pista": "Pedir como Mendelsohn classifica as vítimas (inocente, mais culpável, imaginária) indica classificação das vítimas; descrever a sucessão de danos, do impacto direto do delito ao tratamento inadequado pela polícia e pela Justiça, indica processo de vitimização."
+        },
+        {
+          "tema_id": 4383,
+          "pista": "Explicações clínicas como síndrome de Estocolmo e síndrome da mulher maltratada indicam as teorias e síndromes com enfoque nas vítimas; o caminho de danos da vítima, com revitimização institucional e instrumentos como a escuta e o depoimento especial previstos na Lei 13.431, indica processo de vitimização."
+        },
+        {
+          "tema_id": 4380,
+          "pista": "Enunciado sobre o conceito, o objeto e as funções da criminologia indica teoria geral da criminologia; enunciado sobre as fases da vitimização e sobre normas de proteção à vítima, como o Código de Processo Penal, art. 400, indica processo de vitimização."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 400,
+          "artigo_final": 400
+        },
+        {
+          "norma_id": "lei:13431:2017",
+          "artigo_inicial": 11,
+          "artigo_final": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tema_id": 6725,
+  "prompt_sha256": "c5daea0861af98a425daa66de001ddb1017db728528b350fed5bb6cd79d761af",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad798a4ffeUWbeX6t2Qgg9p4",
+      "inicio_utc": "2026-12-17T17:59:07+00:00",
+      "segundos": 201.9,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1657,
+        "output": 772,
+        "reasoning": 22989,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6725, \"termos_distintivos\": [\"organização criminosa\", \"crime organizado\", \"Lei 12.850/2013\", \"colaboração premiada\", \"delação premiada\", \"infiltração de agentes\", \"ação controlada\", \"captação ambiental\", \"sinais eletromagnéticos, ópticos ou acústicos\", \"estruturalmente ordenada\", \"divisão de tarefas\", \"facção criminosa\", \"caráter transnacional\", \"quadrilha ou bando\", \"constituição de organização criminosa\"], \"nao_confundir_com\": [{\"tema_id\": 5071, \"pista\": \"A mera cooperação de vários agentes na prática de um mesmo crime, sob a ótica de coautoria e participação, sem estrutura estável, aponta concurso de pessoas; quando o enunciado fala em quatro ou mais pessoas estruturalmente ordenadas com divisão de tarefas para a prática de infrações penais, ou em mecanismos investigativos da Lei 12.850/2013, indica organizações criminosas.\"}, {\"tema_id\": 5144, \"pista\": \"A associação de três ou mais pessoas para o fim específico de cometer crimes, sem exigir estrutura ordenada nem divisão de tarefas, aponta o crime de associação para o crime do Código Penal (art. 288), dos crimes contra a paz pública; a menção a estrutura voltada à vantagem com infrações penais graves ou transnacionais, regida pela Lei 12.850/2013, indica organizações criminosas.\"}, {\"tema_id\": 6723, \"pista\": \"Enunciado sobre ocultação, dissimulação ou integração à economia legítima de bens, direitos e valores provenientes de infração penal aponta lavagem de dinheiro; o foco em estrutura criminosa estável e em meios de obtenção de prova como infiltração e captação ambiental indica organizações criminosas.\"}, {\"tema_id\": 6728, \"pista\": \"A associação de duas ou mais pessoas para a prática, reiterada ou não, dos crimes de tráfico, tipificada na própria Lei de Drogas (art. 35) e não revogada pela Lei 12.850/2013, aponta tráfico de drogas; a exigência de estrutura ordenada com divisão de tarefas para crimes variados indica organizações criminosas.\"}, {\"tema_id\": 5155, \"pista\": \"Enunciado que trata de terrorismo, de pânico generalizado ou de associação para praticar atos terroristas aponta os crimes contra o Estado Democrático de Direito; a organização criminosa da Lei 12.850/2013 tem por objetivo a vantagem de qualquer natureza mediante infrações penais comuns graves ou de caráter transnacional.\"}], \"artigos\": [{\"norma_id\": \"lei:12850:2013\", \"artigo_inicial\": 1, \"artigo_final\": 2}, {\"norma_id\": \"lei:12850:2013\", \"artigo_inicial\": 4, \"artigo_final\": 5}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 236, \"artigo_final\": 237}]}]}",
+      "custo_lista_usd": 0.10698,
+      "prompt_sha256": "c5daea0861af98a425daa66de001ddb1017db728528b350fed5bb6cd79d761af",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6725,
+      "termos_distintivos": [
+        "organização criminosa",
+        "crime organizado",
+        "Lei 12.850/2013",
+        "colaboração premiada",
+        "delação premiada",
+        "infiltração de agentes",
+        "ação controlada",
+        "captação ambiental",
+        "sinais eletromagnéticos, ópticos ou acústicos",
+        "estruturalmente ordenada",
+        "divisão de tarefas",
+        "facção criminosa",
+        "caráter transnacional",
+        "quadrilha ou bando",
+        "constituição de organização criminosa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5071,
+          "pista": "A mera cooperação de vários agentes na prática de um mesmo crime, sob a ótica de coautoria e participação, sem estrutura estável, aponta concurso de pessoas; quando o enunciado fala em quatro ou mais pessoas estruturalmente ordenadas com divisão de tarefas para a prática de infrações penais, ou em mecanismos investigativos da Lei 12.850/2013, indica organizações criminosas."
+        },
+        {
+          "tema_id": 5144,
+          "pista": "A associação de três ou mais pessoas para o fim específico de cometer crimes, sem exigir estrutura ordenada nem divisão de tarefas, aponta o crime de associação para o crime do Código Penal (art. 288), dos crimes contra a paz pública; a menção a estrutura voltada à vantagem com infrações penais graves ou transnacionais, regida pela Lei 12.850/2013, indica organizações criminosas."
+        },
+        {
+          "tema_id": 6723,
+          "pista": "Enunciado sobre ocultação, dissimulação ou integração à economia legítima de bens, direitos e valores provenientes de infração penal aponta lavagem de dinheiro; o foco em estrutura criminosa estável e em meios de obtenção de prova como infiltração e captação ambiental indica organizações criminosas."
+        },
+        {
+          "tema_id": 6728,
+          "pista": "A associação de duas ou mais pessoas para a prática, reiterada ou não, dos crimes de tráfico, tipificada na própria Lei de Drogas (art. 35) e não revogada pela Lei 12.850/2013, aponta tráfico de drogas; a exigência de estrutura ordenada com divisão de tarefas para crimes variados indica organizações criminosas."
+        },
+        {
+          "tema_id": 5155,
+          "pista": "Enunciado que trata de terrorismo, de pânico generalizado ou de associação para praticar atos terroristas aponta os crimes contra o Estado Democrático de Direito; a organização criminosa da Lei 12.850/2013 tem por objetivo a vantagem de qualquer natureza mediante infrações penais comuns graves ou de caráter transnacional."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:12850:2013",
+          "artigo_inicial": 1,
+          "artigo_final": 2
+        },
+        {
+          "norma_id": "lei:12850:2013",
+          "artigo_inicial": 4,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 236,
+          "artigo_final": 237
+        }
+      ]
+    }
+  ]
+}

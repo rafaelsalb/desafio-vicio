@@ -1,0 +1,127 @@
+{
+  "tema_id": 6734,
+  "prompt_sha256": "3d65a3a37d10deffc211b95931a084106bd1d3597d16f14bb730946a16cdb1b2",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ace0bb5ffe6CtBfVStkgX46t",
+      "inicio_utc": "2026-12-17T18:09:33+00:00",
+      "segundos": 288.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1346,
+        "output": 864,
+        "reasoning": 28339,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6734, \"termos_distintivos\": [\"execução penal\", \"juízo de execução penal\", \"progressão de regime\", \"regressão de regime\", \"remição\", \"regime disciplinar diferenciado\", \"exame criminológico\", \"comissão técnica de classificação\", \"conselho penitenciário\", \"casa do albergado\", \"saída temporária\", \"falta disciplinar\", \"livramento condicional\", \"egresso\", \"monitoramento eletrônico\"], \"nao_confundir_com\": [{\"tema_id\": 5517, \"pista\": \"Enunciado sobre condenado cumprindo pena, com progressão de regime, remição, falta disciplinar ou saída temporária, indica a Lei de Execução Penal; prisão em flagrante, preventiva ou temporária de indiciado ou réu sem condenação transitada em julgado indica Prisões em Espécie.\"}, {\"tema_id\": 5584, \"pista\": \"Se o enunciado trata do cumprimento da pena sob fiscalização do juízo da execução e de benefícios prisionais, é a Lei de Execução Penal; discussão de natureza, espécies, pressupostos e fins da prisão cautelar pertence à Teoria Geral das Prisões.\"}, {\"tema_id\": 5572, \"pista\": \"A fixação do regime inicial de cumprimento na dosimetria da sentença condenatória é matéria de Sentença Penal; a alteração posterior do regime, a progressão e a remição no curso do cumprimento são da Lei de Execução Penal.\"}, {\"tema_id\": 5480, \"pista\": \"Se a questão pergunta pelas atribuições do juiz da execução ou pela fiscalização dos estabelecimentos penais, é a Lei de Execução Penal; regras de foro, conexão e continência para o julgamento do processo de conhecimento pertencem a Competência.\"}, {\"tema_id\": 5490, \"pista\": \"Progressão, regressão, livramento condicional, indulto e comutação são incidentes da execução regulados pela Lei 7.210/1984; exceções, restituição de coisas e insanidade mental do acusado são questões e processos incidentes da fase de conhecimento.\"}], \"artigos\": [{\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 1, \"artigo_final\": 5}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 10, \"artigo_final\": 26}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 28, \"artigo_final\": 43}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 50, \"artigo_final\": 60}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 61, \"artigo_final\": 81}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 110, \"artigo_final\": 130}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 131, \"artigo_final\": 145}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 146, \"artigo_final\": 146}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 147, \"artigo_final\": 158}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 187, \"artigo_final\": 193}]}]}",
+      "custo_lista_usd": 0.13049,
+      "prompt_sha256": "3d65a3a37d10deffc211b95931a084106bd1d3597d16f14bb730946a16cdb1b2",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6734,
+      "termos_distintivos": [
+        "execução penal",
+        "juízo de execução penal",
+        "progressão de regime",
+        "regressão de regime",
+        "remição",
+        "regime disciplinar diferenciado",
+        "exame criminológico",
+        "comissão técnica de classificação",
+        "conselho penitenciário",
+        "casa do albergado",
+        "saída temporária",
+        "falta disciplinar",
+        "livramento condicional",
+        "egresso",
+        "monitoramento eletrônico"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5517,
+          "pista": "Enunciado sobre condenado cumprindo pena, com progressão de regime, remição, falta disciplinar ou saída temporária, indica a Lei de Execução Penal; prisão em flagrante, preventiva ou temporária de indiciado ou réu sem condenação transitada em julgado indica Prisões em Espécie."
+        },
+        {
+          "tema_id": 5584,
+          "pista": "Se o enunciado trata do cumprimento da pena sob fiscalização do juízo da execução e de benefícios prisionais, é a Lei de Execução Penal; discussão de natureza, espécies, pressupostos e fins da prisão cautelar pertence à Teoria Geral das Prisões."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "A fixação do regime inicial de cumprimento na dosimetria da sentença condenatória é matéria de Sentença Penal; a alteração posterior do regime, a progressão e a remição no curso do cumprimento são da Lei de Execução Penal."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Se a questão pergunta pelas atribuições do juiz da execução ou pela fiscalização dos estabelecimentos penais, é a Lei de Execução Penal; regras de foro, conexão e continência para o julgamento do processo de conhecimento pertencem a Competência."
+        },
+        {
+          "tema_id": 5490,
+          "pista": "Progressão, regressão, livramento condicional, indulto e comutação são incidentes da execução regulados pela Lei 7.210/1984; exceções, restituição de coisas e insanidade mental do acusado são questões e processos incidentes da fase de conhecimento."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 1,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 10,
+          "artigo_final": 26
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 28,
+          "artigo_final": 43
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 50,
+          "artigo_final": 60
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 61,
+          "artigo_final": 81
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 110,
+          "artigo_final": 130
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 131,
+          "artigo_final": 145
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 146,
+          "artigo_final": 146
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 147,
+          "artigo_final": 158
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 187,
+          "artigo_final": 193
+        }
+      ]
+    }
+  ]
+}

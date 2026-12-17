@@ -1,0 +1,226 @@
+{
+  "tema_id": 5175,
+  "prompt_sha256": "c1de065f0bbae3d33fab764561ef5639f90d5023f0baaea88e0300e63824bb2d",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad9df01ffehEovko9UFJPmsG",
+      "inicio_utc": "2026-12-17T17:56:37+00:00",
+      "segundos": 149.4,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1707,
+        "output": 1868,
+        "reasoning": 16527,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5175, \"termos_distintivos\": [\"iter criminis\", \"cogitação\", \"atos preparatórios\", \"atos executórios\", \"consumação\", \"exaurimento\", \"crime consumado\", \"crime tentado\", \"tentativa\", \"crime impossível\", \"desistência voluntária\", \"arrependimento eficaz\", \"arrependimento posterior\"], \"nao_confundir_com\": [{\"tema_id\": 5218, \"pista\": \"Pergunta sobre conduta, resultado, nexo causal ou tipicidade indica Teoria do Crime: Fato Típico; quando o enunciado percorre o caminho do crime, da cogitação à consumação, o tema é o iter criminis.\"}, {\"tema_id\": 5191, \"pista\": \"Enunciado que percorre as causas extintivas da punibilidade em geral, arroladas no artigo 107 do Código Penal, indica Punibilidade; o iter criminis cobra tentativa, crime impossível, desistência e arrependimentos, ligados ao estágio do crime.\"}, {\"tema_id\": 5199, \"pista\": \"Questão sobre espécies, regimes e cálculo da pena em si indica Teoria da Pena; as reduções de que tratam os enunciados de iter criminis decorrem da tentativa ou da reparação do dano.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 14, \"artigo_final\": 17}]}, {\"tema_id\": 5177, \"termos_distintivos\": [\"tentativa\", \"crime consumado\", \"crime tentado\", \"início da execução\", \"crime falho\", \"tentativa perfeita\", \"tentativa imperfeita\", \"tentativa abandonada\", \"exaurimento\", \"consumação formal\", \"consumação material\", \"circunstâncias alheias à vontade do agente\"], \"nao_confundir_com\": [{\"tema_id\": 5179, \"pista\": \"Menção a meio absolutamente ineficaz ou objeto absolutamente impróprio que torna impossível a consumação indica Crime Impossível; na tentativa punível a execução já iniciada não se consuma por circunstâncias alheias à vontade do agente.\"}, {\"tema_id\": 5178, \"pista\": \"Se a interrupção da execução ou o impedimento do resultado parte da vontade do próprio agente, o tema é Desistência Voluntária, Arrependimento Eficaz e Arrependimento Posterior; na tentativa a não consumação independe dessa vontade.\"}, {\"tema_id\": 5176, \"pista\": \"Pergunta pelo nome ou pela ordem das fases do crime indica as Fases do Iter Criminis; este tema cuida de quando o crime se consuma e da punição da execução iniciada que não se consuma.\"}, {\"tema_id\": 5218, \"pista\": \"Enunciado sobre elementos do fato típico em geral indica Teoria do Crime: Fato Típico; aqui o foco é o crime consumado e a tentativa como execução iniciada e não consumada.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 14, \"artigo_final\": 14}]}, {\"tema_id\": 5179, \"termos_distintivos\": [\"crime impossível\", \"meio absolutamente ineficaz\", \"objeto absolutamente impróprio\", \"tentativa inidônea\", \"tentativa inadequada\", \"impossibilidade de consumação\", \"ineficácia absoluta\", \"delito putativo\", \"crime putativo\", \"arma de brinquedo\"], \"nao_confundir_com\": [{\"tema_id\": 5177, \"pista\": \"Execução iniciada que não se consuma por circunstâncias alheias à vontade do agente é tentativa punível e indica Crime Consumado e Tentado; a impunidade exige ineficácia absoluta do meio ou absoluta impropriedade do objeto.\"}, {\"tema_id\": 5218, \"pista\": \"Questão sobre erro de tipo ou erro de proibição remete à Teoria do Crime: Fato Típico; o crime impossível pressupõe execução iniciada com consumação absolutamente impossível.\"}, {\"tema_id\": 5178, \"pista\": \"Agente que interrompe voluntariamente a execução ou repara o dano após a consumação indica Desistência Voluntária, Arrependimento Eficaz e Arrependimento Posterior; no crime impossível a conduta é impunível desde logo.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 17, \"artigo_final\": 17}]}, {\"tema_id\": 5178, \"termos_distintivos\": [\"desistência voluntária\", \"arrependimento eficaz\", \"arrependimento posterior\", \"reparação do dano\", \"restituição da coisa\", \"voluntariedade\", \"espontaneidade\", \"atos já praticados\", \"impedimento do resultado\", \"redução da pena\"], \"nao_confundir_com\": [{\"tema_id\": 5177, \"pista\": \"Não consumação por circunstâncias alheias à vontade do agente, com punição da tentativa, indica Crime Consumado e Tentado; na desistência e no arrependimento eficazes a interrupção parte do próprio agente, que responde apenas pelos atos já praticados.\"}, {\"tema_id\": 5191, \"pista\": \"Enunciado sobre o rol de causas extintivas da punibilidade indica Punibilidade; o arrependimento posterior, regulado no artigo 16 do Código Penal, reduz a pena e não extingue a punibilidade.\"}, {\"tema_id\": 5199, \"pista\": \"Pergunta sobre espécies e regimes de pena ou sobre a fixação da pena-base indica Teoria da Pena; a redução aqui decorre da reparação do dano ou da restituição da coisa até o recebimento da denúncia.\"}, {\"tema_id\": 5176, \"pista\": \"Indicação apenas da sequência de fases do crime indica as Fases do Iter Criminis; a desistência e os arrependimentos alteram a responsabilidade do agente dentro desse caminho.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 15, \"artigo_final\": 16}]}, {\"tema_id\": 5176, \"termos_distintivos\": [\"iter criminis\", \"cogitação\", \"planejamento\", \"atos preparatórios\", \"fase preparatória\", \"atos executórios\", \"fase executória\", \"consumação\", \"exaurimento\", \"caminho do crime\"], \"nao_confundir_com\": [{\"tema_id\": 5177, \"pista\": \"Questão sobre a punição da execução não consumada ou sobre o momento em que o delito se considera consumado indica Crime Consumado e Tentado; a pergunta pelo trajeto e pela ordem das etapas do crime indica este tema.\"}, {\"tema_id\": 5178, \"pista\": \"Agente que desiste voluntariamente de prosseguir ou repara o dano após a consumação indica Desistência Voluntária, Arrependimento Eficaz e Arrependimento Posterior; a mera localização da conduta em uma das fases indica este tema.\"}, {\"tema_id\": 5179, \"pista\": \"Execução iniciada com meio absolutamente ineficaz ou objeto absolutamente impróprio indica Crime Impossível; a descrição das fases, da cogitação à consumação, indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 14, \"artigo_final\": 14}]}]}",
+      "custo_lista_usd": 0.08344,
+      "prompt_sha256": "c1de065f0bbae3d33fab764561ef5639f90d5023f0baaea88e0300e63824bb2d",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5175,
+      "termos_distintivos": [
+        "iter criminis",
+        "cogitação",
+        "atos preparatórios",
+        "atos executórios",
+        "consumação",
+        "exaurimento",
+        "crime consumado",
+        "crime tentado",
+        "tentativa",
+        "crime impossível",
+        "desistência voluntária",
+        "arrependimento eficaz",
+        "arrependimento posterior"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5218,
+          "pista": "Pergunta sobre conduta, resultado, nexo causal ou tipicidade indica Teoria do Crime: Fato Típico; quando o enunciado percorre o caminho do crime, da cogitação à consumação, o tema é o iter criminis."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Enunciado que percorre as causas extintivas da punibilidade em geral, arroladas no artigo 107 do Código Penal, indica Punibilidade; o iter criminis cobra tentativa, crime impossível, desistência e arrependimentos, ligados ao estágio do crime."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Questão sobre espécies, regimes e cálculo da pena em si indica Teoria da Pena; as reduções de que tratam os enunciados de iter criminis decorrem da tentativa ou da reparação do dano."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 14,
+          "artigo_final": 17
+        }
+      ]
+    },
+    {
+      "tema_id": 5177,
+      "termos_distintivos": [
+        "tentativa",
+        "crime consumado",
+        "crime tentado",
+        "início da execução",
+        "crime falho",
+        "tentativa perfeita",
+        "tentativa imperfeita",
+        "tentativa abandonada",
+        "exaurimento",
+        "consumação formal",
+        "consumação material",
+        "circunstâncias alheias à vontade do agente"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5179,
+          "pista": "Menção a meio absolutamente ineficaz ou objeto absolutamente impróprio que torna impossível a consumação indica Crime Impossível; na tentativa punível a execução já iniciada não se consuma por circunstâncias alheias à vontade do agente."
+        },
+        {
+          "tema_id": 5178,
+          "pista": "Se a interrupção da execução ou o impedimento do resultado parte da vontade do próprio agente, o tema é Desistência Voluntária, Arrependimento Eficaz e Arrependimento Posterior; na tentativa a não consumação independe dessa vontade."
+        },
+        {
+          "tema_id": 5176,
+          "pista": "Pergunta pelo nome ou pela ordem das fases do crime indica as Fases do Iter Criminis; este tema cuida de quando o crime se consuma e da punição da execução iniciada que não se consuma."
+        },
+        {
+          "tema_id": 5218,
+          "pista": "Enunciado sobre elementos do fato típico em geral indica Teoria do Crime: Fato Típico; aqui o foco é o crime consumado e a tentativa como execução iniciada e não consumada."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 14,
+          "artigo_final": 14
+        }
+      ]
+    },
+    {
+      "tema_id": 5179,
+      "termos_distintivos": [
+        "crime impossível",
+        "meio absolutamente ineficaz",
+        "objeto absolutamente impróprio",
+        "tentativa inidônea",
+        "tentativa inadequada",
+        "impossibilidade de consumação",
+        "ineficácia absoluta",
+        "delito putativo",
+        "crime putativo",
+        "arma de brinquedo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5177,
+          "pista": "Execução iniciada que não se consuma por circunstâncias alheias à vontade do agente é tentativa punível e indica Crime Consumado e Tentado; a impunidade exige ineficácia absoluta do meio ou absoluta impropriedade do objeto."
+        },
+        {
+          "tema_id": 5218,
+          "pista": "Questão sobre erro de tipo ou erro de proibição remete à Teoria do Crime: Fato Típico; o crime impossível pressupõe execução iniciada com consumação absolutamente impossível."
+        },
+        {
+          "tema_id": 5178,
+          "pista": "Agente que interrompe voluntariamente a execução ou repara o dano após a consumação indica Desistência Voluntária, Arrependimento Eficaz e Arrependimento Posterior; no crime impossível a conduta é impunível desde logo."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 17,
+          "artigo_final": 17
+        }
+      ]
+    },
+    {
+      "tema_id": 5178,
+      "termos_distintivos": [
+        "desistência voluntária",
+        "arrependimento eficaz",
+        "arrependimento posterior",
+        "reparação do dano",
+        "restituição da coisa",
+        "voluntariedade",
+        "espontaneidade",
+        "atos já praticados",
+        "impedimento do resultado",
+        "redução da pena"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5177,
+          "pista": "Não consumação por circunstâncias alheias à vontade do agente, com punição da tentativa, indica Crime Consumado e Tentado; na desistência e no arrependimento eficazes a interrupção parte do próprio agente, que responde apenas pelos atos já praticados."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Enunciado sobre o rol de causas extintivas da punibilidade indica Punibilidade; o arrependimento posterior, regulado no artigo 16 do Código Penal, reduz a pena e não extingue a punibilidade."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Pergunta sobre espécies e regimes de pena ou sobre a fixação da pena-base indica Teoria da Pena; a redução aqui decorre da reparação do dano ou da restituição da coisa até o recebimento da denúncia."
+        },
+        {
+          "tema_id": 5176,
+          "pista": "Indicação apenas da sequência de fases do crime indica as Fases do Iter Criminis; a desistência e os arrependimentos alteram a responsabilidade do agente dentro desse caminho."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 15,
+          "artigo_final": 16
+        }
+      ]
+    },
+    {
+      "tema_id": 5176,
+      "termos_distintivos": [
+        "iter criminis",
+        "cogitação",
+        "planejamento",
+        "atos preparatórios",
+        "fase preparatória",
+        "atos executórios",
+        "fase executória",
+        "consumação",
+        "exaurimento",
+        "caminho do crime"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5177,
+          "pista": "Questão sobre a punição da execução não consumada ou sobre o momento em que o delito se considera consumado indica Crime Consumado e Tentado; a pergunta pelo trajeto e pela ordem das etapas do crime indica este tema."
+        },
+        {
+          "tema_id": 5178,
+          "pista": "Agente que desiste voluntariamente de prosseguir ou repara o dano após a consumação indica Desistência Voluntária, Arrependimento Eficaz e Arrependimento Posterior; a mera localização da conduta em uma das fases indica este tema."
+        },
+        {
+          "tema_id": 5179,
+          "pista": "Execução iniciada com meio absolutamente ineficaz ou objeto absolutamente impróprio indica Crime Impossível; a descrição das fases, da cogitação à consumação, indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 14,
+          "artigo_final": 14
+        }
+      ]
+    }
+  ]
+}

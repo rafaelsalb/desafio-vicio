@@ -1,0 +1,82 @@
+{
+  "tema_id": 6719,
+  "prompt_sha256": "ed8d47263c8cc1674fc1263561aa5985d75bf8dd6754674eee285181c712c700",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae05455ffeC6qb1UeBtXH8am",
+      "inicio_utc": "2026-12-17T17:49:34+00:00",
+      "segundos": 423.2,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1660,
+        "output": 626,
+        "reasoning": 45559,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6719, \"termos_distintivos\": [\"desacato\", \"desobediência\", \"corrupção ativa\", \"tráfico de influência\", \"contrabando ou descaminho\", \"usurpação de função pública\", \"crimes praticados por particular\", \"resistência\", \"dignidade ou decoro de funcionário público\", \"oferecer ou prometer vantagem indevida\", \"importar ou exportar mercadoria proibida\", \"impedimento, perturbação ou fraude de concorrência\", \"inutilização de edital ou de convite\", \"impedimento ou perturbação de concurso público\", \"transação comercial internacional\"], \"nao_confundir_com\": [{\"tema_id\": 6718, \"pista\": \"Enunciado sobre corrupção ativa, desacato, desobediência, contrabando ou tráfico de influência, praticados por particular, indica a Parte 2; peculato, concussão, corrupção passiva, prevaricação, condescendência criminosa e violação de sigilo funcional, que exigem a qualidade de funcionário público, pertencem à Parte 1.\"}, {\"tema_id\": 5087, \"pista\": \"Questão que percorra o título inteiro, incluindo crimes praticados por funcionário público como peculato e concussão e a definição legal de funcionário público, indica o tema geral; a Parte 2 restringe-se aos crimes praticados por particular contra a Administração em geral.\"}, {\"tema_id\": 5079, \"pista\": \"Denunciação caluniosa, comunicação falsa de crime, falso testemunho, coação no curso do processo e fraude processual ofendem a Administração da Justiça; desacato, desobediência, resistência e corrupção ativa ofendem a Administração Pública em geral.\"}, {\"tema_id\": 5147, \"pista\": \"Sonegar tributo ou contribuição previdenciária é crime contra as finanças públicas; iludir, na entrada ou saída de mercadoria, o pagamento de direitos ou taxas devidos é descaminho, crime do Código Penal praticado por particular.\"}, {\"tema_id\": 5116, \"pista\": \"Aquele que apenas se atribui falsa identidade de funcionário, sem exercer a função, comete crime contra a fé pública; exercer função pública sem ser funcionário é usurpação de função pública, da Parte 2.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 328, \"artigo_final\": 337}]}]}",
+      "custo_lista_usd": 0.20565,
+      "prompt_sha256": "ed8d47263c8cc1674fc1263561aa5985d75bf8dd6754674eee285181c712c700",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6719,
+      "termos_distintivos": [
+        "desacato",
+        "desobediência",
+        "corrupção ativa",
+        "tráfico de influência",
+        "contrabando ou descaminho",
+        "usurpação de função pública",
+        "crimes praticados por particular",
+        "resistência",
+        "dignidade ou decoro de funcionário público",
+        "oferecer ou prometer vantagem indevida",
+        "importar ou exportar mercadoria proibida",
+        "impedimento, perturbação ou fraude de concorrência",
+        "inutilização de edital ou de convite",
+        "impedimento ou perturbação de concurso público",
+        "transação comercial internacional"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6718,
+          "pista": "Enunciado sobre corrupção ativa, desacato, desobediência, contrabando ou tráfico de influência, praticados por particular, indica a Parte 2; peculato, concussão, corrupção passiva, prevaricação, condescendência criminosa e violação de sigilo funcional, que exigem a qualidade de funcionário público, pertencem à Parte 1."
+        },
+        {
+          "tema_id": 5087,
+          "pista": "Questão que percorra o título inteiro, incluindo crimes praticados por funcionário público como peculato e concussão e a definição legal de funcionário público, indica o tema geral; a Parte 2 restringe-se aos crimes praticados por particular contra a Administração em geral."
+        },
+        {
+          "tema_id": 5079,
+          "pista": "Denunciação caluniosa, comunicação falsa de crime, falso testemunho, coação no curso do processo e fraude processual ofendem a Administração da Justiça; desacato, desobediência, resistência e corrupção ativa ofendem a Administração Pública em geral."
+        },
+        {
+          "tema_id": 5147,
+          "pista": "Sonegar tributo ou contribuição previdenciária é crime contra as finanças públicas; iludir, na entrada ou saída de mercadoria, o pagamento de direitos ou taxas devidos é descaminho, crime do Código Penal praticado por particular."
+        },
+        {
+          "tema_id": 5116,
+          "pista": "Aquele que apenas se atribui falsa identidade de funcionário, sem exercer a função, comete crime contra a fé pública; exercer função pública sem ser funcionário é usurpação de função pública, da Parte 2."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 328,
+          "artigo_final": 337
+        }
+      ]
+    }
+  ]
+}

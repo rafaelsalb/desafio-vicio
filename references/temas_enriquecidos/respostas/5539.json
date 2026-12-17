@@ -1,0 +1,215 @@
+{
+  "tema_id": 5539,
+  "prompt_sha256": "56367bf73635bfdb0bd50353d4c031ec37ca0eed267940912303adc1aa49d442",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aca534cffeb0WljWM8TVcLy6",
+      "inicio_utc": "2026-12-17T18:13:36+00:00",
+      "segundos": 270.6,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1378,
+        "output": 2032,
+        "reasoning": 34831,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5539, \"termos_distintivos\": [\"procedimento sumaríssimo\", \"juizado especial criminal\", \"infração de menor potencial ofensivo\", \"termo circunstanciado\", \"audiência preliminar\", \"composição civil dos danos\", \"renúncia ao direito de representação\", \"título executivo\", \"denúncia oral\", \"oralidade\", \"informalidade\", \"economia processual\", \"celeridade\", \"conciliação\", \"turma recursal\"], \"nao_confundir_com\": [{\"tema_id\": 5538, \"pista\": \"Se o enunciado descreve o rito comum sumário do Código de Processo Penal, com denúncia, citação e possibilidade de absolvição sumária, é o vizinho; se traz termo circunstanciado, audiência preliminar e composição civil da Lei 9.099/95, é o sumaríssimo.\"}, {\"tema_id\": 5530, \"pista\": \"Enunciado sobre o rito ordinário pleno do Código de Processo Penal, com instrução e debates orais, aponta o vizinho; a menção aos princípios de oralidade, informalidade e celeridade da Lei 9.099/95 indica este tema.\"}, {\"tema_id\": 5524, \"pista\": \"Crimes dolosos contra a vida e as fases do julgamento em plenário indicam o vizinho; infração de menor potencial ofensivo julgada por juiz singular, com recurso à turma recursal, indica este tema.\"}, {\"tema_id\": 5498, \"pista\": \"Se o enunciado discute inquérito policial, indiciamento e auto de prisão em flagrante do Código de Processo Penal, é o vizinho; a peça típica deste tema é o termo circunstanciado, previsto na Lei 9.099/95.\"}, {\"tema_id\": 5560, \"pista\": \"Enunciado que discute espécies recursais do Código de Processo Penal em geral aponta o vizinho; se o enunciado situa o recurso dentro do rito dos juizados, como a apelação da Lei 9.099/95 julgada pela turma recursal, é deste tema.\"}], \"artigos\": [{\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 60, \"artigo_final\": 81}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 394, \"artigo_final\": 394}]}, {\"tema_id\": 5540, \"termos_distintivos\": [\"juizado especial criminal\", \"infração de menor potencial ofensivo\", \"contravenção penal\", \"conexão e continência\", \"lugar da infração\", \"justiça militar\", \"juizado especial federal\", \"violência doméstica e familiar contra a mulher\", \"Lei Maria da Penha\"], \"nao_confundir_com\": [{\"tema_id\": 5480, \"pista\": \"Questão sobre jurisdição e competência em geral, regida pelo Código de Processo Penal, aponta o vizinho; se o enunciado pergunta o que cabe ao Juizado Especial Criminal e o que é infração de menor potencial ofensivo (art. 61 da Lei 9.099/95), é este tema.\"}, {\"tema_id\": 5524, \"pista\": \"Se o enunciado trata da competência do Tribunal do Júri por conexão com crime doloso contra a vida, é o vizinho; se trata do alcance do juizado e de suas regras de conexão e continência (art. 60 da Lei 9.099/95), é este tema.\"}, {\"tema_id\": 5538, \"pista\": \"Enunciado que descreve atos do rito comum sumário do Código de Processo Penal indica o vizinho; a definição do foro das infrações de menor potencial ofensivo, inclusive o Juizado Especial Federal da Lei 10.259/2001, é deste tema.\"}, {\"tema_id\": 5541, \"pista\": \"Se o enunciado gira em torno de proposta de aplicação imediata de pena restritiva de direitos ou multa (art. 76 da Lei 9.099/95), é a transação penal; este tema cuida de quais infrações entram ou ficam fora do juizado.\"}, {\"tema_id\": 5542, \"pista\": \"Se o enunciado trata de proposta de suspensão do curso do processo com período de prova (art. 77 da Lei 9.099/95), é a suspensão condicional; se pergunta qual foro julga a infração ou sua exclusão, como nos casos de violência doméstica e Justiça Militar, é este tema.\"}], \"artigos\": [{\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 60, \"artigo_final\": 63}, {\"norma_id\": \"lei:11340:2006\", \"artigo_inicial\": 41, \"artigo_final\": 41}, {\"norma_id\": \"lei:10259:2001\", \"artigo_inicial\": 2, \"artigo_final\": 2}]}, {\"tema_id\": 5541, \"termos_distintivos\": [\"transação penal\", \"aplicação imediata de pena restritiva de direitos ou multa\", \"proposta do Ministério Público\", \"autor do fato\", \"aceitação da proposta\", \"homologação da proposta\", \"não gera reincidência\", \"descumprimento da proposta\"], \"nao_confundir_com\": [{\"tema_id\": 5542, \"pista\": \"Enunciado com período de prova, revogação e extinção da punibilidade (art. 77 da Lei 9.099/95) aponta a suspensão condicional; quando a proposta é de pena imediata, restritiva de direitos ou multa, é a transação do art. 76.\"}, {\"tema_id\": 5540, \"pista\": \"Questões sobre o alcance do juizado e o conceito de infração de menor potencial ofensivo são de competência; a transação pressupõe infração já sob a competência do juizado.\"}, {\"tema_id\": 5538, \"pista\": \"Se o enunciado descreve atos do rito comum sumário do Código de Processo Penal, é o vizinho; a transação penal ocorre na audiência preliminar do rito sumaríssimo, antes do oferecimento da denúncia.\"}], \"artigos\": [{\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 76, \"artigo_final\": 76}]}, {\"tema_id\": 5542, \"termos_distintivos\": [\"suspensão condicional do processo\", \"sursis processual\", \"proposta de suspensão\", \"período de prova\", \"condições impostas\", \"revogação obrigatória\", \"revogação facultativa\", \"extinção da punibilidade\", \"suspensão da prescrição\", \"reparação do dano\", \"ação penal de iniciativa pública\"], \"nao_confundir_com\": [{\"tema_id\": 5541, \"pista\": \"Se o Ministério Público propõe aplicação imediata de pena restritiva de direitos ou multa, é a transação; se propõe apenas o sobrestamento do processo por período de prova, é a suspensão condicional do processo.\"}, {\"tema_id\": 5540, \"pista\": \"Enunciado sobre o que compete ao juizado especial (art. 61 da Lei 9.099/95) é de competência; a suspensão condicional do processo é incidente dentro de ação penal já proposta.\"}, {\"tema_id\": 6734, \"pista\": \"Se o enunciado trata de suspensão condicional da pena após condenação, de sursis do Código Penal ou de benefícios da fase de execução, é o vizinho; aqui suspende-se o curso do processo, com extinção da punibilidade ao fim do período de prova (art. 80 da Lei 9.099/95).\"}, {\"tema_id\": 5538, \"pista\": \"Se o enunciado descreve o rito comum sumário do Código de Processo Penal, é o vizinho; a suspensão condicional do processo, prevista na Lei 9.099/95, pressupõe ação penal de iniciativa pública e pode ser proposta antes da sentença.\"}], \"artigos\": [{\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 77, \"artigo_final\": 80}]}]}",
+      "custo_lista_usd": 0.16424,
+      "prompt_sha256": "56367bf73635bfdb0bd50353d4c031ec37ca0eed267940912303adc1aa49d442",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5539,
+      "termos_distintivos": [
+        "procedimento sumaríssimo",
+        "juizado especial criminal",
+        "infração de menor potencial ofensivo",
+        "termo circunstanciado",
+        "audiência preliminar",
+        "composição civil dos danos",
+        "renúncia ao direito de representação",
+        "título executivo",
+        "denúncia oral",
+        "oralidade",
+        "informalidade",
+        "economia processual",
+        "celeridade",
+        "conciliação",
+        "turma recursal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5538,
+          "pista": "Se o enunciado descreve o rito comum sumário do Código de Processo Penal, com denúncia, citação e possibilidade de absolvição sumária, é o vizinho; se traz termo circunstanciado, audiência preliminar e composição civil da Lei 9.099/95, é o sumaríssimo."
+        },
+        {
+          "tema_id": 5530,
+          "pista": "Enunciado sobre o rito ordinário pleno do Código de Processo Penal, com instrução e debates orais, aponta o vizinho; a menção aos princípios de oralidade, informalidade e celeridade da Lei 9.099/95 indica este tema."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Crimes dolosos contra a vida e as fases do julgamento em plenário indicam o vizinho; infração de menor potencial ofensivo julgada por juiz singular, com recurso à turma recursal, indica este tema."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "Se o enunciado discute inquérito policial, indiciamento e auto de prisão em flagrante do Código de Processo Penal, é o vizinho; a peça típica deste tema é o termo circunstanciado, previsto na Lei 9.099/95."
+        },
+        {
+          "tema_id": 5560,
+          "pista": "Enunciado que discute espécies recursais do Código de Processo Penal em geral aponta o vizinho; se o enunciado situa o recurso dentro do rito dos juizados, como a apelação da Lei 9.099/95 julgada pela turma recursal, é deste tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 60,
+          "artigo_final": 81
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 394,
+          "artigo_final": 394
+        }
+      ]
+    },
+    {
+      "tema_id": 5540,
+      "termos_distintivos": [
+        "juizado especial criminal",
+        "infração de menor potencial ofensivo",
+        "contravenção penal",
+        "conexão e continência",
+        "lugar da infração",
+        "justiça militar",
+        "juizado especial federal",
+        "violência doméstica e familiar contra a mulher",
+        "Lei Maria da Penha"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5480,
+          "pista": "Questão sobre jurisdição e competência em geral, regida pelo Código de Processo Penal, aponta o vizinho; se o enunciado pergunta o que cabe ao Juizado Especial Criminal e o que é infração de menor potencial ofensivo (art. 61 da Lei 9.099/95), é este tema."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Se o enunciado trata da competência do Tribunal do Júri por conexão com crime doloso contra a vida, é o vizinho; se trata do alcance do juizado e de suas regras de conexão e continência (art. 60 da Lei 9.099/95), é este tema."
+        },
+        {
+          "tema_id": 5538,
+          "pista": "Enunciado que descreve atos do rito comum sumário do Código de Processo Penal indica o vizinho; a definição do foro das infrações de menor potencial ofensivo, inclusive o Juizado Especial Federal da Lei 10.259/2001, é deste tema."
+        },
+        {
+          "tema_id": 5541,
+          "pista": "Se o enunciado gira em torno de proposta de aplicação imediata de pena restritiva de direitos ou multa (art. 76 da Lei 9.099/95), é a transação penal; este tema cuida de quais infrações entram ou ficam fora do juizado."
+        },
+        {
+          "tema_id": 5542,
+          "pista": "Se o enunciado trata de proposta de suspensão do curso do processo com período de prova (art. 77 da Lei 9.099/95), é a suspensão condicional; se pergunta qual foro julga a infração ou sua exclusão, como nos casos de violência doméstica e Justiça Militar, é este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 60,
+          "artigo_final": 63
+        },
+        {
+          "norma_id": "lei:11340:2006",
+          "artigo_inicial": 41,
+          "artigo_final": 41
+        },
+        {
+          "norma_id": "lei:10259:2001",
+          "artigo_inicial": 2,
+          "artigo_final": 2
+        }
+      ]
+    },
+    {
+      "tema_id": 5541,
+      "termos_distintivos": [
+        "transação penal",
+        "aplicação imediata de pena restritiva de direitos ou multa",
+        "proposta do Ministério Público",
+        "autor do fato",
+        "aceitação da proposta",
+        "homologação da proposta",
+        "não gera reincidência",
+        "descumprimento da proposta"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5542,
+          "pista": "Enunciado com período de prova, revogação e extinção da punibilidade (art. 77 da Lei 9.099/95) aponta a suspensão condicional; quando a proposta é de pena imediata, restritiva de direitos ou multa, é a transação do art. 76."
+        },
+        {
+          "tema_id": 5540,
+          "pista": "Questões sobre o alcance do juizado e o conceito de infração de menor potencial ofensivo são de competência; a transação pressupõe infração já sob a competência do juizado."
+        },
+        {
+          "tema_id": 5538,
+          "pista": "Se o enunciado descreve atos do rito comum sumário do Código de Processo Penal, é o vizinho; a transação penal ocorre na audiência preliminar do rito sumaríssimo, antes do oferecimento da denúncia."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 76,
+          "artigo_final": 76
+        }
+      ]
+    },
+    {
+      "tema_id": 5542,
+      "termos_distintivos": [
+        "suspensão condicional do processo",
+        "sursis processual",
+        "proposta de suspensão",
+        "período de prova",
+        "condições impostas",
+        "revogação obrigatória",
+        "revogação facultativa",
+        "extinção da punibilidade",
+        "suspensão da prescrição",
+        "reparação do dano",
+        "ação penal de iniciativa pública"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5541,
+          "pista": "Se o Ministério Público propõe aplicação imediata de pena restritiva de direitos ou multa, é a transação; se propõe apenas o sobrestamento do processo por período de prova, é a suspensão condicional do processo."
+        },
+        {
+          "tema_id": 5540,
+          "pista": "Enunciado sobre o que compete ao juizado especial (art. 61 da Lei 9.099/95) é de competência; a suspensão condicional do processo é incidente dentro de ação penal já proposta."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Se o enunciado trata de suspensão condicional da pena após condenação, de sursis do Código Penal ou de benefícios da fase de execução, é o vizinho; aqui suspende-se o curso do processo, com extinção da punibilidade ao fim do período de prova (art. 80 da Lei 9.099/95)."
+        },
+        {
+          "tema_id": 5538,
+          "pista": "Se o enunciado descreve o rito comum sumário do Código de Processo Penal, é o vizinho; a suspensão condicional do processo, prevista na Lei 9.099/95, pressupõe ação penal de iniciativa pública e pode ser proposta antes da sentença."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 77,
+          "artigo_final": 80
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "tema_id": 5071,
+  "prompt_sha256": "b9e64a3666d90140a9da9c735a5ba018a8f885570fe198fa979ec1b6442624be",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae9fd02ffeSsXTAEjsqjp8Am",
+      "inicio_utc": "2026-12-17T17:39:01+00:00",
+      "segundos": 197.3,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1725,
+        "output": 2935,
+        "reasoning": 22454,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5071, \"termos_distintivos\": [\"concurso de agentes\", \"de qualquer modo concorre\", \"delito plurissubjetivo\", \"concurso necessário\", \"autor\", \"partícipe\", \"cúmplice\", \"instigador\", \"mandante\", \"autoria mediata\", \"autoria colateral\", \"coautoria\", \"comunicabilidade\", \"elementares do crime\"], \"nao_confundir_com\": [{\"tema_id\": 5066, \"pista\": \"Enunciado sobre vários que concorrem para um mesmo crime, regido pelos arts. 29 a 31 do Código Penal, indica concurso de pessoas; se a questão exige um mesmo agente ligado a crimes ou vítimas plurais, com cúmulo material, formal ou continuidade delitiva, o tema é concurso de crimes.\"}, {\"tema_id\": 5175, \"pista\": \"Se a dúvida é punir o ajuste, a instigação ou o auxílio quando o crime não chega a ser tentado, a pista é o art. 31 do Código Penal, matéria do concurso de pessoas; enunciados sobre cogitação, preparação, tentativa e consumação de um agente único apontam para o iter criminis.\"}, {\"tema_id\": 5211, \"pista\": \"A expressão 'na medida de sua culpabilidade', do art. 29 do Código Penal, aparece em questões de concurso de pessoas; quando a discussão é sobre imputabilidade, potencial consciência da ilicitude ou exigibilidade de conduta diversa de um só agente, trata-se de culpabilidade.\"}, {\"tema_id\": 5218, \"pista\": \"Perguntas sobre quem concorre, quem executa e o que se comunica entre agentes indicam concurso de pessoas; o fato típico examina conduta, resultado, nexo de causalidade e tipicidade de um agente, sem pluralidade de contribuintes.\"}, {\"tema_id\": 5228, \"pista\": \"Enunciado sobre excludentes transmitidas ou não entre coautores e partícipes indica concurso de pessoas; questões que apenas conceituam e classificam estado de necessidade, legítima defesa e estrito cumprimento de dever legal pertencem à ilicitude.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 29, \"artigo_final\": 31}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 62, \"artigo_final\": 62}]}, {\"tema_id\": 5072, \"termos_distintivos\": [\"autor\", \"partícipe\", \"autor material\", \"autor intelectual\", \"teoria restritiva do autor\", \"teoria extensiva\", \"teoria unitária\", \"domínio do fato\", \"domínio funcional\", \"núcleo do tipo\", \"crimes de mão própria\", \"Roxin\", \"mandante\", \"executor\"], \"nao_confundir_com\": [{\"tema_id\": 5073, \"pista\": \"Enunciado que pede a distinção conceitual entre autor e partícipe, com teorias restritiva, extensiva e domínio do fato, indica este tema; casos de executor usado como instrumento, agentes que agem sem se conhecer ou execução em conjunto indicam autoria mediata, colateral e coautoria.\"}, {\"tema_id\": 5074, \"pista\": \"Se o enunciado exige critério de autoria, como quem realiza o núcleo do tipo ou quem domina o fato, é este tema; as formas de contribuir sem executar e a punição de quem instiga ou auxilia pertencem à participação.\"}, {\"tema_id\": 5076, \"pista\": \"Enunciado sobre definir autor e partícipe, sem tratar de transmissão de dados entre eles, indica este tema; se a questão é saber o que se comunica, como elementares, qualificadoras e circunstâncias reais, o tema é comunicabilidade.\"}, {\"tema_id\": 5218, \"pista\": \"A discussão de autoria só fica aqui quando há pluralidade de agentes; enunciados que analisam conduta, resultado e nexo causal de um único agente pertencem ao fato típico.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 29, \"artigo_final\": 29}]}, {\"tema_id\": 5073, \"termos_distintivos\": [\"autoria mediata\", \"homem de trás\", \"instrumento do crime\", \"instrumento inimputável\", \"autoria colateral\", \"autoria incerta\", \"coautoria\", \"coautores\", \"execução conjunta\", \"divisão de tarefas\", \"domínio da vontade\", \"coação moral irresistível\", \"convergência de vontades\"], \"nao_confundir_com\": [{\"tema_id\": 5072, \"pista\": \"Uso de executor coagido ou inimputável, agentes que atacam a mesma vítima ignorando-se ou execução conjunta com divisão de tarefas indicam este tema; classificação teórica entre autor e partícipe, com teoria restritiva e domínio do fato, indica o vizinho.\"}, {\"tema_id\": 5074, \"pista\": \"Quem age por intermédio de outrem ou executa junto é autor, matéria deste tema; quem contribui sem executar, apenas induzindo, instigando ou auxiliando, é partícipe, tema do vizinho.\"}, {\"tema_id\": 5075, \"pista\": \"Se o enunciado pergunta quem é autor quando há coação, instrumento não punível ou atuação conjunta, é este tema; se pergunta a pena de quem quis crime menos grave enquanto outro concorrente dolosamente ultrapassa, é cooperação dolosamente distinta.\"}, {\"tema_id\": 5211, \"pista\": \"Enunciado em que o inimputável ou o não punível serve de instrumento ao homem de trás indica autoria mediata; questões sobre imputabilidade e exigibilidade para justificar a punição do próprio agente indicam culpabilidade.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 29, \"artigo_final\": 29}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 62, \"artigo_final\": 62}]}, {\"tema_id\": 5076, \"termos_distintivos\": [\"comunicabilidade\", \"circunstâncias de caráter pessoal\", \"circunstâncias de caráter real\", \"condições de caráter pessoal\", \"elementares do crime\", \"elementar especial\", \"crimes próprios\", \"qualificadora\", \"meio cruel\", \"motivo fútil\", \"paga ou promessa de recompensa\", \"funcionário público\"], \"nao_confundir_com\": [{\"tema_id\": 5072, \"pista\": \"Enunciado sobre o que se transmite entre concorrentes, como elementares, qualificadoras e circunstâncias de caráter real conhecidas, indica comunicabilidade; a classificação doutrinária de autor e partícipe indica o vizinho.\"}, {\"tema_id\": 5074, \"pista\": \"Dúvida sobre o alcance do dolo do partícipe quanto a meio cruel, motivo fútil ou paga indica comunicabilidade; as formas de contribuir e a pena de quem auxilia ou instiga pertencem à participação.\"}, {\"tema_id\": 5075, \"pista\": \"Transmissão de circunstâncias entre concorrentes, sem divergência de dolo, indicada pelo art. 30 do Código Penal, é comunicabilidade; um concorrente que quis crime menos grave enquanto outro dolosamente pratica mais grave indica cooperação dolosamente distinta.\"}, {\"tema_id\": 5073, \"pista\": \"Se a questão é se a qualificadora ou a elementar conhecida por um executor se estende aos demais, é comunicabilidade; a determinação de quem executa, sozinho, em conjunto ou por intermédio de outrem, pertence ao vizinho.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 30, \"artigo_final\": 30}]}, {\"tema_id\": 5075, \"termos_distintivos\": [\"cooperação dolosamente distinta\", \"crime menos grave\", \"pena mais grave\", \"concorrentes\", \"desvio subjetivo\", \"dolo divergente\", \"excesso doloso\", \"elemento subjetivo do excesso\", \"resultado mais grave\", \"dolo de um dos agentes\"], \"nao_confundir_com\": [{\"tema_id\": 5076, \"pista\": \"Divergência de dolo entre concorrentes, em que um quer crime menos grave e outro ultrapassa, indica cooperação dolosamente distinta; a transmissão de elementares e circunstâncias, regida pelo art. 30 do Código Penal, pertence à comunicabilidade.\"}, {\"tema_id\": 5074, \"pista\": \"Enunciado em que um dos que concorre se desvia dolosamente do combinado indica este tema; as formas de contribuição e a punição de quem instiga ou auxilia indicam participação.\"}, {\"tema_id\": 5073, \"pista\": \"Se o foco é a pena do concorrente que quis crime menos grave, dolosamente distinto de outro, é este tema; quem executa por meio de outrem ou junto com outrem é autor mediato ou coautor, matéria do vizinho.\"}, {\"tema_id\": 5066, \"pista\": \"Cada agente responder por crime diferente, em razão de dolos divergentes no mesmo fato, indica cooperação dolosamente distinta; pluralidade de crimes ou vítimas atribuída a um mesmo agente, com cúmulo ou continuidade, indica concurso de crimes.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 29, \"artigo_final\": 29}]}, {\"tema_id\": 5074, \"termos_distintivos\": [\"participação\", \"partícipe\", \"cúmplice\", \"cumplicidade\", \"instigação\", \"induzimento\", \"auxílio\", \"ajuste\", \"determinação\", \"participação de menor importância\", \"participação imprópria\", \"participação em crime culposo\", \"acessoriedade limitada\", \"participação por omissão\"], \"nao_confundir_com\": [{\"tema_id\": 5072, \"pista\": \"Contribuir sem executar o núcleo do tipo, por induzimento, instigação ou auxílio, indica participação; a definição e classificação de autor pertencem ao vizinho.\"}, {\"tema_id\": 5073, \"pista\": \"Enunciado sobre quem instiga ou auxilia, sem executar, indica participação; executor dominado por coação, instrumentalização de não punível e execução conjunta são estruturas de autoria do vizinho.\"}, {\"tema_id\": 5075, \"pista\": \"Instigação e auxílio sem desvio de dolo entre os concorrentes indicam participação; quando um deles dolosamente pratica crime mais grave que o ajustado com os demais, o tema é cooperação dolosamente distinta.\"}, {\"tema_id\": 5076, \"pista\": \"Enunciado sobre as formas de contribuição e a pena de quem não executa indica participação; a dúvida sobre o que se transmite entre concorrentes, como meio cruel ou paga conhecidos, pertence à comunicabilidade.\"}, {\"tema_id\": 5175, \"pista\": \"O art. 31 do Código Penal só pune ajuste, determinação, instigação e auxílio quando o crime chega a ser tentado: enunciados sobre a punibilidade dessa contribuição indicam participação; a evolução da conduta de um agente, da cogitação à consumação, indica iter criminis.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 29, \"artigo_final\": 29}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 31, \"artigo_final\": 31}]}]}",
+      "custo_lista_usd": 0.11424,
+      "prompt_sha256": "b9e64a3666d90140a9da9c735a5ba018a8f885570fe198fa979ec1b6442624be",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5071,
+      "termos_distintivos": [
+        "concurso de agentes",
+        "de qualquer modo concorre",
+        "delito plurissubjetivo",
+        "concurso necessário",
+        "autor",
+        "partícipe",
+        "cúmplice",
+        "instigador",
+        "mandante",
+        "autoria mediata",
+        "autoria colateral",
+        "coautoria",
+        "comunicabilidade",
+        "elementares do crime"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5066,
+          "pista": "Enunciado sobre vários que concorrem para um mesmo crime, regido pelos arts. 29 a 31 do Código Penal, indica concurso de pessoas; se a questão exige um mesmo agente ligado a crimes ou vítimas plurais, com cúmulo material, formal ou continuidade delitiva, o tema é concurso de crimes."
+        },
+        {
+          "tema_id": 5175,
+          "pista": "Se a dúvida é punir o ajuste, a instigação ou o auxílio quando o crime não chega a ser tentado, a pista é o art. 31 do Código Penal, matéria do concurso de pessoas; enunciados sobre cogitação, preparação, tentativa e consumação de um agente único apontam para o iter criminis."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "A expressão 'na medida de sua culpabilidade', do art. 29 do Código Penal, aparece em questões de concurso de pessoas; quando a discussão é sobre imputabilidade, potencial consciência da ilicitude ou exigibilidade de conduta diversa de um só agente, trata-se de culpabilidade."
+        },
+        {
+          "tema_id": 5218,
+          "pista": "Perguntas sobre quem concorre, quem executa e o que se comunica entre agentes indicam concurso de pessoas; o fato típico examina conduta, resultado, nexo de causalidade e tipicidade de um agente, sem pluralidade de contribuintes."
+        },
+        {
+          "tema_id": 5228,
+          "pista": "Enunciado sobre excludentes transmitidas ou não entre coautores e partícipes indica concurso de pessoas; questões que apenas conceituam e classificam estado de necessidade, legítima defesa e estrito cumprimento de dever legal pertencem à ilicitude."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 29,
+          "artigo_final": 31
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 62,
+          "artigo_final": 62
+        }
+      ]
+    },
+    {
+      "tema_id": 5072,
+      "termos_distintivos": [
+        "autor",
+        "partícipe",
+        "autor material",
+        "autor intelectual",
+        "teoria restritiva do autor",
+        "teoria extensiva",
+        "teoria unitária",
+        "domínio do fato",
+        "domínio funcional",
+        "núcleo do tipo",
+        "crimes de mão própria",
+        "Roxin",
+        "mandante",
+        "executor"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5073,
+          "pista": "Enunciado que pede a distinção conceitual entre autor e partícipe, com teorias restritiva, extensiva e domínio do fato, indica este tema; casos de executor usado como instrumento, agentes que agem sem se conhecer ou execução em conjunto indicam autoria mediata, colateral e coautoria."
+        },
+        {
+          "tema_id": 5074,
+          "pista": "Se o enunciado exige critério de autoria, como quem realiza o núcleo do tipo ou quem domina o fato, é este tema; as formas de contribuir sem executar e a punição de quem instiga ou auxilia pertencem à participação."
+        },
+        {
+          "tema_id": 5076,
+          "pista": "Enunciado sobre definir autor e partícipe, sem tratar de transmissão de dados entre eles, indica este tema; se a questão é saber o que se comunica, como elementares, qualificadoras e circunstâncias reais, o tema é comunicabilidade."
+        },
+        {
+          "tema_id": 5218,
+          "pista": "A discussão de autoria só fica aqui quando há pluralidade de agentes; enunciados que analisam conduta, resultado e nexo causal de um único agente pertencem ao fato típico."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 29,
+          "artigo_final": 29
+        }
+      ]
+    },
+    {
+      "tema_id": 5073,
+      "termos_distintivos": [
+        "autoria mediata",
+        "homem de trás",
+        "instrumento do crime",
+        "instrumento inimputável",
+        "autoria colateral",
+        "autoria incerta",
+        "coautoria",
+        "coautores",
+        "execução conjunta",
+        "divisão de tarefas",
+        "domínio da vontade",
+        "coação moral irresistível",
+        "convergência de vontades"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5072,
+          "pista": "Uso de executor coagido ou inimputável, agentes que atacam a mesma vítima ignorando-se ou execução conjunta com divisão de tarefas indicam este tema; classificação teórica entre autor e partícipe, com teoria restritiva e domínio do fato, indica o vizinho."
+        },
+        {
+          "tema_id": 5074,
+          "pista": "Quem age por intermédio de outrem ou executa junto é autor, matéria deste tema; quem contribui sem executar, apenas induzindo, instigando ou auxiliando, é partícipe, tema do vizinho."
+        },
+        {
+          "tema_id": 5075,
+          "pista": "Se o enunciado pergunta quem é autor quando há coação, instrumento não punível ou atuação conjunta, é este tema; se pergunta a pena de quem quis crime menos grave enquanto outro concorrente dolosamente ultrapassa, é cooperação dolosamente distinta."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Enunciado em que o inimputável ou o não punível serve de instrumento ao homem de trás indica autoria mediata; questões sobre imputabilidade e exigibilidade para justificar a punição do próprio agente indicam culpabilidade."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 29,
+          "artigo_final": 29
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 62,
+          "artigo_final": 62
+        }
+      ]
+    },
+    {
+      "tema_id": 5076,
+      "termos_distintivos": [
+        "comunicabilidade",
+        "circunstâncias de caráter pessoal",
+        "circunstâncias de caráter real",
+        "condições de caráter pessoal",
+        "elementares do crime",
+        "elementar especial",
+        "crimes próprios",
+        "qualificadora",
+        "meio cruel",
+        "motivo fútil",
+        "paga ou promessa de recompensa",
+        "funcionário público"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5072,
+          "pista": "Enunciado sobre o que se transmite entre concorrentes, como elementares, qualificadoras e circunstâncias de caráter real conhecidas, indica comunicabilidade; a classificação doutrinária de autor e partícipe indica o vizinho."
+        },
+        {
+          "tema_id": 5074,
+          "pista": "Dúvida sobre o alcance do dolo do partícipe quanto a meio cruel, motivo fútil ou paga indica comunicabilidade; as formas de contribuir e a pena de quem auxilia ou instiga pertencem à participação."
+        },
+        {
+          "tema_id": 5075,
+          "pista": "Transmissão de circunstâncias entre concorrentes, sem divergência de dolo, indicada pelo art. 30 do Código Penal, é comunicabilidade; um concorrente que quis crime menos grave enquanto outro dolosamente pratica mais grave indica cooperação dolosamente distinta."
+        },
+        {
+          "tema_id": 5073,
+          "pista": "Se a questão é se a qualificadora ou a elementar conhecida por um executor se estende aos demais, é comunicabilidade; a determinação de quem executa, sozinho, em conjunto ou por intermédio de outrem, pertence ao vizinho."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 30,
+          "artigo_final": 30
+        }
+      ]
+    },
+    {
+      "tema_id": 5075,
+      "termos_distintivos": [
+        "cooperação dolosamente distinta",
+        "crime menos grave",
+        "pena mais grave",
+        "concorrentes",
+        "desvio subjetivo",
+        "dolo divergente",
+        "excesso doloso",
+        "elemento subjetivo do excesso",
+        "resultado mais grave",
+        "dolo de um dos agentes"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5076,
+          "pista": "Divergência de dolo entre concorrentes, em que um quer crime menos grave e outro ultrapassa, indica cooperação dolosamente distinta; a transmissão de elementares e circunstâncias, regida pelo art. 30 do Código Penal, pertence à comunicabilidade."
+        },
+        {
+          "tema_id": 5074,
+          "pista": "Enunciado em que um dos que concorre se desvia dolosamente do combinado indica este tema; as formas de contribuição e a punição de quem instiga ou auxilia indicam participação."
+        },
+        {
+          "tema_id": 5073,
+          "pista": "Se o foco é a pena do concorrente que quis crime menos grave, dolosamente distinto de outro, é este tema; quem executa por meio de outrem ou junto com outrem é autor mediato ou coautor, matéria do vizinho."
+        },
+        {
+          "tema_id": 5066,
+          "pista": "Cada agente responder por crime diferente, em razão de dolos divergentes no mesmo fato, indica cooperação dolosamente distinta; pluralidade de crimes ou vítimas atribuída a um mesmo agente, com cúmulo ou continuidade, indica concurso de crimes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 29,
+          "artigo_final": 29
+        }
+      ]
+    },
+    {
+      "tema_id": 5074,
+      "termos_distintivos": [
+        "participação",
+        "partícipe",
+        "cúmplice",
+        "cumplicidade",
+        "instigação",
+        "induzimento",
+        "auxílio",
+        "ajuste",
+        "determinação",
+        "participação de menor importância",
+        "participação imprópria",
+        "participação em crime culposo",
+        "acessoriedade limitada",
+        "participação por omissão"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5072,
+          "pista": "Contribuir sem executar o núcleo do tipo, por induzimento, instigação ou auxílio, indica participação; a definição e classificação de autor pertencem ao vizinho."
+        },
+        {
+          "tema_id": 5073,
+          "pista": "Enunciado sobre quem instiga ou auxilia, sem executar, indica participação; executor dominado por coação, instrumentalização de não punível e execução conjunta são estruturas de autoria do vizinho."
+        },
+        {
+          "tema_id": 5075,
+          "pista": "Instigação e auxílio sem desvio de dolo entre os concorrentes indicam participação; quando um deles dolosamente pratica crime mais grave que o ajustado com os demais, o tema é cooperação dolosamente distinta."
+        },
+        {
+          "tema_id": 5076,
+          "pista": "Enunciado sobre as formas de contribuição e a pena de quem não executa indica participação; a dúvida sobre o que se transmite entre concorrentes, como meio cruel ou paga conhecidos, pertence à comunicabilidade."
+        },
+        {
+          "tema_id": 5175,
+          "pista": "O art. 31 do Código Penal só pune ajuste, determinação, instigação e auxílio quando o crime chega a ser tentado: enunciados sobre a punibilidade dessa contribuição indicam participação; a evolução da conduta de um agente, da cogitação à consumação, indica iter criminis."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 29,
+          "artigo_final": 29
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 31,
+          "artigo_final": 31
+        }
+      ]
+    }
+  ]
+}

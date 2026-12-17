@@ -1,0 +1,84 @@
+{
+  "tema_id": 4707,
+  "prompt_sha256": "eca8a8a0edd26c311d0ec07c06d0552e544e82b5454172ee405cef9bc3997c38",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aecad64ffe7aUmOrEEff7gU7",
+      "inicio_utc": "2026-12-17T17:36:05+00:00",
+      "segundos": 304.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1277,
+        "output": 775,
+        "reasoning": 41085,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4707, \"termos_distintivos\": [\"crime de tortura\", \"sofrimento físico ou mental\", \"emprego de violência ou grave ameaça\", \"obter informação, declaração ou confissão\", \"provocar ação ou omissão de natureza criminosa\", \"aplicar castigo pessoal\", \"discriminação racial ou religiosa\", \"sob sua guarda, poder ou autoridade\", \"tratamento desumano ou degradante\", \"pessoa presa ou sujeita a medida de segurança\", \"alimentação, higiene, vestuário e assistência médica\", \"dever de evitá-la ou apurá-la\"], \"nao_confundir_com\": [{\"tema_id\": 4684, \"pista\": \"Se o enunciado exige constranger ou submeter alguém a sofrimento físico ou mental com emprego de violência ou grave ameaça para obter confissão, declaração ou aplicar castigo pessoal, o tema é Tortura, crime comum praticável por qualquer pessoa; o abuso de autoridade (Lei 13.869/2019) exige agente público e pune o desvio funcional mesmo sem causar sofrimento físico ou mental.\"}, {\"tema_id\": 4693, \"pista\": \"Se a questão pede a definição, as finalidades ou as formas do crime de tortura, o tema é Tortura; o tratamento da tortura como crime equiparado aos hediondos, insuscetível de anistia, graça e indulto na forma da Lei 8.072/90, pertence ao tema Crimes Hediondos, cujo rol não inclui a tortura como crime tipicamente hediondo.\"}, {\"tema_id\": 4690, \"pista\": \"Se a discriminação racial ou religiosa é apenas o motivo da violência empregada para obter confissão ou aplicar castigo, o tema é Tortura; impedir o exercício de direitos, segregar ou constranger por preconceito de raça, cor, etnia, religião ou procedência nacional configura crime de racismo (Lei 7.716/89).\"}, {\"tema_id\": 4709, \"pista\": \"Se o enunciado descreve submissão de criança, adolescente ou gestante a sofrimento físico ou mental com as finalidades da Lei de Tortura, o tema é Tortura, sendo a condição da vítima mera causa de aumento de pena; as demais condutas lesivas a menores tipificadas no Estatuto da Criança e do Adolescente pertencem ao tema Violência contra Criança e Adolescente.\"}, {\"tema_id\": 4696, \"pista\": \"Se a vítima maior de 60 anos é submetida a sofrimento físico ou mental com as finalidades da Lei de Tortura, o tema é Tortura; abandono, omissão de socorro e exposição do idoso a perigo, tipificados na Lei 10.741/2003, pertencem ao tema Estatuto do Idoso.\"}], \"artigos\": [{\"norma_id\": \"lei:9455:1997\", \"artigo_inicial\": 1, \"artigo_final\": 1}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}]}",
+      "custo_lista_usd": 0.18609,
+      "prompt_sha256": "eca8a8a0edd26c311d0ec07c06d0552e544e82b5454172ee405cef9bc3997c38",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4707,
+      "termos_distintivos": [
+        "crime de tortura",
+        "sofrimento físico ou mental",
+        "emprego de violência ou grave ameaça",
+        "obter informação, declaração ou confissão",
+        "provocar ação ou omissão de natureza criminosa",
+        "aplicar castigo pessoal",
+        "discriminação racial ou religiosa",
+        "sob sua guarda, poder ou autoridade",
+        "tratamento desumano ou degradante",
+        "pessoa presa ou sujeita a medida de segurança",
+        "alimentação, higiene, vestuário e assistência médica",
+        "dever de evitá-la ou apurá-la"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4684,
+          "pista": "Se o enunciado exige constranger ou submeter alguém a sofrimento físico ou mental com emprego de violência ou grave ameaça para obter confissão, declaração ou aplicar castigo pessoal, o tema é Tortura, crime comum praticável por qualquer pessoa; o abuso de autoridade (Lei 13.869/2019) exige agente público e pune o desvio funcional mesmo sem causar sofrimento físico ou mental."
+        },
+        {
+          "tema_id": 4693,
+          "pista": "Se a questão pede a definição, as finalidades ou as formas do crime de tortura, o tema é Tortura; o tratamento da tortura como crime equiparado aos hediondos, insuscetível de anistia, graça e indulto na forma da Lei 8.072/90, pertence ao tema Crimes Hediondos, cujo rol não inclui a tortura como crime tipicamente hediondo."
+        },
+        {
+          "tema_id": 4690,
+          "pista": "Se a discriminação racial ou religiosa é apenas o motivo da violência empregada para obter confissão ou aplicar castigo, o tema é Tortura; impedir o exercício de direitos, segregar ou constranger por preconceito de raça, cor, etnia, religião ou procedência nacional configura crime de racismo (Lei 7.716/89)."
+        },
+        {
+          "tema_id": 4709,
+          "pista": "Se o enunciado descreve submissão de criança, adolescente ou gestante a sofrimento físico ou mental com as finalidades da Lei de Tortura, o tema é Tortura, sendo a condição da vítima mera causa de aumento de pena; as demais condutas lesivas a menores tipificadas no Estatuto da Criança e do Adolescente pertencem ao tema Violência contra Criança e Adolescente."
+        },
+        {
+          "tema_id": 4696,
+          "pista": "Se a vítima maior de 60 anos é submetida a sofrimento físico ou mental com as finalidades da Lei de Tortura, o tema é Tortura; abandono, omissão de socorro e exposição do idoso a perigo, tipificados na Lei 10.741/2003, pertencem ao tema Estatuto do Idoso."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9455:1997",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    }
+  ]
+}

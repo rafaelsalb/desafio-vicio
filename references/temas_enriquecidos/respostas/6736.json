@@ -1,0 +1,112 @@
+{
+  "tema_id": 6736,
+  "prompt_sha256": "967cc6b3810ac8dc0708524f2ed25e8972b12c14918a168fc7a8e1bdbb360cee",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac877faffengBv0h4T1mtNxF",
+      "inicio_utc": "2026-12-17T18:15:38+00:00",
+      "segundos": 179.0,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1351,
+        "output": 937,
+        "reasoning": 22012,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6736, \"termos_distintivos\": [\"recurso em sentido estrito\", \"apelação\", \"protesto por novo júri\", \"embargos de declaração\", \"embargos infringentes\", \"carta testemunhável\", \"correição parcial\", \"recurso extraordinário\", \"recurso especial\", \"interposição por termo\", \"acórdão não unânime\", \"voto vencido\", \"omissão ou contradição\", \"reformatio in pejus\", \"denegação do recurso\"], \"nao_confundir_com\": [{\"tema_id\": 5512, \"pista\": \"Enunciado sobre teoria geral dos recursos — pressupostos de admissibilidade, tempestividade, preparo, efeitos devolutivo, suspensivo, extensivo e regressivo, renúncia e desistência — cai na parte geral; quando a questão nomeia o meio de impugnação (apelação, recurso em sentido estrito, embargos de declaração) ou pergunta o recurso cabível contra decisão específica, enquadra-se nas espécies.\"}, {\"tema_id\": 5560, \"pista\": \"Entrada homônima: 'Recursos em Espécies' cobre o mesmo conteúdo em série não fracionada; questões idênticas sobre apelação, recurso em sentido estrito, embargos e carta testemunhável podem cair nas duas — use esta ficha quando a questão pertencer à série fracionada em partes.\"}, {\"tema_id\": 5476, \"pista\": \"Se o meio de impugnação apontado for habeas corpus, mandado de segurança ou revisão criminal, trata-se de ação autônoma de impugnação; as espécies cobradas aqui são os recursos em sentido técnico do Código de Processo Penal — apelação, recurso em sentido estrito, embargos, carta testemunhável e protesto por novo júri.\"}, {\"tema_id\": 5524, \"pista\": \"Pronúncia, quesitação, desclassificação e atos da sessão plenária pertencem ao procedimento do tribunal do júri; quando o enunciado se limita a como impugnar essas decisões — recurso em sentido estrito da pronúncia, apelação com os pressupostos do art. 593, protesto por novo júri — o tema é espécies de recursos.\"}, {\"tema_id\": 6734, \"pista\": \"Questão que menciona incidentes da execução (progressão de regime, remição, falta grave) e seu impugnativo cai na Lei de Execução Penal, onde se situa o agravo do art. 197; as espécies de recursos do processo de conhecimento — apelação, recurso em sentido estrito, embargos — ficam nesta ficha.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 581, \"artigo_final\": 592}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 593, \"artigo_final\": 603}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 604, \"artigo_final\": 605}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 619, \"artigo_final\": 620}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 639, \"artigo_final\": 646}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 102, \"artigo_final\": 102}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 105, \"artigo_final\": 105}]}]}",
+      "custo_lista_usd": 0.10298,
+      "prompt_sha256": "967cc6b3810ac8dc0708524f2ed25e8972b12c14918a168fc7a8e1bdbb360cee",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6736,
+      "termos_distintivos": [
+        "recurso em sentido estrito",
+        "apelação",
+        "protesto por novo júri",
+        "embargos de declaração",
+        "embargos infringentes",
+        "carta testemunhável",
+        "correição parcial",
+        "recurso extraordinário",
+        "recurso especial",
+        "interposição por termo",
+        "acórdão não unânime",
+        "voto vencido",
+        "omissão ou contradição",
+        "reformatio in pejus",
+        "denegação do recurso"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5512,
+          "pista": "Enunciado sobre teoria geral dos recursos — pressupostos de admissibilidade, tempestividade, preparo, efeitos devolutivo, suspensivo, extensivo e regressivo, renúncia e desistência — cai na parte geral; quando a questão nomeia o meio de impugnação (apelação, recurso em sentido estrito, embargos de declaração) ou pergunta o recurso cabível contra decisão específica, enquadra-se nas espécies."
+        },
+        {
+          "tema_id": 5560,
+          "pista": "Entrada homônima: 'Recursos em Espécies' cobre o mesmo conteúdo em série não fracionada; questões idênticas sobre apelação, recurso em sentido estrito, embargos e carta testemunhável podem cair nas duas — use esta ficha quando a questão pertencer à série fracionada em partes."
+        },
+        {
+          "tema_id": 5476,
+          "pista": "Se o meio de impugnação apontado for habeas corpus, mandado de segurança ou revisão criminal, trata-se de ação autônoma de impugnação; as espécies cobradas aqui são os recursos em sentido técnico do Código de Processo Penal — apelação, recurso em sentido estrito, embargos, carta testemunhável e protesto por novo júri."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Pronúncia, quesitação, desclassificação e atos da sessão plenária pertencem ao procedimento do tribunal do júri; quando o enunciado se limita a como impugnar essas decisões — recurso em sentido estrito da pronúncia, apelação com os pressupostos do art. 593, protesto por novo júri — o tema é espécies de recursos."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Questão que menciona incidentes da execução (progressão de regime, remição, falta grave) e seu impugnativo cai na Lei de Execução Penal, onde se situa o agravo do art. 197; as espécies de recursos do processo de conhecimento — apelação, recurso em sentido estrito, embargos — ficam nesta ficha."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 581,
+          "artigo_final": 592
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 593,
+          "artigo_final": 603
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 604,
+          "artigo_final": 605
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 619,
+          "artigo_final": 620
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 639,
+          "artigo_final": 646
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 102,
+          "artigo_final": 102
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 105,
+          "artigo_final": 105
+        }
+      ]
+    }
+  ]
+}

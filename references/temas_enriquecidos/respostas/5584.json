@@ -1,0 +1,322 @@
+{
+  "tema_id": 5584,
+  "prompt_sha256": "50cc8a765e1a9ab0d293c595fe3d2219c2be84ab23c0d547f91631cce9e8cc92",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac4aff8ffeCWYsM4X5gm7PY6",
+      "inicio_utc": "2026-12-17T18:19:46+00:00",
+      "segundos": 240.5,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1420,
+        "output": 3063,
+        "reasoning": 22718,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5584, \"termos_distintivos\": [\"privação de liberdade\", \"espécies de prisão\", \"prisão cautelar\", \"prisão provisória\", \"prisão processual\", \"prisão penal\", \"mandado de prisão\", \"ordem escrita de autoridade competente\", \"recolhimento à prisão\", \"liberdade provisória\", \"prisão em qualquer dia e a qualquer hora\", \"carceragem\"], \"nao_confundir_com\": [{\"tema_id\": 5517, \"pista\": \"Enunciado que detalha as hipóteses e requisitos da prisão em flagrante, da preventiva ou da temporária pertence a Prisões em Espécie; a Teoria Geral das Prisões cuida de noções comuns a toda prisão, como natureza, mandado, modalidades genéricas e o ato de prender.\"}, {\"tema_id\": 6734, \"pista\": \"Pergunta sobre execução da pena, regime prisional e direitos do sentenciado indica Lei de Execução Penal; a restrição de liberdade durante o processo, antes do trânsito em julgado, é matéria da teoria geral das prisões.\"}, {\"tema_id\": 5476, \"pista\": \"Questão centrada no remédio processual (habeas corpus, mandado de segurança, revisão criminal) e seu cabamento indica Ações Autônomas de Impugnação; se o foco é o instituto da prisão em si, é Teoria Geral das Prisões.\"}, {\"tema_id\": 5580, \"pista\": \"Aplicação de princípios gerais do processo, como contraditório, ampla defesa e devido processo legal, sem menção a prender, cárcere ou soltura, indica Sistemas e Princípios Processuais Penais.\"}, {\"tema_id\": 5487, \"pista\": \"Prazos e formas de citação, intimação e notificação entre os sujeitos do processo indicam Comunicação dos Atos Processuais; a comunicação do ato de prender ao juiz, ao Ministério Público e à família pertence à teoria das prisões.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 282, \"artigo_final\": 291}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5589, \"termos_distintivos\": [\"audiência de custódia\", \"apresentação do preso ao juiz\", \"controle judicial da prisão\", \"verificação da legalidade da prisão\", \"tortura ou maus-tratos\", \"videoconferência\", \"presença do defensor público\", \"participação do Ministério Público\", \"ilegalidade do flagrante\"], \"nao_confundir_com\": [{\"tema_id\": 5588, \"pista\": \"Questão sobre o resultado do controle, ou seja, a soltura decretada por ilegalidade da prisão, indica Relaxamento da Prisão; quando se pergunta sobre o ato de apresentar o preso ao juiz, sua forma e participantes, é Audiência de Custódia.\"}, {\"tema_id\": 5517, \"pista\": \"Análise das situações de flagrância ou dos requisitos da preventiva e da temporária indica Prisões em Espécie; a audiência de custódia pressupõe prisão já efetuada e cuida do controle judicial posterior, regulado no Código de Processo Penal.\"}, {\"tema_id\": 5587, \"pista\": \"Direitos do detido, como comunicação à família, exame de corpo de delito e direito de permanecer calado, indicam Direitos e Garantias sobre a Prisão; o roteiro da apresentação judicial do preso é a audiência de custódia.\"}, {\"tema_id\": 5585, \"pista\": \"Pergunta sobre a natureza ou a classificação da prisão (processual, civil, administrativa, penal) indica Conceitos e Espécies de Prisão; a audiência é o ato processual de controle da prisão recém-realizada.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 310, \"artigo_final\": 310}]}, {\"tema_id\": 5585, \"termos_distintivos\": [\"espécies de prisão\", \"modalidades de prisão\", \"classificação das prisões\", \"prisão processual\", \"prisão penal\", \"prisão provisória\", \"prisão civil\", \"prisão administrativa\", \"prisão disciplinar\", \"prisão extraprocessual\", \"sentença condenatória recorrível\", \"condenado definitivo\", \"prisão domiciliar\", \"devedor de alimentos\"], \"nao_confundir_com\": [{\"tema_id\": 5517, \"pista\": \"Requisitos de cada cautelar típica, como a situação de flagrância ou a garantia da ordem pública, indicam Prisões em Espécie; a taxonomia das prisões (processual, civil, administrativa, disciplinar, penal) é Conceitos e Espécies de Prisão.\"}, {\"tema_id\": 5586, \"pista\": \"Preso dotado de prerrogativa pessoal, como parlamentar, diplomata ou militar, e recolhimento em cela especial indicam Imunidades Prisionais e Prisões Especiais, não a classificação das espécies de prisão.\"}, {\"tema_id\": 6734, \"pista\": \"Execução da pena privativa de liberdade do condenado definitivo, com regimes e estabelecimentos, indica Lei de Execução Penal; aqui interessa apenas a prisão-pena como espécie classificatória.\"}, {\"tema_id\": 5588, \"pista\": \"Questão que parte de prisão já efetuada e alega sua ilegalidade com pedido de soltura indica Relaxamento da Prisão; a simples tipologia ou natureza das prisões é Conceitos e Espécies.\"}, {\"tema_id\": 5589, \"pista\": \"Pergunta sobre apresentação do preso ao juiz, com participação de Ministério Público e defensoria, indica Audiência de Custódia, e não a classificação das espécies de prisão.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 283, \"artigo_final\": 283}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 317, \"artigo_final\": 318}, {\"norma_id\": \"lei:13105:2015\", \"artigo_inicial\": 528, \"artigo_final\": 528}]}, {\"tema_id\": 5587, \"termos_distintivos\": [\"comunicação imediata da prisão\", \"comunicação à família do preso\", \"exame de corpo de delito\", \"direito de permanecer calado\", \"identificação do preso\", \"identificação criminal\", \"informação de seus direitos\", \"identificação do responsável pela prisão\", \"uso de algemas\", \"assistência jurídica integral\", \"direitos do preso\"], \"nao_confundir_com\": [{\"tema_id\": 5589, \"pista\": \"Pergunta sobre quando e como o preso é apresentado ao juiz após a prisão indica Audiência de Custódia; a comunicação do ato de prender e as garantias individuais do detido são Direitos e Garantias sobre a Prisão.\"}, {\"tema_id\": 6734, \"pista\": \"Direitos do sentenciado sob execução penal, como trabalho, assistência, remição e progressão, indicam Lei de Execução Penal; os direitos do preso processual, como informação e comunicação à família, pertencem à teoria geral das prisões.\"}, {\"tema_id\": 5487, \"pista\": \"Citação, intimação e notificação no curso da relação processual indicam Comunicação dos Atos Processuais; a comunicação imediata da prisão ao juiz, ao Ministério Público e à família do preso é garantia ligada à prisão.\"}, {\"tema_id\": 5586, \"pista\": \"Prerrogativas pessoais que alteram o local de recolhimento, como cela especial ou quartel, indicam Imunidades Prisionais e Prisões Especiais; garantias comuns a qualquer preso, como silêncio e informação de direitos, indicam Direitos e Garantias.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 306, \"artigo_final\": 306}]}, {\"tema_id\": 5586, \"termos_distintivos\": [\"prisão especial\", \"cela especial\", \"imunidade parlamentar\", \"parlamentar\", \"governador de Estado\", \"diplomata\", \"imunidade diplomática\", \"chefe de Estado estrangeiro\", \"militar da ativa\", \"recolhimento a quartel\", \"crime inafiançável\", \"prerrogativa de função\"], \"nao_confundir_com\": [{\"tema_id\": 5585, \"pista\": \"Classificação das prisões sem menção a qualidade especial do preso indica Conceitos e Espécies de Prisão; imunidades e prisões especiais exigem pessoa dotada de prerrogativa, como parlamentar, diplomata ou militar.\"}, {\"tema_id\": 5587, \"pista\": \"Direitos comuns a todo detido, como permanecer calado e ser informado de seus direitos, indicam Direitos e Garantias sobre a Prisão; a prisão especial depende de prerrogativa pessoal do preso.\"}, {\"tema_id\": 5517, \"pista\": \"Requisitos abstratos da preventiva, da temporária ou do flagrante indicam Prisões em Espécie; a pergunta sobre o local de recolhimento do preso com prerrogativa é matéria de prisões especiais.\"}, {\"tema_id\": 6734, \"pista\": \"Regime disciplinar diferenciado e separação de presos durante a execução indicam Lei de Execução Penal; a prisão especial é instituto processual para procesados com prerrogativa antes da condenação definitiva.\"}, {\"tema_id\": 5480, \"pista\": \"Órgão julgador em razão da função indica Competência (foro por prerrogativa); a impossibilidade de prender ou o local de recolhimento do agente com prerrogativa indica imunidades prisionais.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 53, \"artigo_final\": 53}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 290, \"artigo_final\": 290}]}, {\"tema_id\": 5588, \"termos_distintivos\": [\"relaxamento da prisão\", \"prisão ilegal\", \"ordem de soltura\", \"alvará de soltura\", \"flagrante ilegal\", \"imediata soltura\", \"decretação do relaxamento\", \"auto de prisão em flagrante\", \"ilegalidade da prisão\"], \"nao_confundir_com\": [{\"tema_id\": 5476, \"pista\": \"Pergunta sobre o remédio processual, seu cabamento e processamento indica Ações Autônomas de Impugnação; o relaxamento é a providência que o juiz toma ao constatar a ilegalidade da prisão, com soltura imediata.\"}, {\"tema_id\": 5589, \"pista\": \"Pergunta sobre a apresentação do preso ao juiz, sua forma e participantes indica Audiência de Custódia; o relaxamento é o desfecho do controle quando constatada prisão ilegal.\"}, {\"tema_id\": 5517, \"pista\": \"Discussão sobre a existência de flagrância ou sobre requisitos da preventiva indica Prisões em Espécie; o relaxamento pressupõe prisão já consumada cuja ilegalidade se alega, com base na Constituição Federal.\"}, {\"tema_id\": 5587, \"pista\": \"Direitos do preso sem impugnação da legalidade da prisão indicam Direitos e Garantias sobre a Prisão; a constatação de ilegalidade com ordem de soltura caracteriza o relaxamento.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 310, \"artigo_final\": 310}]}]}",
+      "custo_lista_usd": 0.11554,
+      "prompt_sha256": "50cc8a765e1a9ab0d293c595fe3d2219c2be84ab23c0d547f91631cce9e8cc92",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5584,
+      "termos_distintivos": [
+        "privação de liberdade",
+        "espécies de prisão",
+        "prisão cautelar",
+        "prisão provisória",
+        "prisão processual",
+        "prisão penal",
+        "mandado de prisão",
+        "ordem escrita de autoridade competente",
+        "recolhimento à prisão",
+        "liberdade provisória",
+        "prisão em qualquer dia e a qualquer hora",
+        "carceragem"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5517,
+          "pista": "Enunciado que detalha as hipóteses e requisitos da prisão em flagrante, da preventiva ou da temporária pertence a Prisões em Espécie; a Teoria Geral das Prisões cuida de noções comuns a toda prisão, como natureza, mandado, modalidades genéricas e o ato de prender."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Pergunta sobre execução da pena, regime prisional e direitos do sentenciado indica Lei de Execução Penal; a restrição de liberdade durante o processo, antes do trânsito em julgado, é matéria da teoria geral das prisões."
+        },
+        {
+          "tema_id": 5476,
+          "pista": "Questão centrada no remédio processual (habeas corpus, mandado de segurança, revisão criminal) e seu cabamento indica Ações Autônomas de Impugnação; se o foco é o instituto da prisão em si, é Teoria Geral das Prisões."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Aplicação de princípios gerais do processo, como contraditório, ampla defesa e devido processo legal, sem menção a prender, cárcere ou soltura, indica Sistemas e Princípios Processuais Penais."
+        },
+        {
+          "tema_id": 5487,
+          "pista": "Prazos e formas de citação, intimação e notificação entre os sujeitos do processo indicam Comunicação dos Atos Processuais; a comunicação do ato de prender ao juiz, ao Ministério Público e à família pertence à teoria das prisões."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 282,
+          "artigo_final": 291
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5589,
+      "termos_distintivos": [
+        "audiência de custódia",
+        "apresentação do preso ao juiz",
+        "controle judicial da prisão",
+        "verificação da legalidade da prisão",
+        "tortura ou maus-tratos",
+        "videoconferência",
+        "presença do defensor público",
+        "participação do Ministério Público",
+        "ilegalidade do flagrante"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5588,
+          "pista": "Questão sobre o resultado do controle, ou seja, a soltura decretada por ilegalidade da prisão, indica Relaxamento da Prisão; quando se pergunta sobre o ato de apresentar o preso ao juiz, sua forma e participantes, é Audiência de Custódia."
+        },
+        {
+          "tema_id": 5517,
+          "pista": "Análise das situações de flagrância ou dos requisitos da preventiva e da temporária indica Prisões em Espécie; a audiência de custódia pressupõe prisão já efetuada e cuida do controle judicial posterior, regulado no Código de Processo Penal."
+        },
+        {
+          "tema_id": 5587,
+          "pista": "Direitos do detido, como comunicação à família, exame de corpo de delito e direito de permanecer calado, indicam Direitos e Garantias sobre a Prisão; o roteiro da apresentação judicial do preso é a audiência de custódia."
+        },
+        {
+          "tema_id": 5585,
+          "pista": "Pergunta sobre a natureza ou a classificação da prisão (processual, civil, administrativa, penal) indica Conceitos e Espécies de Prisão; a audiência é o ato processual de controle da prisão recém-realizada."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 310,
+          "artigo_final": 310
+        }
+      ]
+    },
+    {
+      "tema_id": 5585,
+      "termos_distintivos": [
+        "espécies de prisão",
+        "modalidades de prisão",
+        "classificação das prisões",
+        "prisão processual",
+        "prisão penal",
+        "prisão provisória",
+        "prisão civil",
+        "prisão administrativa",
+        "prisão disciplinar",
+        "prisão extraprocessual",
+        "sentença condenatória recorrível",
+        "condenado definitivo",
+        "prisão domiciliar",
+        "devedor de alimentos"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5517,
+          "pista": "Requisitos de cada cautelar típica, como a situação de flagrância ou a garantia da ordem pública, indicam Prisões em Espécie; a taxonomia das prisões (processual, civil, administrativa, disciplinar, penal) é Conceitos e Espécies de Prisão."
+        },
+        {
+          "tema_id": 5586,
+          "pista": "Preso dotado de prerrogativa pessoal, como parlamentar, diplomata ou militar, e recolhimento em cela especial indicam Imunidades Prisionais e Prisões Especiais, não a classificação das espécies de prisão."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Execução da pena privativa de liberdade do condenado definitivo, com regimes e estabelecimentos, indica Lei de Execução Penal; aqui interessa apenas a prisão-pena como espécie classificatória."
+        },
+        {
+          "tema_id": 5588,
+          "pista": "Questão que parte de prisão já efetuada e alega sua ilegalidade com pedido de soltura indica Relaxamento da Prisão; a simples tipologia ou natureza das prisões é Conceitos e Espécies."
+        },
+        {
+          "tema_id": 5589,
+          "pista": "Pergunta sobre apresentação do preso ao juiz, com participação de Ministério Público e defensoria, indica Audiência de Custódia, e não a classificação das espécies de prisão."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 283,
+          "artigo_final": 283
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 317,
+          "artigo_final": 318
+        },
+        {
+          "norma_id": "lei:13105:2015",
+          "artigo_inicial": 528,
+          "artigo_final": 528
+        }
+      ]
+    },
+    {
+      "tema_id": 5587,
+      "termos_distintivos": [
+        "comunicação imediata da prisão",
+        "comunicação à família do preso",
+        "exame de corpo de delito",
+        "direito de permanecer calado",
+        "identificação do preso",
+        "identificação criminal",
+        "informação de seus direitos",
+        "identificação do responsável pela prisão",
+        "uso de algemas",
+        "assistência jurídica integral",
+        "direitos do preso"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5589,
+          "pista": "Pergunta sobre quando e como o preso é apresentado ao juiz após a prisão indica Audiência de Custódia; a comunicação do ato de prender e as garantias individuais do detido são Direitos e Garantias sobre a Prisão."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Direitos do sentenciado sob execução penal, como trabalho, assistência, remição e progressão, indicam Lei de Execução Penal; os direitos do preso processual, como informação e comunicação à família, pertencem à teoria geral das prisões."
+        },
+        {
+          "tema_id": 5487,
+          "pista": "Citação, intimação e notificação no curso da relação processual indicam Comunicação dos Atos Processuais; a comunicação imediata da prisão ao juiz, ao Ministério Público e à família do preso é garantia ligada à prisão."
+        },
+        {
+          "tema_id": 5586,
+          "pista": "Prerrogativas pessoais que alteram o local de recolhimento, como cela especial ou quartel, indicam Imunidades Prisionais e Prisões Especiais; garantias comuns a qualquer preso, como silêncio e informação de direitos, indicam Direitos e Garantias."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 306,
+          "artigo_final": 306
+        }
+      ]
+    },
+    {
+      "tema_id": 5586,
+      "termos_distintivos": [
+        "prisão especial",
+        "cela especial",
+        "imunidade parlamentar",
+        "parlamentar",
+        "governador de Estado",
+        "diplomata",
+        "imunidade diplomática",
+        "chefe de Estado estrangeiro",
+        "militar da ativa",
+        "recolhimento a quartel",
+        "crime inafiançável",
+        "prerrogativa de função"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5585,
+          "pista": "Classificação das prisões sem menção a qualidade especial do preso indica Conceitos e Espécies de Prisão; imunidades e prisões especiais exigem pessoa dotada de prerrogativa, como parlamentar, diplomata ou militar."
+        },
+        {
+          "tema_id": 5587,
+          "pista": "Direitos comuns a todo detido, como permanecer calado e ser informado de seus direitos, indicam Direitos e Garantias sobre a Prisão; a prisão especial depende de prerrogativa pessoal do preso."
+        },
+        {
+          "tema_id": 5517,
+          "pista": "Requisitos abstratos da preventiva, da temporária ou do flagrante indicam Prisões em Espécie; a pergunta sobre o local de recolhimento do preso com prerrogativa é matéria de prisões especiais."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Regime disciplinar diferenciado e separação de presos durante a execução indicam Lei de Execução Penal; a prisão especial é instituto processual para procesados com prerrogativa antes da condenação definitiva."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Órgão julgador em razão da função indica Competência (foro por prerrogativa); a impossibilidade de prender ou o local de recolhimento do agente com prerrogativa indica imunidades prisionais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 53,
+          "artigo_final": 53
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 290,
+          "artigo_final": 290
+        }
+      ]
+    },
+    {
+      "tema_id": 5588,
+      "termos_distintivos": [
+        "relaxamento da prisão",
+        "prisão ilegal",
+        "ordem de soltura",
+        "alvará de soltura",
+        "flagrante ilegal",
+        "imediata soltura",
+        "decretação do relaxamento",
+        "auto de prisão em flagrante",
+        "ilegalidade da prisão"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5476,
+          "pista": "Pergunta sobre o remédio processual, seu cabamento e processamento indica Ações Autônomas de Impugnação; o relaxamento é a providência que o juiz toma ao constatar a ilegalidade da prisão, com soltura imediata."
+        },
+        {
+          "tema_id": 5589,
+          "pista": "Pergunta sobre a apresentação do preso ao juiz, sua forma e participantes indica Audiência de Custódia; o relaxamento é o desfecho do controle quando constatada prisão ilegal."
+        },
+        {
+          "tema_id": 5517,
+          "pista": "Discussão sobre a existência de flagrância ou sobre requisitos da preventiva indica Prisões em Espécie; o relaxamento pressupõe prisão já consumada cuja ilegalidade se alega, com base na Constituição Federal."
+        },
+        {
+          "tema_id": 5587,
+          "pista": "Direitos do preso sem impugnação da legalidade da prisão indicam Direitos e Garantias sobre a Prisão; a constatação de ilegalidade com ordem de soltura caracteriza o relaxamento."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 310,
+          "artigo_final": 310
+        }
+      ]
+    }
+  ]
+}

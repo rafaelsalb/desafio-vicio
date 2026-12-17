@@ -1,0 +1,242 @@
+{
+  "tema_id": 5476,
+  "prompt_sha256": "14e52f6ea66a3d65fb576afa319fe41e0b3d97bd072a3258ecbdda88ced435a4",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad2511cffexeS03HAiXgxNkn",
+      "inicio_utc": "2026-12-17T18:04:53+00:00",
+      "segundos": 261.5,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 2352,
+        "output": 2070,
+        "reasoning": 29595,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5476, \"termos_distintivos\": [\"ação autônoma de impugnação\", \"sucedâneo recursal\", \"remédio constitucional\", \"habeas corpus\", \"mandado de segurança\", \"revisão criminal\", \"impetração\", \"impetrante\", \"autoridade coatora\", \"paciente\", \"trancamento\", \"decisão teratológica\", \"flagrante ilegalidade\", \"coação ilegal\", \"direito líquido e certo\"], \"nao_confundir_com\": [{\"tema_id\": 5512, \"pista\": \"O enunciado trata de writ e de pedido revisional como via de impugnação sem caráter recursal, impetrável por petição e sem sujeição a prazo recursal; menção a apelação, recurso em sentido estrito, prazos e efeitos recursais indica recursos em geral.\"}, {\"tema_id\": 5509, \"pista\": \"O enunciado pergunta pela via autônoma cabível para desfazer a ilegalidade, como writ que anula ato processual ou revisão de processo findo, e não pelos requisitos e regimes da nulidade processual penal.\"}, {\"tema_id\": 5466, \"pista\": \"O enunciado enfoca meios impugnativos próprios contra decisões ou contra a persecução em curso, com trancamento, impetração ou revisão, e não o exercício da pretensão acusatória, com denúncia, queixa e condições da ação penal.\"}, {\"tema_id\": 5584, \"pista\": \"O enunciado gira em torno da impetração do remédio que tutela a liberdade de locomoção e da ordem de soltura, e não em torno da natureza, espécies e pressupostos das prisões em abstrato.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 621, \"artigo_final\": 631}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 647, \"artigo_final\": 667}, {\"norma_id\": \"lei:12016:2009\", \"artigo_inicial\": 1, \"artigo_final\": 14}]}, {\"tema_id\": 5477, \"termos_distintivos\": [\"habeas corpus\", \"liberdade de locomoção\", \"violência ou coação ilegal\", \"ilegalidade ou abuso de poder\", \"paciente\", \"impetrante\", \"autoridade coatora\", \"HC substitutivo\", \"trancamento do inquérito\", \"trancamento da ação penal\", \"falta de justa causa\", \"atipicidade\", \"concessão de ofício\", \"salvo-conduto\", \"excesso de prazo\"], \"nao_confundir_com\": [{\"tema_id\": 5479, \"pista\": \"O enunciado tem como eixo a violência ou coação ilegal sobre a liberdade de locomoção, com paciente e pedido de soltura ou trancamento; menção a direito líquido e certo, prova pré-constituída e prazo decadencial de 120 dias indica mandado de segurança.\"}, {\"tema_id\": 5478, \"pista\": \"O enunciado pergunta pelo writ que afasta coação ilegal atual ou iminente, e não pela desconstituição de sentença transitada em julgado em processo findo.\"}, {\"tema_id\": 5584, \"pista\": \"O enunciado enfoca a impetração, a autoridade coatora e a ordem de soltura expedida no writ, e não a natureza, espécies e pressupostos das prisões processuais em si.\"}, {\"tema_id\": 5512, \"pista\": \"O enunciado trata do writ impetrável sem prazo recursal e sem preparo, fora do sistema recursal; menção a juízo de admissibilidade, preclusão e efeitos devolutivo e suspensivo indica recursos em geral.\"}, {\"tema_id\": 5498, \"pista\": \"O enunciado toma o inquérito como objeto do writ, pedindo seu trancamento por falta de justa causa ou atipicidade, e não como procedimento administrativo investigativo com atributos próprios.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 647, \"artigo_final\": 667}]}, {\"tema_id\": 5479, \"termos_distintivos\": [\"mandado de segurança\", \"direito líquido e certo\", \"não amparado por habeas corpus\", \"autoridade coatora\", \"impetrante\", \"impetração\", \"prova pré-constituída\", \"dilação probatória\", \"prestação de informações\", \"litisconsórcio passivo necessário\", \"decisão teratológica\", \"ato de autoridade\", \"suspensão de segurança\", \"flagrante ilegalidade\"], \"nao_confundir_com\": [{\"tema_id\": 5477, \"pista\": \"O enunciado aponta direito líquido e certo violado ou ameaçado por ato de autoridade, com prova pré-constituída e vedação de dilação probatória; se o eixo for liberdade de locomoção e coação ilegal, o writ cabível é o habeas corpus.\"}, {\"tema_id\": 5478, \"pista\": \"O enunciado versa sobre impetração contra ato coator, inclusive decisão judicial teratológica, e não sobre revisão de sentença transitada em julgado em processo findo.\"}, {\"tema_id\": 5512, \"pista\": \"O enunciado destaca a impetração sem prazo recursal, cabível na ausência de recurso com efeito suspensivo; menção a prazos, preparo e efeitos de recursos indica teoria geral dos recursos.\"}, {\"tema_id\": 5480, \"pista\": \"O enunciado pergunta pelo cabimento do remédio contra ato ilegal ou abusivo de autoridade, e não pelo órgão competente para julgar a impetração, como competência originária de tribunal.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"lei:12016:2009\", \"artigo_inicial\": 1, \"artigo_final\": 14}]}, {\"tema_id\": 5478, \"termos_distintivos\": [\"revisão criminal\", \"processo findo\", \"trânsito em julgado\", \"sentença condenatória\", \"absolver o réu\", \"diminuição da pena\", \"prova nova\", \"requerente\", \"cônjuge, ascendente, descendente ou irmão\", \"restabelecimento dos direitos\", \"herdeiros e sucessores\", \"coisa julgada penal\"], \"nao_confundir_com\": [{\"tema_id\": 5477, \"pista\": \"O enunciado pergunta pela desconstituição de coisa julgada desfavorável em processo findo, com pedido de absolvição ou diminuição de pena, e não pela tutela da liberdade de locomoção contra coação ilegal atual ou iminente.\"}, {\"tema_id\": 5479, \"pista\": \"O enunciado aponta sentença transitada em julgado e pedido revisional, e não impetração contra ato de autoridade que viola direito líquido e certo com prova pré-constituída.\"}, {\"tema_id\": 5512, \"pista\": \"O enunciado destaca ação cabível a qualquer tempo, sem prazo recursal e fora do sistema de recursos; menção a prazo, preclusão e efeitos dos recursos indica teoria geral recursal.\"}, {\"tema_id\": 5509, \"pista\": \"O enunciado pergunta pela via revisional contra decisão já transitada em julgado, e não pelos requisitos do reconhecimento de nulidade no curso do processo, como prejuízo e causalidade.\"}, {\"tema_id\": 5572, \"pista\": \"O enunciado tem por objeto o meio de desfazer sentença condenatória transitada em julgada, e não a estrutura, requisitos e classificação da sentença penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 621, \"artigo_final\": 631}]}]}",
+      "custo_lista_usd": 0.14262,
+      "prompt_sha256": "14e52f6ea66a3d65fb576afa319fe41e0b3d97bd072a3258ecbdda88ced435a4",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5476,
+      "termos_distintivos": [
+        "ação autônoma de impugnação",
+        "sucedâneo recursal",
+        "remédio constitucional",
+        "habeas corpus",
+        "mandado de segurança",
+        "revisão criminal",
+        "impetração",
+        "impetrante",
+        "autoridade coatora",
+        "paciente",
+        "trancamento",
+        "decisão teratológica",
+        "flagrante ilegalidade",
+        "coação ilegal",
+        "direito líquido e certo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5512,
+          "pista": "O enunciado trata de writ e de pedido revisional como via de impugnação sem caráter recursal, impetrável por petição e sem sujeição a prazo recursal; menção a apelação, recurso em sentido estrito, prazos e efeitos recursais indica recursos em geral."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "O enunciado pergunta pela via autônoma cabível para desfazer a ilegalidade, como writ que anula ato processual ou revisão de processo findo, e não pelos requisitos e regimes da nulidade processual penal."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "O enunciado enfoca meios impugnativos próprios contra decisões ou contra a persecução em curso, com trancamento, impetração ou revisão, e não o exercício da pretensão acusatória, com denúncia, queixa e condições da ação penal."
+        },
+        {
+          "tema_id": 5584,
+          "pista": "O enunciado gira em torno da impetração do remédio que tutela a liberdade de locomoção e da ordem de soltura, e não em torno da natureza, espécies e pressupostos das prisões em abstrato."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 621,
+          "artigo_final": 631
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 647,
+          "artigo_final": 667
+        },
+        {
+          "norma_id": "lei:12016:2009",
+          "artigo_inicial": 1,
+          "artigo_final": 14
+        }
+      ]
+    },
+    {
+      "tema_id": 5477,
+      "termos_distintivos": [
+        "habeas corpus",
+        "liberdade de locomoção",
+        "violência ou coação ilegal",
+        "ilegalidade ou abuso de poder",
+        "paciente",
+        "impetrante",
+        "autoridade coatora",
+        "HC substitutivo",
+        "trancamento do inquérito",
+        "trancamento da ação penal",
+        "falta de justa causa",
+        "atipicidade",
+        "concessão de ofício",
+        "salvo-conduto",
+        "excesso de prazo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5479,
+          "pista": "O enunciado tem como eixo a violência ou coação ilegal sobre a liberdade de locomoção, com paciente e pedido de soltura ou trancamento; menção a direito líquido e certo, prova pré-constituída e prazo decadencial de 120 dias indica mandado de segurança."
+        },
+        {
+          "tema_id": 5478,
+          "pista": "O enunciado pergunta pelo writ que afasta coação ilegal atual ou iminente, e não pela desconstituição de sentença transitada em julgado em processo findo."
+        },
+        {
+          "tema_id": 5584,
+          "pista": "O enunciado enfoca a impetração, a autoridade coatora e a ordem de soltura expedida no writ, e não a natureza, espécies e pressupostos das prisões processuais em si."
+        },
+        {
+          "tema_id": 5512,
+          "pista": "O enunciado trata do writ impetrável sem prazo recursal e sem preparo, fora do sistema recursal; menção a juízo de admissibilidade, preclusão e efeitos devolutivo e suspensivo indica recursos em geral."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "O enunciado toma o inquérito como objeto do writ, pedindo seu trancamento por falta de justa causa ou atipicidade, e não como procedimento administrativo investigativo com atributos próprios."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 647,
+          "artigo_final": 667
+        }
+      ]
+    },
+    {
+      "tema_id": 5479,
+      "termos_distintivos": [
+        "mandado de segurança",
+        "direito líquido e certo",
+        "não amparado por habeas corpus",
+        "autoridade coatora",
+        "impetrante",
+        "impetração",
+        "prova pré-constituída",
+        "dilação probatória",
+        "prestação de informações",
+        "litisconsórcio passivo necessário",
+        "decisão teratológica",
+        "ato de autoridade",
+        "suspensão de segurança",
+        "flagrante ilegalidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5477,
+          "pista": "O enunciado aponta direito líquido e certo violado ou ameaçado por ato de autoridade, com prova pré-constituída e vedação de dilação probatória; se o eixo for liberdade de locomoção e coação ilegal, o writ cabível é o habeas corpus."
+        },
+        {
+          "tema_id": 5478,
+          "pista": "O enunciado versa sobre impetração contra ato coator, inclusive decisão judicial teratológica, e não sobre revisão de sentença transitada em julgado em processo findo."
+        },
+        {
+          "tema_id": 5512,
+          "pista": "O enunciado destaca a impetração sem prazo recursal, cabível na ausência de recurso com efeito suspensivo; menção a prazos, preparo e efeitos de recursos indica teoria geral dos recursos."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "O enunciado pergunta pelo cabimento do remédio contra ato ilegal ou abusivo de autoridade, e não pelo órgão competente para julgar a impetração, como competência originária de tribunal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "lei:12016:2009",
+          "artigo_inicial": 1,
+          "artigo_final": 14
+        }
+      ]
+    },
+    {
+      "tema_id": 5478,
+      "termos_distintivos": [
+        "revisão criminal",
+        "processo findo",
+        "trânsito em julgado",
+        "sentença condenatória",
+        "absolver o réu",
+        "diminuição da pena",
+        "prova nova",
+        "requerente",
+        "cônjuge, ascendente, descendente ou irmão",
+        "restabelecimento dos direitos",
+        "herdeiros e sucessores",
+        "coisa julgada penal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5477,
+          "pista": "O enunciado pergunta pela desconstituição de coisa julgada desfavorável em processo findo, com pedido de absolvição ou diminuição de pena, e não pela tutela da liberdade de locomoção contra coação ilegal atual ou iminente."
+        },
+        {
+          "tema_id": 5479,
+          "pista": "O enunciado aponta sentença transitada em julgado e pedido revisional, e não impetração contra ato de autoridade que viola direito líquido e certo com prova pré-constituída."
+        },
+        {
+          "tema_id": 5512,
+          "pista": "O enunciado destaca ação cabível a qualquer tempo, sem prazo recursal e fora do sistema de recursos; menção a prazo, preclusão e efeitos dos recursos indica teoria geral recursal."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "O enunciado pergunta pela via revisional contra decisão já transitada em julgado, e não pelos requisitos do reconhecimento de nulidade no curso do processo, como prejuízo e causalidade."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "O enunciado tem por objeto o meio de desfazer sentença condenatória transitada em julgada, e não a estrutura, requisitos e classificação da sentença penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 621,
+          "artigo_final": 631
+        }
+      ]
+    }
+  ]
+}

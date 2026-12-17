@@ -1,0 +1,360 @@
+{
+  "tema_id": 5490,
+  "prompt_sha256": "485f83d7c6721614c03b6a9e5ab21c4381d089e917c690d7055a65fd7409f777",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7acf95b6ffehVicqWhpxjnu1J",
+      "inicio_utc": "2026-12-17T18:07:51+00:00",
+      "segundos": 466.6,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1488,
+        "output": 3436,
+        "reasoning": 57603,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5490, \"termos_distintivos\": [\"questões e processos incidentes\", \"oposição de exceção\", \"excepto\", \"questão prejudicial\", \"incidente de insanidade mental\", \"incidente de falsidade\", \"medidas assecuratórias\", \"sequestro de bens\", \"hipoteca legal\", \"arresto\", \"restituição de coisas apreendidas\", \"litispendência\", \"autos apartados\"], \"nao_confundir_com\": [{\"tema_id\": 5466, \"pista\": \"Se o enunciado trata da oposição de exceção com procedimento próprio, do exame da sanidade do acusado, de constrições patrimoniais cautelares ou da destinação de coisas apreendidas, é este tema; se pergunta quem pode denunciar ou queixar-se e sob que condições a ação penal é proposta, é Ação Penal.\"}, {\"tema_id\": 5480, \"pista\": \"Se o enunciado pergunta pelo processamento da exceção, pelos efeitos de seu acolhimento ou por outros incidentes, é este tema; se apenas classifica o foro ou o juízo atrativo da causa em razão da matéria, do lugar ou da pessoa, é Competência.\"}, {\"tema_id\": 5498, \"pista\": \"Se o enunciado trata da destinação judicial de coisas apreendidas ou de incidentes da fase processual, é este tema; se descreve atos investigativos da autoridade policial, como apreensão e guarda de objetos no inquérito, é Inquérito Policial.\"}, {\"tema_id\": 5524, \"pista\": \"Se o enunciado aplica a disciplina comum dos incidentes, como o exame de sanidade com efeitos gerais, é este tema; se situa a questão no rito dos crimes dolosos contra a vida, entre pronúncia e julgamento em plenário, é Procedimento do Tribunal do Júri.\"}, {\"tema_id\": 5590, \"pista\": \"Se o enunciado trata da arguição de falsidade de documento processada em autos apartados, é este tema; se cuida da produção, da admissibilidade e do valor das provas em geral, é Teoria Geral das Provas.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 93, \"artigo_final\": 154}]}, {\"tema_id\": 5493, \"termos_distintivos\": [\"exceção de incompetência\", \"incompetência do juízo\", \"ilegitimidade de parte\", \"parte ilegítima\", \"legitimidade das partes\", \"excepto\", \"remessa dos autos\", \"incompetência absoluta\", \"incompetência relativa\", \"preliminar da resposta à acusação\"], \"nao_confundir_com\": [{\"tema_id\": 5480, \"pista\": \"Se o enunciado descreve a oposição da exceção de incompetência, seu processamento e a remessa dos autos ao juízo competente, é este tema; se apenas identifica o foro competente pela matéria, pelo território ou por prerrogativa, é Competência.\"}, {\"tema_id\": 5466, \"pista\": \"Se o enunciado trata da arguição, por via de exceção, de que a parte não pode figurar na relação processual, é este tema; se pergunta quem tem legitimidade para propor a ação penal, é Ação Penal.\"}, {\"tema_id\": 5492, \"pista\": \"Se o enunciado aponta erro de jurisdição ou inadequação da parte, é este tema; se aponta vínculo pessoal do julgador com as partes, é Exceção de Suspeição, de Impedimento ou de Incompatibilidade.\"}, {\"tema_id\": 5494, \"pista\": \"Se o enunciado aponta foro inadequado ou parte que não pode figurar no polo, é este tema; se aponta identidade de ação pendente ou já julgada, é Exceção de Litispendência e de Coisa Julgada.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 95, \"artigo_final\": 106}]}, {\"tema_id\": 5494, \"termos_distintivos\": [\"exceção de litispendência\", \"exceção de coisa julgada\", \"litispendência\", \"coisa julgada\", \"bis in idem\", \"mesma imputação\", \"ações idênticas\", \"identidade de partes\", \"julgamento anterior\", \"trânsito em julgado\", \"excepto\", \"duplicidade de ação\"], \"nao_confundir_com\": [{\"tema_id\": 5466, \"pista\": \"Se o enunciado cuida da alegação de que a mesma imputação já corre em outro processo ou já foi decidida, é este tema; se cuida da titularidade e do exercício da ação penal, é Ação Penal.\"}, {\"tema_id\": 5492, \"pista\": \"Se o enunciado cuida de duplicidade ou identidade de ações, é este tema; se cuida da parcialidade ou do impedimento do julgador, é Exceção de Suspeição, de Impedimento ou de Incompatibilidade.\"}, {\"tema_id\": 5493, \"pista\": \"Se o enunciado invoca identidade de ação para obstar segunda persecução, é este tema; se invoca erro de foro ou inadequação da parte, é Exceção de Incompetência e de Ilegitimidade.\"}, {\"tema_id\": 5480, \"pista\": \"Se o enunciado usa a identidade de ações como fundamento da exceção, é este tema; se discute qual juízo prevalece por prevenção ou conexão entre juízos, é Competência.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 95, \"artigo_final\": 106}]}, {\"tema_id\": 5492, \"termos_distintivos\": [\"exceção de suspeição\", \"impedimento do juiz\", \"incompatibilidade\", \"dar-se por suspeito\", \"amigo íntimo\", \"inimigo capital\", \"parcialidade\", \"cônjuge ou parente do juiz\", \"devedor ou credor\", \"termo de responder\", \"excepto\"], \"nao_confundir_com\": [{\"tema_id\": 5493, \"pista\": \"Se o enunciado destaca parentesco, amizade íntima, inimizade ou interesse do julgador, é este tema; se destaca erro de foro ou parte que não pode figurar no polo, é Exceção de Incompetência e de Ilegitimidade.\"}, {\"tema_id\": 5494, \"pista\": \"Se o enunciado destaca a falta de imparcialidade do julgador, é este tema; se destaca ação idêntica pendente ou julgada, é Exceção de Litispendência e de Coisa Julgada.\"}, {\"tema_id\": 5583, \"pista\": \"Se o enunciado descreve a oposição formal da exceção, com petição escrita e resposta do excepto, é este tema; se descreve poderes, deveres e responsabilidade do juiz como sujeito processual, é Sujeitos do Processo.\"}, {\"tema_id\": 5480, \"pista\": \"Se o enunciado questiona se determinado juiz pode atuar por vínculo pessoal com as partes, é este tema; se questiona qual juízo deve julgar a causa, é Competência.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 95, \"artigo_final\": 106}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 252, \"artigo_final\": 254}]}, {\"tema_id\": 5497, \"termos_distintivos\": [\"incidente de insanidade mental\", \"integridade mental do acusado\", \"sanidade mental do acusado\", \"exame de insanidade\", \"curador do acusado\", \"suspensão do processo\", \"incidente de falsidade\", \"falsidade de documento\", \"arguição de falsidade\", \"autos apartados\", \"perícia médica\"], \"nao_confundir_com\": [{\"tema_id\": 5491, \"pista\": \"Se o enunciado menciona dúvida sobre a integridade mental do acusado ou falsidade de documento que embasa a imputação, é este tema; se menciona questão de mérito estranha, civil, administrativa ou penal, de que depende o reconhecimento do crime, é Questões Prejudiciais e Preliminares.\"}, {\"tema_id\": 5524, \"pista\": \"Se o enunciado aplica a regra comum do incidente, com exame pericial e curador, é este tema; se situa a sanidade do acusado no rito dos crimes dolosos contra a vida, entre pronúncia e julgamento, é Procedimento do Tribunal do Júri.\"}, {\"tema_id\": 5543, \"pista\": \"Se o enunciado trata da arguição de falsidade processada em autos apartados como incidente próprio, é este tema; se trata das espécies de prova e do seu valor persuasivo, é Provas em Espécies.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 93, \"artigo_final\": 94}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 145, \"artigo_final\": 148}]}, {\"tema_id\": 5496, \"termos_distintivos\": [\"medidas assecuratórias\", \"sequestro de bens\", \"hipoteca legal\", \"arresto\", \"bens provenientes da infração\", \"reparação do dano\", \"indisponibilidade de bens\", \"levantamento do sequestro\", \"responsável civil\", \"caução idônea\", \"constrição patrimonial\"], \"nao_confundir_com\": [{\"tema_id\": 5495, \"pista\": \"Se o enunciado trata de constrição sobre bens do acusado ou do responsável civil para garantir a reparação do dano, é este tema; se trata da devolução de coisas colhidas no processo à vítima ou ao possuidor, é Restituição de Coisas Apreendidas.\"}, {\"tema_id\": 5517, \"pista\": \"Se o enunciado trata de providências reais que recaem sobre o patrimônio, é este tema; se trata de prisões que atingem a liberdade da pessoa, como flagrante, preventiva e temporária, é Prisões em Espécie.\"}, {\"tema_id\": 5584, \"pista\": \"Se o enunciado trata de sequestro, hipoteca legal e arresto como cautelares patrimoniais, é este tema; se trata do conceito, dos pressupostos e das espécies de prisão, é Teoria Geral das Prisões.\"}, {\"tema_id\": 5498, \"pista\": \"Se o enunciado trata da decretação de sequestro, hipoteca ou arresto, ainda que no curso da investigação, é este tema; se descreve atos investigativos do delegado e o indiciamento, é Inquérito Policial.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 125, \"artigo_final\": 130}]}, {\"tema_id\": 5491, \"termos_distintivos\": [\"questão prejudicial\", \"prejudicialidade\", \"prejudicial homogênea\", \"prejudicial heterogênea\", \"prejudicial obrigatória\", \"prejudicial facultativa\", \"questão preliminar\", \"juízo cível\", \"solução de mérito\", \"decisão de outro juízo\", \"suspensão do processo\"], \"nao_confundir_com\": [{\"tema_id\": 5497, \"pista\": \"Se o enunciado aponta decisão de mérito de outra esfera, civil, administrativa ou penal, de que depende o julgamento do crime, é este tema; se aponta exame da sanidade do acusado ou falsidade de documento, é Incidente de Falsidade e de Insanidade Mental.\"}, {\"tema_id\": 5466, \"pista\": \"Se o enunciado aponta questão cuja solução vincula o juízo penal, com suspensão do feito, é este tema; se aponta titularidade e condições de exercício da ação penal, é Ação Penal.\"}, {\"tema_id\": 5572, \"pista\": \"Se o enunciado aponta remessa da questão a outro juízo com suspensão do processo, é este tema; se aponta exame de preliminares dentro da estrutura e da sequência da sentença, é Sentença Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 116, \"artigo_final\": 118}]}, {\"tema_id\": 5495, \"termos_distintivos\": [\"restituição de coisas apreendidas\", \"coisas apreendidas\", \"bens apreendidos\", \"instrumento do crime\", \"produto do crime\", \"objeto do crime\", \"corpo de delito\", \"boa-fé do possuidor\", \"legítimo possuidor\", \"apreensão de objetos\"], \"nao_confundir_com\": [{\"tema_id\": 5496, \"pista\": \"Se o enunciado pede a devolução, à vítima ou ao possuidor, de coisa colhida no processo, é este tema; se pede constrição sobre bens do acusado ou do responsável civil para garantir reparação do dano, é Medidas Assecuratórias.\"}, {\"tema_id\": 5498, \"pista\": \"Se o enunciado trata da decisão judicial sobre a devolução e a destinação das coisas apreendidas, é este tema; se descreve a apreensão e a guarda de objetos pela autoridade policial na investigação, é Inquérito Policial.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 131, \"artigo_final\": 144}]}]}",
+      "custo_lista_usd": 0.27077,
+      "prompt_sha256": "485f83d7c6721614c03b6a9e5ab21c4381d089e917c690d7055a65fd7409f777",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5490,
+      "termos_distintivos": [
+        "questões e processos incidentes",
+        "oposição de exceção",
+        "excepto",
+        "questão prejudicial",
+        "incidente de insanidade mental",
+        "incidente de falsidade",
+        "medidas assecuratórias",
+        "sequestro de bens",
+        "hipoteca legal",
+        "arresto",
+        "restituição de coisas apreendidas",
+        "litispendência",
+        "autos apartados"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5466,
+          "pista": "Se o enunciado trata da oposição de exceção com procedimento próprio, do exame da sanidade do acusado, de constrições patrimoniais cautelares ou da destinação de coisas apreendidas, é este tema; se pergunta quem pode denunciar ou queixar-se e sob que condições a ação penal é proposta, é Ação Penal."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Se o enunciado pergunta pelo processamento da exceção, pelos efeitos de seu acolhimento ou por outros incidentes, é este tema; se apenas classifica o foro ou o juízo atrativo da causa em razão da matéria, do lugar ou da pessoa, é Competência."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "Se o enunciado trata da destinação judicial de coisas apreendidas ou de incidentes da fase processual, é este tema; se descreve atos investigativos da autoridade policial, como apreensão e guarda de objetos no inquérito, é Inquérito Policial."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Se o enunciado aplica a disciplina comum dos incidentes, como o exame de sanidade com efeitos gerais, é este tema; se situa a questão no rito dos crimes dolosos contra a vida, entre pronúncia e julgamento em plenário, é Procedimento do Tribunal do Júri."
+        },
+        {
+          "tema_id": 5590,
+          "pista": "Se o enunciado trata da arguição de falsidade de documento processada em autos apartados, é este tema; se cuida da produção, da admissibilidade e do valor das provas em geral, é Teoria Geral das Provas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 93,
+          "artigo_final": 154
+        }
+      ]
+    },
+    {
+      "tema_id": 5493,
+      "termos_distintivos": [
+        "exceção de incompetência",
+        "incompetência do juízo",
+        "ilegitimidade de parte",
+        "parte ilegítima",
+        "legitimidade das partes",
+        "excepto",
+        "remessa dos autos",
+        "incompetência absoluta",
+        "incompetência relativa",
+        "preliminar da resposta à acusação"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5480,
+          "pista": "Se o enunciado descreve a oposição da exceção de incompetência, seu processamento e a remessa dos autos ao juízo competente, é este tema; se apenas identifica o foro competente pela matéria, pelo território ou por prerrogativa, é Competência."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "Se o enunciado trata da arguição, por via de exceção, de que a parte não pode figurar na relação processual, é este tema; se pergunta quem tem legitimidade para propor a ação penal, é Ação Penal."
+        },
+        {
+          "tema_id": 5492,
+          "pista": "Se o enunciado aponta erro de jurisdição ou inadequação da parte, é este tema; se aponta vínculo pessoal do julgador com as partes, é Exceção de Suspeição, de Impedimento ou de Incompatibilidade."
+        },
+        {
+          "tema_id": 5494,
+          "pista": "Se o enunciado aponta foro inadequado ou parte que não pode figurar no polo, é este tema; se aponta identidade de ação pendente ou já julgada, é Exceção de Litispendência e de Coisa Julgada."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 95,
+          "artigo_final": 106
+        }
+      ]
+    },
+    {
+      "tema_id": 5494,
+      "termos_distintivos": [
+        "exceção de litispendência",
+        "exceção de coisa julgada",
+        "litispendência",
+        "coisa julgada",
+        "bis in idem",
+        "mesma imputação",
+        "ações idênticas",
+        "identidade de partes",
+        "julgamento anterior",
+        "trânsito em julgado",
+        "excepto",
+        "duplicidade de ação"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5466,
+          "pista": "Se o enunciado cuida da alegação de que a mesma imputação já corre em outro processo ou já foi decidida, é este tema; se cuida da titularidade e do exercício da ação penal, é Ação Penal."
+        },
+        {
+          "tema_id": 5492,
+          "pista": "Se o enunciado cuida de duplicidade ou identidade de ações, é este tema; se cuida da parcialidade ou do impedimento do julgador, é Exceção de Suspeição, de Impedimento ou de Incompatibilidade."
+        },
+        {
+          "tema_id": 5493,
+          "pista": "Se o enunciado invoca identidade de ação para obstar segunda persecução, é este tema; se invoca erro de foro ou inadequação da parte, é Exceção de Incompetência e de Ilegitimidade."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Se o enunciado usa a identidade de ações como fundamento da exceção, é este tema; se discute qual juízo prevalece por prevenção ou conexão entre juízos, é Competência."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 95,
+          "artigo_final": 106
+        }
+      ]
+    },
+    {
+      "tema_id": 5492,
+      "termos_distintivos": [
+        "exceção de suspeição",
+        "impedimento do juiz",
+        "incompatibilidade",
+        "dar-se por suspeito",
+        "amigo íntimo",
+        "inimigo capital",
+        "parcialidade",
+        "cônjuge ou parente do juiz",
+        "devedor ou credor",
+        "termo de responder",
+        "excepto"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5493,
+          "pista": "Se o enunciado destaca parentesco, amizade íntima, inimizade ou interesse do julgador, é este tema; se destaca erro de foro ou parte que não pode figurar no polo, é Exceção de Incompetência e de Ilegitimidade."
+        },
+        {
+          "tema_id": 5494,
+          "pista": "Se o enunciado destaca a falta de imparcialidade do julgador, é este tema; se destaca ação idêntica pendente ou julgada, é Exceção de Litispendência e de Coisa Julgada."
+        },
+        {
+          "tema_id": 5583,
+          "pista": "Se o enunciado descreve a oposição formal da exceção, com petição escrita e resposta do excepto, é este tema; se descreve poderes, deveres e responsabilidade do juiz como sujeito processual, é Sujeitos do Processo."
+        },
+        {
+          "tema_id": 5480,
+          "pista": "Se o enunciado questiona se determinado juiz pode atuar por vínculo pessoal com as partes, é este tema; se questiona qual juízo deve julgar a causa, é Competência."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 95,
+          "artigo_final": 106
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 252,
+          "artigo_final": 254
+        }
+      ]
+    },
+    {
+      "tema_id": 5497,
+      "termos_distintivos": [
+        "incidente de insanidade mental",
+        "integridade mental do acusado",
+        "sanidade mental do acusado",
+        "exame de insanidade",
+        "curador do acusado",
+        "suspensão do processo",
+        "incidente de falsidade",
+        "falsidade de documento",
+        "arguição de falsidade",
+        "autos apartados",
+        "perícia médica"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5491,
+          "pista": "Se o enunciado menciona dúvida sobre a integridade mental do acusado ou falsidade de documento que embasa a imputação, é este tema; se menciona questão de mérito estranha, civil, administrativa ou penal, de que depende o reconhecimento do crime, é Questões Prejudiciais e Preliminares."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Se o enunciado aplica a regra comum do incidente, com exame pericial e curador, é este tema; se situa a sanidade do acusado no rito dos crimes dolosos contra a vida, entre pronúncia e julgamento, é Procedimento do Tribunal do Júri."
+        },
+        {
+          "tema_id": 5543,
+          "pista": "Se o enunciado trata da arguição de falsidade processada em autos apartados como incidente próprio, é este tema; se trata das espécies de prova e do seu valor persuasivo, é Provas em Espécies."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 93,
+          "artigo_final": 94
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 145,
+          "artigo_final": 148
+        }
+      ]
+    },
+    {
+      "tema_id": 5496,
+      "termos_distintivos": [
+        "medidas assecuratórias",
+        "sequestro de bens",
+        "hipoteca legal",
+        "arresto",
+        "bens provenientes da infração",
+        "reparação do dano",
+        "indisponibilidade de bens",
+        "levantamento do sequestro",
+        "responsável civil",
+        "caução idônea",
+        "constrição patrimonial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5495,
+          "pista": "Se o enunciado trata de constrição sobre bens do acusado ou do responsável civil para garantir a reparação do dano, é este tema; se trata da devolução de coisas colhidas no processo à vítima ou ao possuidor, é Restituição de Coisas Apreendidas."
+        },
+        {
+          "tema_id": 5517,
+          "pista": "Se o enunciado trata de providências reais que recaem sobre o patrimônio, é este tema; se trata de prisões que atingem a liberdade da pessoa, como flagrante, preventiva e temporária, é Prisões em Espécie."
+        },
+        {
+          "tema_id": 5584,
+          "pista": "Se o enunciado trata de sequestro, hipoteca legal e arresto como cautelares patrimoniais, é este tema; se trata do conceito, dos pressupostos e das espécies de prisão, é Teoria Geral das Prisões."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "Se o enunciado trata da decretação de sequestro, hipoteca ou arresto, ainda que no curso da investigação, é este tema; se descreve atos investigativos do delegado e o indiciamento, é Inquérito Policial."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 125,
+          "artigo_final": 130
+        }
+      ]
+    },
+    {
+      "tema_id": 5491,
+      "termos_distintivos": [
+        "questão prejudicial",
+        "prejudicialidade",
+        "prejudicial homogênea",
+        "prejudicial heterogênea",
+        "prejudicial obrigatória",
+        "prejudicial facultativa",
+        "questão preliminar",
+        "juízo cível",
+        "solução de mérito",
+        "decisão de outro juízo",
+        "suspensão do processo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5497,
+          "pista": "Se o enunciado aponta decisão de mérito de outra esfera, civil, administrativa ou penal, de que depende o julgamento do crime, é este tema; se aponta exame da sanidade do acusado ou falsidade de documento, é Incidente de Falsidade e de Insanidade Mental."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "Se o enunciado aponta questão cuja solução vincula o juízo penal, com suspensão do feito, é este tema; se aponta titularidade e condições de exercício da ação penal, é Ação Penal."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "Se o enunciado aponta remessa da questão a outro juízo com suspensão do processo, é este tema; se aponta exame de preliminares dentro da estrutura e da sequência da sentença, é Sentença Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 116,
+          "artigo_final": 118
+        }
+      ]
+    },
+    {
+      "tema_id": 5495,
+      "termos_distintivos": [
+        "restituição de coisas apreendidas",
+        "coisas apreendidas",
+        "bens apreendidos",
+        "instrumento do crime",
+        "produto do crime",
+        "objeto do crime",
+        "corpo de delito",
+        "boa-fé do possuidor",
+        "legítimo possuidor",
+        "apreensão de objetos"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5496,
+          "pista": "Se o enunciado pede a devolução, à vítima ou ao possuidor, de coisa colhida no processo, é este tema; se pede constrição sobre bens do acusado ou do responsável civil para garantir reparação do dano, é Medidas Assecuratórias."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "Se o enunciado trata da decisão judicial sobre a devolução e a destinação das coisas apreendidas, é este tema; se descreve a apreensão e a guarda de objetos pela autoridade policial na investigação, é Inquérito Policial."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 131,
+          "artigo_final": 144
+        }
+      ]
+    }
+  ]
+}

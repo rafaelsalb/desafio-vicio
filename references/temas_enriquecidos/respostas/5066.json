@@ -1,0 +1,223 @@
+{
+  "tema_id": 5066,
+  "prompt_sha256": "792cdbaa4a1f673ea7145927af546e8774c4b48086c415da8e2db94015036b12",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aea0bf1ffe05sCS7S5mnYybK",
+      "inicio_utc": "2026-12-17T17:38:57+00:00",
+      "segundos": 92.5,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1692,
+        "output": 1927,
+        "reasoning": 9157,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5066, \"termos_distintivos\": [\"concurso de crimes\", \"concurso material\", \"concurso formal\", \"crime continuado\", \"cúmulo material\", \"cúmulo jurídico\", \"soma das penas\", \"unificação de penas\", \"condenações simultâneas\", \"pluridade de condutas\", \"crimes da mesma espécie\", \"desígnios autônomos\"], \"nao_confundir_com\": [{\"tema_id\": 5071, \"pista\": \"Se o enunciado descreve vários autores, cúmplices ou partícipes na prática de um mesmo crime (coautoria, participação, autoria mediata), indica Concurso de Pessoas; o Concurso de Crimes pressupõe pluralidade de fatos puníveis praticados por um mesmo agente.\"}, {\"tema_id\": 5199, \"pista\": \"Se a questão pede a fixação da pena-base, agravantes, atenuantes ou regime inicial para um crime único, sem qualquer pluralidade de infrações, indica Teoria da Pena; somar ou unificar penas de vários crimes é Concurso de Crimes.\"}, {\"tema_id\": 5185, \"pista\": \"Quando o enunciado pergunta qual pena ou qual soma de penas rege o prazo para o Estado executar a condenação por vários crimes, indica Prescrição (art. 119 do Código Penal); a forma de compor as penas em si pertence ao Concurso de Crimes.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 69, \"artigo_final\": 72}]}, {\"tema_id\": 5067, \"termos_distintivos\": [\"concurso material\", \"cúmulo material\", \"mais de uma ação ou omissão\", \"pluralidade de condutas\", \"condutas autônomas\", \"condutas praticadas em momentos distintos\", \"soma das penas\", \"condenações simultâneas\", \"dois ou mais crimes\", \"execução simultânea das penas\", \"crimes de espécies distintas\"], \"nao_confundir_com\": [{\"tema_id\": 5068, \"pista\": \"Se o agente pratica dois ou mais crimes com uma só ação ou omissão, indica Concurso Formal; o Concurso Material exige pluralidade de condutas autônomas (art. 69 do Código Penal).\"}, {\"tema_id\": 5069, \"pista\": \"Quando os vários crimes são da mesma espécie e praticados nas mesmas condições de tempo, lugar e maneira de execução, contra a mesma vítima, indica Crime Continuado; crimes isolados, sem essa homogeneidade, configuram Concurso Material.\"}, {\"tema_id\": 5199, \"pista\": \"Questão sobre dosimetria de um único crime (pena-base, circunstâncias legais, regime de cumprimento) indica Teoria da Pena; só há Concurso Material quando o enunciado revela pluralidade de crimes por condutas distintas.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 69, \"artigo_final\": 69}]}, {\"tema_id\": 5068, \"termos_distintivos\": [\"concurso formal\", \"uma só ação ou omissão\", \"conduta única\", \"dois ou mais crimes\", \"múltiplos resultados de uma conduta\", \"desígnios autônomos\", \"vítimas diversas\", \"concurso formal próprio\", \"concurso formal impróprio\", \"cúmulo jurídico\", \"exasperação da pena\", \"pena mais grave\"], \"nao_confundir_com\": [{\"tema_id\": 5067, \"pista\": \"Se o enunciado descreve atos praticados em momentos distintos, com mais de uma conduta, indica Concurso Material; o Concurso Formal é identificado pela prática de vários crimes com uma única ação (art. 70 do Código Penal).\"}, {\"tema_id\": 5069, \"pista\": \"A repetição de condutas idênticas ao longo do tempo, com continuidade delitiva, indica Crime Continuado; o Concurso Formal exige que os crimes decorram de uma só conduta.\"}, {\"tema_id\": 5071, \"pista\": \"Enunciado que destaca vários agentes, coautores ou partícipes de um mesmo crime indica Concurso de Pessoas; se o foco é um único agente cuja conduta única ofende mais de um bem jurídico, indica Concurso Formal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 70, \"artigo_final\": 70}]}, {\"tema_id\": 5069, \"termos_distintivos\": [\"crime continuado\", \"continuidade delitiva\", \"crimes da mesma espécie\", \"mesma vítima\", \"mesmas condições de tempo, lugar e maneira de execução\", \"unificação de penas\", \"pena do crime mais grave\", \"aumento da pena pela continuidade\", \"reiteração criminosa\", \"crimes subsequentes\", \"conexão temporal e espacial\"], \"nao_confundir_com\": [{\"tema_id\": 5067, \"pista\": \"Pluralidade de crimes de espécies diferentes, ou praticados contra vítimas distintas e sem homogeneidade, indica Concurso Material; a repetição de crimes idênticos, nas mesmas condições e contra a mesma vítima, indica Crime Continuado (art. 71 do Código Penal).\"}, {\"tema_id\": 5068, \"pista\": \"Se todos os crimes decorrem de uma única conduta, indica Concurso Formal; o Crime Continuado pressupõe várias condutas sucessivas e idênticas.\"}, {\"tema_id\": 5185, \"pista\": \"Quando a questão indaga sobre o prazo prescricional, o termo inicial da prescrição ou a soma de penas para fins de prescrever, indica Prescrição; a unificação da pena em razão da continuidade em si pertence ao Crime Continuado.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 71, \"artigo_final\": 71}]}, {\"tema_id\": 5070, \"termos_distintivos\": [\"pena de multa\", \"dias-multa\", \"multa fixa\", \"multa variável\", \"espécies diferentes de multa\", \"multa aplicada a todos os crimes\", \"aplicação simultânea das multas\", \"somatório das multas\", \"multas cumuladas\", \"sistema de multa\"], \"nao_confundir_com\": [{\"tema_id\": 5067, \"pista\": \"Se o enunciado discute apenas a estrutura do concurso (condutas distintas e cúmulo de penas privativas de liberdade), indica Concurso Material; quando o foco é o destino da multa havendo vários crimes, indica Pena de Multa no Concurso de Crimes (art. 72 do Código Penal).\"}, {\"tema_id\": 5068, \"pista\": \"Questão sobre conduta única gerando vários crimes e sobre qual pena privativa prevalece indica Concurso Formal; o enunciado de Pena de Multa no Concurso de Crimes trata apenas da multa devida no conjunto de crimes.\"}, {\"tema_id\": 5069, \"pista\": \"Enunciado sobre a unificação da pena privativa em razão da continuidade delitiva indica Crime Continuado; se a dúvida é sobre a multa devida no conjunto de crimes, indica Pena de Multa no Concurso de Crimes.\"}, {\"tema_id\": 5199, \"pista\": \"Se a questão versa sobre a multa de crime único (fixação do número e do valor do dia-multa, capacidade econômica do réu), indica Teoria da Pena; a aplicação da multa a todos os crimes em concurso indica Pena de Multa no Concurso de Crimes.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 72, \"artigo_final\": 72}]}]}",
+      "custo_lista_usd": 0.05125,
+      "prompt_sha256": "792cdbaa4a1f673ea7145927af546e8774c4b48086c415da8e2db94015036b12",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5066,
+      "termos_distintivos": [
+        "concurso de crimes",
+        "concurso material",
+        "concurso formal",
+        "crime continuado",
+        "cúmulo material",
+        "cúmulo jurídico",
+        "soma das penas",
+        "unificação de penas",
+        "condenações simultâneas",
+        "pluridade de condutas",
+        "crimes da mesma espécie",
+        "desígnios autônomos"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5071,
+          "pista": "Se o enunciado descreve vários autores, cúmplices ou partícipes na prática de um mesmo crime (coautoria, participação, autoria mediata), indica Concurso de Pessoas; o Concurso de Crimes pressupõe pluralidade de fatos puníveis praticados por um mesmo agente."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Se a questão pede a fixação da pena-base, agravantes, atenuantes ou regime inicial para um crime único, sem qualquer pluralidade de infrações, indica Teoria da Pena; somar ou unificar penas de vários crimes é Concurso de Crimes."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "Quando o enunciado pergunta qual pena ou qual soma de penas rege o prazo para o Estado executar a condenação por vários crimes, indica Prescrição (art. 119 do Código Penal); a forma de compor as penas em si pertence ao Concurso de Crimes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 69,
+          "artigo_final": 72
+        }
+      ]
+    },
+    {
+      "tema_id": 5067,
+      "termos_distintivos": [
+        "concurso material",
+        "cúmulo material",
+        "mais de uma ação ou omissão",
+        "pluralidade de condutas",
+        "condutas autônomas",
+        "condutas praticadas em momentos distintos",
+        "soma das penas",
+        "condenações simultâneas",
+        "dois ou mais crimes",
+        "execução simultânea das penas",
+        "crimes de espécies distintas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5068,
+          "pista": "Se o agente pratica dois ou mais crimes com uma só ação ou omissão, indica Concurso Formal; o Concurso Material exige pluralidade de condutas autônomas (art. 69 do Código Penal)."
+        },
+        {
+          "tema_id": 5069,
+          "pista": "Quando os vários crimes são da mesma espécie e praticados nas mesmas condições de tempo, lugar e maneira de execução, contra a mesma vítima, indica Crime Continuado; crimes isolados, sem essa homogeneidade, configuram Concurso Material."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Questão sobre dosimetria de um único crime (pena-base, circunstâncias legais, regime de cumprimento) indica Teoria da Pena; só há Concurso Material quando o enunciado revela pluralidade de crimes por condutas distintas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 69,
+          "artigo_final": 69
+        }
+      ]
+    },
+    {
+      "tema_id": 5068,
+      "termos_distintivos": [
+        "concurso formal",
+        "uma só ação ou omissão",
+        "conduta única",
+        "dois ou mais crimes",
+        "múltiplos resultados de uma conduta",
+        "desígnios autônomos",
+        "vítimas diversas",
+        "concurso formal próprio",
+        "concurso formal impróprio",
+        "cúmulo jurídico",
+        "exasperação da pena",
+        "pena mais grave"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5067,
+          "pista": "Se o enunciado descreve atos praticados em momentos distintos, com mais de uma conduta, indica Concurso Material; o Concurso Formal é identificado pela prática de vários crimes com uma única ação (art. 70 do Código Penal)."
+        },
+        {
+          "tema_id": 5069,
+          "pista": "A repetição de condutas idênticas ao longo do tempo, com continuidade delitiva, indica Crime Continuado; o Concurso Formal exige que os crimes decorram de uma só conduta."
+        },
+        {
+          "tema_id": 5071,
+          "pista": "Enunciado que destaca vários agentes, coautores ou partícipes de um mesmo crime indica Concurso de Pessoas; se o foco é um único agente cuja conduta única ofende mais de um bem jurídico, indica Concurso Formal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 70,
+          "artigo_final": 70
+        }
+      ]
+    },
+    {
+      "tema_id": 5069,
+      "termos_distintivos": [
+        "crime continuado",
+        "continuidade delitiva",
+        "crimes da mesma espécie",
+        "mesma vítima",
+        "mesmas condições de tempo, lugar e maneira de execução",
+        "unificação de penas",
+        "pena do crime mais grave",
+        "aumento da pena pela continuidade",
+        "reiteração criminosa",
+        "crimes subsequentes",
+        "conexão temporal e espacial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5067,
+          "pista": "Pluralidade de crimes de espécies diferentes, ou praticados contra vítimas distintas e sem homogeneidade, indica Concurso Material; a repetição de crimes idênticos, nas mesmas condições e contra a mesma vítima, indica Crime Continuado (art. 71 do Código Penal)."
+        },
+        {
+          "tema_id": 5068,
+          "pista": "Se todos os crimes decorrem de uma única conduta, indica Concurso Formal; o Crime Continuado pressupõe várias condutas sucessivas e idênticas."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "Quando a questão indaga sobre o prazo prescricional, o termo inicial da prescrição ou a soma de penas para fins de prescrever, indica Prescrição; a unificação da pena em razão da continuidade em si pertence ao Crime Continuado."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 71,
+          "artigo_final": 71
+        }
+      ]
+    },
+    {
+      "tema_id": 5070,
+      "termos_distintivos": [
+        "pena de multa",
+        "dias-multa",
+        "multa fixa",
+        "multa variável",
+        "espécies diferentes de multa",
+        "multa aplicada a todos os crimes",
+        "aplicação simultânea das multas",
+        "somatório das multas",
+        "multas cumuladas",
+        "sistema de multa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5067,
+          "pista": "Se o enunciado discute apenas a estrutura do concurso (condutas distintas e cúmulo de penas privativas de liberdade), indica Concurso Material; quando o foco é o destino da multa havendo vários crimes, indica Pena de Multa no Concurso de Crimes (art. 72 do Código Penal)."
+        },
+        {
+          "tema_id": 5068,
+          "pista": "Questão sobre conduta única gerando vários crimes e sobre qual pena privativa prevalece indica Concurso Formal; o enunciado de Pena de Multa no Concurso de Crimes trata apenas da multa devida no conjunto de crimes."
+        },
+        {
+          "tema_id": 5069,
+          "pista": "Enunciado sobre a unificação da pena privativa em razão da continuidade delitiva indica Crime Continuado; se a dúvida é sobre a multa devida no conjunto de crimes, indica Pena de Multa no Concurso de Crimes."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Se a questão versa sobre a multa de crime único (fixação do número e do valor do dia-multa, capacidade econômica do réu), indica Teoria da Pena; a aplicação da multa a todos os crimes em concurso indica Pena de Multa no Concurso de Crimes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 72,
+          "artigo_final": 72
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "tema_id": 5590,
+  "prompt_sha256": "5e6ec831eeb5fcceba3f1228f36d569cf234ff4cacd420fc9a792e9f85f77172",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac46701ffeeikkimH2dzm97K",
+      "inicio_utc": "2026-12-17T18:20:05+00:00",
+      "segundos": 207.9,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1419,
+        "output": 2924,
+        "reasoning": 24002,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5590, \"termos_distintivos\": [\"teoria geral da prova\", \"meios de prova\", \"objeto da prova\", \"classificação das provas\", \"admissibilidade da prova\", \"prova direta\", \"prova indireta\", \"prova indiciária\", \"prova preconstituída\", \"cadeia de custódia\", \"ônus da prova\", \"prova emprestada\", \"prova ilícita\", \"sistemas de valoração da prova\", \"contraditório judicial\"], \"nao_confundir_com\": [{\"tema_id\": 6735, \"pista\": \"Enunciado que pergunta por um meio de prova determinado (perícia, interrogatório, testemunha, acareação, reconhecimento de pessoas, documento) cai em Provas em Espécie; se a pergunta é sobre a prova em abstrato, regida pelo art. 155 do CPP, indica a Teoria Geral das Provas.\"}, {\"tema_id\": 5543, \"pista\": \"Quando o enunciado descreve a produção de uma prova específica em juízo ou na investigação, é provas em espécie; conceitos transversais como meio de prova, admissibilidade e valoração indicam a Teoria Geral das Provas.\"}, {\"tema_id\": 5509, \"pista\": \"Questão sobre vícios processuais genéricos e seus regimes de invalidade é Nulidades; quando o foco é a admissibilidade, o desentranhamento ou a valoração da prova, o tema é a Teoria Geral das Provas.\"}, {\"tema_id\": 5580, \"pista\": \"Princípios e sistemas do processo penal como um todo (sistema acusatório, juiz natural, devido processo legal) pertencem a Sistemas e Princípios Processuais Penais; quando as regras rege a atividade probatória, o enunciado cai na Teoria Geral das Provas.\"}, {\"tema_id\": 5583, \"pista\": \"Se a pergunta identifica as partes e seus poderes em geral (juiz, Ministério Público, defensor, querelante), é Sujeitos do Processo; quando essas figuras aparecem para discutir a produção e o destino da prova, indica a Teoria Geral das Provas.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 155, \"artigo_final\": 157}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5591, \"termos_distintivos\": [\"ônus da prova\", \"encargo probatório\", \"finalidade da prova\", \"sujeitos da prova\", \"sujeito ativo da prova\", \"sujeito passivo da prova\", \"objeto da prova\", \"prova da alegação\", \"quem a fizer\", \"in dubio pro reo\", \"materialidade\", \"autoria\"], \"nao_confundir_com\": [{\"tema_id\": 5583, \"pista\": \"Enunciado que lista partes e sujeitos processuais e suas atribuições em geral cai em Sujeitos do Processo; se o foco é quem colhe e oferece a prova e a quem incumbe demonstrar o fato, na linha do art. 156 do CPP, indica este tema.\"}, {\"tema_id\": 5592, \"pista\": \"Pergunta sobre a finalidade da prova e sobre o encargo de provar indica este tema; se o enunciado pergunta como o julgador aprecia e valora a prova já produzida, é Sistemas de Avaliação da Prova.\"}, {\"tema_id\": 5595, \"pista\": \"Se o enunciado trata da distribuição do encargo entre acusação e defesa e da absolvição pela dúvida, é este tema; se traz fundamentos valorativos da prova em geral (verdade real, contraditório, não autoincriminação), é Princípios Relativos à Prova Penal.\"}, {\"tema_id\": 5580, \"pista\": \"Presunção de inocência e contraditório como princípios estruturantes do processo indicam Sistemas e Princípios Processuais Penais; invocados para definir a quem cabe provar a imputação, indicam este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 156, \"artigo_final\": 156}]}, {\"tema_id\": 5595, \"termos_distintivos\": [\"verdade real\", \"verdade formal\", \"verdade processual\", \"presunção de inocência\", \"presunção de não culpabilidade\", \"nemo tenetur se ipsum accusare\", \"não autoincriminação\", \"contraditório\", \"ampla defesa\", \"favor rei\", \"imediação\", \"direito à prova\"], \"nao_confundir_com\": [{\"tema_id\": 5580, \"pista\": \"Enunciado sobre princípios e sistemas do processo penal em geral (sistema acusatório, juiz natural, devido processo legal) cai em Sistemas e Princípios Processuais Penais; princípios voltados à atividade probatória, como a busca da verdade real e o nemo tenetur se ipsum accusare, indicam este tema.\"}, {\"tema_id\": 5594, \"pista\": \"Se a pergunta é qual princípio rege a admissibilidade e a valoração da prova, é este tema; se o enunciado pergunta pelo regime da prova obtida por meio ilícito, com desentranhamento e prova derivada, é Prova Ilegal e Prova Ilícita.\"}, {\"tema_id\": 5592, \"pista\": \"Descrição de sistemas de valoração (prova tasada, íntima convicção, persuasão racional) indica Sistemas de Avaliação da Prova; se o enunciado pergunta pelos fundamentos da prova penal, é deste tema.\"}, {\"tema_id\": 5591, \"pista\": \"Se o enunciado pergunta a quem incumbe provar o fato, é ônus da prova; se pergunta pelos princípios que informam a prova, é deste tema.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 155, \"artigo_final\": 155}]}, {\"tema_id\": 5593, \"termos_distintivos\": [\"prova emprestada\", \"prova trasladada\", \"translado\", \"processo de origem\", \"produzida em outro processo\", \"declarações emprestadas\", \"depoimento emprestado\", \"testemunha emprestada\", \"anuência das partes\", \"forma documental\", \"aproveitamento probatório\"], \"nao_confundir_com\": [{\"tema_id\": 5487, \"pista\": \"Prova colhida por carta precatória ou rogatória dentro do mesmo processo é comunicação de atos processuais; prova emprestada pressupõe produção em processo distinto e traslado ao processo atual.\"}, {\"tema_id\": 5498, \"pista\": \"Se o enunciado trata da estrutura, dos prazos e dos atos da investigação em si, é Inquérito Policial; se discute o aproveitamento, no processo, de declarações ou documentos colhidos no inquérito ou em outro procedimento, é Prova Emprestada.\"}, {\"tema_id\": 6735, \"pista\": \"Pergunta sobre a produção de um meio de prova no próprio processo (perícia, depoimento, documento) é de Provas em Espécie; o traslado de prova de um processo para outro é Prova Emprestada.\"}], \"artigos\": []}, {\"tema_id\": 5594, \"termos_distintivos\": [\"prova ilícita\", \"prova ilegítima\", \"prova ilegal\", \"meios ilícitos\", \"desentranhamento\", \"frutos da árvore envenenada\", \"prova derivada\", \"fonte independente\", \"descoberta inevitável\", \"inadmissibilidade da prova\", \"confissão mediante tortura\", \"contaminação\", \"ilícito por ilícito\"], \"nao_confundir_com\": [{\"tema_id\": 5509, \"pista\": \"Desentranhamento e vedação de uso da prova ilícita, no art. 157 do CPP, pertencem a este tema; se o enunciado pergunta por vícios formais dos atos processuais e seus regimes de invalidade, é Nulidades.\"}, {\"tema_id\": 6735, \"pista\": \"Se o enunciado descreve o procedimento de um meio de prova (perícia, interrogatório, interceptação telefônica) no processo, é Provas em Espécie; se pergunta pela ilicitude da prova e por suas consequências, como derivação e desentranhamento, é deste tema.\"}, {\"tema_id\": 5593, \"pista\": \"Prova produzida em processo diverso e trasladada ao atual é Prova Emprestada; prova obtida com violação de direito material ou de norma processual é ilícita ou ilegítima, matéria deste tema.\"}, {\"tema_id\": 5595, \"pista\": \"Pergunta pelo princípio que funda a vedação probatória indica Princípios Relativos à Prova; pergunta pela classificação e pelos efeitos da prova vedada (ilícita, ilegítima, derivada) indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 157, \"artigo_final\": 157}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"lei:9455:1997\", \"artigo_inicial\": 1, \"artigo_final\": 1}]}, {\"tema_id\": 5592, \"termos_distintivos\": [\"sistema da prova legal\", \"prova tasada\", \"verdade sabida\", \"íntima convicção\", \"livre convencimento\", \"livre convencimento motivado\", \"persuasão racional\", \"livre apreciação da prova\", \"valoração da prova\", \"eficácia probatória\", \"certeza moral\", \"rainha das provas\", \"hierarquia de provas\"], \"nao_confundir_com\": [{\"tema_id\": 5591, \"pista\": \"Quem deve provar e para que serve a prova é questão de ônus e finalidade; o padrão de convencimento do julgador diante da prova colhida (tasado, íntima convicção, persuasão racional) é deste tema.\"}, {\"tema_id\": 5595, \"pista\": \"Enunciado sobre fundamentos gerais da prova penal (verdade real, favor rei, nemo tenetur se ipsum accusare) aponta para Princípios Relativos à Prova; se descreve o modo de valoração da prova, aponta para este tema.\"}, {\"tema_id\": 5524, \"pista\": \"A íntima convicção dos jurados como padrão de valoração é deste tema; atos e prazos do rito do júri, como pronúncia, quesitação e desclassificação, pertencem ao Procedimento do Tribunal do Júri.\"}, {\"tema_id\": 5572, \"pista\": \"Requisitos da sentença (relatório, fundamentação, dispositivo) são de Sentença Penal; a pergunta pelo grau de convencimento probatório exigido do julgador é de Sistemas de Avaliação da Prova.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 155, \"artigo_final\": 155}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 93, \"artigo_final\": 93}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}]}",
+      "custo_lista_usd": 0.12058,
+      "prompt_sha256": "5e6ec831eeb5fcceba3f1228f36d569cf234ff4cacd420fc9a792e9f85f77172",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5590,
+      "termos_distintivos": [
+        "teoria geral da prova",
+        "meios de prova",
+        "objeto da prova",
+        "classificação das provas",
+        "admissibilidade da prova",
+        "prova direta",
+        "prova indireta",
+        "prova indiciária",
+        "prova preconstituída",
+        "cadeia de custódia",
+        "ônus da prova",
+        "prova emprestada",
+        "prova ilícita",
+        "sistemas de valoração da prova",
+        "contraditório judicial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6735,
+          "pista": "Enunciado que pergunta por um meio de prova determinado (perícia, interrogatório, testemunha, acareação, reconhecimento de pessoas, documento) cai em Provas em Espécie; se a pergunta é sobre a prova em abstrato, regida pelo art. 155 do CPP, indica a Teoria Geral das Provas."
+        },
+        {
+          "tema_id": 5543,
+          "pista": "Quando o enunciado descreve a produção de uma prova específica em juízo ou na investigação, é provas em espécie; conceitos transversais como meio de prova, admissibilidade e valoração indicam a Teoria Geral das Provas."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Questão sobre vícios processuais genéricos e seus regimes de invalidade é Nulidades; quando o foco é a admissibilidade, o desentranhamento ou a valoração da prova, o tema é a Teoria Geral das Provas."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Princípios e sistemas do processo penal como um todo (sistema acusatório, juiz natural, devido processo legal) pertencem a Sistemas e Princípios Processuais Penais; quando as regras rege a atividade probatória, o enunciado cai na Teoria Geral das Provas."
+        },
+        {
+          "tema_id": 5583,
+          "pista": "Se a pergunta identifica as partes e seus poderes em geral (juiz, Ministério Público, defensor, querelante), é Sujeitos do Processo; quando essas figuras aparecem para discutir a produção e o destino da prova, indica a Teoria Geral das Provas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 155,
+          "artigo_final": 157
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5591,
+      "termos_distintivos": [
+        "ônus da prova",
+        "encargo probatório",
+        "finalidade da prova",
+        "sujeitos da prova",
+        "sujeito ativo da prova",
+        "sujeito passivo da prova",
+        "objeto da prova",
+        "prova da alegação",
+        "quem a fizer",
+        "in dubio pro reo",
+        "materialidade",
+        "autoria"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5583,
+          "pista": "Enunciado que lista partes e sujeitos processuais e suas atribuições em geral cai em Sujeitos do Processo; se o foco é quem colhe e oferece a prova e a quem incumbe demonstrar o fato, na linha do art. 156 do CPP, indica este tema."
+        },
+        {
+          "tema_id": 5592,
+          "pista": "Pergunta sobre a finalidade da prova e sobre o encargo de provar indica este tema; se o enunciado pergunta como o julgador aprecia e valora a prova já produzida, é Sistemas de Avaliação da Prova."
+        },
+        {
+          "tema_id": 5595,
+          "pista": "Se o enunciado trata da distribuição do encargo entre acusação e defesa e da absolvição pela dúvida, é este tema; se traz fundamentos valorativos da prova em geral (verdade real, contraditório, não autoincriminação), é Princípios Relativos à Prova Penal."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Presunção de inocência e contraditório como princípios estruturantes do processo indicam Sistemas e Princípios Processuais Penais; invocados para definir a quem cabe provar a imputação, indicam este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 156,
+          "artigo_final": 156
+        }
+      ]
+    },
+    {
+      "tema_id": 5595,
+      "termos_distintivos": [
+        "verdade real",
+        "verdade formal",
+        "verdade processual",
+        "presunção de inocência",
+        "presunção de não culpabilidade",
+        "nemo tenetur se ipsum accusare",
+        "não autoincriminação",
+        "contraditório",
+        "ampla defesa",
+        "favor rei",
+        "imediação",
+        "direito à prova"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5580,
+          "pista": "Enunciado sobre princípios e sistemas do processo penal em geral (sistema acusatório, juiz natural, devido processo legal) cai em Sistemas e Princípios Processuais Penais; princípios voltados à atividade probatória, como a busca da verdade real e o nemo tenetur se ipsum accusare, indicam este tema."
+        },
+        {
+          "tema_id": 5594,
+          "pista": "Se a pergunta é qual princípio rege a admissibilidade e a valoração da prova, é este tema; se o enunciado pergunta pelo regime da prova obtida por meio ilícito, com desentranhamento e prova derivada, é Prova Ilegal e Prova Ilícita."
+        },
+        {
+          "tema_id": 5592,
+          "pista": "Descrição de sistemas de valoração (prova tasada, íntima convicção, persuasão racional) indica Sistemas de Avaliação da Prova; se o enunciado pergunta pelos fundamentos da prova penal, é deste tema."
+        },
+        {
+          "tema_id": 5591,
+          "pista": "Se o enunciado pergunta a quem incumbe provar o fato, é ônus da prova; se pergunta pelos princípios que informam a prova, é deste tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 155,
+          "artigo_final": 155
+        }
+      ]
+    },
+    {
+      "tema_id": 5593,
+      "termos_distintivos": [
+        "prova emprestada",
+        "prova trasladada",
+        "translado",
+        "processo de origem",
+        "produzida em outro processo",
+        "declarações emprestadas",
+        "depoimento emprestado",
+        "testemunha emprestada",
+        "anuência das partes",
+        "forma documental",
+        "aproveitamento probatório"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5487,
+          "pista": "Prova colhida por carta precatória ou rogatória dentro do mesmo processo é comunicação de atos processuais; prova emprestada pressupõe produção em processo distinto e traslado ao processo atual."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "Se o enunciado trata da estrutura, dos prazos e dos atos da investigação em si, é Inquérito Policial; se discute o aproveitamento, no processo, de declarações ou documentos colhidos no inquérito ou em outro procedimento, é Prova Emprestada."
+        },
+        {
+          "tema_id": 6735,
+          "pista": "Pergunta sobre a produção de um meio de prova no próprio processo (perícia, depoimento, documento) é de Provas em Espécie; o traslado de prova de um processo para outro é Prova Emprestada."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 5594,
+      "termos_distintivos": [
+        "prova ilícita",
+        "prova ilegítima",
+        "prova ilegal",
+        "meios ilícitos",
+        "desentranhamento",
+        "frutos da árvore envenenada",
+        "prova derivada",
+        "fonte independente",
+        "descoberta inevitável",
+        "inadmissibilidade da prova",
+        "confissão mediante tortura",
+        "contaminação",
+        "ilícito por ilícito"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5509,
+          "pista": "Desentranhamento e vedação de uso da prova ilícita, no art. 157 do CPP, pertencem a este tema; se o enunciado pergunta por vícios formais dos atos processuais e seus regimes de invalidade, é Nulidades."
+        },
+        {
+          "tema_id": 6735,
+          "pista": "Se o enunciado descreve o procedimento de um meio de prova (perícia, interrogatório, interceptação telefônica) no processo, é Provas em Espécie; se pergunta pela ilicitude da prova e por suas consequências, como derivação e desentranhamento, é deste tema."
+        },
+        {
+          "tema_id": 5593,
+          "pista": "Prova produzida em processo diverso e trasladada ao atual é Prova Emprestada; prova obtida com violação de direito material ou de norma processual é ilícita ou ilegítima, matéria deste tema."
+        },
+        {
+          "tema_id": 5595,
+          "pista": "Pergunta pelo princípio que funda a vedação probatória indica Princípios Relativos à Prova; pergunta pela classificação e pelos efeitos da prova vedada (ilícita, ilegítima, derivada) indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 157,
+          "artigo_final": 157
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "lei:9455:1997",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        }
+      ]
+    },
+    {
+      "tema_id": 5592,
+      "termos_distintivos": [
+        "sistema da prova legal",
+        "prova tasada",
+        "verdade sabida",
+        "íntima convicção",
+        "livre convencimento",
+        "livre convencimento motivado",
+        "persuasão racional",
+        "livre apreciação da prova",
+        "valoração da prova",
+        "eficácia probatória",
+        "certeza moral",
+        "rainha das provas",
+        "hierarquia de provas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5591,
+          "pista": "Quem deve provar e para que serve a prova é questão de ônus e finalidade; o padrão de convencimento do julgador diante da prova colhida (tasado, íntima convicção, persuasão racional) é deste tema."
+        },
+        {
+          "tema_id": 5595,
+          "pista": "Enunciado sobre fundamentos gerais da prova penal (verdade real, favor rei, nemo tenetur se ipsum accusare) aponta para Princípios Relativos à Prova; se descreve o modo de valoração da prova, aponta para este tema."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "A íntima convicção dos jurados como padrão de valoração é deste tema; atos e prazos do rito do júri, como pronúncia, quesitação e desclassificação, pertencem ao Procedimento do Tribunal do Júri."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "Requisitos da sentença (relatório, fundamentação, dispositivo) são de Sentença Penal; a pergunta pelo grau de convencimento probatório exigido do julgador é de Sistemas de Avaliação da Prova."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 155,
+          "artigo_final": 155
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 93,
+          "artigo_final": 93
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    }
+  ]
+}

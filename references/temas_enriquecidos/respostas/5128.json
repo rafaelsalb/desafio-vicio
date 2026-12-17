@@ -1,0 +1,289 @@
+{
+  "tema_id": 5128,
+  "prompt_sha256": "cc401efbfa194e63002bd877f579d3ce437c2715bc597dd47562f267d8555165",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae6ad4bffeD4zrxG2RKbFhDa",
+      "inicio_utc": "2026-12-17T17:42:38+00:00",
+      "segundos": 370.8,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1771,
+        "output": 3106,
+        "reasoning": 43610,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5128, \"termos_distintivos\": [\"constrangimento ilegal\", \"ameaça\", \"mal injusto e grave\", \"perseguição\", \"stalking\", \"cárcere privado\", \"sequestro\", \"tráfico de pessoas\", \"redução a condição análoga à de escravo\", \"violação de domicílio\", \"devassar\", \"segredo profissional\", \"violência psicológica contra a mulher\", \"intimidação sistemática\"], \"nao_confundir_com\": [{\"tema_id\": 5157, \"pista\": \"O sequestro praticado com o fim de obter resgate ou vantagem indevida é extorsão mediante sequestro (art. 159 do CP), crime contra o patrimônio; a privação de liberdade sem essa finalidade de extorquir, como no cárcere privado do art. 148, é crime contra a liberdade pessoal.\"}, {\"tema_id\": 5102, \"pista\": \"Constranger alguém, mediante violência ou grave ameaça, a conjunção carnal ou a praticar outro ato libidinoso é estupro, dos crimes contra a dignidade sexual; quando a conduta apenas cerceia a locomoção ou a autodeterminação da vítima, sem fim sexual, é crime contra a liberdade pessoal.\"}, {\"tema_id\": 5134, \"pista\": \"Submeter pessoa a trabalhos forçados, a dias exaustivos ou a condições degradantes é redução à condição análoga à de escravo (art. 149 do CP), que tutela a dignidade individual; constranger trabalhadores em greve ou atacar a liberdade de associação e de organização do trabalho pertence aos crimes contra a organização do trabalho.\"}, {\"tema_id\": 6724, \"pista\": \"Questões sobre medidas protetivas, conceitos de violência ou procedimento da Lei 11.340/2006 pertencem à Lei Maria da Penha; a tipificação de ameaça, perseguição ou violência psicológica no Código Penal pertence aos crimes contra a liberdade pessoal.\"}, {\"tema_id\": 5077, \"pista\": \"Ofensa à integridade física ou à saúde, com dano corporal verificável, é lesão corporal; dano emocional ou psicológico sem lesão física, típico da violência psicológica contra a mulher, é crime contra a liberdade pessoal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 146, \"artigo_final\": 154}]}, {\"tema_id\": 5130, \"termos_distintivos\": [\"ameaça\", \"mal injusto e grave\", \"palavra, gesto ou escrito\", \"perseguição\", \"stalking\", \"perseguir reiteradamente\", \"vigilância\", \"atos de hostilidade\", \"câmeras ou aparelhos de escuta\", \"integridade psíquica\", \"queixa-crime\", \"representação\"], \"nao_confundir_com\": [{\"tema_id\": 5129, \"pista\": \"Promessa de mal injusto e grave, por palavra, gesto ou escrito, indica ameaça, e a vigilância ou aproximação reiteradas que violam a intimidade indicam perseguição; a intimidação reiterada com o propósito de causar sofrimento, angústia ou humilhação, típica do bullying, não exige promessa de mal futuro determinado.\"}, {\"tema_id\": 5131, \"pista\": \"Ameaça e perseguição podem ter vítima de qualquer sexo e independem de vínculo doméstico; se o enunciado exige vítima mulher, contexto de violência doméstica e familiar e dano emocional, indica violência psicológica contra a mulher (art. 147-B do CP).\"}, {\"tema_id\": 5133, \"pista\": \"Condutas reiteradas contra vítima determinada, como vigilância, hostilidade e instalação de câmeras para persegui-la, indicam perseguição (art. 147-A do CP); quando a conduta central é invadir dispositivo informático, devassar correspondência ou revelar segredo, o enunciado pertence ao tema da inviolabilidade do domicílio, da correspondência e dos segredos.\"}, {\"tema_id\": 6724, \"pista\": \"Se a questão pergunta por elementos, consumação ou forma de proceder da ameaça ou da perseguição no Código Penal, é este tema; se pede medidas protetivas, conceitos de violência ou o regime da Lei 11.340/2006, é Lei Maria da Penha.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 147, \"artigo_final\": 147}]}, {\"tema_id\": 5133, \"termos_distintivos\": [\"violação de domicílio\", \"casa alheia\", \"entrar ou permanecer\", \"contra a vontade expressa ou tácita\", \"devassar\", \"correspondência\", \"sonegação de correspondência\", \"conteúdo de carta particular\", \"divulgação de segredo\", \"segredo profissional\", \"invasão de dispositivo informático\", \"violação de mecanismo de segurança\", \"dados de caráter íntimo\", \"vírus de computador\"], \"nao_confundir_com\": [{\"tema_id\": 6716, \"pista\": \"Se o autor é autoridade que invade domicílio ou devassa dados no exercício da função, o enunciado tende ao abuso de autoridade; a violação de domicílio e a devassa de correspondência por qualquer pessoa são tipos comuns do Código Penal, deste tema.\"}, {\"tema_id\": 5130, \"pista\": \"A instalação de câmeras ou aparelhos de escuta como meio de perseguir reiteradamente a vítima indica perseguição (art. 147-A do CP); quando a conduta central é invadir dispositivo informático, devassar correspondência ou revelar segredo para obter dados, é deste tema (arts. 151 e 154-A do CP).\"}, {\"tema_id\": 5120, \"pista\": \"Atribuir a alguém fato ofensivo à sua reputação indica difamação, crime contra a honra; divulgar, sem justa causa, conteúdo de carta ou escrito particular sigiloso, sem imputar fato à vítima, é divulgação de segredo, que tutela a intimidade.\"}, {\"tema_id\": 5131, \"pista\": \"Vigilância e perturbação que causam dano emocional a mulher em contexto de violência doméstica e familiar indicam violência psicológica; a invasão de dispositivo, a violação de domicílio e a devassa de correspondência independem de gênero e de vínculo doméstico.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 150, \"artigo_final\": 154}]}, {\"tema_id\": 5129, \"termos_distintivos\": [\"intimidação sistemática\", \"bullying\", \"cyberbullying\", \"intimidar\", \"reiteradamente\", \"sofrimento\", \"angústia\", \"humilhação\", \"ambiente escolar\", \"internet\", \"rede social\"], \"nao_confundir_com\": [{\"tema_id\": 5130, \"pista\": \"Se a conduta é prometer causar mal injusto e grave, é ameaça, e se é perseguir a vítima com vigilância e hostilidade reiteradas, é perseguição (Lei 14.132/2021); se é intimidar reiteradamente para causar sofrimento ou angústia, muitas vezes pela internet, é bullying, tipificado pela Lei 15.161/2025.\"}, {\"tema_id\": 5131, \"pista\": \"Se a vítima é mulher e a intimidação ocorre em contexto de violência doméstica e familiar causando dano emocional, é violência psicológica contra a mulher; o bullying independe do sexo da vítima e de relação doméstica.\"}, {\"tema_id\": 5120, \"pista\": \"Imputar a alguém fato ofensivo à reputação ou atribuir-lhe qualidade negativa indica difamação ou injúria; a intimidação sistemática pune a repetição de atos intimidatórios para causar sofrimento, angústia ou humilhação, independentemente de imputação de fatos.\"}, {\"tema_id\": 6724, \"pista\": \"Questões sobre medidas protetivas, conceitos de violência ou procedimento da Lei 11.340/2006 indicam Maria da Penha; o bullying e o cyberbullying são tipos penais autônomos do Código Penal, aplicáveis a vítimas de qualquer sexo e em qualquer contexto.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 147, \"artigo_final\": 147}]}, {\"tema_id\": 5132, \"termos_distintivos\": [\"cárcere privado\", \"privação de liberdade\", \"sequestro\", \"tráfico de pessoas\", \"subjugar\", \"abrigar ou acolher\", \"servidão por dívida\", \"remoção de órgãos\", \"redução a condição análoga à de escravo\", \"trabalhos forçados\", \"dias exaustivos\", \"condições degradantes\", \"exploração sexual\", \"locomoção\"], \"nao_confundir_com\": [{\"tema_id\": 5157, \"pista\": \"Sequestro praticado com o fim de obter resgate ou vantagem indevida é extorsão mediante sequestro (art. 159 do CP), crime contra o patrimônio; a privação de liberdade mediante violência, fraude ou outro meio, sem finalidade de extorquir, é cárcere privado (art. 148 do CP).\"}, {\"tema_id\": 5134, \"pista\": \"Submeter pessoa a trabalhos forçados, a dias exaustivos ou a condições degradantes, tutelando sua dignidade individual, é redução à condição análoga à de escravo; constranger trabalhadores em greve ou atacar a liberdade de associação e organização do trabalho pertence ao outro tema.\"}, {\"tema_id\": 5102, \"pista\": \"Agrupar, transportar, abrigar ou intermediar pessoa com o fim de submetê-la à prática de atos sexuais indica tráfico de pessoas (art. 148-A do CP, da Lei 13.344/2016); a prática do ato sexual mediante violência ou grave ameaça consuma estupro, dos crimes contra a dignidade sexual.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 148, \"artigo_final\": 149}]}, {\"tema_id\": 5131, \"termos_distintivos\": [\"violência psicológica contra a mulher\", \"dano emocional\", \"dano psicológico\", \"violência doméstica e familiar\", \"isolamento\", \"humilhação\", \"manipulação\", \"vigilância\", \"discriminação\", \"destruição de documentos\", \"Sinal Vermelho\"], \"nao_confundir_com\": [{\"tema_id\": 6724, \"pista\": \"Se a questão exige as condutas típicas do art. 147-B do CP, como isolamento, humilhação, manipulação e vigilância, com dano emocional à mulher, é violência psicológica; se pede o conceito amplo de violência psicológica, medidas protetivas ou o regime da Lei 11.340/2006, é Lei Maria da Penha.\"}, {\"tema_id\": 5130, \"pista\": \"Ameaça e perseguição podem atingir qualquer pessoa, sem exigência de vínculo doméstico ou de gênero; se o enunciado descreve condutas contra mulher em contexto de violência doméstica e familiar, causando dano emocional, é violência psicológica do art. 147-B do CP.\"}, {\"tema_id\": 5129, \"pista\": \"O bullying independe de gênero e de relação doméstica; se a intimidação humilhante recai sobre mulher em contexto de violência doméstica e familiar e causa dano emocional, é violência psicológica contra a mulher, tipificada pela Lei 14.188/2021.\"}, {\"tema_id\": 5077, \"pista\": \"Dano à integridade física ou à saúde, com exame de corpo de delito, indica lesão corporal, inclusive a forma qualificada pela violência doméstica; se o enunciado descreve apenas dano emocional ou psíquico, sem lesão física, é violência psicológica.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 147, \"artigo_final\": 147}]}]}",
+      "custo_lista_usd": 0.20815,
+      "prompt_sha256": "cc401efbfa194e63002bd877f579d3ce437c2715bc597dd47562f267d8555165",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5128,
+      "termos_distintivos": [
+        "constrangimento ilegal",
+        "ameaça",
+        "mal injusto e grave",
+        "perseguição",
+        "stalking",
+        "cárcere privado",
+        "sequestro",
+        "tráfico de pessoas",
+        "redução a condição análoga à de escravo",
+        "violação de domicílio",
+        "devassar",
+        "segredo profissional",
+        "violência psicológica contra a mulher",
+        "intimidação sistemática"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5157,
+          "pista": "O sequestro praticado com o fim de obter resgate ou vantagem indevida é extorsão mediante sequestro (art. 159 do CP), crime contra o patrimônio; a privação de liberdade sem essa finalidade de extorquir, como no cárcere privado do art. 148, é crime contra a liberdade pessoal."
+        },
+        {
+          "tema_id": 5102,
+          "pista": "Constranger alguém, mediante violência ou grave ameaça, a conjunção carnal ou a praticar outro ato libidinoso é estupro, dos crimes contra a dignidade sexual; quando a conduta apenas cerceia a locomoção ou a autodeterminação da vítima, sem fim sexual, é crime contra a liberdade pessoal."
+        },
+        {
+          "tema_id": 5134,
+          "pista": "Submeter pessoa a trabalhos forçados, a dias exaustivos ou a condições degradantes é redução à condição análoga à de escravo (art. 149 do CP), que tutela a dignidade individual; constranger trabalhadores em greve ou atacar a liberdade de associação e de organização do trabalho pertence aos crimes contra a organização do trabalho."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "Questões sobre medidas protetivas, conceitos de violência ou procedimento da Lei 11.340/2006 pertencem à Lei Maria da Penha; a tipificação de ameaça, perseguição ou violência psicológica no Código Penal pertence aos crimes contra a liberdade pessoal."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Ofensa à integridade física ou à saúde, com dano corporal verificável, é lesão corporal; dano emocional ou psicológico sem lesão física, típico da violência psicológica contra a mulher, é crime contra a liberdade pessoal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 146,
+          "artigo_final": 154
+        }
+      ]
+    },
+    {
+      "tema_id": 5130,
+      "termos_distintivos": [
+        "ameaça",
+        "mal injusto e grave",
+        "palavra, gesto ou escrito",
+        "perseguição",
+        "stalking",
+        "perseguir reiteradamente",
+        "vigilância",
+        "atos de hostilidade",
+        "câmeras ou aparelhos de escuta",
+        "integridade psíquica",
+        "queixa-crime",
+        "representação"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5129,
+          "pista": "Promessa de mal injusto e grave, por palavra, gesto ou escrito, indica ameaça, e a vigilância ou aproximação reiteradas que violam a intimidade indicam perseguição; a intimidação reiterada com o propósito de causar sofrimento, angústia ou humilhação, típica do bullying, não exige promessa de mal futuro determinado."
+        },
+        {
+          "tema_id": 5131,
+          "pista": "Ameaça e perseguição podem ter vítima de qualquer sexo e independem de vínculo doméstico; se o enunciado exige vítima mulher, contexto de violência doméstica e familiar e dano emocional, indica violência psicológica contra a mulher (art. 147-B do CP)."
+        },
+        {
+          "tema_id": 5133,
+          "pista": "Condutas reiteradas contra vítima determinada, como vigilância, hostilidade e instalação de câmeras para persegui-la, indicam perseguição (art. 147-A do CP); quando a conduta central é invadir dispositivo informático, devassar correspondência ou revelar segredo, o enunciado pertence ao tema da inviolabilidade do domicílio, da correspondência e dos segredos."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "Se a questão pergunta por elementos, consumação ou forma de proceder da ameaça ou da perseguição no Código Penal, é este tema; se pede medidas protetivas, conceitos de violência ou o regime da Lei 11.340/2006, é Lei Maria da Penha."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 147,
+          "artigo_final": 147
+        }
+      ]
+    },
+    {
+      "tema_id": 5133,
+      "termos_distintivos": [
+        "violação de domicílio",
+        "casa alheia",
+        "entrar ou permanecer",
+        "contra a vontade expressa ou tácita",
+        "devassar",
+        "correspondência",
+        "sonegação de correspondência",
+        "conteúdo de carta particular",
+        "divulgação de segredo",
+        "segredo profissional",
+        "invasão de dispositivo informático",
+        "violação de mecanismo de segurança",
+        "dados de caráter íntimo",
+        "vírus de computador"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6716,
+          "pista": "Se o autor é autoridade que invade domicílio ou devassa dados no exercício da função, o enunciado tende ao abuso de autoridade; a violação de domicílio e a devassa de correspondência por qualquer pessoa são tipos comuns do Código Penal, deste tema."
+        },
+        {
+          "tema_id": 5130,
+          "pista": "A instalação de câmeras ou aparelhos de escuta como meio de perseguir reiteradamente a vítima indica perseguição (art. 147-A do CP); quando a conduta central é invadir dispositivo informático, devassar correspondência ou revelar segredo para obter dados, é deste tema (arts. 151 e 154-A do CP)."
+        },
+        {
+          "tema_id": 5120,
+          "pista": "Atribuir a alguém fato ofensivo à sua reputação indica difamação, crime contra a honra; divulgar, sem justa causa, conteúdo de carta ou escrito particular sigiloso, sem imputar fato à vítima, é divulgação de segredo, que tutela a intimidade."
+        },
+        {
+          "tema_id": 5131,
+          "pista": "Vigilância e perturbação que causam dano emocional a mulher em contexto de violência doméstica e familiar indicam violência psicológica; a invasão de dispositivo, a violação de domicílio e a devassa de correspondência independem de gênero e de vínculo doméstico."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 150,
+          "artigo_final": 154
+        }
+      ]
+    },
+    {
+      "tema_id": 5129,
+      "termos_distintivos": [
+        "intimidação sistemática",
+        "bullying",
+        "cyberbullying",
+        "intimidar",
+        "reiteradamente",
+        "sofrimento",
+        "angústia",
+        "humilhação",
+        "ambiente escolar",
+        "internet",
+        "rede social"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5130,
+          "pista": "Se a conduta é prometer causar mal injusto e grave, é ameaça, e se é perseguir a vítima com vigilância e hostilidade reiteradas, é perseguição (Lei 14.132/2021); se é intimidar reiteradamente para causar sofrimento ou angústia, muitas vezes pela internet, é bullying, tipificado pela Lei 15.161/2025."
+        },
+        {
+          "tema_id": 5131,
+          "pista": "Se a vítima é mulher e a intimidação ocorre em contexto de violência doméstica e familiar causando dano emocional, é violência psicológica contra a mulher; o bullying independe do sexo da vítima e de relação doméstica."
+        },
+        {
+          "tema_id": 5120,
+          "pista": "Imputar a alguém fato ofensivo à reputação ou atribuir-lhe qualidade negativa indica difamação ou injúria; a intimidação sistemática pune a repetição de atos intimidatórios para causar sofrimento, angústia ou humilhação, independentemente de imputação de fatos."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "Questões sobre medidas protetivas, conceitos de violência ou procedimento da Lei 11.340/2006 indicam Maria da Penha; o bullying e o cyberbullying são tipos penais autônomos do Código Penal, aplicáveis a vítimas de qualquer sexo e em qualquer contexto."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 147,
+          "artigo_final": 147
+        }
+      ]
+    },
+    {
+      "tema_id": 5132,
+      "termos_distintivos": [
+        "cárcere privado",
+        "privação de liberdade",
+        "sequestro",
+        "tráfico de pessoas",
+        "subjugar",
+        "abrigar ou acolher",
+        "servidão por dívida",
+        "remoção de órgãos",
+        "redução a condição análoga à de escravo",
+        "trabalhos forçados",
+        "dias exaustivos",
+        "condições degradantes",
+        "exploração sexual",
+        "locomoção"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5157,
+          "pista": "Sequestro praticado com o fim de obter resgate ou vantagem indevida é extorsão mediante sequestro (art. 159 do CP), crime contra o patrimônio; a privação de liberdade mediante violência, fraude ou outro meio, sem finalidade de extorquir, é cárcere privado (art. 148 do CP)."
+        },
+        {
+          "tema_id": 5134,
+          "pista": "Submeter pessoa a trabalhos forçados, a dias exaustivos ou a condições degradantes, tutelando sua dignidade individual, é redução à condição análoga à de escravo; constranger trabalhadores em greve ou atacar a liberdade de associação e organização do trabalho pertence ao outro tema."
+        },
+        {
+          "tema_id": 5102,
+          "pista": "Agrupar, transportar, abrigar ou intermediar pessoa com o fim de submetê-la à prática de atos sexuais indica tráfico de pessoas (art. 148-A do CP, da Lei 13.344/2016); a prática do ato sexual mediante violência ou grave ameaça consuma estupro, dos crimes contra a dignidade sexual."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 148,
+          "artigo_final": 149
+        }
+      ]
+    },
+    {
+      "tema_id": 5131,
+      "termos_distintivos": [
+        "violência psicológica contra a mulher",
+        "dano emocional",
+        "dano psicológico",
+        "violência doméstica e familiar",
+        "isolamento",
+        "humilhação",
+        "manipulação",
+        "vigilância",
+        "discriminação",
+        "destruição de documentos",
+        "Sinal Vermelho"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6724,
+          "pista": "Se a questão exige as condutas típicas do art. 147-B do CP, como isolamento, humilhação, manipulação e vigilância, com dano emocional à mulher, é violência psicológica; se pede o conceito amplo de violência psicológica, medidas protetivas ou o regime da Lei 11.340/2006, é Lei Maria da Penha."
+        },
+        {
+          "tema_id": 5130,
+          "pista": "Ameaça e perseguição podem atingir qualquer pessoa, sem exigência de vínculo doméstico ou de gênero; se o enunciado descreve condutas contra mulher em contexto de violência doméstica e familiar, causando dano emocional, é violência psicológica do art. 147-B do CP."
+        },
+        {
+          "tema_id": 5129,
+          "pista": "O bullying independe de gênero e de relação doméstica; se a intimidação humilhante recai sobre mulher em contexto de violência doméstica e familiar e causa dano emocional, é violência psicológica contra a mulher, tipificada pela Lei 14.188/2021."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Dano à integridade física ou à saúde, com exame de corpo de delito, indica lesão corporal, inclusive a forma qualificada pela violência doméstica; se o enunciado descreve apenas dano emocional ou psíquico, sem lesão física, é violência psicológica."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 147,
+          "artigo_final": 147
+        }
+      ]
+    }
+  ]
+}

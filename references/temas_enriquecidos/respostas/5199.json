@@ -1,0 +1,536 @@
+{
+  "tema_id": 5199,
+  "prompt_sha256": "3a1d9121bbff3dce3877a56c3372a0f91692c71e120aa2a1e2b05edbda592966",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad5cea1ffee8CzVh7qQphrYN",
+      "inicio_utc": "2026-12-17T18:01:04+00:00",
+      "segundos": 354.8,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1845,
+        "output": 4497,
+        "reasoning": 38194,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5199, \"termos_distintivos\": [\"individualização da pena\", \"aplicação da pena\", \"espécies de pena\", \"dosimetria\", \"reclusão\", \"detenção\", \"restritivas de direitos\", \"pena de multa\", \"regime de cumprimento\", \"pena-base\", \"trifásica\", \"sursis\", \"livramento condicional\", \"reabilitação\", \"efeitos da condenação\"], \"nao_confundir_com\": [{\"tema_id\": 5184, \"pista\": \"Enunciado que fala em inimputabilidade, periculosidade, internação em hospital de custódia ou tratamento ambulatorial indica medida de segurança; questão sobre sanção do imputável, sua gradação e execução indica este tema.\"}, {\"tema_id\": 5185, \"pista\": \"Enunciado centrado na perda do direito de punir ou de executar pelo decurso de tempo indica prescrição; este tema cuida da fixação, das modalidades e da execução da pena, não de sua extinção pelo tempo.\"}, {\"tema_id\": 5191, \"pista\": \"Causas que excluem ou extinguem a punibilidade (anistia, renúncia, perdão aceito) indicam punibilidade; se a questão pressupõe condenação e pergunta como graduar ou executar a sanção, é este tema.\"}, {\"tema_id\": 5066, \"pista\": \"Cálculo de pena em cúmulo material, exasperação ou continuidade delitiva indica concurso de crimes; este tema fixa a pena de crime singular e seus institutos de execução (arts. 59 a 68 do Código Penal).\"}, {\"tema_id\": 5211, \"pista\": \"Culpabilidade como pressuposto do crime (imputabilidade, potencial consciência da ilicitude, exigibilidade) indica teoria do crime; se culpabilidade aparece só como critério judicial de fixação da pena-base no art. 59 do Código Penal, é este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 32, \"artigo_final\": 52}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 59, \"artigo_final\": 68}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 77, \"artigo_final\": 82}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 83, \"artigo_final\": 90}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 91, \"artigo_final\": 92}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 93, \"artigo_final\": 95}]}, {\"tema_id\": 5200, \"termos_distintivos\": [\"espécies de pena\", \"finalidade da pena\", \"prevenção geral\", \"prevenção especial\", \"teorias da pena\", \"retribuição\", \"ressocialização\", \"sanção penal\", \"pena privativa de liberdade\", \"restritivas de direitos\", \"pena de multa\"], \"nao_confundir_com\": [{\"tema_id\": 5184, \"pista\": \"Pergunta sobre tratamento imposto ao inimputável (internação, cura, periculosidade) indica medida de segurança; este tema pergunta pelas espécies de pena do art. 32 do Código Penal e por seus fins.\"}, {\"tema_id\": 5201, \"pista\": \"Enunciado que desce a detalhes de reclusão e detenção ou de regimes de cumprimento indica penas privativas de liberdade; pergunta classificatória sobre espécies e finalidades da sanção indica este tema.\"}, {\"tema_id\": 5205, \"pista\": \"Requisitos de substituição da prisão por prestação de serviços ou limitação de fim de semana indicam penas restritivas de direitos; pergunta pelas modalidades de sanção e sua função indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 32, \"artigo_final\": 32}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5201, \"termos_distintivos\": [\"reclusão\", \"detenção\", \"regime fechado\", \"regime semiaberto\", \"regime aberto\", \"regime inicial de cumprimento\", \"progressão de regime\", \"regressão de regime\", \"regime disciplinar diferenciado\", \"detração\", \"casa de albergado\", \"prisão domiciliar\"], \"nao_confundir_com\": [{\"tema_id\": 5205, \"pista\": \"Substituição da prisão por prestação pecuniária, serviços à comunidade ou limitação de fim de semana indica penas restritivas de direitos; cumprimento em regime fechado, semiaberto ou aberto indica este tema.\"}, {\"tema_id\": 5207, \"pista\": \"Suspensão da execução da pena desde o início, sem cumprimento (sursis), indica suspensão condicional da pena; enunciado sobre cumprimento efetivo e seus regimes indica este tema.\"}, {\"tema_id\": 5184, \"pista\": \"Internação de inimputável por periculosidade indica medida de segurança; reclusão e detenção com progressão, regressão e detração indicam este tema.\"}, {\"tema_id\": 5200, \"pista\": \"Pergunta abstrata sobre espécies e finalidades da pena indica o tema da sanção penal; enunciado sobre regras de regimes, progressão e detração indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 33, \"artigo_final\": 42}]}, {\"tema_id\": 5205, \"termos_distintivos\": [\"prestação pecuniária\", \"perda de bens e valores\", \"limitação de fim de semana\", \"prestação de serviços à comunidade\", \"interdição temporária de direitos\", \"substituição\", \"pena substitutiva\", \"conversão\", \"mandato eletivo\", \"suspensão de habilitação para dirigir\", \"proibição de frequentar lugares\", \"entidades públicas\"], \"nao_confundir_com\": [{\"tema_id\": 5201, \"pista\": \"Reclusão, detenção e regimes de cumprimento indicam penas privativas de liberdade; enunciado sobre substituição da prisão por pena não privativa indica este tema.\"}, {\"tema_id\": 5206, \"pista\": \"Dias-multa e valor do dia-multa indicam pena de multa; prestação pecuniária e limitação de fim de semana como substitutivas indicam este tema.\"}, {\"tema_id\": 5207, \"pista\": \"Prestação de serviços ou limitação de fim de semana figurando como condições do sursis indica suspensão condicional da pena; as mesmas medidas substituindo pena privativa indicam este tema.\"}, {\"tema_id\": 5209, \"pista\": \"Perda definitiva de cargo público como consequência automática da condenação indica efeitos da condenação; interdição temporária como pena substitutiva indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 43, \"artigo_final\": 47}]}, {\"tema_id\": 5206, \"termos_distintivos\": [\"dias-multa\", \"dia-multa\", \"valor do dia-multa\", \"salário mínimo\", \"situação econômica do réu\", \"multa substitutiva\", \"dívida ativa\", \"Fazenda Pública\", \"execução da multa\", \"pena pecuniária\"], \"nao_confundir_com\": [{\"tema_id\": 5205, \"pista\": \"Prestação pecuniária ou perda de bens como pena substitutiva indica penas restritivas de direitos; enunciado com dias-multa, valor do dia-multa e situação econômica do réu indica este tema.\"}, {\"tema_id\": 5202, \"pista\": \"Fixação da pena-base pelas circunstâncias judiciais do art. 59 do Código Penal indica primeira fase da dosimetria; cálculo do número e do valor dos dias-multa indica este tema.\"}, {\"tema_id\": 5200, \"pista\": \"Pergunta classificatória sobre espécies de pena indica o tema da sanção penal; execução da multa como dívida ativa pela Fazenda Pública indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 48, \"artigo_final\": 52}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 60, \"artigo_final\": 60}]}, {\"tema_id\": 5202, \"termos_distintivos\": [\"circunstâncias judiciais\", \"pena-base\", \"culpabilidade\", \"antecedentes\", \"conduta social\", \"personalidade do agente\", \"motivos do crime\", \"consequências do crime\", \"comportamento da vítima\", \"primeira fase da dosimetria\"], \"nao_confundir_com\": [{\"tema_id\": 5203, \"pista\": \"Agravantes e atenuantes aplicadas sobre a pena-base indicam segunda fase da dosimetria; critérios de fixação da pena-base como culpabilidade, antecedentes e conduta social (art. 59 do Código Penal) indicam este tema.\"}, {\"tema_id\": 5204, \"pista\": \"Fração de aumento ou diminuição aplicada por último indica terceira fase da dosimetria; fixação da pena-base conforme as circunstâncias judiciais indica este tema.\"}, {\"tema_id\": 5211, \"pista\": \"Culpabilidade como pressuposto do crime, ligada a imputabilidade e exigibilidade, indica teoria do crime; culpabilidade como circunstância judicial do art. 59 do Código Penal indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 59, \"artigo_final\": 59}]}, {\"tema_id\": 5203, \"termos_distintivos\": [\"agravante\", \"atenuante\", \"reincidência\", \"motivo fútil\", \"motivo torpe\", \"coação resistível\", \"relevante valor social\", \"desconhecimento da lei\", \"atenuante inominada\", \"segunda fase da dosimetria\"], \"nao_confundir_com\": [{\"tema_id\": 5202, \"pista\": \"Critérios do art. 59 do Código Penal para fixar a pena-base indicam primeira fase; agravação ou atenuação da pena já fixada indica este tema.\"}, {\"tema_id\": 5204, \"pista\": \"Majorante ou minorante com fração legal aplicada na última fase indica terceira fase da dosimetria; agravantes e atenuantes genéricas aplicadas sobre a pena-base indicam este tema.\"}, {\"tema_id\": 5209, \"pista\": \"Reincidência como efeito automático da condenação indica efeitos da condenação; reincidência como circunstância que agrava a pena na dosimetria indica este tema.\"}, {\"tema_id\": 5071, \"pista\": \"Enunciado sobre quem concorre para o crime e como se responsabiliza indica concurso de pessoas; enunciado que usa o concurso apenas para agravar a pena de quem promove ou organiza a cooperação (art. 62 do Código Penal) indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 61, \"artigo_final\": 67}]}, {\"tema_id\": 5204, \"termos_distintivos\": [\"causa de aumento de pena\", \"majorante\", \"causa de diminuição de pena\", \"minorante\", \"terceira fase\", \"pena definitiva\", \"privilegiadora\", \"redução da pena\", \"aumento da pena\", \"dose final\"], \"nao_confundir_com\": [{\"tema_id\": 5202, \"pista\": \"Fixação da pena-base por culpabilidade, antecedentes e conduta social indica primeira fase; aplicação de fração de aumento ou diminuição ao final do cálculo indica este tema.\"}, {\"tema_id\": 5203, \"pista\": \"Agravante ou atenuante genérica aplicada sobre a pena-base indica segunda fase; causa legal com fração de aumento ou diminuição aplicada por último indica este tema.\"}, {\"tema_id\": 5175, \"pista\": \"Atos executórios, desistência voluntária e arrependimento eficaz indicam iter criminis; enunciado que pergunta onde e como aplicar a fração da tentativa no cálculo da pena indica este tema.\"}, {\"tema_id\": 6728, \"pista\": \"Enunciado centrado em condutas e regras da Lei 11.343 indica tráfico de drogas; se a Lei de Drogas serve apenas de fonte da fração aplicada no cálculo trifásico, indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 68, \"artigo_final\": 68}]}, {\"tema_id\": 5207, \"termos_distintivos\": [\"sursis\", \"suspensão condicional da pena\", \"período de prova\", \"sursis simples\", \"sursis especial\", \"revogação obrigatória\", \"revogação facultativa\", \"prorrogação do período de prova\", \"audiência admonitória\", \"comparecimento periódico em juízo\"], \"nao_confundir_com\": [{\"tema_id\": 5208, \"pista\": \"Benefício concedido após o cumprimento de parte da pena (livramento condicional) indica livramento condicional; suspensão da execução desde o início, sem cumprimento prévio (art. 77 do Código Penal), indica este tema.\"}, {\"tema_id\": 5191, \"pista\": \"Causas extintivas da punibilidade indicam punibilidade; este tema suspende a execução da pena já imposta por condenação e a extingue ao final do período de prova.\"}, {\"tema_id\": 5185, \"pista\": \"Perda do direito de executar a pena pelo decurso de tempo indica prescrição; suspensão do cumprimento com condições e revogação indica este tema.\"}, {\"tema_id\": 6724, \"pista\": \"Vedação de benefícios ao agressor no contexto da Lei Maria da Penha indica aquele tema; aplicação, condições e revogação do sursis em geral indicam este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 77, \"artigo_final\": 82}]}, {\"tema_id\": 5208, \"termos_distintivos\": [\"livramento condicional\", \"liberado\", \"período de prova\", \"revogação obrigatória\", \"revogação facultativa\", \"concessão do livramento\", \"extinção da pena\", \"condições do livramento\", \"audiência admonitória\", \"liberdade antecipada\"], \"nao_confundir_com\": [{\"tema_id\": 5207, \"pista\": \"Suspensão da execução da pena sem cumprimento prévio indica suspensão condicional da pena (sursis); liberdade antecipada após o cumprimento de parte da pena (art. 83 do Código Penal) indica este tema.\"}, {\"tema_id\": 5201, \"pista\": \"Progressão para regime menos rigoroso dentro do sistema penitenciário indica penas privativas de liberdade; liberação condicional antes do término da pena indica este tema.\"}, {\"tema_id\": 5191, \"pista\": \"Extinção da punibilidade por causa legal indica punibilidade; extinção da pena pelo decurso do período de prova do liberado indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 83, \"artigo_final\": 90}]}, {\"tema_id\": 5209, \"termos_distintivos\": [\"efeitos da condenação\", \"efeitos extrapenais\", \"reincidência\", \"obrigação de indenizar o dano\", \"perda de cargo\", \"mandato eletivo\", \"inabilitação para dirigir veículo\", \"efeitos genéricos\", \"efeitos específicos\", \"trânsito em julgado\"], \"nao_confundir_com\": [{\"tema_id\": 5210, \"pista\": \"Cancelamento de registros criminais e expunção indicam reabilitação criminal; consequências automáticas da condenação, como a obrigação de indenizar e a perda de cargo, indicam este tema.\"}, {\"tema_id\": 5203, \"pista\": \"Reincidência como agravante aplicada na dosimetria indica segunda fase; reincidência como efeito da condenação indica este tema.\"}, {\"tema_id\": 5205, \"pista\": \"Perda de bens e valores como pena substitutiva indica penas restritivas de direitos; perda de cargo, função ou mandato eletivo como efeito da condenação indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 91, \"artigo_final\": 92}]}, {\"tema_id\": 5210, \"termos_distintivos\": [\"reabilitação\", \"reabilitado\", \"antecedentes criminais\", \"registro criminal\", \"cancelamento de registros\", \"expunção\", \"efeitos da reabilitação\", \"reincidência\"], \"nao_confundir_com\": [{\"tema_id\": 5209, \"pista\": \"Enunciado sobre o que a condenação produz (efeitos penais e extrapenais) indica efeitos da condenação; enunciado sobre o cancelamento desses registros e efeitos indica este tema.\"}, {\"tema_id\": 5185, \"pista\": \"Extinção da punibilidade pelo decurso de tempo indica prescrição; recuperação da situação jurídica do condenado com cancelamento de registros indica este tema.\"}, {\"tema_id\": 5207, \"pista\": \"Concessão, condições e revogação do sursis indicam suspensão condicional da pena; reabilitação posterior, com apagamento de registros, indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 93, \"artigo_final\": 95}]}]}",
+      "custo_lista_usd": 0.19054,
+      "prompt_sha256": "3a1d9121bbff3dce3877a56c3372a0f91692c71e120aa2a1e2b05edbda592966",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5199,
+      "termos_distintivos": [
+        "individualização da pena",
+        "aplicação da pena",
+        "espécies de pena",
+        "dosimetria",
+        "reclusão",
+        "detenção",
+        "restritivas de direitos",
+        "pena de multa",
+        "regime de cumprimento",
+        "pena-base",
+        "trifásica",
+        "sursis",
+        "livramento condicional",
+        "reabilitação",
+        "efeitos da condenação"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5184,
+          "pista": "Enunciado que fala em inimputabilidade, periculosidade, internação em hospital de custódia ou tratamento ambulatorial indica medida de segurança; questão sobre sanção do imputável, sua gradação e execução indica este tema."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "Enunciado centrado na perda do direito de punir ou de executar pelo decurso de tempo indica prescrição; este tema cuida da fixação, das modalidades e da execução da pena, não de sua extinção pelo tempo."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Causas que excluem ou extinguem a punibilidade (anistia, renúncia, perdão aceito) indicam punibilidade; se a questão pressupõe condenação e pergunta como graduar ou executar a sanção, é este tema."
+        },
+        {
+          "tema_id": 5066,
+          "pista": "Cálculo de pena em cúmulo material, exasperação ou continuidade delitiva indica concurso de crimes; este tema fixa a pena de crime singular e seus institutos de execução (arts. 59 a 68 do Código Penal)."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Culpabilidade como pressuposto do crime (imputabilidade, potencial consciência da ilicitude, exigibilidade) indica teoria do crime; se culpabilidade aparece só como critério judicial de fixação da pena-base no art. 59 do Código Penal, é este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 32,
+          "artigo_final": 52
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 59,
+          "artigo_final": 68
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 77,
+          "artigo_final": 82
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 83,
+          "artigo_final": 90
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 91,
+          "artigo_final": 92
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 93,
+          "artigo_final": 95
+        }
+      ]
+    },
+    {
+      "tema_id": 5200,
+      "termos_distintivos": [
+        "espécies de pena",
+        "finalidade da pena",
+        "prevenção geral",
+        "prevenção especial",
+        "teorias da pena",
+        "retribuição",
+        "ressocialização",
+        "sanção penal",
+        "pena privativa de liberdade",
+        "restritivas de direitos",
+        "pena de multa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5184,
+          "pista": "Pergunta sobre tratamento imposto ao inimputável (internação, cura, periculosidade) indica medida de segurança; este tema pergunta pelas espécies de pena do art. 32 do Código Penal e por seus fins."
+        },
+        {
+          "tema_id": 5201,
+          "pista": "Enunciado que desce a detalhes de reclusão e detenção ou de regimes de cumprimento indica penas privativas de liberdade; pergunta classificatória sobre espécies e finalidades da sanção indica este tema."
+        },
+        {
+          "tema_id": 5205,
+          "pista": "Requisitos de substituição da prisão por prestação de serviços ou limitação de fim de semana indicam penas restritivas de direitos; pergunta pelas modalidades de sanção e sua função indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 32,
+          "artigo_final": 32
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5201,
+      "termos_distintivos": [
+        "reclusão",
+        "detenção",
+        "regime fechado",
+        "regime semiaberto",
+        "regime aberto",
+        "regime inicial de cumprimento",
+        "progressão de regime",
+        "regressão de regime",
+        "regime disciplinar diferenciado",
+        "detração",
+        "casa de albergado",
+        "prisão domiciliar"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5205,
+          "pista": "Substituição da prisão por prestação pecuniária, serviços à comunidade ou limitação de fim de semana indica penas restritivas de direitos; cumprimento em regime fechado, semiaberto ou aberto indica este tema."
+        },
+        {
+          "tema_id": 5207,
+          "pista": "Suspensão da execução da pena desde o início, sem cumprimento (sursis), indica suspensão condicional da pena; enunciado sobre cumprimento efetivo e seus regimes indica este tema."
+        },
+        {
+          "tema_id": 5184,
+          "pista": "Internação de inimputável por periculosidade indica medida de segurança; reclusão e detenção com progressão, regressão e detração indicam este tema."
+        },
+        {
+          "tema_id": 5200,
+          "pista": "Pergunta abstrata sobre espécies e finalidades da pena indica o tema da sanção penal; enunciado sobre regras de regimes, progressão e detração indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 33,
+          "artigo_final": 42
+        }
+      ]
+    },
+    {
+      "tema_id": 5205,
+      "termos_distintivos": [
+        "prestação pecuniária",
+        "perda de bens e valores",
+        "limitação de fim de semana",
+        "prestação de serviços à comunidade",
+        "interdição temporária de direitos",
+        "substituição",
+        "pena substitutiva",
+        "conversão",
+        "mandato eletivo",
+        "suspensão de habilitação para dirigir",
+        "proibição de frequentar lugares",
+        "entidades públicas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5201,
+          "pista": "Reclusão, detenção e regimes de cumprimento indicam penas privativas de liberdade; enunciado sobre substituição da prisão por pena não privativa indica este tema."
+        },
+        {
+          "tema_id": 5206,
+          "pista": "Dias-multa e valor do dia-multa indicam pena de multa; prestação pecuniária e limitação de fim de semana como substitutivas indicam este tema."
+        },
+        {
+          "tema_id": 5207,
+          "pista": "Prestação de serviços ou limitação de fim de semana figurando como condições do sursis indica suspensão condicional da pena; as mesmas medidas substituindo pena privativa indicam este tema."
+        },
+        {
+          "tema_id": 5209,
+          "pista": "Perda definitiva de cargo público como consequência automática da condenação indica efeitos da condenação; interdição temporária como pena substitutiva indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 43,
+          "artigo_final": 47
+        }
+      ]
+    },
+    {
+      "tema_id": 5206,
+      "termos_distintivos": [
+        "dias-multa",
+        "dia-multa",
+        "valor do dia-multa",
+        "salário mínimo",
+        "situação econômica do réu",
+        "multa substitutiva",
+        "dívida ativa",
+        "Fazenda Pública",
+        "execução da multa",
+        "pena pecuniária"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5205,
+          "pista": "Prestação pecuniária ou perda de bens como pena substitutiva indica penas restritivas de direitos; enunciado com dias-multa, valor do dia-multa e situação econômica do réu indica este tema."
+        },
+        {
+          "tema_id": 5202,
+          "pista": "Fixação da pena-base pelas circunstâncias judiciais do art. 59 do Código Penal indica primeira fase da dosimetria; cálculo do número e do valor dos dias-multa indica este tema."
+        },
+        {
+          "tema_id": 5200,
+          "pista": "Pergunta classificatória sobre espécies de pena indica o tema da sanção penal; execução da multa como dívida ativa pela Fazenda Pública indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 48,
+          "artigo_final": 52
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 60,
+          "artigo_final": 60
+        }
+      ]
+    },
+    {
+      "tema_id": 5202,
+      "termos_distintivos": [
+        "circunstâncias judiciais",
+        "pena-base",
+        "culpabilidade",
+        "antecedentes",
+        "conduta social",
+        "personalidade do agente",
+        "motivos do crime",
+        "consequências do crime",
+        "comportamento da vítima",
+        "primeira fase da dosimetria"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5203,
+          "pista": "Agravantes e atenuantes aplicadas sobre a pena-base indicam segunda fase da dosimetria; critérios de fixação da pena-base como culpabilidade, antecedentes e conduta social (art. 59 do Código Penal) indicam este tema."
+        },
+        {
+          "tema_id": 5204,
+          "pista": "Fração de aumento ou diminuição aplicada por último indica terceira fase da dosimetria; fixação da pena-base conforme as circunstâncias judiciais indica este tema."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Culpabilidade como pressuposto do crime, ligada a imputabilidade e exigibilidade, indica teoria do crime; culpabilidade como circunstância judicial do art. 59 do Código Penal indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 59,
+          "artigo_final": 59
+        }
+      ]
+    },
+    {
+      "tema_id": 5203,
+      "termos_distintivos": [
+        "agravante",
+        "atenuante",
+        "reincidência",
+        "motivo fútil",
+        "motivo torpe",
+        "coação resistível",
+        "relevante valor social",
+        "desconhecimento da lei",
+        "atenuante inominada",
+        "segunda fase da dosimetria"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5202,
+          "pista": "Critérios do art. 59 do Código Penal para fixar a pena-base indicam primeira fase; agravação ou atenuação da pena já fixada indica este tema."
+        },
+        {
+          "tema_id": 5204,
+          "pista": "Majorante ou minorante com fração legal aplicada na última fase indica terceira fase da dosimetria; agravantes e atenuantes genéricas aplicadas sobre a pena-base indicam este tema."
+        },
+        {
+          "tema_id": 5209,
+          "pista": "Reincidência como efeito automático da condenação indica efeitos da condenação; reincidência como circunstância que agrava a pena na dosimetria indica este tema."
+        },
+        {
+          "tema_id": 5071,
+          "pista": "Enunciado sobre quem concorre para o crime e como se responsabiliza indica concurso de pessoas; enunciado que usa o concurso apenas para agravar a pena de quem promove ou organiza a cooperação (art. 62 do Código Penal) indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 61,
+          "artigo_final": 67
+        }
+      ]
+    },
+    {
+      "tema_id": 5204,
+      "termos_distintivos": [
+        "causa de aumento de pena",
+        "majorante",
+        "causa de diminuição de pena",
+        "minorante",
+        "terceira fase",
+        "pena definitiva",
+        "privilegiadora",
+        "redução da pena",
+        "aumento da pena",
+        "dose final"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5202,
+          "pista": "Fixação da pena-base por culpabilidade, antecedentes e conduta social indica primeira fase; aplicação de fração de aumento ou diminuição ao final do cálculo indica este tema."
+        },
+        {
+          "tema_id": 5203,
+          "pista": "Agravante ou atenuante genérica aplicada sobre a pena-base indica segunda fase; causa legal com fração de aumento ou diminuição aplicada por último indica este tema."
+        },
+        {
+          "tema_id": 5175,
+          "pista": "Atos executórios, desistência voluntária e arrependimento eficaz indicam iter criminis; enunciado que pergunta onde e como aplicar a fração da tentativa no cálculo da pena indica este tema."
+        },
+        {
+          "tema_id": 6728,
+          "pista": "Enunciado centrado em condutas e regras da Lei 11.343 indica tráfico de drogas; se a Lei de Drogas serve apenas de fonte da fração aplicada no cálculo trifásico, indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 68,
+          "artigo_final": 68
+        }
+      ]
+    },
+    {
+      "tema_id": 5207,
+      "termos_distintivos": [
+        "sursis",
+        "suspensão condicional da pena",
+        "período de prova",
+        "sursis simples",
+        "sursis especial",
+        "revogação obrigatória",
+        "revogação facultativa",
+        "prorrogação do período de prova",
+        "audiência admonitória",
+        "comparecimento periódico em juízo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5208,
+          "pista": "Benefício concedido após o cumprimento de parte da pena (livramento condicional) indica livramento condicional; suspensão da execução desde o início, sem cumprimento prévio (art. 77 do Código Penal), indica este tema."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Causas extintivas da punibilidade indicam punibilidade; este tema suspende a execução da pena já imposta por condenação e a extingue ao final do período de prova."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "Perda do direito de executar a pena pelo decurso de tempo indica prescrição; suspensão do cumprimento com condições e revogação indica este tema."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "Vedação de benefícios ao agressor no contexto da Lei Maria da Penha indica aquele tema; aplicação, condições e revogação do sursis em geral indicam este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 77,
+          "artigo_final": 82
+        }
+      ]
+    },
+    {
+      "tema_id": 5208,
+      "termos_distintivos": [
+        "livramento condicional",
+        "liberado",
+        "período de prova",
+        "revogação obrigatória",
+        "revogação facultativa",
+        "concessão do livramento",
+        "extinção da pena",
+        "condições do livramento",
+        "audiência admonitória",
+        "liberdade antecipada"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5207,
+          "pista": "Suspensão da execução da pena sem cumprimento prévio indica suspensão condicional da pena (sursis); liberdade antecipada após o cumprimento de parte da pena (art. 83 do Código Penal) indica este tema."
+        },
+        {
+          "tema_id": 5201,
+          "pista": "Progressão para regime menos rigoroso dentro do sistema penitenciário indica penas privativas de liberdade; liberação condicional antes do término da pena indica este tema."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Extinção da punibilidade por causa legal indica punibilidade; extinção da pena pelo decurso do período de prova do liberado indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 83,
+          "artigo_final": 90
+        }
+      ]
+    },
+    {
+      "tema_id": 5209,
+      "termos_distintivos": [
+        "efeitos da condenação",
+        "efeitos extrapenais",
+        "reincidência",
+        "obrigação de indenizar o dano",
+        "perda de cargo",
+        "mandato eletivo",
+        "inabilitação para dirigir veículo",
+        "efeitos genéricos",
+        "efeitos específicos",
+        "trânsito em julgado"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5210,
+          "pista": "Cancelamento de registros criminais e expunção indicam reabilitação criminal; consequências automáticas da condenação, como a obrigação de indenizar e a perda de cargo, indicam este tema."
+        },
+        {
+          "tema_id": 5203,
+          "pista": "Reincidência como agravante aplicada na dosimetria indica segunda fase; reincidência como efeito da condenação indica este tema."
+        },
+        {
+          "tema_id": 5205,
+          "pista": "Perda de bens e valores como pena substitutiva indica penas restritivas de direitos; perda de cargo, função ou mandato eletivo como efeito da condenação indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 91,
+          "artigo_final": 92
+        }
+      ]
+    },
+    {
+      "tema_id": 5210,
+      "termos_distintivos": [
+        "reabilitação",
+        "reabilitado",
+        "antecedentes criminais",
+        "registro criminal",
+        "cancelamento de registros",
+        "expunção",
+        "efeitos da reabilitação",
+        "reincidência"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5209,
+          "pista": "Enunciado sobre o que a condenação produz (efeitos penais e extrapenais) indica efeitos da condenação; enunciado sobre o cancelamento desses registros e efeitos indica este tema."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "Extinção da punibilidade pelo decurso de tempo indica prescrição; recuperação da situação jurídica do condenado com cancelamento de registros indica este tema."
+        },
+        {
+          "tema_id": 5207,
+          "pista": "Concessão, condições e revogação do sursis indicam suspensão condicional da pena; reabilitação posterior, com apagamento de registros, indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 93,
+          "artigo_final": 95
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "tema_id": 5560,
+  "prompt_sha256": "f356a1e073a05cfde96baf606d2a278d5466816f485fdb08c350e234ba7d72d3",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac71d24ffecGeR202bdsT8cr",
+      "inicio_utc": "2026-12-17T18:17:06+00:00",
+      "segundos": 364.5,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 2747,
+        "output": 5225,
+        "reasoning": 43344,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5560, \"termos_distintivos\": [\"apelação\", \"recurso em sentido estrito\", \"embargos infringentes\", \"embargos de declaração\", \"carta testemunhável\", \"correição parcial\", \"protesto por novo júri\", \"agravo em execução\", \"recurso especial\", \"recurso extraordinário\", \"juízo de admissibilidade\", \"efeito devolutivo\", \"efeito suspensivo\", \"contrarrazões\", \"reformatio in pejus\"], \"nao_confundir_com\": [{\"tema_id\": 5512, \"pista\": \"Indica este tema o enunciado que aponta um recurso nominado no CPP, como apelação, recurso em sentido estrito, embargos, protesto por novo júri ou carta testemunhável, e pergunta por seu cabimento, prazo ou processamento; quando a pergunta é sobre admissibilidade genérica, efeitos em abstrato, desistência ou classificação doutrinária dos recursos, é teoria geral dos recursos.\"}, {\"tema_id\": 5476, \"pista\": \"Os recursos em espécie são inconformismos deduzidos no mesmo processo, com prazo e endereço próprios; quando o enunciado descreve impugnação de feição autônoma, como revisão criminal ou habeas corpus, é o tema das ações autônomas de impugnação.\"}, {\"tema_id\": 5509, \"pista\": \"O enunciado pergunta pelo meio impugnativo e sua disciplina recursal; a existência de vício processual e suas consequências para o processo, sem pergunta sobre recurso, pertence ao tema das nulidades.\"}, {\"tema_id\": 5524, \"pista\": \"A pergunta recai sobre o recurso cabível contra decisão do júri ou sobre o protesto por novo júri; quando o enunciado descreve as fases do rito, a quesitação e o plenário, é o tema do procedimento do Tribunal do Júri.\"}, {\"tema_id\": 5572, \"pista\": \"O enunciado tem por objeto o reexame da decisão pelo tribunal; os requisitos formais, a estrutura e o conteúdo da sentença pertencem ao tema da sentença penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 581, \"artigo_final\": 603}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 604, \"artigo_final\": 609}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 619, \"artigo_final\": 620}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 639, \"artigo_final\": 647}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 102, \"artigo_final\": 105}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 197, \"artigo_final\": 198}]}, {\"tema_id\": 5566, \"termos_distintivos\": [\"agravo em execução\", \"execução penal\", \"decisão do juiz da execução\", \"progressão de regime\", \"regressão de regime\", \"livramento condicional\", \"remição\", \"detração\", \"indulto\", \"comutação\", \"unificação de penas\", \"sem efeito suspensivo\", \"recurso contra decisão executória\"], \"nao_confundir_com\": [{\"tema_id\": 6734, \"pista\": \"O enunciado pergunta pelo meio de impugnar a decisão executória, seu prazo ou seus efeitos, com base no art. 197 da LEP; quando o foco é o direito material da execução, como requisitos de progressão ou regulação da remição, é o tema da Lei de Execução Penal.\"}, {\"tema_id\": 5561, \"pista\": \"O agravo ataca decisões do juiz da execução penal, como regime, livramento e remição; o recurso em sentido estrito é o meio das interlocutórias do processo de conhecimento arroladas no art. 581 do CPP.\"}, {\"tema_id\": 5562, \"pista\": \"A impugnação versa sobre decisão proferida na fase executória; a apelação pressupõe sentença de condenação ou absolvição proferida no processo de conhecimento.\"}, {\"tema_id\": 5568, \"pista\": \"O agravo é o recurso expressamente previsto para a execução penal; a correição parcial pressupõe ato indevido ou omissão que obste o andamento do processo, sem recurso nominado.\"}], \"artigos\": [{\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 197, \"artigo_final\": 198}]}, {\"tema_id\": 5562, \"termos_distintivos\": [\"apelação\", \"sentença condenatória\", \"sentença absolutória\", \"sentença definitiva\", \"sentença com força de definitiva\", \"razões de apelação\", \"contrarrazões\", \"error in judicando\", \"error in procedendo\", \"tribunal ad quem\", \"reforma da sentença\", \"anulação da sentença\", \"efeito devolutivo\", \"reformatio in pejus\", \"Tribunal do Júri\"], \"nao_confundir_com\": [{\"tema_id\": 5561, \"pista\": \"Indica apelação a impugnação de sentença definitiva de condenação ou absolvição proferida por juiz singular, nos arts. 593 a 603 do CPP; quando a decisão atacada é interlocutória do rol do art. 581 do CPP, o tema é o recurso em sentido estrito.\"}, {\"tema_id\": 5563, \"pista\": \"A apelação submete a sentença ao reexame de fato e de direito pelo tribunal; o protesto por novo júri surge quando o enunciado pede novo julgamento pelo conselho de sentença após condenação a reclusão igual ou superior a vinte anos, na forma do art. 604 do CPP.\"}, {\"tema_id\": 5564, \"pista\": \"A apelação ataca a sentença de primeiro grau; embargos infringentes pressupõem acórdão de apelação não unânime e desfavorável ao réu, com pedido de reexame da parte vencida.\"}, {\"tema_id\": 5569, \"pista\": \"A apelação do CPP tem interposição em cinco dias e endereço em tribunal de justiça ou tribunal regional federal; a menção a juizado especial criminal, turma recursal e prazo de dez dias indica o tema dos recursos dos juizados.\"}, {\"tema_id\": 5572, \"pista\": \"O enunciado pergunta pelo recurso e seus efeitos contra a decisão; os requisitos, a estrutura e o conteúdo da sentença em si pertencem ao tema da sentença penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 593, \"artigo_final\": 603}]}, {\"tema_id\": 5567, \"termos_distintivos\": [\"carta testemunhável\", \"denegação de seguimento\", \"traslado\", \"escrivão\", \"relatório\", \"remessa dos autos\", \"juízo negativo de admissibilidade\", \"não recebimento do recurso\", \"reforma da decisão denegatória\", \"tribunal ad quem\"], \"nao_confundir_com\": [{\"tema_id\": 5561, \"pista\": \"Indica carta testemunhável o enunciado em que o recurso em sentido estrito foi denegado e se discute a via de fazer chegar os autos ao tribunal, nos arts. 639 a 647 do CPP; a pergunta sobre cabimento contra pronúncia ou rejeição da denúncia é do próprio recurso em sentido estrito.\"}, {\"tema_id\": 5562, \"pista\": \"A carta testemunhável pressupõe denegação de apelação ou de seu seguimento pelo juízo de primeiro grau; quando o enunciado pergunta pelo reexame da sentença de mérito, o tema é a apelação.\"}, {\"tema_id\": 5568, \"pista\": \"A carta testemunhável decorre de recurso negado pelo juízo, com traslado dos autos para o tribunal; a correição parcial decorre de ato indevido ou omissão que trave o andamento do processo, sem recurso a denegar.\"}, {\"tema_id\": 5476, \"pista\": \"O enunciado discute providência de traslado e remessa dos autos dentro do mesmo processo; quando a impugnação assume feição autônoma, como habeas corpus ou revisão criminal, é o tema das ações autônomas de impugnação.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 639, \"artigo_final\": 647}]}, {\"tema_id\": 5568, \"termos_distintivos\": [\"correição parcial\", \"ato indevido\", \"ato irregular\", \"omissão do juiz\", \"andamento do processo\", \"paralisação do processo\", \"regimento interno do tribunal\", \"corregedor\"], \"nao_confundir_com\": [{\"tema_id\": 5561, \"pista\": \"Indica correição parcial o enunciado sobre ato indevido, irregular ou omissão do juiz que estagne o processo, sem decisão arrolada no art. 581 do CPP; se a decisão impugnada consta desse rol taxativo, o tema é o recurso em sentido estrito.\"}, {\"tema_id\": 5567, \"pista\": \"A correição parcial ataca o ato ou a omissão do juiz que obsta o andamento do feito; a carta testemunhável pressupõe denegação de recurso, com traslado dos autos para o tribunal.\"}, {\"tema_id\": 5476, \"pista\": \"A correição parcial é providência deduzida no mesmo processo, sem previsão no CPP e comum nos regimentos dos tribunais; a impugnação autônoma, como habeas corpus e revisão criminal, pertence ao tema das ações autônomas de impugnação.\"}], \"artigos\": []}, {\"tema_id\": 5564, \"termos_distintivos\": [\"embargos infringentes\", \"embargos de nulidade\", \"julgado não unânime\", \"voto vencido\", \"matéria vencida\", \"maioria desfavorável ao réu\", \"apelação criminal\", \"novo julgamento parcial\"], \"nao_confundir_com\": [{\"tema_id\": 5562, \"pista\": \"Indica embargos infringentes o enunciado sobre acórdão de apelação dividido, com voto vencido desfavorável ao réu, pedindo novo exame da parte vencida; a apelação ataca a sentença de primeiro grau.\"}, {\"tema_id\": 5565, \"pista\": \"A finalidade dos embargos infringentes é o reexame da matéria vencida de julgado não unânime; quando o pedido é de saneamento de obscuridade, contradição ou omissão, o tema é o dos embargos de declaração.\"}, {\"tema_id\": 5563, \"pista\": \"Os embargos infringentes decorrem de julgado não unânime de tribunal; o protesto por novo júri pressupõe veredicto do conselho de sentença com condenação a reclusão igual ou superior a vinte anos e pedido de novo julgamento pelo júri.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 609, \"artigo_final\": 609}]}, {\"tema_id\": 5565, \"termos_distintivos\": [\"embargos de declaração\", \"obscuridade\", \"ambiguidade\", \"contradição\", \"omissão\", \"prequestionamento\", \"interrupção do prazo recursal\", \"erro material\", \"efeito modificativo\", \"acórdão\"], \"nao_confundir_com\": [{\"tema_id\": 5564, \"pista\": \"Indica embargos de declaração o pedido de sanar obscuridade, ambiguidade, contradição ou omissão de sentença ou acórdão, no art. 619 do CPP; o reexame da parte vencida de julgado dividido é matéria de embargos infringentes.\"}, {\"tema_id\": 5562, \"pista\": \"O objetivo é integrar ou aclarar a decisão, sem rediscutir o mérito; a apelação pressupõe inconformismo com a sentença de mérito.\"}, {\"tema_id\": 5571, \"pista\": \"O enunciado opõe os embargos para suprir omissão do julgado, inclusive para fins de prequestionamento; quando descreve recurso ao Superior Tribunal de Justiça com alegação de violação de lei federal, o tema é o recurso especial.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 619, \"artigo_final\": 620}]}, {\"tema_id\": 5563, \"termos_distintivos\": [\"protesto por novo júri\", \"novo julgamento pelo júri\", \"conselho de sentença\", \"veredicto\", \"Tribunal do Júri\", \"soberania dos veredictos\", \"jurados\", \"exclusividade para a defesa\", \"plenário\"], \"nao_confundir_com\": [{\"tema_id\": 5524, \"pista\": \"Indica protesto o enunciado com condenação pelo júri e pedido, pela defesa, de novo julgamento pelo conselho de sentença; quando a pergunta é sobre as fases do rito, a instrução e o plenário, é o tema do procedimento do Tribunal do Júri.\"}, {\"tema_id\": 5562, \"pista\": \"O protesto busca novo julgamento pelo júri quando a condenação for a reclusão igual ou superior a vinte anos, no art. 604 do CPP; a apelação das decisões do júri devolve ao tribunal apenas as hipóteses legais do art. 593 do CPP.\"}, {\"tema_id\": 5564, \"pista\": \"O protesto pressupõe veredicto do conselho de sentença; embargos infringentes decorrem de acórdão não unânime de tribunal proferido em apelação.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 604, \"artigo_final\": 609}]}, {\"tema_id\": 5571, \"termos_distintivos\": [\"recurso especial\", \"Superior Tribunal de Justiça\", \"STJ\", \"cotejo analítico\", \"divergência jurisprudencial\", \"prequestionamento\", \"interpretação de lei federal\", \"contrariedade a lei federal\", \"vedação ao reexame de fatos e provas\", \"uniformização da jurisprudência\"], \"nao_confundir_com\": [{\"tema_id\": 5570, \"pista\": \"Indica recurso especial o enunciado dirigido ao Superior Tribunal de Justiça, com alegação de contrariedade ou divergência de interpretação de lei federal; a controvérsia constitucional levada ao Supremo Tribunal Federal indica recurso extraordinário.\"}, {\"tema_id\": 5565, \"pista\": \"O prequestionamento aparece como requisito de admissibilidade do recurso dirigido ao Superior Tribunal de Justiça; quando o enunciado descreve a oposição de embargos para sanar omissão do julgado, o tema é o dos embargos de declaração.\"}, {\"tema_id\": 5569, \"pista\": \"O recurso especial pressupõe acórdão de tribunal de justiça ou tribunal regional federal; quando o enunciado versa sobre recurso da sentença de juizado especial julgado por turma recursal, é o tema dos recursos dos juizados.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 105, \"artigo_final\": 105}, {\"norma_id\": \"lei:13105:2015\", \"artigo_inicial\": 1029, \"artigo_final\": 1041}]}, {\"tema_id\": 5570, \"termos_distintivos\": [\"recurso extraordinário\", \"Supremo Tribunal Federal\", \"STF\", \"repercussão geral\", \"prequestionamento\", \"matéria constitucional\", \"violação direta à Constituição\", \"última ou única instância\", \"juízo de retratação\", \"reexame de fatos e provas\"], \"nao_confundir_com\": [{\"tema_id\": 5571, \"pista\": \"Indica recurso extraordinário a controvérsia constitucional levada ao Supremo Tribunal Federal; a contrariedade ou divergência quanto a lei federal perante o Superior Tribunal de Justiça indica recurso especial.\"}, {\"tema_id\": 5565, \"pista\": \"A repercussão geral e o prequestionamento surgem como requisitos do recurso dirigido ao Supremo Tribunal Federal; quando o enunciado descreve embargos para integrar ou aclarar o julgado, o tema é o dos embargos de declaração.\"}, {\"tema_id\": 5569, \"pista\": \"O recurso extraordinário pressupõe decisão de tribunal proferida em última ou única instância; quando o enunciado versa sobre recurso de sentença de juizado especial para turma recursal, é o tema dos recursos dos juizados.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 102, \"artigo_final\": 102}, {\"norma_id\": \"lei:13105:2015\", \"artigo_inicial\": 1029, \"artigo_final\": 1041}]}, {\"tema_id\": 5561, \"termos_distintivos\": [\"recurso em sentido estrito\", \"RESE\", \"decisão interlocutória\", \"pronúncia\", \"impronúncia\", \"absolvição sumária\", \"desclassificação da infração\", \"rejeição da denúncia\", \"efeito suspensivo\", \"juízo de admissibilidade\", \"tribunal ad quem\", \"reforma da decisão\"], \"nao_confundir_com\": [{\"tema_id\": 5562, \"pista\": \"Indica recurso em sentido estrito a impugnação de decisão interlocutória do rol do art. 581 do CPP, como pronúncia ou rejeição da denúncia; a sentença definitiva de mérito é atacada por apelação.\"}, {\"tema_id\": 5566, \"pista\": \"O recurso em sentido estrito é o meio do processo de conhecimento; as decisões do juiz da execução penal, como progressão, regressão e livramento, são impugnadas por agravo com base na LEP.\"}, {\"tema_id\": 5567, \"pista\": \"O enunciado pergunta pelo cabimento, prazo ou efeitos do próprio recurso; quando o juiz nega seu recebimento e a questão é a via de remessa dos autos ao tribunal, o tema é a carta testemunhável do art. 639 do CPP.\"}, {\"tema_id\": 5568, \"pista\": \"A decisão impugnada consta do rol taxativo do art. 581 do CPP; a correição parcial surge quando o enunciado menciona ato indevido ou paralisação do processo sem recurso nominado.\"}, {\"tema_id\": 5524, \"pista\": \"O centro do enunciado é o meio impugnativo e seus efeitos; o desenrolar da instrução e do plenário, com quesitação e soberania do veredicto, indica o tema do procedimento do Tribunal do Júri.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 581, \"artigo_final\": 592}]}, {\"tema_id\": 5569, \"termos_distintivos\": [\"juizado especial criminal\", \"turma recursal\", \"rejeição da denúncia\", \"sentença do juizado\", \"procedimento sumaríssimo\", \"apelação\", \"prequestionamento\", \"juízes de primeiro grau\"], \"nao_confundir_com\": [{\"tema_id\": 5562, \"pista\": \"Indica este tema a menção a juizado especial criminal e turma recursal, com julgamento por juízes em exercício no primeiro grau e prazo recursal próprio; a apelação comum tem endereço e prazos do CPP.\"}, {\"tema_id\": 5539, \"pista\": \"O enunciado pergunta por recurso, em cabimento, prazo e endereço, no âmbito dos juizados; quando o foco é o rito sumaríssimo em si, com transação penal e composição civil, é o tema do procedimento sumaríssimo.\"}, {\"tema_id\": 5571, \"pista\": \"O centro é o recurso da sentença do juizado para a turma recursal; quando a pergunta é sobre impugnação do acórdão da turma recursal perante o Superior Tribunal de Justiça, é o tema do recurso especial.\"}], \"artigos\": [{\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 82, \"artigo_final\": 82}, {\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 92, \"artigo_final\": 92}]}]}",
+      "custo_lista_usd": 0.21767,
+      "prompt_sha256": "f356a1e073a05cfde96baf606d2a278d5466816f485fdb08c350e234ba7d72d3",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5560,
+      "termos_distintivos": [
+        "apelação",
+        "recurso em sentido estrito",
+        "embargos infringentes",
+        "embargos de declaração",
+        "carta testemunhável",
+        "correição parcial",
+        "protesto por novo júri",
+        "agravo em execução",
+        "recurso especial",
+        "recurso extraordinário",
+        "juízo de admissibilidade",
+        "efeito devolutivo",
+        "efeito suspensivo",
+        "contrarrazões",
+        "reformatio in pejus"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5512,
+          "pista": "Indica este tema o enunciado que aponta um recurso nominado no CPP, como apelação, recurso em sentido estrito, embargos, protesto por novo júri ou carta testemunhável, e pergunta por seu cabimento, prazo ou processamento; quando a pergunta é sobre admissibilidade genérica, efeitos em abstrato, desistência ou classificação doutrinária dos recursos, é teoria geral dos recursos."
+        },
+        {
+          "tema_id": 5476,
+          "pista": "Os recursos em espécie são inconformismos deduzidos no mesmo processo, com prazo e endereço próprios; quando o enunciado descreve impugnação de feição autônoma, como revisão criminal ou habeas corpus, é o tema das ações autônomas de impugnação."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "O enunciado pergunta pelo meio impugnativo e sua disciplina recursal; a existência de vício processual e suas consequências para o processo, sem pergunta sobre recurso, pertence ao tema das nulidades."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "A pergunta recai sobre o recurso cabível contra decisão do júri ou sobre o protesto por novo júri; quando o enunciado descreve as fases do rito, a quesitação e o plenário, é o tema do procedimento do Tribunal do Júri."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "O enunciado tem por objeto o reexame da decisão pelo tribunal; os requisitos formais, a estrutura e o conteúdo da sentença pertencem ao tema da sentença penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 581,
+          "artigo_final": 603
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 604,
+          "artigo_final": 609
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 619,
+          "artigo_final": 620
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 639,
+          "artigo_final": 647
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 102,
+          "artigo_final": 105
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 197,
+          "artigo_final": 198
+        }
+      ]
+    },
+    {
+      "tema_id": 5566,
+      "termos_distintivos": [
+        "agravo em execução",
+        "execução penal",
+        "decisão do juiz da execução",
+        "progressão de regime",
+        "regressão de regime",
+        "livramento condicional",
+        "remição",
+        "detração",
+        "indulto",
+        "comutação",
+        "unificação de penas",
+        "sem efeito suspensivo",
+        "recurso contra decisão executória"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 6734,
+          "pista": "O enunciado pergunta pelo meio de impugnar a decisão executória, seu prazo ou seus efeitos, com base no art. 197 da LEP; quando o foco é o direito material da execução, como requisitos de progressão ou regulação da remição, é o tema da Lei de Execução Penal."
+        },
+        {
+          "tema_id": 5561,
+          "pista": "O agravo ataca decisões do juiz da execução penal, como regime, livramento e remição; o recurso em sentido estrito é o meio das interlocutórias do processo de conhecimento arroladas no art. 581 do CPP."
+        },
+        {
+          "tema_id": 5562,
+          "pista": "A impugnação versa sobre decisão proferida na fase executória; a apelação pressupõe sentença de condenação ou absolvição proferida no processo de conhecimento."
+        },
+        {
+          "tema_id": 5568,
+          "pista": "O agravo é o recurso expressamente previsto para a execução penal; a correição parcial pressupõe ato indevido ou omissão que obste o andamento do processo, sem recurso nominado."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 197,
+          "artigo_final": 198
+        }
+      ]
+    },
+    {
+      "tema_id": 5562,
+      "termos_distintivos": [
+        "apelação",
+        "sentença condenatória",
+        "sentença absolutória",
+        "sentença definitiva",
+        "sentença com força de definitiva",
+        "razões de apelação",
+        "contrarrazões",
+        "error in judicando",
+        "error in procedendo",
+        "tribunal ad quem",
+        "reforma da sentença",
+        "anulação da sentença",
+        "efeito devolutivo",
+        "reformatio in pejus",
+        "Tribunal do Júri"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5561,
+          "pista": "Indica apelação a impugnação de sentença definitiva de condenação ou absolvição proferida por juiz singular, nos arts. 593 a 603 do CPP; quando a decisão atacada é interlocutória do rol do art. 581 do CPP, o tema é o recurso em sentido estrito."
+        },
+        {
+          "tema_id": 5563,
+          "pista": "A apelação submete a sentença ao reexame de fato e de direito pelo tribunal; o protesto por novo júri surge quando o enunciado pede novo julgamento pelo conselho de sentença após condenação a reclusão igual ou superior a vinte anos, na forma do art. 604 do CPP."
+        },
+        {
+          "tema_id": 5564,
+          "pista": "A apelação ataca a sentença de primeiro grau; embargos infringentes pressupõem acórdão de apelação não unânime e desfavorável ao réu, com pedido de reexame da parte vencida."
+        },
+        {
+          "tema_id": 5569,
+          "pista": "A apelação do CPP tem interposição em cinco dias e endereço em tribunal de justiça ou tribunal regional federal; a menção a juizado especial criminal, turma recursal e prazo de dez dias indica o tema dos recursos dos juizados."
+        },
+        {
+          "tema_id": 5572,
+          "pista": "O enunciado pergunta pelo recurso e seus efeitos contra a decisão; os requisitos, a estrutura e o conteúdo da sentença em si pertencem ao tema da sentença penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 593,
+          "artigo_final": 603
+        }
+      ]
+    },
+    {
+      "tema_id": 5567,
+      "termos_distintivos": [
+        "carta testemunhável",
+        "denegação de seguimento",
+        "traslado",
+        "escrivão",
+        "relatório",
+        "remessa dos autos",
+        "juízo negativo de admissibilidade",
+        "não recebimento do recurso",
+        "reforma da decisão denegatória",
+        "tribunal ad quem"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5561,
+          "pista": "Indica carta testemunhável o enunciado em que o recurso em sentido estrito foi denegado e se discute a via de fazer chegar os autos ao tribunal, nos arts. 639 a 647 do CPP; a pergunta sobre cabimento contra pronúncia ou rejeição da denúncia é do próprio recurso em sentido estrito."
+        },
+        {
+          "tema_id": 5562,
+          "pista": "A carta testemunhável pressupõe denegação de apelação ou de seu seguimento pelo juízo de primeiro grau; quando o enunciado pergunta pelo reexame da sentença de mérito, o tema é a apelação."
+        },
+        {
+          "tema_id": 5568,
+          "pista": "A carta testemunhável decorre de recurso negado pelo juízo, com traslado dos autos para o tribunal; a correição parcial decorre de ato indevido ou omissão que trave o andamento do processo, sem recurso a denegar."
+        },
+        {
+          "tema_id": 5476,
+          "pista": "O enunciado discute providência de traslado e remessa dos autos dentro do mesmo processo; quando a impugnação assume feição autônoma, como habeas corpus ou revisão criminal, é o tema das ações autônomas de impugnação."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 639,
+          "artigo_final": 647
+        }
+      ]
+    },
+    {
+      "tema_id": 5568,
+      "termos_distintivos": [
+        "correição parcial",
+        "ato indevido",
+        "ato irregular",
+        "omissão do juiz",
+        "andamento do processo",
+        "paralisação do processo",
+        "regimento interno do tribunal",
+        "corregedor"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5561,
+          "pista": "Indica correição parcial o enunciado sobre ato indevido, irregular ou omissão do juiz que estagne o processo, sem decisão arrolada no art. 581 do CPP; se a decisão impugnada consta desse rol taxativo, o tema é o recurso em sentido estrito."
+        },
+        {
+          "tema_id": 5567,
+          "pista": "A correição parcial ataca o ato ou a omissão do juiz que obsta o andamento do feito; a carta testemunhável pressupõe denegação de recurso, com traslado dos autos para o tribunal."
+        },
+        {
+          "tema_id": 5476,
+          "pista": "A correição parcial é providência deduzida no mesmo processo, sem previsão no CPP e comum nos regimentos dos tribunais; a impugnação autônoma, como habeas corpus e revisão criminal, pertence ao tema das ações autônomas de impugnação."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 5564,
+      "termos_distintivos": [
+        "embargos infringentes",
+        "embargos de nulidade",
+        "julgado não unânime",
+        "voto vencido",
+        "matéria vencida",
+        "maioria desfavorável ao réu",
+        "apelação criminal",
+        "novo julgamento parcial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5562,
+          "pista": "Indica embargos infringentes o enunciado sobre acórdão de apelação dividido, com voto vencido desfavorável ao réu, pedindo novo exame da parte vencida; a apelação ataca a sentença de primeiro grau."
+        },
+        {
+          "tema_id": 5565,
+          "pista": "A finalidade dos embargos infringentes é o reexame da matéria vencida de julgado não unânime; quando o pedido é de saneamento de obscuridade, contradição ou omissão, o tema é o dos embargos de declaração."
+        },
+        {
+          "tema_id": 5563,
+          "pista": "Os embargos infringentes decorrem de julgado não unânime de tribunal; o protesto por novo júri pressupõe veredicto do conselho de sentença com condenação a reclusão igual ou superior a vinte anos e pedido de novo julgamento pelo júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 609,
+          "artigo_final": 609
+        }
+      ]
+    },
+    {
+      "tema_id": 5565,
+      "termos_distintivos": [
+        "embargos de declaração",
+        "obscuridade",
+        "ambiguidade",
+        "contradição",
+        "omissão",
+        "prequestionamento",
+        "interrupção do prazo recursal",
+        "erro material",
+        "efeito modificativo",
+        "acórdão"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5564,
+          "pista": "Indica embargos de declaração o pedido de sanar obscuridade, ambiguidade, contradição ou omissão de sentença ou acórdão, no art. 619 do CPP; o reexame da parte vencida de julgado dividido é matéria de embargos infringentes."
+        },
+        {
+          "tema_id": 5562,
+          "pista": "O objetivo é integrar ou aclarar a decisão, sem rediscutir o mérito; a apelação pressupõe inconformismo com a sentença de mérito."
+        },
+        {
+          "tema_id": 5571,
+          "pista": "O enunciado opõe os embargos para suprir omissão do julgado, inclusive para fins de prequestionamento; quando descreve recurso ao Superior Tribunal de Justiça com alegação de violação de lei federal, o tema é o recurso especial."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 619,
+          "artigo_final": 620
+        }
+      ]
+    },
+    {
+      "tema_id": 5563,
+      "termos_distintivos": [
+        "protesto por novo júri",
+        "novo julgamento pelo júri",
+        "conselho de sentença",
+        "veredicto",
+        "Tribunal do Júri",
+        "soberania dos veredictos",
+        "jurados",
+        "exclusividade para a defesa",
+        "plenário"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5524,
+          "pista": "Indica protesto o enunciado com condenação pelo júri e pedido, pela defesa, de novo julgamento pelo conselho de sentença; quando a pergunta é sobre as fases do rito, a instrução e o plenário, é o tema do procedimento do Tribunal do Júri."
+        },
+        {
+          "tema_id": 5562,
+          "pista": "O protesto busca novo julgamento pelo júri quando a condenação for a reclusão igual ou superior a vinte anos, no art. 604 do CPP; a apelação das decisões do júri devolve ao tribunal apenas as hipóteses legais do art. 593 do CPP."
+        },
+        {
+          "tema_id": 5564,
+          "pista": "O protesto pressupõe veredicto do conselho de sentença; embargos infringentes decorrem de acórdão não unânime de tribunal proferido em apelação."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 604,
+          "artigo_final": 609
+        }
+      ]
+    },
+    {
+      "tema_id": 5571,
+      "termos_distintivos": [
+        "recurso especial",
+        "Superior Tribunal de Justiça",
+        "STJ",
+        "cotejo analítico",
+        "divergência jurisprudencial",
+        "prequestionamento",
+        "interpretação de lei federal",
+        "contrariedade a lei federal",
+        "vedação ao reexame de fatos e provas",
+        "uniformização da jurisprudência"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5570,
+          "pista": "Indica recurso especial o enunciado dirigido ao Superior Tribunal de Justiça, com alegação de contrariedade ou divergência de interpretação de lei federal; a controvérsia constitucional levada ao Supremo Tribunal Federal indica recurso extraordinário."
+        },
+        {
+          "tema_id": 5565,
+          "pista": "O prequestionamento aparece como requisito de admissibilidade do recurso dirigido ao Superior Tribunal de Justiça; quando o enunciado descreve a oposição de embargos para sanar omissão do julgado, o tema é o dos embargos de declaração."
+        },
+        {
+          "tema_id": 5569,
+          "pista": "O recurso especial pressupõe acórdão de tribunal de justiça ou tribunal regional federal; quando o enunciado versa sobre recurso da sentença de juizado especial julgado por turma recursal, é o tema dos recursos dos juizados."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 105,
+          "artigo_final": 105
+        },
+        {
+          "norma_id": "lei:13105:2015",
+          "artigo_inicial": 1029,
+          "artigo_final": 1041
+        }
+      ]
+    },
+    {
+      "tema_id": 5570,
+      "termos_distintivos": [
+        "recurso extraordinário",
+        "Supremo Tribunal Federal",
+        "STF",
+        "repercussão geral",
+        "prequestionamento",
+        "matéria constitucional",
+        "violação direta à Constituição",
+        "última ou única instância",
+        "juízo de retratação",
+        "reexame de fatos e provas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5571,
+          "pista": "Indica recurso extraordinário a controvérsia constitucional levada ao Supremo Tribunal Federal; a contrariedade ou divergência quanto a lei federal perante o Superior Tribunal de Justiça indica recurso especial."
+        },
+        {
+          "tema_id": 5565,
+          "pista": "A repercussão geral e o prequestionamento surgem como requisitos do recurso dirigido ao Supremo Tribunal Federal; quando o enunciado descreve embargos para integrar ou aclarar o julgado, o tema é o dos embargos de declaração."
+        },
+        {
+          "tema_id": 5569,
+          "pista": "O recurso extraordinário pressupõe decisão de tribunal proferida em última ou única instância; quando o enunciado versa sobre recurso de sentença de juizado especial para turma recursal, é o tema dos recursos dos juizados."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 102,
+          "artigo_final": 102
+        },
+        {
+          "norma_id": "lei:13105:2015",
+          "artigo_inicial": 1029,
+          "artigo_final": 1041
+        }
+      ]
+    },
+    {
+      "tema_id": 5561,
+      "termos_distintivos": [
+        "recurso em sentido estrito",
+        "RESE",
+        "decisão interlocutória",
+        "pronúncia",
+        "impronúncia",
+        "absolvição sumária",
+        "desclassificação da infração",
+        "rejeição da denúncia",
+        "efeito suspensivo",
+        "juízo de admissibilidade",
+        "tribunal ad quem",
+        "reforma da decisão"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5562,
+          "pista": "Indica recurso em sentido estrito a impugnação de decisão interlocutória do rol do art. 581 do CPP, como pronúncia ou rejeição da denúncia; a sentença definitiva de mérito é atacada por apelação."
+        },
+        {
+          "tema_id": 5566,
+          "pista": "O recurso em sentido estrito é o meio do processo de conhecimento; as decisões do juiz da execução penal, como progressão, regressão e livramento, são impugnadas por agravo com base na LEP."
+        },
+        {
+          "tema_id": 5567,
+          "pista": "O enunciado pergunta pelo cabimento, prazo ou efeitos do próprio recurso; quando o juiz nega seu recebimento e a questão é a via de remessa dos autos ao tribunal, o tema é a carta testemunhável do art. 639 do CPP."
+        },
+        {
+          "tema_id": 5568,
+          "pista": "A decisão impugnada consta do rol taxativo do art. 581 do CPP; a correição parcial surge quando o enunciado menciona ato indevido ou paralisação do processo sem recurso nominado."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "O centro do enunciado é o meio impugnativo e seus efeitos; o desenrolar da instrução e do plenário, com quesitação e soberania do veredicto, indica o tema do procedimento do Tribunal do Júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 581,
+          "artigo_final": 592
+        }
+      ]
+    },
+    {
+      "tema_id": 5569,
+      "termos_distintivos": [
+        "juizado especial criminal",
+        "turma recursal",
+        "rejeição da denúncia",
+        "sentença do juizado",
+        "procedimento sumaríssimo",
+        "apelação",
+        "prequestionamento",
+        "juízes de primeiro grau"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5562,
+          "pista": "Indica este tema a menção a juizado especial criminal e turma recursal, com julgamento por juízes em exercício no primeiro grau e prazo recursal próprio; a apelação comum tem endereço e prazos do CPP."
+        },
+        {
+          "tema_id": 5539,
+          "pista": "O enunciado pergunta por recurso, em cabimento, prazo e endereço, no âmbito dos juizados; quando o foco é o rito sumaríssimo em si, com transação penal e composição civil, é o tema do procedimento sumaríssimo."
+        },
+        {
+          "tema_id": 5571,
+          "pista": "O centro é o recurso da sentença do juizado para a turma recursal; quando a pergunta é sobre impugnação do acórdão da turma recursal perante o Superior Tribunal de Justiça, é o tema do recurso especial."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 82,
+          "artigo_final": 82
+        },
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 92,
+          "artigo_final": 92
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+{
+  "tema_id": 5543,
+  "prompt_sha256": "18586021a6a74230c13fe8a3f6e88c7df22aa014a0acef67c10d3b4d0131ba52",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac94dacffeJm6DNBiScvsX64",
+      "inicio_utc": "2026-12-17T18:14:43+00:00",
+      "segundos": 325.0,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 2371,
+        "output": 6320,
+        "reasoning": 38781,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5543, \"termos_distintivos\": [\"exame de corpo de delito\", \"perícia\", \"interrogatório\", \"confissão\", \"acareação\", \"testemunha\", \"declaração do ofendido\", \"reconhecimento de pessoas e coisas\", \"busca e apreensão\", \"cadeia de custódia\", \"prova documental\", \"prova emprestada\", \"meios de obtenção de prova\"], \"nao_confundir_com\": [{\"tema_id\": 5590, \"pista\": \"Enunciado que cobra um meio de prova concreto e sua forma legal — laudo, depoimento, reconhecimento, mandado de busca — aponta para provas em espécies; quando pergunta por conceitos transversais como ônus da prova, licitude probatória e sistemas de apreciação, o tema é teoria geral das provas.\"}, {\"tema_id\": 5498, \"pista\": \"Se a questão descreve a produção de um meio probatório em juízo, sob contraditório, é provas em espécies; quando o enunciado trata do caráter inquisitivo e da dispensabilidade da apuração pré-processual, é inquérito policial.\"}, {\"tema_id\": 5530, \"pista\": \"Se o enunciado pergunta sobre forma, requisitos ou valor de um meio de prova específico, é provas em espécies; quando discute a ordem dos atos da audiência de instrução e julgamento e a sequência do rito, é procedimento ordinário.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 158, \"artigo_final\": 250}, {\"norma_id\": \"lei:9296:1996\", \"artigo_inicial\": 1, \"artigo_final\": 10}, {\"norma_id\": \"lei:12850:2013\", \"artigo_inicial\": 2, \"artigo_final\": 14}, {\"norma_id\": \"lei:11343:2006\", \"artigo_inicial\": 53, \"artigo_final\": 53}]}, {\"tema_id\": 5552, \"termos_distintivos\": [\"acareação\", \"confronto de declarações\", \"divergência entre declarantes\", \"acareados\", \"redução a termo\", \"depoimentos contraditórios\", \"confrontamento\", \"adiamento do ato\"], \"nao_confundir_com\": [{\"tema_id\": 5550, \"pista\": \"Confronto entre pessoas já ouvidas para explicar divergências nos depoimentos é acareação; a inquirição isolada de terceiro que conhece os fatos, com compromisso legal e contradita, é prova testemunhal.\"}, {\"tema_id\": 5551, \"pista\": \"Se o enunciado menciona pessoas postas face a face para reduzir a termo as explicações divergentes, é acareação; quando exige descrição prévia e apresentação da pessoa ou coisa para identificação, é reconhecimento de pessoas e coisas.\"}, {\"tema_id\": 5547, \"pista\": \"Acareação é o ato do art. 229 do CPP entre declarantes previamente ouvidas; interrogatório é a inquirição do próprio acusado sobre a imputação, sem confronto com outrem.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 229, \"artigo_final\": 230}]}, {\"tema_id\": 5558, \"termos_distintivos\": [\"ação controlada\", \"retardamento da intervenção policial\", \"flagrante diferido\", \"não precipitação do flagrante\", \"tráfico de drogas\", \"organização criminosa\", \"recolhimento da substância\", \"destinatários finais\"], \"nao_confundir_com\": [{\"tema_id\": 5559, \"pista\": \"Retardar a intervenção policial para acompanhar a substância até os destinatários, na forma do art. 53 da Lei 11.343/2006, é ação controlada; policial oculto com identidade fictícia dentro da quadrilha é infiltração de agentes.\"}, {\"tema_id\": 5556, \"pista\": \"A ação controlada opera sobre o momento da prisão e do recolhimento da droga; captação ambiental é a gravação de sons e imagens no ambiente, sem retardamento de flagrante.\"}, {\"tema_id\": 5557, \"pista\": \"A ação controlada apenas preserva a continuidade da investigação e não gera benefícios a ninguém; se o enunciado fala em acordo de premiação a investigado que declara contra comparsas, é colaboração premiada.\"}, {\"tema_id\": 5517, \"pista\": \"Se a questão pergunta pela possibilidade de retardar o flagrante para não perder a cadeia de entrega, é ação controlada; quando discute os requisitos da prisão em flagrante em si, o tema é prisões em espécie.\"}], \"artigos\": [{\"norma_id\": \"lei:11343:2006\", \"artigo_inicial\": 53, \"artigo_final\": 53}, {\"norma_id\": \"lei:12850:2013\", \"artigo_inicial\": 2, \"artigo_final\": 2}]}, {\"tema_id\": 5554, \"termos_distintivos\": [\"busca pessoal\", \"busca domiciliar\", \"mandado de busca\", \"apreensão\", \"instrumentos do crime\", \"produtos do crime\", \"auto de apreensão\", \"devassar\", \"morada\", \"testemunhas presentes à diligência\"], \"nao_confundir_com\": [{\"tema_id\": 5544, \"pista\": \"Mandado, indicação da casa e formalidades do recolhimento de coisas pertencem à busca e apreensão dos arts. 239 a 250 do CPP; a cadeia de custódia começa depois, cuidando da coleta, acondicionamento e armazenamento dos vestígios.\"}, {\"tema_id\": 5555, \"pista\": \"Se a prova buscada é física — objetos, papéis, instrumentos — a diligência é busca e apreensão; conversas e registros de comunicações telefônicas pedem interceptação e quebra de sigilo de dados.\"}, {\"tema_id\": 5498, \"pista\": \"Se a dúvida recai sobre a diligência e suas formalidades, é busca e apreensão; quando o enunciado trata da condução da apuração pré-processual e do valor meramente informativo da fase, é inquérito policial.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 239, \"artigo_final\": 250}]}, {\"tema_id\": 5544, \"termos_distintivos\": [\"cadeia de custódia\", \"coleta de vestígios\", \"recolhimento\", \"acondicionamento\", \"armazenamento\", \"transporte\", \"manipulação\", \"ordem cronológica das operações\", \"integridade da prova\", \"preservação dos vestígios\", \"registro das etapas\"], \"nao_confundir_com\": [{\"tema_id\": 5554, \"pista\": \"Se a questão cobra as etapas de manuseio e o registro cronológico dos vestígios até a análise, é cadeia de custódia; a diligência que localiza e recolhe o objeto é busca e apreensão.\"}, {\"tema_id\": 5546, \"pista\": \"O trajeto do vestígio — coleta, acondicionamento, transporte, armazenamento — é cadeia de custódia, regulada nos arts. 158-A a 158-F do CPP; laudo, quesitos e assistente técnico são matéria de perícia.\"}, {\"tema_id\": 5545, \"pista\": \"Se o enunciado pergunta se a infração deixou vestígios e se o exame é indispensável, é exame de corpo de delito; a cadeia de custódia pergunta como esses vestígios foram preservados da contaminação.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 158, \"artigo_final\": 158}]}, {\"tema_id\": 5556, \"termos_distintivos\": [\"captação ambiental\", \"sinais acústicos\", \"escuta ambiental\", \"gravação de conversa\", \"microfone oculto\", \"organização criminosa\", \"captura de imagens\", \"meio de obtenção de prova\", \"requisição da autoridade policial\"], \"nao_confundir_com\": [{\"tema_id\": 5555, \"pista\": \"Gravação de conversa presencial no ambiente, por qualquer meio, é captação ambiental; a comunicação telefônica entre ausentes depende de ordem judicial da Lei 9.296/1996 e configura interceptação.\"}, {\"tema_id\": 5559, \"pista\": \"A captação ambiental registra sons e imagens sem ingresso de agente; a infiltração pressupõe policial oculto, com identidade fictícia, autorizado a atuar dentro da organização criminosa.\"}, {\"tema_id\": 5558, \"pista\": \"A captação ambiental obtém prova por registro de áudio e imagem; a ação controlada retarda a intervenção policial para acompanhar o itinerário da droga.\"}], \"artigos\": [{\"norma_id\": \"lei:12850:2013\", \"artigo_inicial\": 2, \"artigo_final\": 2}]}, {\"tema_id\": 5557, \"termos_distintivos\": [\"colaboração premiada\", \"delação premiada\", \"acordo de colaboração\", \"relevância e voluntariedade\", \"redução da pena\", \"perdão judicial\", \"regime prisional\", \"jus poenitendi\", \"declarações do colaborador\", \"sigilo da colaboração\"], \"nao_confundir_com\": [{\"tema_id\": 5548, \"pista\": \"Se o investigado recebe benefícios — redução de pena, perdão judicial, regime mais favorável — por acordo de declarações, é colaboração premiada da Lei 12.850/2013; a confissão é admissão do fato sem contraprestação.\"}, {\"tema_id\": 5559, \"pista\": \"A colaboração nasce de declarações voluntárias de quem participa; a infiltração é atuação oculta de agente de polícia, com autorização judicial, no seio da organização.\"}, {\"tema_id\": 5556, \"pista\": \"Prova vinda de declarações do colaborador corroboradas por outros elementos é colaboração; a captação ambiental é meio técnico de gravação de sinais acústicos e imagens.\"}, {\"tema_id\": 5558, \"pista\": \"Se o enunciado descreve retardamento da prisão para colher a entrega da droga, é ação controlada; se descreve acordo de premiação por declarações, é colaboração.\"}], \"artigos\": [{\"norma_id\": \"lei:12850:2013\", \"artigo_inicial\": 4, \"artigo_final\": 6}, {\"norma_id\": \"lei:9807:1999\", \"artigo_inicial\": 14, \"artigo_final\": 14}]}, {\"tema_id\": 5548, \"termos_distintivos\": [\"confissão\", \"confissão qualificada\", \"confissão retratada\", \"confissão extrajudicial\", \"confissão espontânea\", \"admissão da autoria\", \"nemo tenetur se detegere\", \"direito ao silêncio\", \"retratação da confissão\", \"divisibilidade da confissão\", \"atenuante da confissão\"], \"nao_confundir_com\": [{\"tema_id\": 5547, \"pista\": \"Retratabilidade, divisibilidade e valor da admissão do fato pelo acusado são matéria de confissão dos arts. 197 a 200 do CPP; as formalidades do ato de inquirir o acusado, como a presença do defensor, são de interrogatório.\"}, {\"tema_id\": 5557, \"pista\": \"Admissão da autoria sem benefício combinado é confissão; se há acordo que premia o investigado com redução de pena ou perdão judicial, é colaboração premiada.\"}, {\"tema_id\": 5549, \"pista\": \"A confissão é admissão pelo próprio imputado; a fala de quem sofreu a conduta delitiva é declaração do ofendido, regida pelo art. 201 do CPP.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 197, \"artigo_final\": 200}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 65, \"artigo_final\": 65}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5549, \"termos_distintivos\": [\"declarações do ofendido\", \"vítima\", \"depoimento da vítima\", \"presença do advogado\", \"qualificação do ofendido\", \"acusado presente\", \"direito de ser ouvido\", \"credibilidade das declarações\"], \"nao_confundir_com\": [{\"tema_id\": 5550, \"pista\": \"Quem sofreu o delito e relata o fato é ofendido, ouvido nos termos do art. 201 do CPP e dispensado do compromisso legal; se o enunciado fala de terceiro compromissado, com contradita e suspeição, é prova testemunhal.\"}, {\"tema_id\": 5547, \"pista\": \"Se o narrador é a vítima, o tema é declaração do ofendido; o interrogatório é o ato de defesa do acusado, ao qual se aplicam o direito ao silêncio e a presença do defensor.\"}, {\"tema_id\": 5551, \"pista\": \"O valor probatório da narrativa da vítima é declaração do ofendido; a identificação visual de pessoa ou coisa com descrição anterior é reconhecimento de pessoas e coisas.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 201, \"artigo_final\": 201}]}, {\"tema_id\": 5545, \"termos_distintivos\": [\"exame de corpo de delito\", \"corpo de delito\", \"vestígios\", \"infração que deixa vestígios\", \"corpo de delito indireto\", \"auto de corpo de delito\", \"materialidade\", \"confissão não supre o exame\", \"prova testemunhal supre a falta\", \"exame necroscópico\"], \"nao_confundir_com\": [{\"tema_id\": 5546, \"pista\": \"Perguntas sobre a indispensabilidade do exame nas infrações que deixam vestígios e sobre o suprimento pela prova testemunhal indicam exame de corpo de delito; peritos, laudo e assistente técnico indicam perícia em geral.\"}, {\"tema_id\": 5544, \"pista\": \"O exame de corpo de delito atesta a materialidade pelos vestígios; a cadeia de custódia cuida da preservação e do manuseio desses vestígios até a perícia.\"}, {\"tema_id\": 5550, \"pista\": \"Se o enunciado pergunta se o depoimento pode suprir o exame por terem desaparecido os vestígios, o tema é exame de corpo de delito; se versa sobre inquirição e compromisso de terceiros, é prova testemunhal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 158, \"artigo_final\": 158}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 167, \"artigo_final\": 168}]}, {\"tema_id\": 5559, \"termos_distintivos\": [\"infiltração de agentes\", \"agente infiltrado\", \"identidade fictícia\", \"organização criminosa\", \"autorização judicial\", \"agente provocador\", \"policial oculto\", \"relatório da infiltração\", \"meio de obtenção de prova\"], \"nao_confundir_com\": [{\"tema_id\": 5558, \"pista\": \"Policial com identidade fictícia autorizado a ingressar na organização criminosa é infiltração, disciplinada nos arts. 10 a 14 da Lei 12.850/2013; retardar a prisão para acompanhar a entrega é ação controlada.\"}, {\"tema_id\": 5556, \"pista\": \"A infiltração exige presença física oculta do agente; a captação ambiental grava sons e imagens do ambiente sem que alguém nele se infiltre.\"}, {\"tema_id\": 5557, \"pista\": \"A prova obtida pelo agente infiltrado é infiltração; as declarações premiadas de partícipe mediante acordo configuram colaboração premiada.\"}], \"artigos\": [{\"norma_id\": \"lei:12850:2013\", \"artigo_inicial\": 10, \"artigo_final\": 14}]}, {\"tema_id\": 5555, \"termos_distintivos\": [\"interceptação telefônica\", \"comunicações telefônicas\", \"quebra de sigilo de dados telefônicos\", \"registros de chamadas\", \"gravação de conversa telefônica\", \"escuta telefônica\", \"um dos interlocutores\", \"conversa entre ausentes\", \"sigilo das comunicações\", \"investigação criminal\", \"autorização judicial\"], \"nao_confundir_com\": [{\"tema_id\": 5556, \"pista\": \"Se o enunciado fala de conversa entre ausentes por meio telefônico, exige-se ordem judicial da Lei 9.296/1996; a gravação de conversa presencial no ambiente é captação ambiental.\"}, {\"tema_id\": 5554, \"pista\": \"A interceptação e a quebra de sigilo de dados colhem comunicações e registros de ligações; a apreensão de coisas físicas em local sujeito a mandado é busca e apreensão.\"}, {\"tema_id\": 5544, \"pista\": \"Como a prova foi obtida — autorização judicial, sigilo das comunicações, dados telefônicos — é interceptação; como o material apreendido foi preservado até a perícia é cadeia de custódia.\"}], \"artigos\": [{\"norma_id\": \"lei:9296:1996\", \"artigo_inicial\": 1, \"artigo_final\": 10}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5547, \"termos_distintivos\": [\"interrogatório\", \"interrogatório judicial\", \"direito de permanecer calado\", \"presença do defensor\", \"perguntas impertinentes\", \"perguntas capciosas\", \"videoconferência\", \"interpretador\", \"novo interrogatório\", \"esclarecimentos complementares\", \"autodefesa\"], \"nao_confundir_com\": [{\"tema_id\": 5548, \"pista\": \"Se a pergunta é sobre o ato de inquirir o acusado e seus requisitos formais, é interrogatório dos arts. 185 a 196 do CPP; a admissão do fato e seu valor probatório são matéria de confissão.\"}, {\"tema_id\": 5550, \"pista\": \"O acusado que narra sua versão em exercício de autodefesa é interrogado, não arrolado como testemunha; quem não é parte nem ofendido e presta compromisso é testemunha.\"}, {\"tema_id\": 5549, \"pista\": \"Se o ouvido sobre a imputação é o réu, é interrogatório; se é quem sofreu a conduta delitiva, é declaração do ofendido.\"}, {\"tema_id\": 5552, \"pista\": \"O interrogatório é inquirição individual do acusado; a acareação é o confronto posterior entre declarantes divergentes.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 185, \"artigo_final\": 196}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5546, \"termos_distintivos\": [\"perícia\", \"perito\", \"perito oficial\", \"perito não oficial\", \"assistente técnico\", \"laudo pericial\", \"quesitos\", \"divergência entre peritos\", \"escusa de perito\", \"compromisso legal do perito\"], \"nao_confundir_com\": [{\"tema_id\": 5545, \"pista\": \"Se o enunciado cobra peritos, laudo, quesitos e assistente técnico do art. 159 do CPP, é perícia; a exigência de exame para atestar a materialidade das infrações que deixam vestígios é exame de corpo de delito.\"}, {\"tema_id\": 5544, \"pista\": \"A perícia é o exame técnico conduzido por perito sobre o vestígio; a cadeia de custódia assegura que o vestígio chegue intacto ao exame.\"}, {\"tema_id\": 5553, \"pista\": \"O laudo pericial e o contraditório técnico são perícia; a juntada, a autenticidade e a arguição de falsidade de documentos são prova documental.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 159, \"artigo_final\": 184}, {\"norma_id\": \"lei:11343:2006\", \"artigo_inicial\": 50, \"artigo_final\": 50}]}, {\"tema_id\": 5553, \"termos_distintivos\": [\"documento público\", \"documento particular\", \"juntada de documento\", \"arguição de falsidade\", \"autenticidade\", \"reconhecimento de firma\", \"reprodução mecânica\", \"cópia autenticada\", \"documento eletrônico\", \"prova emprestada\", \"exibição do original\"], \"nao_confundir_com\": [{\"tema_id\": 5546, \"pista\": \"Juntada, autenticidade e falsidade de documentos indicam prova documental dos arts. 231 a 238 do CPP; a perícia é o exame técnico por perito, ainda que incidenta sobre documento.\"}, {\"tema_id\": 5551, \"pista\": \"O reconhecimento de firma e a impugnação de documento são matéria de prova documental; identificar pessoas e coisas por descrição anterior é reconhecimento de pessoas e coisas.\"}, {\"tema_id\": 5544, \"pista\": \"A integridade do documento em si — original, cópia, reprodução mecânica — é prova documental; a preservação de vestígios físicos até a análise é cadeia de custódia.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 231, \"artigo_final\": 238}]}, {\"tema_id\": 5550, \"termos_distintivos\": [\"testemunha\", \"depoimento\", \"inquirição\", \"compromisso legal\", \"contradita\", \"rol de testemunhas\", \"carta precatória\", \"suspeita da testemunha\", \"sigilo profissional\", \"proibição de depor\", \"testemunha arrolada\"], \"nao_confundir_com\": [{\"tema_id\": 5549, \"pista\": \"Terceiro compromissado que relata o que presenciou é testemunha; quem sofreu a conduta delitiva é ofendido, e suas declarações não prestam compromisso.\"}, {\"tema_id\": 5552, \"pista\": \"A inquirição isolada de quem conhece os fatos é prova testemunhal; o confronto entre declarantes por divergência nos depoimentos é acareação.\"}, {\"tema_id\": 5551, \"pista\": \"Capacidade para depor, contradita e suspeição da testemunha pertencem à prova testemunhal; a identificação visual de pessoa ou coisa, com descrição prévia, é reconhecimento de pessoas e coisas.\"}, {\"tema_id\": 5487, \"pista\": \"Se a dúvida é sobre o depoimento e seu valor, é prova testemunhal; quando o enunciado versa sobre formalidades da expedição e do cumprimento da carta precatória em si, é comunicação dos atos processuais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 202, \"artigo_final\": 225}]}, {\"tema_id\": 5551, \"termos_distintivos\": [\"reconhecimento de pessoas\", \"reconhecimento de coisas\", \"reconhecimento do acusado\", \"descrição anterior\", \"fila de identificação\", \"presença de testemunhas\", \"identificação de objetos\", \"pessoa a ser reconhecida\"], \"nao_confundir_com\": [{\"tema_id\": 5552, \"pista\": \"Identificar pessoa ou coisa previamente descrita, na presença de testemunhas, é reconhecimento dos arts. 226 a 228 do CPP; confrontar declarantes divergentes é acareação.\"}, {\"tema_id\": 5550, \"pista\": \"Se o enunciado discute o depoimento em si — compromisso, contradita, proibições de depor — é prova testemunhal; o ato apartado de identificar é reconhecimento de pessoas e coisas.\"}, {\"tema_id\": 5553, \"pista\": \"O reconhecimento de firma em papel é incidente de prova documental; a identificação de pessoas e coisas por quem as viu é reconhecimento de pessoas e coisas.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 226, \"artigo_final\": 228}]}]}",
+      "custo_lista_usd": 0.20188,
+      "prompt_sha256": "18586021a6a74230c13fe8a3f6e88c7df22aa014a0acef67c10d3b4d0131ba52",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5543,
+      "termos_distintivos": [
+        "exame de corpo de delito",
+        "perícia",
+        "interrogatório",
+        "confissão",
+        "acareação",
+        "testemunha",
+        "declaração do ofendido",
+        "reconhecimento de pessoas e coisas",
+        "busca e apreensão",
+        "cadeia de custódia",
+        "prova documental",
+        "prova emprestada",
+        "meios de obtenção de prova"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5590,
+          "pista": "Enunciado que cobra um meio de prova concreto e sua forma legal — laudo, depoimento, reconhecimento, mandado de busca — aponta para provas em espécies; quando pergunta por conceitos transversais como ônus da prova, licitude probatória e sistemas de apreciação, o tema é teoria geral das provas."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "Se a questão descreve a produção de um meio probatório em juízo, sob contraditório, é provas em espécies; quando o enunciado trata do caráter inquisitivo e da dispensabilidade da apuração pré-processual, é inquérito policial."
+        },
+        {
+          "tema_id": 5530,
+          "pista": "Se o enunciado pergunta sobre forma, requisitos ou valor de um meio de prova específico, é provas em espécies; quando discute a ordem dos atos da audiência de instrução e julgamento e a sequência do rito, é procedimento ordinário."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 158,
+          "artigo_final": 250
+        },
+        {
+          "norma_id": "lei:9296:1996",
+          "artigo_inicial": 1,
+          "artigo_final": 10
+        },
+        {
+          "norma_id": "lei:12850:2013",
+          "artigo_inicial": 2,
+          "artigo_final": 14
+        },
+        {
+          "norma_id": "lei:11343:2006",
+          "artigo_inicial": 53,
+          "artigo_final": 53
+        }
+      ]
+    },
+    {
+      "tema_id": 5552,
+      "termos_distintivos": [
+        "acareação",
+        "confronto de declarações",
+        "divergência entre declarantes",
+        "acareados",
+        "redução a termo",
+        "depoimentos contraditórios",
+        "confrontamento",
+        "adiamento do ato"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5550,
+          "pista": "Confronto entre pessoas já ouvidas para explicar divergências nos depoimentos é acareação; a inquirição isolada de terceiro que conhece os fatos, com compromisso legal e contradita, é prova testemunhal."
+        },
+        {
+          "tema_id": 5551,
+          "pista": "Se o enunciado menciona pessoas postas face a face para reduzir a termo as explicações divergentes, é acareação; quando exige descrição prévia e apresentação da pessoa ou coisa para identificação, é reconhecimento de pessoas e coisas."
+        },
+        {
+          "tema_id": 5547,
+          "pista": "Acareação é o ato do art. 229 do CPP entre declarantes previamente ouvidas; interrogatório é a inquirição do próprio acusado sobre a imputação, sem confronto com outrem."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 229,
+          "artigo_final": 230
+        }
+      ]
+    },
+    {
+      "tema_id": 5558,
+      "termos_distintivos": [
+        "ação controlada",
+        "retardamento da intervenção policial",
+        "flagrante diferido",
+        "não precipitação do flagrante",
+        "tráfico de drogas",
+        "organização criminosa",
+        "recolhimento da substância",
+        "destinatários finais"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5559,
+          "pista": "Retardar a intervenção policial para acompanhar a substância até os destinatários, na forma do art. 53 da Lei 11.343/2006, é ação controlada; policial oculto com identidade fictícia dentro da quadrilha é infiltração de agentes."
+        },
+        {
+          "tema_id": 5556,
+          "pista": "A ação controlada opera sobre o momento da prisão e do recolhimento da droga; captação ambiental é a gravação de sons e imagens no ambiente, sem retardamento de flagrante."
+        },
+        {
+          "tema_id": 5557,
+          "pista": "A ação controlada apenas preserva a continuidade da investigação e não gera benefícios a ninguém; se o enunciado fala em acordo de premiação a investigado que declara contra comparsas, é colaboração premiada."
+        },
+        {
+          "tema_id": 5517,
+          "pista": "Se a questão pergunta pela possibilidade de retardar o flagrante para não perder a cadeia de entrega, é ação controlada; quando discute os requisitos da prisão em flagrante em si, o tema é prisões em espécie."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:11343:2006",
+          "artigo_inicial": 53,
+          "artigo_final": 53
+        },
+        {
+          "norma_id": "lei:12850:2013",
+          "artigo_inicial": 2,
+          "artigo_final": 2
+        }
+      ]
+    },
+    {
+      "tema_id": 5554,
+      "termos_distintivos": [
+        "busca pessoal",
+        "busca domiciliar",
+        "mandado de busca",
+        "apreensão",
+        "instrumentos do crime",
+        "produtos do crime",
+        "auto de apreensão",
+        "devassar",
+        "morada",
+        "testemunhas presentes à diligência"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5544,
+          "pista": "Mandado, indicação da casa e formalidades do recolhimento de coisas pertencem à busca e apreensão dos arts. 239 a 250 do CPP; a cadeia de custódia começa depois, cuidando da coleta, acondicionamento e armazenamento dos vestígios."
+        },
+        {
+          "tema_id": 5555,
+          "pista": "Se a prova buscada é física — objetos, papéis, instrumentos — a diligência é busca e apreensão; conversas e registros de comunicações telefônicas pedem interceptação e quebra de sigilo de dados."
+        },
+        {
+          "tema_id": 5498,
+          "pista": "Se a dúvida recai sobre a diligência e suas formalidades, é busca e apreensão; quando o enunciado trata da condução da apuração pré-processual e do valor meramente informativo da fase, é inquérito policial."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 239,
+          "artigo_final": 250
+        }
+      ]
+    },
+    {
+      "tema_id": 5544,
+      "termos_distintivos": [
+        "cadeia de custódia",
+        "coleta de vestígios",
+        "recolhimento",
+        "acondicionamento",
+        "armazenamento",
+        "transporte",
+        "manipulação",
+        "ordem cronológica das operações",
+        "integridade da prova",
+        "preservação dos vestígios",
+        "registro das etapas"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5554,
+          "pista": "Se a questão cobra as etapas de manuseio e o registro cronológico dos vestígios até a análise, é cadeia de custódia; a diligência que localiza e recolhe o objeto é busca e apreensão."
+        },
+        {
+          "tema_id": 5546,
+          "pista": "O trajeto do vestígio — coleta, acondicionamento, transporte, armazenamento — é cadeia de custódia, regulada nos arts. 158-A a 158-F do CPP; laudo, quesitos e assistente técnico são matéria de perícia."
+        },
+        {
+          "tema_id": 5545,
+          "pista": "Se o enunciado pergunta se a infração deixou vestígios e se o exame é indispensável, é exame de corpo de delito; a cadeia de custódia pergunta como esses vestígios foram preservados da contaminação."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 158,
+          "artigo_final": 158
+        }
+      ]
+    },
+    {
+      "tema_id": 5556,
+      "termos_distintivos": [
+        "captação ambiental",
+        "sinais acústicos",
+        "escuta ambiental",
+        "gravação de conversa",
+        "microfone oculto",
+        "organização criminosa",
+        "captura de imagens",
+        "meio de obtenção de prova",
+        "requisição da autoridade policial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5555,
+          "pista": "Gravação de conversa presencial no ambiente, por qualquer meio, é captação ambiental; a comunicação telefônica entre ausentes depende de ordem judicial da Lei 9.296/1996 e configura interceptação."
+        },
+        {
+          "tema_id": 5559,
+          "pista": "A captação ambiental registra sons e imagens sem ingresso de agente; a infiltração pressupõe policial oculto, com identidade fictícia, autorizado a atuar dentro da organização criminosa."
+        },
+        {
+          "tema_id": 5558,
+          "pista": "A captação ambiental obtém prova por registro de áudio e imagem; a ação controlada retarda a intervenção policial para acompanhar o itinerário da droga."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:12850:2013",
+          "artigo_inicial": 2,
+          "artigo_final": 2
+        }
+      ]
+    },
+    {
+      "tema_id": 5557,
+      "termos_distintivos": [
+        "colaboração premiada",
+        "delação premiada",
+        "acordo de colaboração",
+        "relevância e voluntariedade",
+        "redução da pena",
+        "perdão judicial",
+        "regime prisional",
+        "jus poenitendi",
+        "declarações do colaborador",
+        "sigilo da colaboração"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5548,
+          "pista": "Se o investigado recebe benefícios — redução de pena, perdão judicial, regime mais favorável — por acordo de declarações, é colaboração premiada da Lei 12.850/2013; a confissão é admissão do fato sem contraprestação."
+        },
+        {
+          "tema_id": 5559,
+          "pista": "A colaboração nasce de declarações voluntárias de quem participa; a infiltração é atuação oculta de agente de polícia, com autorização judicial, no seio da organização."
+        },
+        {
+          "tema_id": 5556,
+          "pista": "Prova vinda de declarações do colaborador corroboradas por outros elementos é colaboração; a captação ambiental é meio técnico de gravação de sinais acústicos e imagens."
+        },
+        {
+          "tema_id": 5558,
+          "pista": "Se o enunciado descreve retardamento da prisão para colher a entrega da droga, é ação controlada; se descreve acordo de premiação por declarações, é colaboração."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:12850:2013",
+          "artigo_inicial": 4,
+          "artigo_final": 6
+        },
+        {
+          "norma_id": "lei:9807:1999",
+          "artigo_inicial": 14,
+          "artigo_final": 14
+        }
+      ]
+    },
+    {
+      "tema_id": 5548,
+      "termos_distintivos": [
+        "confissão",
+        "confissão qualificada",
+        "confissão retratada",
+        "confissão extrajudicial",
+        "confissão espontânea",
+        "admissão da autoria",
+        "nemo tenetur se detegere",
+        "direito ao silêncio",
+        "retratação da confissão",
+        "divisibilidade da confissão",
+        "atenuante da confissão"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5547,
+          "pista": "Retratabilidade, divisibilidade e valor da admissão do fato pelo acusado são matéria de confissão dos arts. 197 a 200 do CPP; as formalidades do ato de inquirir o acusado, como a presença do defensor, são de interrogatório."
+        },
+        {
+          "tema_id": 5557,
+          "pista": "Admissão da autoria sem benefício combinado é confissão; se há acordo que premia o investigado com redução de pena ou perdão judicial, é colaboração premiada."
+        },
+        {
+          "tema_id": 5549,
+          "pista": "A confissão é admissão pelo próprio imputado; a fala de quem sofreu a conduta delitiva é declaração do ofendido, regida pelo art. 201 do CPP."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 197,
+          "artigo_final": 200
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 65,
+          "artigo_final": 65
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5549,
+      "termos_distintivos": [
+        "declarações do ofendido",
+        "vítima",
+        "depoimento da vítima",
+        "presença do advogado",
+        "qualificação do ofendido",
+        "acusado presente",
+        "direito de ser ouvido",
+        "credibilidade das declarações"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5550,
+          "pista": "Quem sofreu o delito e relata o fato é ofendido, ouvido nos termos do art. 201 do CPP e dispensado do compromisso legal; se o enunciado fala de terceiro compromissado, com contradita e suspeição, é prova testemunhal."
+        },
+        {
+          "tema_id": 5547,
+          "pista": "Se o narrador é a vítima, o tema é declaração do ofendido; o interrogatório é o ato de defesa do acusado, ao qual se aplicam o direito ao silêncio e a presença do defensor."
+        },
+        {
+          "tema_id": 5551,
+          "pista": "O valor probatório da narrativa da vítima é declaração do ofendido; a identificação visual de pessoa ou coisa com descrição anterior é reconhecimento de pessoas e coisas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 201,
+          "artigo_final": 201
+        }
+      ]
+    },
+    {
+      "tema_id": 5545,
+      "termos_distintivos": [
+        "exame de corpo de delito",
+        "corpo de delito",
+        "vestígios",
+        "infração que deixa vestígios",
+        "corpo de delito indireto",
+        "auto de corpo de delito",
+        "materialidade",
+        "confissão não supre o exame",
+        "prova testemunhal supre a falta",
+        "exame necroscópico"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5546,
+          "pista": "Perguntas sobre a indispensabilidade do exame nas infrações que deixam vestígios e sobre o suprimento pela prova testemunhal indicam exame de corpo de delito; peritos, laudo e assistente técnico indicam perícia em geral."
+        },
+        {
+          "tema_id": 5544,
+          "pista": "O exame de corpo de delito atesta a materialidade pelos vestígios; a cadeia de custódia cuida da preservação e do manuseio desses vestígios até a perícia."
+        },
+        {
+          "tema_id": 5550,
+          "pista": "Se o enunciado pergunta se o depoimento pode suprir o exame por terem desaparecido os vestígios, o tema é exame de corpo de delito; se versa sobre inquirição e compromisso de terceiros, é prova testemunhal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 158,
+          "artigo_final": 158
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 167,
+          "artigo_final": 168
+        }
+      ]
+    },
+    {
+      "tema_id": 5559,
+      "termos_distintivos": [
+        "infiltração de agentes",
+        "agente infiltrado",
+        "identidade fictícia",
+        "organização criminosa",
+        "autorização judicial",
+        "agente provocador",
+        "policial oculto",
+        "relatório da infiltração",
+        "meio de obtenção de prova"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5558,
+          "pista": "Policial com identidade fictícia autorizado a ingressar na organização criminosa é infiltração, disciplinada nos arts. 10 a 14 da Lei 12.850/2013; retardar a prisão para acompanhar a entrega é ação controlada."
+        },
+        {
+          "tema_id": 5556,
+          "pista": "A infiltração exige presença física oculta do agente; a captação ambiental grava sons e imagens do ambiente sem que alguém nele se infiltre."
+        },
+        {
+          "tema_id": 5557,
+          "pista": "A prova obtida pelo agente infiltrado é infiltração; as declarações premiadas de partícipe mediante acordo configuram colaboração premiada."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:12850:2013",
+          "artigo_inicial": 10,
+          "artigo_final": 14
+        }
+      ]
+    },
+    {
+      "tema_id": 5555,
+      "termos_distintivos": [
+        "interceptação telefônica",
+        "comunicações telefônicas",
+        "quebra de sigilo de dados telefônicos",
+        "registros de chamadas",
+        "gravação de conversa telefônica",
+        "escuta telefônica",
+        "um dos interlocutores",
+        "conversa entre ausentes",
+        "sigilo das comunicações",
+        "investigação criminal",
+        "autorização judicial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5556,
+          "pista": "Se o enunciado fala de conversa entre ausentes por meio telefônico, exige-se ordem judicial da Lei 9.296/1996; a gravação de conversa presencial no ambiente é captação ambiental."
+        },
+        {
+          "tema_id": 5554,
+          "pista": "A interceptação e a quebra de sigilo de dados colhem comunicações e registros de ligações; a apreensão de coisas físicas em local sujeito a mandado é busca e apreensão."
+        },
+        {
+          "tema_id": 5544,
+          "pista": "Como a prova foi obtida — autorização judicial, sigilo das comunicações, dados telefônicos — é interceptação; como o material apreendido foi preservado até a perícia é cadeia de custódia."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:9296:1996",
+          "artigo_inicial": 1,
+          "artigo_final": 10
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5547,
+      "termos_distintivos": [
+        "interrogatório",
+        "interrogatório judicial",
+        "direito de permanecer calado",
+        "presença do defensor",
+        "perguntas impertinentes",
+        "perguntas capciosas",
+        "videoconferência",
+        "interpretador",
+        "novo interrogatório",
+        "esclarecimentos complementares",
+        "autodefesa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5548,
+          "pista": "Se a pergunta é sobre o ato de inquirir o acusado e seus requisitos formais, é interrogatório dos arts. 185 a 196 do CPP; a admissão do fato e seu valor probatório são matéria de confissão."
+        },
+        {
+          "tema_id": 5550,
+          "pista": "O acusado que narra sua versão em exercício de autodefesa é interrogado, não arrolado como testemunha; quem não é parte nem ofendido e presta compromisso é testemunha."
+        },
+        {
+          "tema_id": 5549,
+          "pista": "Se o ouvido sobre a imputação é o réu, é interrogatório; se é quem sofreu a conduta delitiva, é declaração do ofendido."
+        },
+        {
+          "tema_id": 5552,
+          "pista": "O interrogatório é inquirição individual do acusado; a acareação é o confronto posterior entre declarantes divergentes."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 185,
+          "artigo_final": 196
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5546,
+      "termos_distintivos": [
+        "perícia",
+        "perito",
+        "perito oficial",
+        "perito não oficial",
+        "assistente técnico",
+        "laudo pericial",
+        "quesitos",
+        "divergência entre peritos",
+        "escusa de perito",
+        "compromisso legal do perito"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5545,
+          "pista": "Se o enunciado cobra peritos, laudo, quesitos e assistente técnico do art. 159 do CPP, é perícia; a exigência de exame para atestar a materialidade das infrações que deixam vestígios é exame de corpo de delito."
+        },
+        {
+          "tema_id": 5544,
+          "pista": "A perícia é o exame técnico conduzido por perito sobre o vestígio; a cadeia de custódia assegura que o vestígio chegue intacto ao exame."
+        },
+        {
+          "tema_id": 5553,
+          "pista": "O laudo pericial e o contraditório técnico são perícia; a juntada, a autenticidade e a arguição de falsidade de documentos são prova documental."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 159,
+          "artigo_final": 184
+        },
+        {
+          "norma_id": "lei:11343:2006",
+          "artigo_inicial": 50,
+          "artigo_final": 50
+        }
+      ]
+    },
+    {
+      "tema_id": 5553,
+      "termos_distintivos": [
+        "documento público",
+        "documento particular",
+        "juntada de documento",
+        "arguição de falsidade",
+        "autenticidade",
+        "reconhecimento de firma",
+        "reprodução mecânica",
+        "cópia autenticada",
+        "documento eletrônico",
+        "prova emprestada",
+        "exibição do original"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5546,
+          "pista": "Juntada, autenticidade e falsidade de documentos indicam prova documental dos arts. 231 a 238 do CPP; a perícia é o exame técnico por perito, ainda que incidenta sobre documento."
+        },
+        {
+          "tema_id": 5551,
+          "pista": "O reconhecimento de firma e a impugnação de documento são matéria de prova documental; identificar pessoas e coisas por descrição anterior é reconhecimento de pessoas e coisas."
+        },
+        {
+          "tema_id": 5544,
+          "pista": "A integridade do documento em si — original, cópia, reprodução mecânica — é prova documental; a preservação de vestígios físicos até a análise é cadeia de custódia."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 231,
+          "artigo_final": 238
+        }
+      ]
+    },
+    {
+      "tema_id": 5550,
+      "termos_distintivos": [
+        "testemunha",
+        "depoimento",
+        "inquirição",
+        "compromisso legal",
+        "contradita",
+        "rol de testemunhas",
+        "carta precatória",
+        "suspeita da testemunha",
+        "sigilo profissional",
+        "proibição de depor",
+        "testemunha arrolada"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5549,
+          "pista": "Terceiro compromissado que relata o que presenciou é testemunha; quem sofreu a conduta delitiva é ofendido, e suas declarações não prestam compromisso."
+        },
+        {
+          "tema_id": 5552,
+          "pista": "A inquirição isolada de quem conhece os fatos é prova testemunhal; o confronto entre declarantes por divergência nos depoimentos é acareação."
+        },
+        {
+          "tema_id": 5551,
+          "pista": "Capacidade para depor, contradita e suspeição da testemunha pertencem à prova testemunhal; a identificação visual de pessoa ou coisa, com descrição prévia, é reconhecimento de pessoas e coisas."
+        },
+        {
+          "tema_id": 5487,
+          "pista": "Se a dúvida é sobre o depoimento e seu valor, é prova testemunhal; quando o enunciado versa sobre formalidades da expedição e do cumprimento da carta precatória em si, é comunicação dos atos processuais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 202,
+          "artigo_final": 225
+        }
+      ]
+    },
+    {
+      "tema_id": 5551,
+      "termos_distintivos": [
+        "reconhecimento de pessoas",
+        "reconhecimento de coisas",
+        "reconhecimento do acusado",
+        "descrição anterior",
+        "fila de identificação",
+        "presença de testemunhas",
+        "identificação de objetos",
+        "pessoa a ser reconhecida"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5552,
+          "pista": "Identificar pessoa ou coisa previamente descrita, na presença de testemunhas, é reconhecimento dos arts. 226 a 228 do CPP; confrontar declarantes divergentes é acareação."
+        },
+        {
+          "tema_id": 5550,
+          "pista": "Se o enunciado discute o depoimento em si — compromisso, contradita, proibições de depor — é prova testemunhal; o ato apartado de identificar é reconhecimento de pessoas e coisas."
+        },
+        {
+          "tema_id": 5553,
+          "pista": "O reconhecimento de firma em papel é incidente de prova documental; a identificação de pessoas e coisas por quem as viu é reconhecimento de pessoas e coisas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 226,
+          "artigo_final": 228
+        }
+      ]
+    }
+  ]
+}

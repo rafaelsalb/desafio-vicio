@@ -1,0 +1,357 @@
+{
+  "tema_id": 5211,
+  "prompt_sha256": "9923339a5eb821003fafd0c5e3e6b77f7d0c43616fd21416cedd6544e5f4c973",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad492f7ffexv1JMr2iM0aGWE",
+      "inicio_utc": "2026-12-17T18:02:24+00:00",
+      "segundos": 70.0,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1744,
+        "output": 3632,
+        "reasoning": 3828,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5211, \"termos_distintivos\": [\"culpabilidade\", \"juízo de reprovabilidade\", \"reprovação da conduta\", \"conceito analítico de crime\", \"fato típico, ilicitude e culpabilidade\", \"imputabilidade\", \"potencial consciência da ilicitude\", \"exigibilidade de conduta diversa\", \"livre-arbítrio\", \"teoria normativa pura\", \"teoria psicológico-normativa\", \"elemento do crime\", \"ausência de culpabilidade\"], \"nao_confundir_com\": [{\"tema_id\": 5228, \"pista\": \"Enunciado que discute legítima defesa, estado de necessidade justificante ou consentimento do ofendido trata de causas que excluem a ilicitude; culpabilidade é o juízo de reprovabilidade posterior, excluída por inimputabilidade, erro de proibição, coação ou obediência hierárquica.\"}, {\"tema_id\": 5218, \"pista\": \"Enunciado sobre conduta, nexo causal, tipicidade, iter criminis ou erro de tipo cuida do fato típico; a culpabilidade é o terceiro elemento do conceito analítico de crime.\"}, {\"tema_id\": 5191, \"pista\": \"Enunciado sobre extinção da punibilidade, condições de punibilidade ou decadência cuida da punibilidade, que pressupõe o crime; a culpabilidade é requisito do próprio conceito analítico de crime.\"}, {\"tema_id\": 5199, \"pista\": \"Enunciado sobre dosimetria, regime de cumprimento ou individualização da pena cuida da teoria da pena; a culpabilidade fundamenta e limita a pena, mas é elemento do crime.\"}, {\"tema_id\": 5170, \"pista\": \"Enunciado genérico sobre conceito de crime, garantias penais ou princípios limitadores do direito penal pertence à introdução ao direito penal; quando o foco recai sobre reprovabilidade e seus elementos, é culpabilidade.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 21, \"artigo_final\": 28}]}, {\"tema_id\": 5212, \"termos_distintivos\": [\"elementos da culpabilidade\", \"juízo de reprovabilidade\", \"teoria psicológica da culpabilidade\", \"teoria normativa pura\", \"teoria psicológico-normativa\", \"teoria limitada da culpabilidade\", \"potencial consciência da ilicitude\", \"exigibilidade de conduta diversa\", \"imputabilidade\", \"livre-arbítrio\", \"dolo e culpa na culpabilidade\", \"culpabilidade de autor e de ato\"], \"nao_confundir_com\": [{\"tema_id\": 5218, \"pista\": \"Enunciado que diz que o dolo e a culpa integram o fato típico, ou que trata de conduta, nexo de causalidade ou erro de tipo, cuida do fato típico; na teoria limitada, o que resta na culpabilidade é o dolo acompanhado da potencial consciência da ilicitude.\"}, {\"tema_id\": 5228, \"pista\": \"Enunciado sobre legítima defesa, estado de necessidade ou causa de justificação cuida de ilicitude; a culpabilidade avalia o autor e não exclui a ilicitude do fato.\"}, {\"tema_id\": 5214, \"pista\": \"Enunciado sobre falso conhecimento da ilicitude, erro evitável ou inevitável trata do erro de proibição do Código Penal; a ficha de elementos da culpabilidade é descritiva, sem caso concreto de erro.\"}, {\"tema_id\": 5170, \"pista\": \"Enunciado sobre escolas do direito penal, conceito formal e material de crime ou princípios gerais pertence à introdução; quando pergunta sobre os três elementos que compõem o conceito analítico e o que cada um contém, é culpabilidade.\"}, {\"tema_id\": 5191, \"pista\": \"Enunciado sobre condições objetivas de punibilidade e extinção da punibilidade cuida da punibilidade; culpabilidade é pressuposto do crime, não possibilidade concreta de punir.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 21, \"artigo_final\": 28}]}, {\"tema_id\": 5213, \"termos_distintivos\": [\"inimputabilidade\", \"imputabilidade penal\", \"doença mental\", \"desenvolvimento mental incompleto\", \"desenvolvimento mental retardado\", \"sistema biopsicológico\", \"sistema biológico\", \"menor de dezoito anos\", \"emoção e paixão\", \"embriaguez completa proveniente de caso fortuito ou força maior\", \"intoxicação por substância entorpecente\", \"semi-imputabilidade\", \"actio libera in causa\", \"embriaguez preordenada\"], \"nao_confundir_com\": [{\"tema_id\": 5184, \"pista\": \"Enunciado sobre internação, tratamento ambulatorial, exame de cessação de periculosidade ou prazo mínimo de medida de segurança cuida da medida de segurança, consequência aplicável ao inimputável; a inimputabilidade em si é o pressuposto, tratada no art. 26 do Código Penal.\"}, {\"tema_id\": 5212, \"pista\": \"Enunciado que apenas lista imputabilidade como elemento da culpabilidade ou discute teorias psicológica e normativa cuida do conceito geral; quando o enunciado traz doença mental, menor de dezoito anos ou embriaguez, é inimputabilidade.\"}, {\"tema_id\": 5214, \"pista\": \"Enunciado sobre falsa percepção da ilicitude e evitabilidade do erro cuida do erro de proibição; quando a exclusão decorre de incapacidade de entendimento por doença mental ou idade, é inimputabilidade.\"}, {\"tema_id\": 5199, \"pista\": \"Enunciado sobre atenuantes inominadas, redutores de pena ou dosimetria cuida da teoria da pena; a inimputabilidade exclui a culpabilidade e gera medida de segurança, não pena reduzida.\"}, {\"tema_id\": 5215, \"pista\": \"Enunciado em que o agente age sob ameaça de terceiro cuida de coação moral irresistível; quando o agente não podia entender o caráter ilícito por doença mental, é inimputabilidade.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 26, \"artigo_final\": 28}]}, {\"tema_id\": 5214, \"termos_distintivos\": [\"erro de proibição\", \"erro sobre a ilicitude do fato\", \"inevitabilidade do erro\", \"erro evitável\", \"falsa percepção da ilicitude\", \"ignorância da lei\", \"erro de mandado\", \"descriminação putativa\", \"erro de tipo\", \"conhecimento parcial da ilicitude\", \"redução da pena por erro evitável\", \"desconhecimento da lei penal\"], \"nao_confundir_com\": [{\"tema_id\": 5218, \"pista\": \"Enunciado sobre equívoco quanto a elemento do tipo, como confundir um guarda-chuva com arma, cuida de erro de tipo, exclui o dolo; o erro de proibição recai sobre a ilicitude e não exclui o dolo, apenas a culpabilidade.\"}, {\"tema_id\": 5213, \"pista\": \"Enunciado sobre incapacidade de entendimento por doença mental, menoridade ou embriaguez cuida de inimputabilidade; o erro de proibição exige agente imputável que se engana sobre a ilicitude do fato.\"}, {\"tema_id\": 5212, \"pista\": \"Enunciado que apenas aponta a potencial consciência da ilicitude como elemento da culpabilidade é descritivo do conceito; quando o enunciado discute se o engano era escusável e suas consequências, é erro de proibição.\"}, {\"tema_id\": 5170, \"pista\": \"Enunciado sobre conceito analítico de crime em geral ou princípios da legalidade e da intervenção mínima pertence à introdução; a pergunta sobre evitabilidade e consequências do engano sobre a ilicitude é do art. 21 do Código Penal.\"}, {\"tema_id\": 5215, \"pista\": \"Enunciado em que o agente age sob ameaça de mal grave por terceiro cuida de coação moral irresistível; quando o agente age por convencimento errado de que o fato é lícito, é erro de proibição.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 20, \"artigo_final\": 21}]}, {\"tema_id\": 5215, \"termos_distintivos\": [\"coação moral irresistível\", \"coação física\", \"vis compulsiva\", \"vis absoluta\", \"ameaça de mal grave\", \"coator\", \"coacto\", \"violência exercida por terceiro\", \"vontade viciada\", \"coação resistível\", \"autoria mediata do coator\", \"exclusão da culpabilidade do coacto\"], \"nao_confundir_com\": [{\"tema_id\": 5216, \"pista\": \"Enunciado sobre cumprimento de ordem não manifestamente ilegal de superior hierárquico em relação funcional cuida de obediência hierárquica; a coação moral é a ameaça de mal grave por terceiro, sem relação de subordinação.\"}, {\"tema_id\": 5228, \"pista\": \"Enunciado sobre legítima defesa, estado de necessidade ou consentimento do ofendido cuida de causas que excluem a ilicitude; a coação moral irresistível exclui apenas a culpabilidade do coacto, e a coação física sequer configura conduta.\"}, {\"tema_id\": 5217, \"pista\": \"Enunciado que menciona previsão legal expressa fala de causa legal; a coação moral está no art. 22 do Código Penal, enquanto as supralegais não têm previsão expressa.\"}, {\"tema_id\": 5071, \"pista\": \"Enunciado sobre o coator como autor mediato que se utiliza do coacto como instrumento, em regra sem convergência de vontades, trata de autoria mediata no concurso de pessoas; a exclusão da culpabilidade do executor é a coação moral.\"}, {\"tema_id\": 5213, \"pista\": \"Enunciado sobre incapacidade de entendimento por doença mental ou menoridade cuida de inimputabilidade; quando a vontade é viciada por ameaça de terceiro, é coação moral.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 22, \"artigo_final\": 22}]}, {\"tema_id\": 5216, \"termos_distintivos\": [\"obediência hierárquica\", \"ordem não manifestamente ilegal\", \"superior hierárquico\", \"subordinado\", \"relação de subordinação funcional\", \"cumprimento de ordem\", \"ordem manifestamente ilegal\", \"hierarquia\", \"presunção de legalidade da ordem\", \"exclusão da culpabilidade do executor\", \"ordem de serviço\"], \"nao_confundir_com\": [{\"tema_id\": 5215, \"pista\": \"Enunciado sobre ameaça de mal grave exercida por terceiro qualquer cuida de coação moral irresistível; a obediência hierárquica pressupõe ordem de superior em relação funcional de subordinação, sem ameaça.\"}, {\"tema_id\": 6716, \"pista\": \"Enunciado que menciona a Lei de Abuso de Autoridade e o funcionário que dá ordem ilegal cuida do crime do superior; a obediência hierárquica examina a culpabilidade do executor subordinado no art. 22 do Código Penal.\"}, {\"tema_id\": 5228, \"pista\": \"Enunciado sobre legítima defesa ou estado de necessidade cuida de ilicitude; o cumprimento de ordem presumida legal exclui apenas a culpabilidade do subordinado, e a ordem manifestamente ilegal exclui até a presunção, respondendo ambos.\"}, {\"tema_id\": 5217, \"pista\": \"Enunciado que menciona previsão legal expressa fala de causa legal; a obediência hierárquica consta do art. 22 do Código Penal, enquanto as supralegais não têm previsão expressa.\"}, {\"tema_id\": 5071, \"pista\": \"Enunciado sobre autoria mediata, instigação ou decisão conjunta sobre o crime trata do concurso de pessoas; a obediência hierárquica avalia a vontade viciada de quem obedece por dever funcional.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 22, \"artigo_final\": 22}]}, {\"tema_id\": 5217, \"termos_distintivos\": [\"causas supralegais de exclusão da culpabilidade\", \"inexigibilidade de conduta diversa\", \"estado de necessidade exculpante\", \"entrega fixa\", \"dever legal de enfrentar o risco\", \"agravamento do risco para si\", \"ausência de previsão legal\", \"analogia in bonam partem\", \"conflito de deveres\", \"motivos de profunda relevância social e moral\", \"colisão de deveres\", \"exculpantes\"], \"nao_confundir_com\": [{\"tema_id\": 5228, \"pista\": \"Enunciado sobre estado de necessidade que torna o fato lícito, raciocínio do sacrifício e bens de terceiro inocente cuida da justificante do art. 24 do Código Penal; quando o agente não tinha o dever legal de enfrentar o risco e se pergunta sobre reprovabilidade, é a exculpante.\"}, {\"tema_id\": 5212, \"pista\": \"Enunciado que apenas elenca exigibilidade de conduta diversa como elemento da culpabilidade é descritivo; quando traz caso concreto de inexigibilidade sem previsão legal, é causa supralegal.\"}, {\"tema_id\": 5215, \"pista\": \"Enunciado com ameaça de mal grave por terceiro cuida da coação moral do art. 22 do Código Penal; causa supralegal é a que não tem previsão expressa, aceita por analogia.\"}, {\"tema_id\": 5213, \"pista\": \"Enunciado sobre doença mental ou menoridade cuida de inimputabilidade, causa legal do art. 26 do Código Penal; a exclusão supralegal decorre de inexigibilidade, não de incapacidade.\"}, {\"tema_id\": 5216, \"pista\": \"Enunciado com ordem de superior hierárquico cuida de obediência hierárquica do art. 22 do Código Penal; a entrega fixa e o estado de necessidade exculpante são hipóteses construídas sem texto legal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 22, \"artigo_final\": 24}]}]}",
+      "custo_lista_usd": 0.03538,
+      "prompt_sha256": "9923339a5eb821003fafd0c5e3e6b77f7d0c43616fd21416cedd6544e5f4c973",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5211,
+      "termos_distintivos": [
+        "culpabilidade",
+        "juízo de reprovabilidade",
+        "reprovação da conduta",
+        "conceito analítico de crime",
+        "fato típico, ilicitude e culpabilidade",
+        "imputabilidade",
+        "potencial consciência da ilicitude",
+        "exigibilidade de conduta diversa",
+        "livre-arbítrio",
+        "teoria normativa pura",
+        "teoria psicológico-normativa",
+        "elemento do crime",
+        "ausência de culpabilidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5228,
+          "pista": "Enunciado que discute legítima defesa, estado de necessidade justificante ou consentimento do ofendido trata de causas que excluem a ilicitude; culpabilidade é o juízo de reprovabilidade posterior, excluída por inimputabilidade, erro de proibição, coação ou obediência hierárquica."
+        },
+        {
+          "tema_id": 5218,
+          "pista": "Enunciado sobre conduta, nexo causal, tipicidade, iter criminis ou erro de tipo cuida do fato típico; a culpabilidade é o terceiro elemento do conceito analítico de crime."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Enunciado sobre extinção da punibilidade, condições de punibilidade ou decadência cuida da punibilidade, que pressupõe o crime; a culpabilidade é requisito do próprio conceito analítico de crime."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Enunciado sobre dosimetria, regime de cumprimento ou individualização da pena cuida da teoria da pena; a culpabilidade fundamenta e limita a pena, mas é elemento do crime."
+        },
+        {
+          "tema_id": 5170,
+          "pista": "Enunciado genérico sobre conceito de crime, garantias penais ou princípios limitadores do direito penal pertence à introdução ao direito penal; quando o foco recai sobre reprovabilidade e seus elementos, é culpabilidade."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 21,
+          "artigo_final": 28
+        }
+      ]
+    },
+    {
+      "tema_id": 5212,
+      "termos_distintivos": [
+        "elementos da culpabilidade",
+        "juízo de reprovabilidade",
+        "teoria psicológica da culpabilidade",
+        "teoria normativa pura",
+        "teoria psicológico-normativa",
+        "teoria limitada da culpabilidade",
+        "potencial consciência da ilicitude",
+        "exigibilidade de conduta diversa",
+        "imputabilidade",
+        "livre-arbítrio",
+        "dolo e culpa na culpabilidade",
+        "culpabilidade de autor e de ato"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5218,
+          "pista": "Enunciado que diz que o dolo e a culpa integram o fato típico, ou que trata de conduta, nexo de causalidade ou erro de tipo, cuida do fato típico; na teoria limitada, o que resta na culpabilidade é o dolo acompanhado da potencial consciência da ilicitude."
+        },
+        {
+          "tema_id": 5228,
+          "pista": "Enunciado sobre legítima defesa, estado de necessidade ou causa de justificação cuida de ilicitude; a culpabilidade avalia o autor e não exclui a ilicitude do fato."
+        },
+        {
+          "tema_id": 5214,
+          "pista": "Enunciado sobre falso conhecimento da ilicitude, erro evitável ou inevitável trata do erro de proibição do Código Penal; a ficha de elementos da culpabilidade é descritiva, sem caso concreto de erro."
+        },
+        {
+          "tema_id": 5170,
+          "pista": "Enunciado sobre escolas do direito penal, conceito formal e material de crime ou princípios gerais pertence à introdução; quando pergunta sobre os três elementos que compõem o conceito analítico e o que cada um contém, é culpabilidade."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Enunciado sobre condições objetivas de punibilidade e extinção da punibilidade cuida da punibilidade; culpabilidade é pressuposto do crime, não possibilidade concreta de punir."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 21,
+          "artigo_final": 28
+        }
+      ]
+    },
+    {
+      "tema_id": 5213,
+      "termos_distintivos": [
+        "inimputabilidade",
+        "imputabilidade penal",
+        "doença mental",
+        "desenvolvimento mental incompleto",
+        "desenvolvimento mental retardado",
+        "sistema biopsicológico",
+        "sistema biológico",
+        "menor de dezoito anos",
+        "emoção e paixão",
+        "embriaguez completa proveniente de caso fortuito ou força maior",
+        "intoxicação por substância entorpecente",
+        "semi-imputabilidade",
+        "actio libera in causa",
+        "embriaguez preordenada"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5184,
+          "pista": "Enunciado sobre internação, tratamento ambulatorial, exame de cessação de periculosidade ou prazo mínimo de medida de segurança cuida da medida de segurança, consequência aplicável ao inimputável; a inimputabilidade em si é o pressuposto, tratada no art. 26 do Código Penal."
+        },
+        {
+          "tema_id": 5212,
+          "pista": "Enunciado que apenas lista imputabilidade como elemento da culpabilidade ou discute teorias psicológica e normativa cuida do conceito geral; quando o enunciado traz doença mental, menor de dezoito anos ou embriaguez, é inimputabilidade."
+        },
+        {
+          "tema_id": 5214,
+          "pista": "Enunciado sobre falsa percepção da ilicitude e evitabilidade do erro cuida do erro de proibição; quando a exclusão decorre de incapacidade de entendimento por doença mental ou idade, é inimputabilidade."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Enunciado sobre atenuantes inominadas, redutores de pena ou dosimetria cuida da teoria da pena; a inimputabilidade exclui a culpabilidade e gera medida de segurança, não pena reduzida."
+        },
+        {
+          "tema_id": 5215,
+          "pista": "Enunciado em que o agente age sob ameaça de terceiro cuida de coação moral irresistível; quando o agente não podia entender o caráter ilícito por doença mental, é inimputabilidade."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 26,
+          "artigo_final": 28
+        }
+      ]
+    },
+    {
+      "tema_id": 5214,
+      "termos_distintivos": [
+        "erro de proibição",
+        "erro sobre a ilicitude do fato",
+        "inevitabilidade do erro",
+        "erro evitável",
+        "falsa percepção da ilicitude",
+        "ignorância da lei",
+        "erro de mandado",
+        "descriminação putativa",
+        "erro de tipo",
+        "conhecimento parcial da ilicitude",
+        "redução da pena por erro evitável",
+        "desconhecimento da lei penal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5218,
+          "pista": "Enunciado sobre equívoco quanto a elemento do tipo, como confundir um guarda-chuva com arma, cuida de erro de tipo, exclui o dolo; o erro de proibição recai sobre a ilicitude e não exclui o dolo, apenas a culpabilidade."
+        },
+        {
+          "tema_id": 5213,
+          "pista": "Enunciado sobre incapacidade de entendimento por doença mental, menoridade ou embriaguez cuida de inimputabilidade; o erro de proibição exige agente imputável que se engana sobre a ilicitude do fato."
+        },
+        {
+          "tema_id": 5212,
+          "pista": "Enunciado que apenas aponta a potencial consciência da ilicitude como elemento da culpabilidade é descritivo do conceito; quando o enunciado discute se o engano era escusável e suas consequências, é erro de proibição."
+        },
+        {
+          "tema_id": 5170,
+          "pista": "Enunciado sobre conceito analítico de crime em geral ou princípios da legalidade e da intervenção mínima pertence à introdução; a pergunta sobre evitabilidade e consequências do engano sobre a ilicitude é do art. 21 do Código Penal."
+        },
+        {
+          "tema_id": 5215,
+          "pista": "Enunciado em que o agente age sob ameaça de mal grave por terceiro cuida de coação moral irresistível; quando o agente age por convencimento errado de que o fato é lícito, é erro de proibição."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 20,
+          "artigo_final": 21
+        }
+      ]
+    },
+    {
+      "tema_id": 5215,
+      "termos_distintivos": [
+        "coação moral irresistível",
+        "coação física",
+        "vis compulsiva",
+        "vis absoluta",
+        "ameaça de mal grave",
+        "coator",
+        "coacto",
+        "violência exercida por terceiro",
+        "vontade viciada",
+        "coação resistível",
+        "autoria mediata do coator",
+        "exclusão da culpabilidade do coacto"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5216,
+          "pista": "Enunciado sobre cumprimento de ordem não manifestamente ilegal de superior hierárquico em relação funcional cuida de obediência hierárquica; a coação moral é a ameaça de mal grave por terceiro, sem relação de subordinação."
+        },
+        {
+          "tema_id": 5228,
+          "pista": "Enunciado sobre legítima defesa, estado de necessidade ou consentimento do ofendido cuida de causas que excluem a ilicitude; a coação moral irresistível exclui apenas a culpabilidade do coacto, e a coação física sequer configura conduta."
+        },
+        {
+          "tema_id": 5217,
+          "pista": "Enunciado que menciona previsão legal expressa fala de causa legal; a coação moral está no art. 22 do Código Penal, enquanto as supralegais não têm previsão expressa."
+        },
+        {
+          "tema_id": 5071,
+          "pista": "Enunciado sobre o coator como autor mediato que se utiliza do coacto como instrumento, em regra sem convergência de vontades, trata de autoria mediata no concurso de pessoas; a exclusão da culpabilidade do executor é a coação moral."
+        },
+        {
+          "tema_id": 5213,
+          "pista": "Enunciado sobre incapacidade de entendimento por doença mental ou menoridade cuida de inimputabilidade; quando a vontade é viciada por ameaça de terceiro, é coação moral."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 22,
+          "artigo_final": 22
+        }
+      ]
+    },
+    {
+      "tema_id": 5216,
+      "termos_distintivos": [
+        "obediência hierárquica",
+        "ordem não manifestamente ilegal",
+        "superior hierárquico",
+        "subordinado",
+        "relação de subordinação funcional",
+        "cumprimento de ordem",
+        "ordem manifestamente ilegal",
+        "hierarquia",
+        "presunção de legalidade da ordem",
+        "exclusão da culpabilidade do executor",
+        "ordem de serviço"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5215,
+          "pista": "Enunciado sobre ameaça de mal grave exercida por terceiro qualquer cuida de coação moral irresistível; a obediência hierárquica pressupõe ordem de superior em relação funcional de subordinação, sem ameaça."
+        },
+        {
+          "tema_id": 6716,
+          "pista": "Enunciado que menciona a Lei de Abuso de Autoridade e o funcionário que dá ordem ilegal cuida do crime do superior; a obediência hierárquica examina a culpabilidade do executor subordinado no art. 22 do Código Penal."
+        },
+        {
+          "tema_id": 5228,
+          "pista": "Enunciado sobre legítima defesa ou estado de necessidade cuida de ilicitude; o cumprimento de ordem presumida legal exclui apenas a culpabilidade do subordinado, e a ordem manifestamente ilegal exclui até a presunção, respondendo ambos."
+        },
+        {
+          "tema_id": 5217,
+          "pista": "Enunciado que menciona previsão legal expressa fala de causa legal; a obediência hierárquica consta do art. 22 do Código Penal, enquanto as supralegais não têm previsão expressa."
+        },
+        {
+          "tema_id": 5071,
+          "pista": "Enunciado sobre autoria mediata, instigação ou decisão conjunta sobre o crime trata do concurso de pessoas; a obediência hierárquica avalia a vontade viciada de quem obedece por dever funcional."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 22,
+          "artigo_final": 22
+        }
+      ]
+    },
+    {
+      "tema_id": 5217,
+      "termos_distintivos": [
+        "causas supralegais de exclusão da culpabilidade",
+        "inexigibilidade de conduta diversa",
+        "estado de necessidade exculpante",
+        "entrega fixa",
+        "dever legal de enfrentar o risco",
+        "agravamento do risco para si",
+        "ausência de previsão legal",
+        "analogia in bonam partem",
+        "conflito de deveres",
+        "motivos de profunda relevância social e moral",
+        "colisão de deveres",
+        "exculpantes"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5228,
+          "pista": "Enunciado sobre estado de necessidade que torna o fato lícito, raciocínio do sacrifício e bens de terceiro inocente cuida da justificante do art. 24 do Código Penal; quando o agente não tinha o dever legal de enfrentar o risco e se pergunta sobre reprovabilidade, é a exculpante."
+        },
+        {
+          "tema_id": 5212,
+          "pista": "Enunciado que apenas elenca exigibilidade de conduta diversa como elemento da culpabilidade é descritivo; quando traz caso concreto de inexigibilidade sem previsão legal, é causa supralegal."
+        },
+        {
+          "tema_id": 5215,
+          "pista": "Enunciado com ameaça de mal grave por terceiro cuida da coação moral do art. 22 do Código Penal; causa supralegal é a que não tem previsão expressa, aceita por analogia."
+        },
+        {
+          "tema_id": 5213,
+          "pista": "Enunciado sobre doença mental ou menoridade cuida de inimputabilidade, causa legal do art. 26 do Código Penal; a exclusão supralegal decorre de inexigibilidade, não de incapacidade."
+        },
+        {
+          "tema_id": 5216,
+          "pista": "Enunciado com ordem de superior hierárquico cuida de obediência hierárquica do art. 22 do Código Penal; a entrega fixa e o estado de necessidade exculpante são hipóteses construídas sem texto legal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 22,
+          "artigo_final": 24
+        }
+      ]
+    }
+  ]
+}

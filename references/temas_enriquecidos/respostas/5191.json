@@ -1,0 +1,431 @@
+{
+  "tema_id": 5191,
+  "prompt_sha256": "73df1e0e546c024988b36c66c19c7391c137cb3e48f93a352480da79fd71399d",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad5feadffeuwu3p94sF14hme",
+      "inicio_utc": "2026-12-17T18:00:51+00:00",
+      "segundos": 476.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1998,
+        "output": 3642,
+        "reasoning": 55535,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5191, \"termos_distintivos\": [\"extinção da punibilidade\", \"causa extintiva da punibilidade\", \"punibilidade\", \"pretensão punitiva\", \"pretensão executória\", \"direito de punir do Estado\", \"direito-dever de punir\", \"impunibilidade\", \"condições objetivas de punibilidade\", \"rol exemplificativo\", \"efeitos da extinção da punibilidade\", \"ex tunc\", \"reincidência\", \"obrigação de indenizar\"], \"nao_confundir_com\": [{\"tema_id\": 5185, \"pista\": \"Enunciados sobre prazos, termos iniciais e causas interruptivas da perda da pretensão punitiva pelo tempo classificam-se em Prescrição; este tema cobre o conceito de punibilidade, o rol de causas extintivas e seus efeitos gerais.\"}, {\"tema_id\": 5063, \"pista\": \"Formas de ação penal, legitimidade para a queixa e representação como procedibilidade indicam Ação Penal; o que define este tema é a extinção do direito de punir do Estado, não a iniciativa do processo.\"}, {\"tema_id\": 5184, \"pista\": \"Internação e tratamento ambulatorial de inimputáveis indicam Medida de Segurança; este tema reúne as causas que dispensam o Estado de punir, não os sucedâneos preventivos da pena.\"}, {\"tema_id\": 5199, \"pista\": \"Dosimetria, individualização, regimes e execução indicam Teoria da Pena; a extinção da punibilidade afasta a própria imposição de sanção e constitui objeto próprio deste tema.\"}, {\"tema_id\": 5211, \"pista\": \"Imputabilidade, potencial consciência da ilicitude e exigibilidade indicam Culpabilidade, sede do juízo de reprovação; este tema trata do direito de punir e de como ele se extingue.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 107, \"artigo_final\": 107}]}, {\"tema_id\": 5194, \"termos_distintivos\": [\"abolitio criminis\", \"descriminalização\", \"revogação da lei incriminadora\", \"novatio legis\", \"lex mitior\", \"norma penal mais benéfica\", \"retroatividade da lei penal\", \"fato deixa de ser punível\", \"cessação da execução\", \"efeitos penais da sentença condenatória\", \"ultratividade\"], \"nao_confundir_com\": [{\"tema_id\": 5180, \"pista\": \"Conflito intertemporal entre leis penais vigentes, tempo do crime e lei aplicável ao fato indicam Lei Penal no Tempo e no Espaço; o traço da abolitio, no art. 2 do Código Penal, é a revogação total da incriminação, com cessação da execução e dos efeitos penais da condenação.\"}, {\"tema_id\": 5193, \"pista\": \"Anistia, graça e indulto pressupõem fato que segue tipificado e apenas perdoado; na abolitio o fato deixa de ser punível porque a própria lei incriminadora foi revogada, retroagindo para alcançar condenações.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 2, \"artigo_final\": 2}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 107, \"artigo_final\": 107}]}, {\"tema_id\": 5193, \"termos_distintivos\": [\"anistia\", \"graça\", \"indulto\", \"indulto coletivo\", \"comutação de pena\", \"decreto presidencial\", \"chefe do Executivo\", \"crimes políticos\", \"lei de anistia\", \"insuscetíveis de anistia\", \"pedido de graça\", \"clemência\"], \"nao_confundir_com\": [{\"tema_id\": 5197, \"pista\": \"Se o juiz deixa de aplicar a pena em crime culposo, com extinção da punibilidade, o tema é o perdão judicial; anistia, graça e indulto são atos de clemência do Legislativo ou do Executivo, não do sentenciante.\"}, {\"tema_id\": 5196, \"pista\": \"Perdão ofertado pela vítima da ação privada e aceito pelo querelado indica perdão do ofendido; a clemência deste tema vem do Estado, por lei ou decreto, e dispensa aceitação do beneficiário.\"}, {\"tema_id\": 5194, \"pista\": \"Se a lei posterior suprimiu o caráter criminoso do fato, a extinção vem da abolitio; se os fatos permanecem típicos e o Estado apenas desiste de puni-los, é anistia, graça ou indulto.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 107, \"artigo_final\": 107}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 84, \"artigo_final\": 84}, {\"norma_id\": \"lei:8072:1990\", \"artigo_inicial\": 2, \"artigo_final\": 2}]}, {\"tema_id\": 5198, \"termos_distintivos\": [\"decadência\", \"decai do direito de queixa\", \"decurso do prazo\", \"representação da vítima\", \"condição de procedibilidade\", \"ação penal privada\", \"queixa subsidiária\", \"ofendido menor\", \"representante legal\", \"autor do crime\", \"termo inicial\"], \"nao_confundir_com\": [{\"tema_id\": 5196, \"pista\": \"Renúncia, perdão do ofendido e retratação são atos de vontade; na decadência a punibilidade extingue-se pelo simples decurso do prazo de queixa ou de representação, sem qualquer ato de disposição.\"}, {\"tema_id\": 5195, \"pista\": \"A perempção pressupõe queixa-crime já oferecida e depois abandonada; a decadência atinge o direito de iniciar a ação privada ou de representar, antes de qualquer persecução em curso.\"}, {\"tema_id\": 5063, \"pista\": \"Classificação da ação, legitimidade e procedimento indicam Ação Penal; o que caracteriza a decadência é a perda do prazo do ofendido, contado de quando soube quem é o autor do crime, conforme o art. 38 do Código de Processo Penal.\"}, {\"tema_id\": 5185, \"pista\": \"A perda da pretensão punitiva pelo decurso de tempo contra o Estado indica Prescrição; a decadência corre contra a vítima, titular da queixa ou da representação.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 38, \"artigo_final\": 38}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 103, \"artigo_final\": 103}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 107, \"artigo_final\": 107}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 10, \"artigo_final\": 10}, {\"norma_id\": \"lei:9099:1995\", \"artigo_inicial\": 88, \"artigo_final\": 88}]}, {\"tema_id\": 5192, \"termos_distintivos\": [\"morte do agente\", \"agente falecido\", \"certidão de óbito\", \"personalidade da pena\", \"personalíssimo\", \"morte presumida\", \"obrigação de indenizar\", \"reparação do dano\", \"sucessores\", \"perdimento de bens\", \"nenhuma pena passará da pessoa do condenado\"], \"nao_confundir_com\": [{\"tema_id\": 5063, \"pista\": \"Morte do ofendido ou do querelante, com transmissão do direito de queixa a cônjuge e ascendentes, aponta Ação Penal; o que extingue a punibilidade é a morte do autor do fato, provada por certidão de óbito.\"}, {\"tema_id\": 5185, \"pista\": \"A perda da pretensão punitiva estatal pelo decurso de prazo indica Prescrição; a morte do agente extingue a punibilidade independentemente de prazo e não se estende aos coautores.\"}, {\"tema_id\": 5193, \"pista\": \"Clemência estatal por lei ou decreto indica anistia, graça ou indulto; a extinção pela morte é evento natural, verificado no caso concreto, e não admite negociação ou aceitação.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 107, \"artigo_final\": 107}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5197, \"termos_distintivos\": [\"perdão judicial\", \"deixar de aplicar a pena\", \"sanção penal desnecessária\", \"consequências da infração\", \"próprio agente\", \"homicídio culposo\", \"lesão corporal culposa\", \"peculato culposo\", \"receptação culposa\", \"dispensa de pena\"], \"nao_confundir_com\": [{\"tema_id\": 5196, \"pista\": \"Perdão ofertado pelo ofendido e aceito pelo querelado, na ação privada, aponta perdão do ofendido; o perdão judicial é ato do juiz que dispensa a pena em crime culposo previsto em lei.\"}, {\"tema_id\": 5193, \"pista\": \"Graça e indulto advêm de decreto do Executivo; o perdão judicial é proferido pelo juiz da causa, como no homicídio culposo em que as consequências já atingiram o próprio agente.\"}, {\"tema_id\": 5199, \"pista\": \"Fixação, individualização e execução da pena indicam Teoria da Pena; aqui o juiz dispensa a sanção e declara extinta a punibilidade, embora reconheça a prática do fato culposo.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 107, \"artigo_final\": 107}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 121, \"artigo_final\": 121}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 129, \"artigo_final\": 129}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 312, \"artigo_final\": 312}]}, {\"tema_id\": 5195, \"termos_distintivos\": [\"perempção\", \"querelante\", \"inércia do querelante\", \"ação penal privada\", \"deixar de promover o andamento\", \"andamento do processo\", \"alegações finais\", \"pedido de condenação\", \"abandono da queixa-crime\", \"queixa-crime\", \"extinção da punibilidade pela inércia\"], \"nao_confundir_com\": [{\"tema_id\": 5198, \"pista\": \"Se o enunciado trata da perda do prazo para oferecer queixa ou representação, o tema é decadência; a perempção exige ação privada já proposta e depois abandonada pelo querelante.\"}, {\"tema_id\": 5196, \"pista\": \"Renúncia e perdão do ofendido são atos de disposição da vítima; a perempção decorre da inércia processual do querelante com o andamento da queixa-crime.\"}, {\"tema_id\": 5063, \"pista\": \"Enunciados sobre iniciativa, forma e condições da ação penal apontam Ação Penal; o traço típico aqui é a extinção da punibilidade pelo abandono da queixa-crime.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 107, \"artigo_final\": 107}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 60, \"artigo_final\": 61}]}, {\"tema_id\": 5196, \"termos_distintivos\": [\"renúncia\", \"renúncia ao direito de queixa\", \"renúncia expressa\", \"renúncia tácita\", \"perdão do ofendido\", \"perdão aceito\", \"querelado\", \"aceitação do perdão\", \"retratação\", \"retratação do agente\", \"calúnia\", \"difamação\", \"queixa-crime\"], \"nao_confundir_com\": [{\"tema_id\": 5197, \"pista\": \"Dispensa de pena decidida pelo juiz em crime culposo aponta perdão judicial; renúncia e perdão partem da vítima da ação privada, e a retratação parte do próprio agente.\"}, {\"tema_id\": 5198, \"pista\": \"Se a punibilidade extingue-se pelo decurso do prazo de seis meses do art. 38 do Código de Processo Penal, o tema é decadência; renúncia, perdão e retratação são atos voluntários de disposição do direito.\"}, {\"tema_id\": 5195, \"pista\": \"Inércia do querelante com a queixa já proposta é perempção; a renúncia precede o oferecimento da queixa e o perdão exige aceitação do querelado.\"}, {\"tema_id\": 5120, \"pista\": \"Tipicidade, penas e majorantes de calúnia, difamação e injúria indicam Crimes Contra a Honra; o enunciado voltado à retratação do agente como causa extintiva da punibilidade aponta este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 107, \"artigo_final\": 107}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 104, \"artigo_final\": 106}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 143, \"artigo_final\": 143}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 342, \"artigo_final\": 342}]}]}",
+      "custo_lista_usd": 0.26329,
+      "prompt_sha256": "73df1e0e546c024988b36c66c19c7391c137cb3e48f93a352480da79fd71399d",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5191,
+      "termos_distintivos": [
+        "extinção da punibilidade",
+        "causa extintiva da punibilidade",
+        "punibilidade",
+        "pretensão punitiva",
+        "pretensão executória",
+        "direito de punir do Estado",
+        "direito-dever de punir",
+        "impunibilidade",
+        "condições objetivas de punibilidade",
+        "rol exemplificativo",
+        "efeitos da extinção da punibilidade",
+        "ex tunc",
+        "reincidência",
+        "obrigação de indenizar"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5185,
+          "pista": "Enunciados sobre prazos, termos iniciais e causas interruptivas da perda da pretensão punitiva pelo tempo classificam-se em Prescrição; este tema cobre o conceito de punibilidade, o rol de causas extintivas e seus efeitos gerais."
+        },
+        {
+          "tema_id": 5063,
+          "pista": "Formas de ação penal, legitimidade para a queixa e representação como procedibilidade indicam Ação Penal; o que define este tema é a extinção do direito de punir do Estado, não a iniciativa do processo."
+        },
+        {
+          "tema_id": 5184,
+          "pista": "Internação e tratamento ambulatorial de inimputáveis indicam Medida de Segurança; este tema reúne as causas que dispensam o Estado de punir, não os sucedâneos preventivos da pena."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Dosimetria, individualização, regimes e execução indicam Teoria da Pena; a extinção da punibilidade afasta a própria imposição de sanção e constitui objeto próprio deste tema."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Imputabilidade, potencial consciência da ilicitude e exigibilidade indicam Culpabilidade, sede do juízo de reprovação; este tema trata do direito de punir e de como ele se extingue."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 107,
+          "artigo_final": 107
+        }
+      ]
+    },
+    {
+      "tema_id": 5194,
+      "termos_distintivos": [
+        "abolitio criminis",
+        "descriminalização",
+        "revogação da lei incriminadora",
+        "novatio legis",
+        "lex mitior",
+        "norma penal mais benéfica",
+        "retroatividade da lei penal",
+        "fato deixa de ser punível",
+        "cessação da execução",
+        "efeitos penais da sentença condenatória",
+        "ultratividade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5180,
+          "pista": "Conflito intertemporal entre leis penais vigentes, tempo do crime e lei aplicável ao fato indicam Lei Penal no Tempo e no Espaço; o traço da abolitio, no art. 2 do Código Penal, é a revogação total da incriminação, com cessação da execução e dos efeitos penais da condenação."
+        },
+        {
+          "tema_id": 5193,
+          "pista": "Anistia, graça e indulto pressupõem fato que segue tipificado e apenas perdoado; na abolitio o fato deixa de ser punível porque a própria lei incriminadora foi revogada, retroagindo para alcançar condenações."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 2,
+          "artigo_final": 2
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 107,
+          "artigo_final": 107
+        }
+      ]
+    },
+    {
+      "tema_id": 5193,
+      "termos_distintivos": [
+        "anistia",
+        "graça",
+        "indulto",
+        "indulto coletivo",
+        "comutação de pena",
+        "decreto presidencial",
+        "chefe do Executivo",
+        "crimes políticos",
+        "lei de anistia",
+        "insuscetíveis de anistia",
+        "pedido de graça",
+        "clemência"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5197,
+          "pista": "Se o juiz deixa de aplicar a pena em crime culposo, com extinção da punibilidade, o tema é o perdão judicial; anistia, graça e indulto são atos de clemência do Legislativo ou do Executivo, não do sentenciante."
+        },
+        {
+          "tema_id": 5196,
+          "pista": "Perdão ofertado pela vítima da ação privada e aceito pelo querelado indica perdão do ofendido; a clemência deste tema vem do Estado, por lei ou decreto, e dispensa aceitação do beneficiário."
+        },
+        {
+          "tema_id": 5194,
+          "pista": "Se a lei posterior suprimiu o caráter criminoso do fato, a extinção vem da abolitio; se os fatos permanecem típicos e o Estado apenas desiste de puni-los, é anistia, graça ou indulto."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 107,
+          "artigo_final": 107
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 84,
+          "artigo_final": 84
+        },
+        {
+          "norma_id": "lei:8072:1990",
+          "artigo_inicial": 2,
+          "artigo_final": 2
+        }
+      ]
+    },
+    {
+      "tema_id": 5198,
+      "termos_distintivos": [
+        "decadência",
+        "decai do direito de queixa",
+        "decurso do prazo",
+        "representação da vítima",
+        "condição de procedibilidade",
+        "ação penal privada",
+        "queixa subsidiária",
+        "ofendido menor",
+        "representante legal",
+        "autor do crime",
+        "termo inicial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5196,
+          "pista": "Renúncia, perdão do ofendido e retratação são atos de vontade; na decadência a punibilidade extingue-se pelo simples decurso do prazo de queixa ou de representação, sem qualquer ato de disposição."
+        },
+        {
+          "tema_id": 5195,
+          "pista": "A perempção pressupõe queixa-crime já oferecida e depois abandonada; a decadência atinge o direito de iniciar a ação privada ou de representar, antes de qualquer persecução em curso."
+        },
+        {
+          "tema_id": 5063,
+          "pista": "Classificação da ação, legitimidade e procedimento indicam Ação Penal; o que caracteriza a decadência é a perda do prazo do ofendido, contado de quando soube quem é o autor do crime, conforme o art. 38 do Código de Processo Penal."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "A perda da pretensão punitiva pelo decurso de tempo contra o Estado indica Prescrição; a decadência corre contra a vítima, titular da queixa ou da representação."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 38,
+          "artigo_final": 38
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 103,
+          "artigo_final": 103
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 107,
+          "artigo_final": 107
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 10,
+          "artigo_final": 10
+        },
+        {
+          "norma_id": "lei:9099:1995",
+          "artigo_inicial": 88,
+          "artigo_final": 88
+        }
+      ]
+    },
+    {
+      "tema_id": 5192,
+      "termos_distintivos": [
+        "morte do agente",
+        "agente falecido",
+        "certidão de óbito",
+        "personalidade da pena",
+        "personalíssimo",
+        "morte presumida",
+        "obrigação de indenizar",
+        "reparação do dano",
+        "sucessores",
+        "perdimento de bens",
+        "nenhuma pena passará da pessoa do condenado"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5063,
+          "pista": "Morte do ofendido ou do querelante, com transmissão do direito de queixa a cônjuge e ascendentes, aponta Ação Penal; o que extingue a punibilidade é a morte do autor do fato, provada por certidão de óbito."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "A perda da pretensão punitiva estatal pelo decurso de prazo indica Prescrição; a morte do agente extingue a punibilidade independentemente de prazo e não se estende aos coautores."
+        },
+        {
+          "tema_id": 5193,
+          "pista": "Clemência estatal por lei ou decreto indica anistia, graça ou indulto; a extinção pela morte é evento natural, verificado no caso concreto, e não admite negociação ou aceitação."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 107,
+          "artigo_final": 107
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5197,
+      "termos_distintivos": [
+        "perdão judicial",
+        "deixar de aplicar a pena",
+        "sanção penal desnecessária",
+        "consequências da infração",
+        "próprio agente",
+        "homicídio culposo",
+        "lesão corporal culposa",
+        "peculato culposo",
+        "receptação culposa",
+        "dispensa de pena"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5196,
+          "pista": "Perdão ofertado pelo ofendido e aceito pelo querelado, na ação privada, aponta perdão do ofendido; o perdão judicial é ato do juiz que dispensa a pena em crime culposo previsto em lei."
+        },
+        {
+          "tema_id": 5193,
+          "pista": "Graça e indulto advêm de decreto do Executivo; o perdão judicial é proferido pelo juiz da causa, como no homicídio culposo em que as consequências já atingiram o próprio agente."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Fixação, individualização e execução da pena indicam Teoria da Pena; aqui o juiz dispensa a sanção e declara extinta a punibilidade, embora reconheça a prática do fato culposo."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 107,
+          "artigo_final": 107
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 121,
+          "artigo_final": 121
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 129,
+          "artigo_final": 129
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 312,
+          "artigo_final": 312
+        }
+      ]
+    },
+    {
+      "tema_id": 5195,
+      "termos_distintivos": [
+        "perempção",
+        "querelante",
+        "inércia do querelante",
+        "ação penal privada",
+        "deixar de promover o andamento",
+        "andamento do processo",
+        "alegações finais",
+        "pedido de condenação",
+        "abandono da queixa-crime",
+        "queixa-crime",
+        "extinção da punibilidade pela inércia"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5198,
+          "pista": "Se o enunciado trata da perda do prazo para oferecer queixa ou representação, o tema é decadência; a perempção exige ação privada já proposta e depois abandonada pelo querelante."
+        },
+        {
+          "tema_id": 5196,
+          "pista": "Renúncia e perdão do ofendido são atos de disposição da vítima; a perempção decorre da inércia processual do querelante com o andamento da queixa-crime."
+        },
+        {
+          "tema_id": 5063,
+          "pista": "Enunciados sobre iniciativa, forma e condições da ação penal apontam Ação Penal; o traço típico aqui é a extinção da punibilidade pelo abandono da queixa-crime."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 107,
+          "artigo_final": 107
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 60,
+          "artigo_final": 61
+        }
+      ]
+    },
+    {
+      "tema_id": 5196,
+      "termos_distintivos": [
+        "renúncia",
+        "renúncia ao direito de queixa",
+        "renúncia expressa",
+        "renúncia tácita",
+        "perdão do ofendido",
+        "perdão aceito",
+        "querelado",
+        "aceitação do perdão",
+        "retratação",
+        "retratação do agente",
+        "calúnia",
+        "difamação",
+        "queixa-crime"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5197,
+          "pista": "Dispensa de pena decidida pelo juiz em crime culposo aponta perdão judicial; renúncia e perdão partem da vítima da ação privada, e a retratação parte do próprio agente."
+        },
+        {
+          "tema_id": 5198,
+          "pista": "Se a punibilidade extingue-se pelo decurso do prazo de seis meses do art. 38 do Código de Processo Penal, o tema é decadência; renúncia, perdão e retratação são atos voluntários de disposição do direito."
+        },
+        {
+          "tema_id": 5195,
+          "pista": "Inércia do querelante com a queixa já proposta é perempção; a renúncia precede o oferecimento da queixa e o perdão exige aceitação do querelado."
+        },
+        {
+          "tema_id": 5120,
+          "pista": "Tipicidade, penas e majorantes de calúnia, difamação e injúria indicam Crimes Contra a Honra; o enunciado voltado à retratação do agente como causa extintiva da punibilidade aponta este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 107,
+          "artigo_final": 107
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 104,
+          "artigo_final": 106
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 143,
+          "artigo_final": 143
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 342,
+          "artigo_final": 342
+        }
+      ]
+    }
+  ]
+}

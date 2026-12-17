@@ -1,0 +1,87 @@
+{
+  "tema_id": 6732,
+  "prompt_sha256": "3296e22938ff6c46b08cf3bba767966099f9beee78435674410245f91e790bd9",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad1b66cffeIlg5PJ13LzLQ56",
+      "inicio_utc": "2026-12-17T18:05:32+00:00",
+      "segundos": 240.5,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1348,
+        "output": 717,
+        "reasoning": 27293,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6732, \"termos_distintivos\": [\"competência territorial\", \"lugar da infração\", \"último ato de execução\", \"domicílio ou residência do réu\", \"lugar da detenção\", \"conexão\", \"continência\", \"prevenção\", \"prorrogação da competência\", \"competência absoluta\", \"competência relativa\", \"juiz natural\", \"foro competente\", \"reunião de processos\", \"natureza da infração\"], \"nao_confundir_com\": [{\"tema_id\": 5480, \"pista\": \"Enunciado centrado nos critérios de fixação do CPP, art. 69 (lugar da infração, domicílio do réu, natureza da infração, conexão, prevenção) e na competência territorial indica este tema; se a pergunta exigir qual tribunal ou justiça julga determinada autoridade ou crime (foro por prerrogativa de função, justiças especializadas), é o tema que reúne toda a matéria de competência.\"}, {\"tema_id\": 6733, \"pista\": \"Perguntas sobre onde o crime deve ser julgado (lugar da consumação, último ato de execução da tentativa, domicílio do réu — CPP, art. 70) e sobre reunião ou separação de processos conexos indicam este tema; foro por prerrogativa de função, competência do tribunal do júri e das justiças especializadas pertencem à Parte 2.\"}, {\"tema_id\": 5490, \"pista\": \"Se o enunciado pergunta qual foro é o competente ou qual critério firma a competência, é este tema; se versa sobre o procedimento da exceção de incompetência, da suspeição ou do conflito de competência como incidente processual, é o tema das questões e processos incidentes.\"}, {\"tema_id\": 5524, \"pista\": \"A precedência do foro do tribunal do júri (CPP, art. 75) e a definição do juízo competente para crimes conexos ao doloso contra a vida são deste tema quando a pergunta é de fixação de competência; se o enunciado tratar de pronúncia, quesitação e conselho de sentença, é o tema do procedimento do júri.\"}, {\"tema_id\": 5509, \"pista\": \"Se a questão exige o critério ou o foro competente em si, é este tema; se indaga se o processo é inválido por vício de competência (nulidade por incompetência absoluta) ou se a incompetência relativa, não arguida em tempo, apenas prorroga o foro, é o tema de nulidades.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 69, \"artigo_final\": 91}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}]}",
+      "custo_lista_usd": 0.12525,
+      "prompt_sha256": "3296e22938ff6c46b08cf3bba767966099f9beee78435674410245f91e790bd9",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6732,
+      "termos_distintivos": [
+        "competência territorial",
+        "lugar da infração",
+        "último ato de execução",
+        "domicílio ou residência do réu",
+        "lugar da detenção",
+        "conexão",
+        "continência",
+        "prevenção",
+        "prorrogação da competência",
+        "competência absoluta",
+        "competência relativa",
+        "juiz natural",
+        "foro competente",
+        "reunião de processos",
+        "natureza da infração"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5480,
+          "pista": "Enunciado centrado nos critérios de fixação do CPP, art. 69 (lugar da infração, domicílio do réu, natureza da infração, conexão, prevenção) e na competência territorial indica este tema; se a pergunta exigir qual tribunal ou justiça julga determinada autoridade ou crime (foro por prerrogativa de função, justiças especializadas), é o tema que reúne toda a matéria de competência."
+        },
+        {
+          "tema_id": 6733,
+          "pista": "Perguntas sobre onde o crime deve ser julgado (lugar da consumação, último ato de execução da tentativa, domicílio do réu — CPP, art. 70) e sobre reunião ou separação de processos conexos indicam este tema; foro por prerrogativa de função, competência do tribunal do júri e das justiças especializadas pertencem à Parte 2."
+        },
+        {
+          "tema_id": 5490,
+          "pista": "Se o enunciado pergunta qual foro é o competente ou qual critério firma a competência, é este tema; se versa sobre o procedimento da exceção de incompetência, da suspeição ou do conflito de competência como incidente processual, é o tema das questões e processos incidentes."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "A precedência do foro do tribunal do júri (CPP, art. 75) e a definição do juízo competente para crimes conexos ao doloso contra a vida são deste tema quando a pergunta é de fixação de competência; se o enunciado tratar de pronúncia, quesitação e conselho de sentença, é o tema do procedimento do júri."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Se a questão exige o critério ou o foro competente em si, é este tema; se indaga se o processo é inválido por vício de competência (nulidade por incompetência absoluta) ou se a incompetência relativa, não arguida em tempo, apenas prorroga o foro, é o tema de nulidades."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 69,
+          "artigo_final": 91
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    }
+  ]
+}

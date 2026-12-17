@@ -1,0 +1,87 @@
+{
+  "tema_id": 4384,
+  "prompt_sha256": "0931dbda185c4851185a317588fa4939a786a8262f5b01aa21ed6872ab496fb0",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b181dc1ffeaF3B5UHAF1emOy",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:48:32+00:00",
+      "segundos": 106.6,
+      "tokens": {
+        "input": 1548,
+        "output": 572,
+        "reasoning": 10923,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4384, \"termos_distintivos\": [\"retribuição\", \"expiação\", \"prevenção geral\", \"prevenção especial\", \"ressocialização\", \"teoria absoluta\", \"teoria relativa\", \"teoria mista\", \"coação psicológica\", \"intimidação\", \"inocuização\", \"legitimação da pena\", \"fundamento da pena\", \"finalidade da pena\", \"reprovação e prevenção do crime\"], \"nao_confundir_com\": [{\"tema_id\": 4371, \"pista\": \"Enunciado que pergunta o que legitima o Estado a punir e com que fim — retribuição, prevenção geral, prevenção especial, teorias mistas — indica este tema; menções a Escola Clássica, Escola Positiva e fases históricas da Criminologia indicam as etapas evolutivas e escolas criminológicas.\"}, {\"tema_id\": 4385, \"pista\": \"Enunciado que busca a justificativa da punição estatal (retribuição, prevenção, ressocialização) indica este tema; teorias como labeling approach, anomia, associação diferencial e desorganização social explicam as causas da criminalidade e pertencem às teorias sociológicas explicativas.\"}, {\"tema_id\": 4374, \"pista\": \"Debater o fundamento e a finalidade da pena, comparando retributivismo, prevencionismo e teorias mistas, indica este tema; referências a opções estratégicas do Estado, como descriminalização, endurecimento legislativo e encarceramento em massa, indicam política criminal.\"}, {\"tema_id\": 4380, \"pista\": \"Perguntar por que e para que se pune (teorias absoluta, relativa e mista) indica este tema; enunciados sobre o conceito, o objeto, o método e as funções da Criminologia como ciência indicam a teoria geral da Criminologia.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 59, \"artigo_final\": 59}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 1, \"artigo_final\": 1}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 10, \"artigo_final\": 10}]}]}",
+      "custo_lista_usd": 0.05275,
+      "prompt_sha256": "0931dbda185c4851185a317588fa4939a786a8262f5b01aa21ed6872ab496fb0",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4384,
+      "termos_distintivos": [
+        "retribuição",
+        "expiação",
+        "prevenção geral",
+        "prevenção especial",
+        "ressocialização",
+        "teoria absoluta",
+        "teoria relativa",
+        "teoria mista",
+        "coação psicológica",
+        "intimidação",
+        "inocuização",
+        "legitimação da pena",
+        "fundamento da pena",
+        "finalidade da pena",
+        "reprovação e prevenção do crime"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4371,
+          "pista": "Enunciado que pergunta o que legitima o Estado a punir e com que fim — retribuição, prevenção geral, prevenção especial, teorias mistas — indica este tema; menções a Escola Clássica, Escola Positiva e fases históricas da Criminologia indicam as etapas evolutivas e escolas criminológicas."
+        },
+        {
+          "tema_id": 4385,
+          "pista": "Enunciado que busca a justificativa da punição estatal (retribuição, prevenção, ressocialização) indica este tema; teorias como labeling approach, anomia, associação diferencial e desorganização social explicam as causas da criminalidade e pertencem às teorias sociológicas explicativas."
+        },
+        {
+          "tema_id": 4374,
+          "pista": "Debater o fundamento e a finalidade da pena, comparando retributivismo, prevencionismo e teorias mistas, indica este tema; referências a opções estratégicas do Estado, como descriminalização, endurecimento legislativo e encarceramento em massa, indicam política criminal."
+        },
+        {
+          "tema_id": 4380,
+          "pista": "Perguntar por que e para que se pune (teorias absoluta, relativa e mista) indica este tema; enunciados sobre o conceito, o objeto, o método e as funções da Criminologia como ciência indicam a teoria geral da Criminologia."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 59,
+          "artigo_final": 59
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 10,
+          "artigo_final": 10
+        }
+      ]
+    }
+  ]
+}

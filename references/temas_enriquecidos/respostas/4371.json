@@ -1,0 +1,153 @@
+{
+  "tema_id": 4371,
+  "prompt_sha256": "43b14d87697eaca926b8f8454c81661bac777c689bfb2c901fa5d75c0b3655e5",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b182b8fffe9AIeL0RsyFBn0W",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:48:32+00:00",
+      "segundos": 125.7,
+      "tokens": {
+        "input": 1327,
+        "output": 1467,
+        "reasoning": 12819,
+        "cache": {
+          "read": 256,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4371, \"termos_distintivos\": [\"Escola Clássica\", \"Escola Positiva\", \"Cesare Beccaria\", \"Cesare Lombroso\", \"Enrico Ferri\", \"Rafael Garofalo\", \"Vingança divina\", \"Vingança privada\", \"Vingança pública\", \"Lei de Talião\", \"Santa Inquisição\", \"Período humanitário\", \"Período científico\", \"Criminoso nato\", \"Livre-arbítrio\"], \"nao_confundir_com\": [{\"tema_id\": 4380, \"pista\": \"Enunciado que pergunta por períodos históricos da pena (vingança privada, divina, pública, humanitário) ou por correntes de pensamento com autores como Beccaria, Lombroso, Ferri e Carrara indica este tema; conceito, objeto, método e funções da Criminologia como ciência indicam a Teoria Geral da Criminologia.\"}, {\"tema_id\": 4385, \"pista\": \"Menções a escolas penais tradicionais (Clássica, Positiva) e às fases da vingança indicam este tema; anomia, associação diferencial, teoria ecológica, etiquetamento (labeling) e teorias do conflito indicam as teorias sociológicas explicativas da criminalidade.\"}, {\"tema_id\": 4384, \"pista\": \"A evolução histórica das penas e as correntes criminológicas com seus autores indicam este tema; fundamentos da pena como retribuição, prevenção geral e prevenção especial indicam as teorias legitimadoras da pena.\"}, {\"tema_id\": 4367, \"pista\": \"Referência a períodos da vingança ou a teses das escolas (atavismo, livre-arbítrio, responsabilidade social) indica este tema; enunciado que divide delinquentes em categorias (nato, louco, habitual, ocasional, passional) para fins de classificação indica a classificação dos criminosos.\"}, {\"tema_id\": 4374, \"pista\": \"Fases históricas da pena e escolas com autores e teses indicam este tema; modelos contemporâneos de política criminal (punitivo ou garantista) e estratégias de prevenção ao crime indicam Política Criminal.\"}], \"artigos\": []}, {\"tema_id\": 4373, \"termos_distintivos\": [\"Escola Clássica\", \"Escola Positiva\", \"Cesare Beccaria\", \"Cesare Lombroso\", \"Enrico Ferri\", \"Rafael Garofalo\", \"Francesco Carrara\", \"Livre-arbítrio\", \"Responsabilidade moral\", \"Responsabilidade social\", \"Atavismo\", \"Criminoso nato\", \"Periculosidade\", \"Método indutivo\", \"Defesa Social\"], \"nao_confundir_com\": [{\"tema_id\": 4372, \"pista\": \"Enunciado sobre correntes de pensamento, seus autores e suas teses (Beccaria, Lombroso, Ferri, Carrara, livre-arbítrio, atavismo) indica este tema; fases históricas da pena, como vingança divina, Santa Inquisição e período humanitário, indicam as etapas evolutivas da Criminologia.\"}, {\"tema_id\": 4385, \"pista\": \"Escola Clássica, Escola Positiva e movimentos como a Defesa Social, com debates sobre livre-arbítrio, responsabilidade social e periculosidade, indicam este tema; teoria ecológica, desorganização social, associação diferencial, anomia e etiquetamento indicam as teorias sociológicas explicativas da criminalidade.\"}, {\"tema_id\": 4384, \"pista\": \"Comparação entre escolas penais (método dedutivo ou indutivo, pena proporcional ou indeterminada) indica este tema; discussão sobre a legitimidade e o fundamento da pena (retribuição, prevenção geral e especial) indica as teorias legitimadoras da pena.\"}, {\"tema_id\": 4367, \"pista\": \"Atavismo, criminoso nato e periculosidade apresentados como teses da Escola Positiva indicam este tema; a organização dos delinquentes em tipos (habitual, ocasional, passional, por tendência) como critério classificatório indica a classificação dos criminosos.\"}, {\"tema_id\": 4380, \"pista\": \"Perguntas sobre escolas, seus precursores e suas propostas indicam este tema; definição de Criminologia, seu objeto, seu método e suas funções indicam a teoria geral da Criminologia.\"}], \"artigos\": []}, {\"tema_id\": 4372, \"termos_distintivos\": [\"Vingança privada\", \"Vingança divina\", \"Vingança coletiva\", \"Vingança pública\", \"Lei de Talião\", \"Código de Hamurabi\", \"Wergild\", \"Vingança de sangue\", \"Santa Inquisição\", \"Direito canônico\", \"Demonologia\", \"Caça às bruxas\", \"Período humanitário\", \"Período científico\", \"Iluminismo\"], \"nao_confundir_com\": [{\"tema_id\": 4373, \"pista\": \"Fases e períodos da pena ao longo da história, como vingança privada, vingança divina e período humanitário, indicam este tema; correntes de pensamento com autores e teses (Escola Clássica, Escola Positiva) indicam as escolas criminológicas.\"}, {\"tema_id\": 4384, \"pista\": \"Enunciado sobre como a pena era aplicada em cada período histórico (Lei de Talião, Inquisição, composição) indica este tema; fundamentos atuais da pena, como retribuição e prevenção geral e especial, indicam as teorias legitimadoras da pena.\"}, {\"tema_id\": 4380, \"pista\": \"Etapas históricas da repressão penal na Antiguidade, Idade Média e Idade Moderna indicam este tema; objeto, método e conceito da Criminologia como ciência indicam a teoria geral da Criminologia.\"}], \"artigos\": []}]}",
+      "custo_lista_usd": 0.06478,
+      "prompt_sha256": "43b14d87697eaca926b8f8454c81661bac777c689bfb2c901fa5d75c0b3655e5",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4371,
+      "termos_distintivos": [
+        "Escola Clássica",
+        "Escola Positiva",
+        "Cesare Beccaria",
+        "Cesare Lombroso",
+        "Enrico Ferri",
+        "Rafael Garofalo",
+        "Vingança divina",
+        "Vingança privada",
+        "Vingança pública",
+        "Lei de Talião",
+        "Santa Inquisição",
+        "Período humanitário",
+        "Período científico",
+        "Criminoso nato",
+        "Livre-arbítrio"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4380,
+          "pista": "Enunciado que pergunta por períodos históricos da pena (vingança privada, divina, pública, humanitário) ou por correntes de pensamento com autores como Beccaria, Lombroso, Ferri e Carrara indica este tema; conceito, objeto, método e funções da Criminologia como ciência indicam a Teoria Geral da Criminologia."
+        },
+        {
+          "tema_id": 4385,
+          "pista": "Menções a escolas penais tradicionais (Clássica, Positiva) e às fases da vingança indicam este tema; anomia, associação diferencial, teoria ecológica, etiquetamento (labeling) e teorias do conflito indicam as teorias sociológicas explicativas da criminalidade."
+        },
+        {
+          "tema_id": 4384,
+          "pista": "A evolução histórica das penas e as correntes criminológicas com seus autores indicam este tema; fundamentos da pena como retribuição, prevenção geral e prevenção especial indicam as teorias legitimadoras da pena."
+        },
+        {
+          "tema_id": 4367,
+          "pista": "Referência a períodos da vingança ou a teses das escolas (atavismo, livre-arbítrio, responsabilidade social) indica este tema; enunciado que divide delinquentes em categorias (nato, louco, habitual, ocasional, passional) para fins de classificação indica a classificação dos criminosos."
+        },
+        {
+          "tema_id": 4374,
+          "pista": "Fases históricas da pena e escolas com autores e teses indicam este tema; modelos contemporâneos de política criminal (punitivo ou garantista) e estratégias de prevenção ao crime indicam Política Criminal."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 4373,
+      "termos_distintivos": [
+        "Escola Clássica",
+        "Escola Positiva",
+        "Cesare Beccaria",
+        "Cesare Lombroso",
+        "Enrico Ferri",
+        "Rafael Garofalo",
+        "Francesco Carrara",
+        "Livre-arbítrio",
+        "Responsabilidade moral",
+        "Responsabilidade social",
+        "Atavismo",
+        "Criminoso nato",
+        "Periculosidade",
+        "Método indutivo",
+        "Defesa Social"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4372,
+          "pista": "Enunciado sobre correntes de pensamento, seus autores e suas teses (Beccaria, Lombroso, Ferri, Carrara, livre-arbítrio, atavismo) indica este tema; fases históricas da pena, como vingança divina, Santa Inquisição e período humanitário, indicam as etapas evolutivas da Criminologia."
+        },
+        {
+          "tema_id": 4385,
+          "pista": "Escola Clássica, Escola Positiva e movimentos como a Defesa Social, com debates sobre livre-arbítrio, responsabilidade social e periculosidade, indicam este tema; teoria ecológica, desorganização social, associação diferencial, anomia e etiquetamento indicam as teorias sociológicas explicativas da criminalidade."
+        },
+        {
+          "tema_id": 4384,
+          "pista": "Comparação entre escolas penais (método dedutivo ou indutivo, pena proporcional ou indeterminada) indica este tema; discussão sobre a legitimidade e o fundamento da pena (retribuição, prevenção geral e especial) indica as teorias legitimadoras da pena."
+        },
+        {
+          "tema_id": 4367,
+          "pista": "Atavismo, criminoso nato e periculosidade apresentados como teses da Escola Positiva indicam este tema; a organização dos delinquentes em tipos (habitual, ocasional, passional, por tendência) como critério classificatório indica a classificação dos criminosos."
+        },
+        {
+          "tema_id": 4380,
+          "pista": "Perguntas sobre escolas, seus precursores e suas propostas indicam este tema; definição de Criminologia, seu objeto, seu método e suas funções indicam a teoria geral da Criminologia."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 4372,
+      "termos_distintivos": [
+        "Vingança privada",
+        "Vingança divina",
+        "Vingança coletiva",
+        "Vingança pública",
+        "Lei de Talião",
+        "Código de Hamurabi",
+        "Wergild",
+        "Vingança de sangue",
+        "Santa Inquisição",
+        "Direito canônico",
+        "Demonologia",
+        "Caça às bruxas",
+        "Período humanitário",
+        "Período científico",
+        "Iluminismo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4373,
+          "pista": "Fases e períodos da pena ao longo da história, como vingança privada, vingança divina e período humanitário, indicam este tema; correntes de pensamento com autores e teses (Escola Clássica, Escola Positiva) indicam as escolas criminológicas."
+        },
+        {
+          "tema_id": 4384,
+          "pista": "Enunciado sobre como a pena era aplicada em cada período histórico (Lei de Talião, Inquisição, composição) indica este tema; fundamentos atuais da pena, como retribuição e prevenção geral e especial, indicam as teorias legitimadoras da pena."
+        },
+        {
+          "tema_id": 4380,
+          "pista": "Etapas históricas da repressão penal na Antiguidade, Idade Média e Idade Moderna indicam este tema; objeto, método e conceito da Criminologia como ciência indicam a teoria geral da Criminologia."
+        }
+      ],
+      "artigos": []
+    }
+  ]
+}

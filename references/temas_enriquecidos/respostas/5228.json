@@ -1,0 +1,287 @@
+{
+  "tema_id": 5228,
+  "prompt_sha256": "c2185a515763ba0ef005622aacb9d141608e48a6e709ec90d371ec5dc37d23ac",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad45984ffefhz2nGX4HUrE4k",
+      "inicio_utc": "2026-12-17T18:02:39+00:00",
+      "segundos": 172.6,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1728,
+        "output": 2597,
+        "reasoning": 19625,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5228, \"termos_distintivos\": [\"ilicitude\", \"antijuridicidade\", \"excludente de ilicitude\", \"exclusão da ilicitude\", \"causa de justificação\", \"justificante\", \"injusto penal\", \"fato justificado\", \"contrariedade ao ordenamento jurídico\", \"desvalor do fato\", \"teoria dos elementos negativos do tipo\", \"juízo de antijuridicidade\"], \"nao_confundir_com\": [{\"tema_id\": 5218, \"pista\": \"Se a questão examina conduta, resultado, nexo de causalidade, dolo ou tipicidade formal, o foco é o fato típico; quando pergunta pela contrariedade do fato típico ao ordenamento e pelas causas que a afastam, o foco é a ilicitude.\"}, {\"tema_id\": 5211, \"pista\": \"Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa pertencem à culpabilidade; as causas de justificação dos artigos 23 a 25 do Código Penal afastam a própria ilicitude e o fato deixa de ser crime.\"}, {\"tema_id\": 5170, \"pista\": \"Enunciado sobre o conceito formal ou analítico de crime, princípios e escolas penais cai na introdução ao direito penal; o exame específico do requisito que retrata a contrariedade ao direito e de suas excludentes cai na ilicitude.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 23, \"artigo_final\": 25}]}, {\"tema_id\": 5229, \"termos_distintivos\": [\"antijuridicidade formal\", \"antijuridicidade material\", \"ilicitude objetiva\", \"desvalor da conduta\", \"desvalor do resultado\", \"injusto penal\", \"tipicidade conglobante\", \"indício de antijuridicidade\", \"relação de contrariedade\", \"teoria dos elementos negativos do tipo\", \"juízo de desvalor\"], \"nao_confundir_com\": [{\"tema_id\": 5218, \"pista\": \"Conduta dolosa ou culposa, nexo causal e adequação típica indicam o fato típico; a pergunta sobre a contrariedade da conduta típica ao ordenamento jurídico indica a ilicitude.\"}, {\"tema_id\": 5211, \"pista\": \"Reprovabilidade pessoal, imputabilidade e potencial consciência da ilicitude indicam a culpabilidade; o desvalor objetivo do fato, sem exame da pessoa do agente, indica a ilicitude.\"}, {\"tema_id\": 5231, \"pista\": \"Enunciado que narra episódio concreto de agressão repelida, perigo enfrentado ou ato funcional cai num subtema de excludente específica; quando a pergunta é pela definição e pelos elementos abstratos da ilicitude, é este subtema.\"}, {\"tema_id\": 5170, \"pista\": \"Perguntas sobre o conceito de crime, suas espécies e princípios penais apontam à introdução ao estudo do direito penal; a definição de antijuridicidade formal e material aponta aqui.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 23, \"artigo_final\": 25}]}, {\"tema_id\": 5230, \"termos_distintivos\": [\"estado de necessidade\", \"perigo atual\", \"salvar de perigo\", \"perigo não provocado por sua vontade\", \"nem podia de outro modo evitar\", \"direito próprio ou alheio\", \"sacrifício razoável\", \"dever legal de enfrentar o perigo\", \"mal menor\", \"conflito de deveres\", \"terceiro inocente\", \"estado de necessidade defensivo\", \"estado de necessidade agressivo\", \"estado de necessidade putativo\", \"inevitabilidade do perigo\"], \"nao_confundir_com\": [{\"tema_id\": 5231, \"pista\": \"Há legítima defesa quando existe agressão injusta, atual ou iminente, de pessoa, repelida pelo atacado; no estado de necessidade inexiste agressão, há perigo atual, e o terceiro que sofre o sacrifício é inocente.\"}, {\"tema_id\": 5232, \"pista\": \"Quem tinha o dever legal de enfrentar o perigo não pode alegar estado de necessidade, conforme o art. 24 do Código Penal; quando a atuação deriva de obrigação do cargo, aponta-se o estrito cumprimento de dever legal.\"}, {\"tema_id\": 5233, \"pista\": \"Consentimento do ofendido e desobediência civil indicam causas supralegais; o perigo atual com sacrifício de direito de terceiro é excludente expressa do art. 24 do Código Penal.\"}, {\"tema_id\": 5211, \"pista\": \"O estado de necessidade exculpante, fundado na inexigibilidade de conduta diversa, exclui apenas a culpabilidade; o estado de necessidade justificante do art. 24 do Código Penal exclui a ilicitude.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 23, \"artigo_final\": 23}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 24, \"artigo_final\": 24}]}, {\"tema_id\": 5231, \"termos_distintivos\": [\"legítima defesa\", \"agressão injusta\", \"agressão atual ou iminente\", \"repelir\", \"repulsa\", \"meios necessários\", \"uso moderado\", \"moderação\", \"animus defendendi\", \"direito seu ou de outrem\", \"legítima defesa putativa\", \"legítima defesa sucessiva\", \"excesso escusável\", \"excesso inescusável\", \"defesa de terceiro\"], \"nao_confundir_com\": [{\"tema_id\": 5230, \"pista\": \"Perigo atual não provocado por vontade do agente e sacrifício de terceiro inocente indicam estado de necessidade; a agressão injusta atual ou iminente repelida com moderação indica legítima defesa.\"}, {\"tema_id\": 5232, \"pista\": \"Ato praticado por obrigação do cargo, sem agressão a repelir, indica estrito cumprimento de dever legal; a repulsa a injusta agressão, inclusive por agente público, indica legítima defesa.\"}, {\"tema_id\": 5233, \"pista\": \"Ofendículos predispostos e consentimento da vítima aproximam-se do exercício regular de direito e das causas supralegais; a legítima defesa do art. 25 do Código Penal exige agressão injusta atual ou iminente e uso moderado dos meios necessários.\"}, {\"tema_id\": 5211, \"pista\": \"Na legítima defesa putativa a agressão é apenas imaginada e o erro exclui a culpabilidade; na legítima defesa real do art. 25 do Código Penal exclui-se a ilicitude.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 23, \"artigo_final\": 23}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 25, \"artigo_final\": 25}]}, {\"tema_id\": 5232, \"termos_distintivos\": [\"estrito cumprimento de dever legal\", \"dever legal\", \"obrigação funcional\", \"limites do dever\", \"excesso no cumprimento\", \"imposição do cargo\", \"mandado de prisão\", \"prisão em flagrante\", \"ordem judicial\", \"dever decorrente da função\"], \"nao_confundir_com\": [{\"tema_id\": 5231, \"pista\": \"Repulsa a injusta agressão com moderação indica legítima defesa; a atuação por imposição legal do cargo ou função, sem agressão a repelir, indica estrito cumprimento de dever legal do art. 23 do Código Penal.\"}, {\"tema_id\": 5230, \"pista\": \"Bombeiro e salva-vidas têm o dever legal de enfrentar o perigo e não podem alegar estado de necessidade; quando o enunciado destaca a obrigação funcional, o tema é o estrito cumprimento do dever.\"}, {\"tema_id\": 5211, \"pista\": \"Cumprir ordem manifestamente ilegal de superior hierárquico é questão de culpabilidade ligada ao art. 22 do Código Penal; o estrito cumprimento pressupõe dever que nasce da lei, e não de ordem de superior.\"}, {\"tema_id\": 6716, \"pista\": \"O excesso ou desvio do agente público configura abuso de autoridade, tratado na Lei 13.869 de 2019; o cumprimento dentro dos limites do dever exclui a ilicitude.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 23, \"artigo_final\": 23}]}, {\"tema_id\": 5233, \"termos_distintivos\": [\"causas supralegais de exclusão da ilicitude\", \"causa supralegal\", \"supralegalidade\", \"consentimento do ofendido\", \"vontade da vítima\", \"desobediência civil\", \"inexigibilidade de conduta diversa\", \"ofendículos\", \"analogia in bonam partem\", \"bem juridicamente disponível\", \"excludente sem previsão legal\"], \"nao_confundir_com\": [{\"tema_id\": 5229, \"pista\": \"Definição teórica de antijuridicidade formal e material indica o subtema do conceito e dos elementos; consentimento do ofendido e desobediência civil indicam as causas supralegais.\"}, {\"tema_id\": 5231, \"pista\": \"Agressão injusta repelida com moderação é excludente legal do art. 25 do Código Penal; quando a excludente invocada não tem previsão em artigo, trata-se de causa supralegal.\"}, {\"tema_id\": 5230, \"pista\": \"Salvar de perigo atual com sacrifício de terceiro é excludente do art. 24 do Código Penal; a excludente admitida apenas por analogia in bonam partem, sem base em artigo, é supralegal.\"}, {\"tema_id\": 5211, \"pista\": \"Fundada na inexigibilidade de conduta diversa, a causa supralegal exclui a culpabilidade; o consentimento do ofendido sobre bem juridicamente disponível exclui a ilicitude.\"}], \"artigos\": []}]}",
+      "custo_lista_usd": 0.10031,
+      "prompt_sha256": "c2185a515763ba0ef005622aacb9d141608e48a6e709ec90d371ec5dc37d23ac",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5228,
+      "termos_distintivos": [
+        "ilicitude",
+        "antijuridicidade",
+        "excludente de ilicitude",
+        "exclusão da ilicitude",
+        "causa de justificação",
+        "justificante",
+        "injusto penal",
+        "fato justificado",
+        "contrariedade ao ordenamento jurídico",
+        "desvalor do fato",
+        "teoria dos elementos negativos do tipo",
+        "juízo de antijuridicidade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5218,
+          "pista": "Se a questão examina conduta, resultado, nexo de causalidade, dolo ou tipicidade formal, o foco é o fato típico; quando pergunta pela contrariedade do fato típico ao ordenamento e pelas causas que a afastam, o foco é a ilicitude."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa pertencem à culpabilidade; as causas de justificação dos artigos 23 a 25 do Código Penal afastam a própria ilicitude e o fato deixa de ser crime."
+        },
+        {
+          "tema_id": 5170,
+          "pista": "Enunciado sobre o conceito formal ou analítico de crime, princípios e escolas penais cai na introdução ao direito penal; o exame específico do requisito que retrata a contrariedade ao direito e de suas excludentes cai na ilicitude."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 23,
+          "artigo_final": 25
+        }
+      ]
+    },
+    {
+      "tema_id": 5229,
+      "termos_distintivos": [
+        "antijuridicidade formal",
+        "antijuridicidade material",
+        "ilicitude objetiva",
+        "desvalor da conduta",
+        "desvalor do resultado",
+        "injusto penal",
+        "tipicidade conglobante",
+        "indício de antijuridicidade",
+        "relação de contrariedade",
+        "teoria dos elementos negativos do tipo",
+        "juízo de desvalor"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5218,
+          "pista": "Conduta dolosa ou culposa, nexo causal e adequação típica indicam o fato típico; a pergunta sobre a contrariedade da conduta típica ao ordenamento jurídico indica a ilicitude."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Reprovabilidade pessoal, imputabilidade e potencial consciência da ilicitude indicam a culpabilidade; o desvalor objetivo do fato, sem exame da pessoa do agente, indica a ilicitude."
+        },
+        {
+          "tema_id": 5231,
+          "pista": "Enunciado que narra episódio concreto de agressão repelida, perigo enfrentado ou ato funcional cai num subtema de excludente específica; quando a pergunta é pela definição e pelos elementos abstratos da ilicitude, é este subtema."
+        },
+        {
+          "tema_id": 5170,
+          "pista": "Perguntas sobre o conceito de crime, suas espécies e princípios penais apontam à introdução ao estudo do direito penal; a definição de antijuridicidade formal e material aponta aqui."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 23,
+          "artigo_final": 25
+        }
+      ]
+    },
+    {
+      "tema_id": 5230,
+      "termos_distintivos": [
+        "estado de necessidade",
+        "perigo atual",
+        "salvar de perigo",
+        "perigo não provocado por sua vontade",
+        "nem podia de outro modo evitar",
+        "direito próprio ou alheio",
+        "sacrifício razoável",
+        "dever legal de enfrentar o perigo",
+        "mal menor",
+        "conflito de deveres",
+        "terceiro inocente",
+        "estado de necessidade defensivo",
+        "estado de necessidade agressivo",
+        "estado de necessidade putativo",
+        "inevitabilidade do perigo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5231,
+          "pista": "Há legítima defesa quando existe agressão injusta, atual ou iminente, de pessoa, repelida pelo atacado; no estado de necessidade inexiste agressão, há perigo atual, e o terceiro que sofre o sacrifício é inocente."
+        },
+        {
+          "tema_id": 5232,
+          "pista": "Quem tinha o dever legal de enfrentar o perigo não pode alegar estado de necessidade, conforme o art. 24 do Código Penal; quando a atuação deriva de obrigação do cargo, aponta-se o estrito cumprimento de dever legal."
+        },
+        {
+          "tema_id": 5233,
+          "pista": "Consentimento do ofendido e desobediência civil indicam causas supralegais; o perigo atual com sacrifício de direito de terceiro é excludente expressa do art. 24 do Código Penal."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "O estado de necessidade exculpante, fundado na inexigibilidade de conduta diversa, exclui apenas a culpabilidade; o estado de necessidade justificante do art. 24 do Código Penal exclui a ilicitude."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 23,
+          "artigo_final": 23
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 24,
+          "artigo_final": 24
+        }
+      ]
+    },
+    {
+      "tema_id": 5231,
+      "termos_distintivos": [
+        "legítima defesa",
+        "agressão injusta",
+        "agressão atual ou iminente",
+        "repelir",
+        "repulsa",
+        "meios necessários",
+        "uso moderado",
+        "moderação",
+        "animus defendendi",
+        "direito seu ou de outrem",
+        "legítima defesa putativa",
+        "legítima defesa sucessiva",
+        "excesso escusável",
+        "excesso inescusável",
+        "defesa de terceiro"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5230,
+          "pista": "Perigo atual não provocado por vontade do agente e sacrifício de terceiro inocente indicam estado de necessidade; a agressão injusta atual ou iminente repelida com moderação indica legítima defesa."
+        },
+        {
+          "tema_id": 5232,
+          "pista": "Ato praticado por obrigação do cargo, sem agressão a repelir, indica estrito cumprimento de dever legal; a repulsa a injusta agressão, inclusive por agente público, indica legítima defesa."
+        },
+        {
+          "tema_id": 5233,
+          "pista": "Ofendículos predispostos e consentimento da vítima aproximam-se do exercício regular de direito e das causas supralegais; a legítima defesa do art. 25 do Código Penal exige agressão injusta atual ou iminente e uso moderado dos meios necessários."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Na legítima defesa putativa a agressão é apenas imaginada e o erro exclui a culpabilidade; na legítima defesa real do art. 25 do Código Penal exclui-se a ilicitude."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 23,
+          "artigo_final": 23
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 25,
+          "artigo_final": 25
+        }
+      ]
+    },
+    {
+      "tema_id": 5232,
+      "termos_distintivos": [
+        "estrito cumprimento de dever legal",
+        "dever legal",
+        "obrigação funcional",
+        "limites do dever",
+        "excesso no cumprimento",
+        "imposição do cargo",
+        "mandado de prisão",
+        "prisão em flagrante",
+        "ordem judicial",
+        "dever decorrente da função"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5231,
+          "pista": "Repulsa a injusta agressão com moderação indica legítima defesa; a atuação por imposição legal do cargo ou função, sem agressão a repelir, indica estrito cumprimento de dever legal do art. 23 do Código Penal."
+        },
+        {
+          "tema_id": 5230,
+          "pista": "Bombeiro e salva-vidas têm o dever legal de enfrentar o perigo e não podem alegar estado de necessidade; quando o enunciado destaca a obrigação funcional, o tema é o estrito cumprimento do dever."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Cumprir ordem manifestamente ilegal de superior hierárquico é questão de culpabilidade ligada ao art. 22 do Código Penal; o estrito cumprimento pressupõe dever que nasce da lei, e não de ordem de superior."
+        },
+        {
+          "tema_id": 6716,
+          "pista": "O excesso ou desvio do agente público configura abuso de autoridade, tratado na Lei 13.869 de 2019; o cumprimento dentro dos limites do dever exclui a ilicitude."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 23,
+          "artigo_final": 23
+        }
+      ]
+    },
+    {
+      "tema_id": 5233,
+      "termos_distintivos": [
+        "causas supralegais de exclusão da ilicitude",
+        "causa supralegal",
+        "supralegalidade",
+        "consentimento do ofendido",
+        "vontade da vítima",
+        "desobediência civil",
+        "inexigibilidade de conduta diversa",
+        "ofendículos",
+        "analogia in bonam partem",
+        "bem juridicamente disponível",
+        "excludente sem previsão legal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5229,
+          "pista": "Definição teórica de antijuridicidade formal e material indica o subtema do conceito e dos elementos; consentimento do ofendido e desobediência civil indicam as causas supralegais."
+        },
+        {
+          "tema_id": 5231,
+          "pista": "Agressão injusta repelida com moderação é excludente legal do art. 25 do Código Penal; quando a excludente invocada não tem previsão em artigo, trata-se de causa supralegal."
+        },
+        {
+          "tema_id": 5230,
+          "pista": "Salvar de perigo atual com sacrifício de terceiro é excludente do art. 24 do Código Penal; a excludente admitida apenas por analogia in bonam partem, sem base em artigo, é supralegal."
+        },
+        {
+          "tema_id": 5211,
+          "pista": "Fundada na inexigibilidade de conduta diversa, a causa supralegal exclui a culpabilidade; o consentimento do ofendido sobre bem juridicamente disponível exclui a ilicitude."
+        }
+      ],
+      "artigos": []
+    }
+  ]
+}

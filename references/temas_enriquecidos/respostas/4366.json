@@ -1,0 +1,67 @@
+{
+  "tema_id": 4366,
+  "prompt_sha256": "196391daaab4fe3dcc82ceeab61ffa2ca39738bb891811c9062942f3e25f2a74",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b18207effejj2Bxb6AC8ZZDZ",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:48:32+00:00",
+      "segundos": 56.8,
+      "tokens": {
+        "input": 1097,
+        "output": 427,
+        "reasoning": 6253,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4366, \"termos_distintivos\": [\"vítima ideal\", \"vítima inocente\", \"vítima não participante\", \"vítima latente\", \"vítima predisposta\", \"vítima provocadora\", \"vítima participante\", \"vítima voluntária\", \"vítima imprudente\", \"vítima agressora\", \"vítima falsa\", \"vitimabilidade\", \"Mendelsohn\", \"von Hentig\", \"Sellin e Wolfgang\"], \"nao_confundir_com\": [{\"tema_id\": 4389, \"pista\": \"Enunciado que pergunta em qual tipo se enquadra o ofendido (vítima ideal, provocadora, agressora, falsa) ou qual o seu grau de culpabilidade indica Classificação das Vítimas; perguntas sobre o conceito, objeto, fundadores e autonomia da vitimologia como ciência indicam Vitimologia.\"}, {\"tema_id\": 4383, \"pista\": \"Menção a tipologias de vítima e a autores como Mendelsohn, von Hentig e Sellin e Wolfgang indica Classificação das Vítimas; síndrome de Estocolmo, síndrome da mulher maltratada, vitimodogmática e vitimização primária, secundária ou terciária indicam Teorias e Síndromes com Enfoque nas Vítimas.\"}, {\"tema_id\": 4367, \"pista\": \"Enunciado que classifica o ofendido (vítima latente, imprudente, voluntária) indica Classificação das Vítimas; tipologias do autor do delito, como criminoso nato, loucura moral e delinquente por ocasião, indicam Classificação dos Criminosos.\"}], \"artigos\": []}]}",
+      "custo_lista_usd": 0.03104,
+      "prompt_sha256": "196391daaab4fe3dcc82ceeab61ffa2ca39738bb891811c9062942f3e25f2a74",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4366,
+      "termos_distintivos": [
+        "vítima ideal",
+        "vítima inocente",
+        "vítima não participante",
+        "vítima latente",
+        "vítima predisposta",
+        "vítima provocadora",
+        "vítima participante",
+        "vítima voluntária",
+        "vítima imprudente",
+        "vítima agressora",
+        "vítima falsa",
+        "vitimabilidade",
+        "Mendelsohn",
+        "von Hentig",
+        "Sellin e Wolfgang"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4389,
+          "pista": "Enunciado que pergunta em qual tipo se enquadra o ofendido (vítima ideal, provocadora, agressora, falsa) ou qual o seu grau de culpabilidade indica Classificação das Vítimas; perguntas sobre o conceito, objeto, fundadores e autonomia da vitimologia como ciência indicam Vitimologia."
+        },
+        {
+          "tema_id": 4383,
+          "pista": "Menção a tipologias de vítima e a autores como Mendelsohn, von Hentig e Sellin e Wolfgang indica Classificação das Vítimas; síndrome de Estocolmo, síndrome da mulher maltratada, vitimodogmática e vitimização primária, secundária ou terciária indicam Teorias e Síndromes com Enfoque nas Vítimas."
+        },
+        {
+          "tema_id": 4367,
+          "pista": "Enunciado que classifica o ofendido (vítima latente, imprudente, voluntária) indica Classificação das Vítimas; tipologias do autor do delito, como criminoso nato, loucura moral e delinquente por ocasião, indicam Classificação dos Criminosos."
+        }
+      ],
+      "artigos": []
+    }
+  ]
+}

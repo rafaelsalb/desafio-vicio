@@ -1,0 +1,81 @@
+{
+  "tema_id": 5077,
+  "prompt_sha256": "20b69041a02fe61647f2cc8879ca78bbbd3689091ac70995e05da7dc27a29e27",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae8a27dffeLGTMJln5WIvN3E",
+      "inicio_utc": "2026-12-17T17:40:30+00:00",
+      "segundos": 55.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1653,
+        "output": 570,
+        "reasoning": 5374,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5077, \"termos_distintivos\": [\"lesão corporal\", \"integridade corporal\", \"ofensa à saúde\", \"debilidade permanente\", \"deformidade permanente\", \"incapacidade permanente para o trabalho\", \"perigo de vida\", \"subtração de um membro\", \"aceleração de parto\", \"provocação de aborto\", \"lesão culposa\", \"exame de corpo de delito\", \"contusão\"], \"nao_confundir_com\": [{\"tema_id\": 5149, \"pista\": \"Enunciado que discute dolo de matar, animus necandi ou resultado morte da vítima aponta para crimes contra a vida; nas lesões corporais a vítima sobrevive e a discussão gira em torno da gravidade da ofensa, e mesmo a lesão seguida de morte, sem desígnio de matar, permanece no art. 129 do Código Penal.\"}, {\"tema_id\": 5138, \"pista\": \"Indica periclitação o enunciado que descreve conduta que apenas expõe a vida ou a saúde de outrem a risco (abandono de incapaz, omissão de socorro, exposição a perigo) sem dano efetivo; consumado o dano à integridade corporal, o tema é lesões corporais.\"}, {\"tema_id\": 6724, \"pista\": \"Se o enunciado gira em torno do microssistema da Lei 11.340/2006 (medidas protetivas, âmbito doméstico e familiar, gênero da vítima), é Lei Maria da Penha; quando a questão pede a tipificação da agressão física em si, regida pelo art. 129 do Código Penal, é lesões corporais.\"}, {\"tema_id\": 5144, \"pista\": \"Crimes contra a saúde pública ofendem a saúde coletiva (epidemia, poluição, infração de medida sanitária); se a saúde lesada é de pessoa determinada e o dano é corporal, o tema é lesões corporais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 129, \"artigo_final\": 136}, {\"norma_id\": \"lei:9503:1997\", \"artigo_inicial\": 303, \"artigo_final\": 303}]}]}",
+      "custo_lista_usd": 0.02858,
+      "prompt_sha256": "20b69041a02fe61647f2cc8879ca78bbbd3689091ac70995e05da7dc27a29e27",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5077,
+      "termos_distintivos": [
+        "lesão corporal",
+        "integridade corporal",
+        "ofensa à saúde",
+        "debilidade permanente",
+        "deformidade permanente",
+        "incapacidade permanente para o trabalho",
+        "perigo de vida",
+        "subtração de um membro",
+        "aceleração de parto",
+        "provocação de aborto",
+        "lesão culposa",
+        "exame de corpo de delito",
+        "contusão"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5149,
+          "pista": "Enunciado que discute dolo de matar, animus necandi ou resultado morte da vítima aponta para crimes contra a vida; nas lesões corporais a vítima sobrevive e a discussão gira em torno da gravidade da ofensa, e mesmo a lesão seguida de morte, sem desígnio de matar, permanece no art. 129 do Código Penal."
+        },
+        {
+          "tema_id": 5138,
+          "pista": "Indica periclitação o enunciado que descreve conduta que apenas expõe a vida ou a saúde de outrem a risco (abandono de incapaz, omissão de socorro, exposição a perigo) sem dano efetivo; consumado o dano à integridade corporal, o tema é lesões corporais."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "Se o enunciado gira em torno do microssistema da Lei 11.340/2006 (medidas protetivas, âmbito doméstico e familiar, gênero da vítima), é Lei Maria da Penha; quando a questão pede a tipificação da agressão física em si, regida pelo art. 129 do Código Penal, é lesões corporais."
+        },
+        {
+          "tema_id": 5144,
+          "pista": "Crimes contra a saúde pública ofendem a saúde coletiva (epidemia, poluição, infração de medida sanitária); se a saúde lesada é de pessoa determinada e o dano é corporal, o tema é lesões corporais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 129,
+          "artigo_final": 136
+        },
+        {
+          "norma_id": "lei:9503:1997",
+          "artigo_inicial": 303,
+          "artigo_final": 303
+        }
+      ]
+    }
+  ]
+}

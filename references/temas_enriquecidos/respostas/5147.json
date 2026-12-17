@@ -1,0 +1,78 @@
+{
+  "tema_id": 5147,
+  "prompt_sha256": "21a96464fb4f8be693a2c5f661b969b23ca82c42380eeafaeb7d648af198b695",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7adf7be6ffejxtGeTq2ILdM3k",
+      "inicio_utc": "2026-12-17T17:50:30+00:00",
+      "segundos": 195.1,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1659,
+        "output": 669,
+        "reasoning": 25816,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5147, \"termos_distintivos\": [\"contratação ilegal\", \"contratação de operação de crédito\", \"operação de crédito\", \"restos a pagar\", \"despesas não empenhadas\", \"inscrição em restos a pagar\", \"aumento de despesa com pessoal\", \"último período do mandato\", \"oferta pública ou colocação de títulos no mercado\", \"limite de endividamento\", \"ordenador de despesa\", \"antecipação de receita\", \"Lei de Responsabilidade Fiscal\", \"Lei 10.028/2000\", \"crimes fiscais\"], \"nao_confundir_com\": [{\"tema_id\": 5087, \"pista\": \"O enunciado que imputa ao gestor público contratar operação de crédito, inscrever restos a pagar, aumentar despesa com pessoal no fim do mandato ou ofertar títulos trata das finanças públicas (arts. 359-A a 359-E do Código Penal, incluídos pela Lei 10.028/2000); peculato (art. 312), concussão (art. 316) e corrupção passiva (art. 317) indicam crimes contra a administração pública.\"}, {\"tema_id\": 6718, \"pista\": \"Se o foco é desvio de verba, exigência ou solicitação de vantagem por funcionário, ou descumprimento de deveres funcionais, o tema é administração pública; se o foco é a gestão do endividamento, do empenho e da despesa do ente federativo (operação de crédito, restos a pagar, títulos), o tema é finanças públicas, disciplinado entre os arts. 359-A e 359-E do Código Penal.\"}, {\"tema_id\": 6719, \"pista\": \"Ordem, autorização ou permissão de operação de crédito, de inscrição em restos a pagar ou de oferta de títulos no mercado caracteriza os crimes contra as finanças públicas, introduzidos pela Lei 10.028/2000; condutas como desviar verba, retardar ato de ofício ou facilitar contratação indicam crimes funcionais contra a administração pública.\"}, {\"tema_id\": 5079, \"pista\": \"Falso testemunho, fraude processual, denunciação caluniosa e favorecimento indicam administração judicial; apesar de os arts. 359-A a 359-E do Código Penal virem logo após os artigos daquele capítulo, cuidam de operação de crédito, restos a pagar, despesa com pessoal e títulos, matéria de finanças públicas.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 359, \"artigo_final\": 359}]}]}",
+      "custo_lista_usd": 0.11897,
+      "prompt_sha256": "21a96464fb4f8be693a2c5f661b969b23ca82c42380eeafaeb7d648af198b695",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5147,
+      "termos_distintivos": [
+        "contratação ilegal",
+        "contratação de operação de crédito",
+        "operação de crédito",
+        "restos a pagar",
+        "despesas não empenhadas",
+        "inscrição em restos a pagar",
+        "aumento de despesa com pessoal",
+        "último período do mandato",
+        "oferta pública ou colocação de títulos no mercado",
+        "limite de endividamento",
+        "ordenador de despesa",
+        "antecipação de receita",
+        "Lei de Responsabilidade Fiscal",
+        "Lei 10.028/2000",
+        "crimes fiscais"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5087,
+          "pista": "O enunciado que imputa ao gestor público contratar operação de crédito, inscrever restos a pagar, aumentar despesa com pessoal no fim do mandato ou ofertar títulos trata das finanças públicas (arts. 359-A a 359-E do Código Penal, incluídos pela Lei 10.028/2000); peculato (art. 312), concussão (art. 316) e corrupção passiva (art. 317) indicam crimes contra a administração pública."
+        },
+        {
+          "tema_id": 6718,
+          "pista": "Se o foco é desvio de verba, exigência ou solicitação de vantagem por funcionário, ou descumprimento de deveres funcionais, o tema é administração pública; se o foco é a gestão do endividamento, do empenho e da despesa do ente federativo (operação de crédito, restos a pagar, títulos), o tema é finanças públicas, disciplinado entre os arts. 359-A e 359-E do Código Penal."
+        },
+        {
+          "tema_id": 6719,
+          "pista": "Ordem, autorização ou permissão de operação de crédito, de inscrição em restos a pagar ou de oferta de títulos no mercado caracteriza os crimes contra as finanças públicas, introduzidos pela Lei 10.028/2000; condutas como desviar verba, retardar ato de ofício ou facilitar contratação indicam crimes funcionais contra a administração pública."
+        },
+        {
+          "tema_id": 5079,
+          "pista": "Falso testemunho, fraude processual, denunciação caluniosa e favorecimento indicam administração judicial; apesar de os arts. 359-A a 359-E do Código Penal virem logo após os artigos daquele capítulo, cuidam de operação de crédito, restos a pagar, despesa com pessoal e títulos, matéria de finanças públicas."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 359,
+          "artigo_final": 359
+        }
+      ]
+    }
+  ]
+}

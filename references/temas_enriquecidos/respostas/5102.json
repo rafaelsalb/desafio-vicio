@@ -1,0 +1,419 @@
+{
+  "tema_id": 5102,
+  "prompt_sha256": "95f81229b4f578c7b2009cbc31c4c6406843447c9340d770add5223b32f5788e",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae768efffe4cDfsiH82yfKgx",
+      "inicio_utc": "2026-12-17T17:41:50+00:00",
+      "segundos": 671.8,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1775,
+        "output": 4090,
+        "reasoning": 80295,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5102, \"termos_distintivos\": [\"conjunção carnal\", \"ato libidinoso\", \"lascívia\", \"menor de 14 anos\", \"vulnerável\", \"dignidade sexual\", \"estupro\", \"estupro de vulnerável\", \"assédio sexual\", \"importunação sexual\", \"violação sexual mediante fraude\", \"exploração sexual\", \"incesto\"], \"nao_confundir_com\": [{\"tema_id\": 5128, \"pista\": \"Constranger alguém para fim libidinoso, como conjunção carnal, ato libidinoso ou satisfação de lascívia, indica crime contra a dignidade sexual; sequestro, cárcere privado, ameaça e constrangimento ilegal sem finalidade sexual indicam os crimes contra a liberdade pessoal.\"}, {\"tema_id\": 5149, \"pista\": \"A morte que decorre da violência sexual qualifica o próprio estupro ou o estupro de vulnerável, sem concurso com homicídio; enunciado sobre homicídio sem conjunção carnal ou ato libidinoso indica os crimes contra a vida.\"}, {\"tema_id\": 5077, \"pista\": \"Lesão corporal grave decorrente da violência sexual integra a forma qualificada do estupro, em vez de gerar concurso com as lesões corporais; lesão sem contexto libidinoso indica o tema das lesões.\"}, {\"tema_id\": 6724, \"pista\": \"A presença de conjunção carnal, ato libidinoso ou exigência de favor sexual indica crime do título da dignidade sexual, ainda que em ambiente doméstico; agressão e ameaça contra a mulher sem elemento sexual indicam a violência doméstica da Lei Maria da Penha.\"}, {\"tema_id\": 5111, \"pista\": \"O incesto do art. 234-A do Código Penal pertence ao título da dignidade sexual; bigamia e os demais tipos que protegem o estado de família indicam os crimes contra a família.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 213, \"artigo_final\": 234}]}, {\"tema_id\": 5106, \"termos_distintivos\": [\"assédio sexual\", \"superior hierárquico\", \"favorecimento sexual\", \"hierarquia\", \"exercício de emprego, cargo ou função\", \"ambiente de trabalho\", \"chantagem sexual\", \"ameaça de demissão\", \"chefe\", \"constranger\"], \"nao_confundir_com\": [{\"tema_id\": 5105, \"pista\": \"Exigir vantagem ou favorecimento sexual prevalecendo-se de superioridade hierárquica inerente a emprego, cargo ou função, sem praticar o ato, indica assédio sexual; a prática de ato libidinoso sem anuência da vítima indica importunação sexual.\"}, {\"tema_id\": 5103, \"pista\": \"Chantagem do superior para obter favor sexual, sem conjunção carnal forçada, indica assédio sexual; constranger alguém, mediante violência ou grave ameaça, à conjunção carnal indica estupro.\"}, {\"tema_id\": 5110, \"pista\": \"Se o enunciado discute os elementares do tipo, como hierarquia e intuito de favorecimento sexual, indica assédio sexual; se discute a natureza da ação penal dos crimes do título, regida pelo art. 225 do Código Penal, indica as disposições gerais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 216, \"artigo_final\": 216}]}, {\"tema_id\": 5108, \"termos_distintivos\": [\"corrupção de menores\", \"satisfação de lascívia mediante presença de criança ou adolescente\", \"lascívia\", \"induzir\", \"presenciar\", \"adolescente\", \"depravação\", \"ato de libidinagem\"], \"nao_confundir_com\": [{\"tema_id\": 5103, \"pista\": \"Conjunção carnal ou ato libidinoso praticado com menor de 14 anos indica estupro de vulnerável; praticar ato lascivo apenas na presença de menor de 18 anos, ou induzi-lo a praticar ou presenciar, indica corrupção de menores, renomeada pela Lei 12.015/2009.\"}, {\"tema_id\": 5105, \"pista\": \"Se o menor apenas presencia o ato ou é induzido a presenciá-lo, indica corrupção de menores; se o agente encosta ou apalpa a vítima sem anuência, indica importunação sexual, com concurso reconhecido quando a vítima é menor de 18 anos.\"}, {\"tema_id\": 5109, \"pista\": \"Enunciado em que criança ou adolescente presencia ato lascivo ou é induzido a praticá-lo indica corrupção de menores; favorecer a prostituição de vulnerável, lenocínio e tráfico de pessoas indicam os outros crimes contra a dignidade sexual.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 218, \"artigo_final\": 218}]}, {\"tema_id\": 5110, \"termos_distintivos\": [\"ação penal condicionada à representação\", \"representação da vítima\", \"ação penal pública incondicionada\", \"crimes contra os costumes\", \"sedução\", \"rapto\", \"atentado violento ao pudor\", \"casamento da vítima\", \"mulher honesta\", \"perdão judicial\", \"dignidade sexual\"], \"nao_confundir_com\": [{\"tema_id\": 5063, \"pista\": \"Se o enunciado pergunta pela representação exigida nos crimes sexuais, conforme o art. 225 do Código Penal, e pelas hipóteses de ação incondicionada introduzidas pela Lei 13.718/2018, indica as disposições gerais dos crimes contra a dignidade sexual; a teoria geral da ação penal, sem referência a crime sexual, indica o tema Ação Penal.\"}, {\"tema_id\": 5103, \"pista\": \"Pergunta sobre conjunção carnal com menor de 14 anos e presunção de violência indica estupro e estupro de vulnerável; pergunta sobre a natureza da ação penal desses tipos indica as disposições gerais.\"}, {\"tema_id\": 5106, \"pista\": \"Os elementares do assédio, como hierarquia e intuito de favorecimento sexual, indicam assédio sexual; a necessidade de representação para processar o assédio e os demais crimes do título indica as disposições gerais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 225, \"artigo_final\": 225}]}, {\"tema_id\": 5103, \"termos_distintivos\": [\"conjunção carnal\", \"grave ameaça\", \"ato libidinoso\", \"constranger\", \"estupro de vulnerável\", \"menor de 14 anos\", \"presunção de violência\", \"consentimento da vítima\", \"lesão corporal de natureza grave\", \"morte da vítima\", \"erro quanto à idade\", \"hediondo\"], \"nao_confundir_com\": [{\"tema_id\": 5104, \"pista\": \"Obter conjunção carnal ou ato libidinoso mediante violência ou grave ameaça indica estupro; obtê-los por engano, sem violência, indica violação sexual mediante fraude; vítima menor de 14 anos indica estupro de vulnerável ainda que ludibriada.\"}, {\"tema_id\": 5105, \"pista\": \"Conjunção carnal ou ato libidinoso mais grave, obtido contra a vontade manifesta da vítima, indica estupro; encostar, apalpar ou beijar sem anuência, sem configurar tipo mais grave, indica importunação sexual, expressamente subsidiária.\"}, {\"tema_id\": 5108, \"pista\": \"Conjunção carnal ou ato libidinoso praticado com menor de 14 anos indica estupro de vulnerável, com presunção de violência; ato lascivo praticado apenas na presença de menor de 18 anos, ou indução do menor a presenciar, indica corrupção de menores.\"}, {\"tema_id\": 5149, \"pista\": \"Morte resultante da violência sexual qualifica o estupro ou o estupro de vulnerável, sem concurso com homicídio; enunciado de homicídio sem violência sexual indica os crimes contra a vida.\"}, {\"tema_id\": 5077, \"pista\": \"Lesão corporal de natureza grave resultante do estupro qualifica o próprio tipo, sem concurso com lesão corporal; enunciado de lesão sem fim libidinoso indica o tema das lesões corporais.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 213, \"artigo_final\": 213}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 217, \"artigo_final\": 217}, {\"norma_id\": \"lei:8072:1990\", \"artigo_inicial\": 1, \"artigo_final\": 1}]}, {\"tema_id\": 5105, \"termos_distintivos\": [\"importunação sexual\", \"sem anuência\", \"ato libidinoso\", \"encostar\", \"apalpar\", \"beijo não consentido\", \"importunação ofensiva ao pudor\", \"contravenção penal\"], \"nao_confundir_com\": [{\"tema_id\": 5103, \"pista\": \"Ato libidinoso sem conjunção carnal e sem violência ou grave ameaça, praticado contra quem não anui, como apalpar ou encostar, indica importunação sexual; conjunção carnal mediante violência indica estupro.\"}, {\"tema_id\": 5106, \"pista\": \"Prática de ato libidinoso sem anuência da vítima indica importunação sexual; a exigência de favor sexual por superior hierárquico, sem praticar o ato, indica assédio sexual, admitido o concurso quando o chefe constrange e também toca a vítima.\"}, {\"tema_id\": 5108, \"pista\": \"Vítima direta encostada ou apalpada sem anuência indica importunação sexual; ato lascivo praticado apenas na presença de criança ou adolescente, ou indução a presenciar, indica corrupção de menores, com concurso possível quando a vítima é menor de 18 anos.\"}, {\"tema_id\": 5109, \"pista\": \"Masturbação ou exibição em lugar público sem vítima determinada indica ato obsceno; encostar ou apalpar pessoa determinada sem anuência indica importunação sexual, tipo criado pela Lei 13.718/2018 para conduta antes tratada como contravenção penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 213, \"artigo_final\": 213}, {\"norma_id\": \"decreto-lei:3688:1941\", \"artigo_inicial\": 61, \"artigo_final\": 61}]}, {\"tema_id\": 5109, \"termos_distintivos\": [\"mediação para servir a lascívia de outrem\", \"casa de prostituição\", \"rufianismo\", \"lenocínio\", \"tráfico internacional de pessoas\", \"tráfico interno de pessoas\", \"ato obsceno\", \"espetáculo obsceno\", \"incesto\", \"favorecimento da prostituição ou de outra exploração sexual de vulnerável\", \"agenciar, aliciar ou atrair\"], \"nao_confundir_com\": [{\"tema_id\": 5105, \"pista\": \"Ato obsceno praticado em lugar público, sem vítima determinada, indica este bloco; encostar ou apalpar vítima determinada sem anuência indica importunação sexual.\"}, {\"tema_id\": 5107, \"pista\": \"Manter casa de prostituição, rufianismo e mediação para servir a lascívia de outrem indicam este bloco; gravar ou divulgar cena íntima sem consentimento indica o registro não autorizado da intimidade sexual.\"}, {\"tema_id\": 5111, \"pista\": \"O incesto, conjunção carnal ou ato libidinoso entre ascendente, descendente, irmão ou meio-irmão do art. 234-A do Código Penal, pertence à dignidade sexual; bigamia e os demais tipos contra o estado de família indicam os crimes contra a família.\"}, {\"tema_id\": 6728, \"pista\": \"O tráfico internacional ou interno de pessoas, dos arts. 231 e 231-A do Código Penal, para fim de exploração sexual ou outra privação da liberdade, pertence a este bloco; tráfico de drogas exige substância entorpecente e rege-se pela Lei 11.343/2006.\"}, {\"tema_id\": 5108, \"pista\": \"Favorecer, facilitar ou auxiliar a prostituição ou a exploração sexual de vulnerável indica este bloco; a corrupção de menores exige ato lascivo na presença de menor ou indução a presenciar.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 218, \"artigo_final\": 218}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 227, \"artigo_final\": 230}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 231, \"artigo_final\": 231}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 233, \"artigo_final\": 234}]}, {\"tema_id\": 5107, \"termos_distintivos\": [\"registro não autorizado da intimidade sexual\", \"cena de sexo\", \"cena de pornografia\", \"cena de estupro\", \"sem consentimento da vítima\", \"divulgação\", \"montagem\", \"intimidade sexual\", \"pornografia de vingança\", \"vantagem pecuniária\", \"vídeo íntimo\", \"redes sociais\"], \"nao_confundir_com\": [{\"tema_id\": 5109, \"pista\": \"Gravar ou divulgar, sem consentimento da vítima, cena de sexo, de pornografia ou de estupro, nos arts. 216-B e 216-C do Código Penal, indica o registro não autorizado da intimidade sexual; casa de prostituição, rufianismo e tráfico de pessoas indicam o bloco de outros crimes.\"}, {\"tema_id\": 5103, \"pista\": \"A divulgação, sem autorização, de cena de estupro ou de estupro de vulnerável é crime próprio deste tema; a prática do ato sexual contra a vítima indica estupro e estupro de vulnerável.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 216, \"artigo_final\": 216}]}, {\"tema_id\": 5104, \"termos_distintivos\": [\"fraude\", \"violação sexual mediante fraude\", \"engano\", \"livre manifestação de vontade\", \"posse sexual mediante fraude\", \"atentado ao pudor mediante fraude\", \"erro sobre a identidade do agente\", \"promessa de casamento\", \"vício de consentimento\"], \"nao_confundir_com\": [{\"tema_id\": 5103, \"pista\": \"Engano sobre a natureza ou a autoria do ato, sem violência nem grave ameaça, indica violação sexual mediante fraude; violência ou grave ameaça indica estupro, e vítima menor de 14 anos indica estupro de vulnerável mesmo com fraude.\"}, {\"tema_id\": 5105, \"pista\": \"Na violação mediante fraude a vítima anui por erro, desconhecendo a natureza ou a autoria do ato; na importunação sexual a vítima não anui e o agente pratica mesmo assim ato libidinoso menos grave.\"}, {\"tema_id\": 5108, \"pista\": \"Induzir menor de 18 anos a praticar ou presenciar ato lascivo indica corrupção de menores; o engano que suprime a vontade de quem desconhece a natureza do ato indica violação sexual mediante fraude.\"}, {\"tema_id\": 5109, \"pista\": \"Fraude para aliciar ou recrutar a vítima à prostituição ou à exploração sexual indica lenocínio ou tráfico de pessoas; a violação sexual mediante fraude do art. 215 do Código Penal exige erro sobre o próprio ato libidinoso.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 215, \"artigo_final\": 215}]}]}",
+      "custo_lista_usd": 0.3739,
+      "prompt_sha256": "95f81229b4f578c7b2009cbc31c4c6406843447c9340d770add5223b32f5788e",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5102,
+      "termos_distintivos": [
+        "conjunção carnal",
+        "ato libidinoso",
+        "lascívia",
+        "menor de 14 anos",
+        "vulnerável",
+        "dignidade sexual",
+        "estupro",
+        "estupro de vulnerável",
+        "assédio sexual",
+        "importunação sexual",
+        "violação sexual mediante fraude",
+        "exploração sexual",
+        "incesto"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5128,
+          "pista": "Constranger alguém para fim libidinoso, como conjunção carnal, ato libidinoso ou satisfação de lascívia, indica crime contra a dignidade sexual; sequestro, cárcere privado, ameaça e constrangimento ilegal sem finalidade sexual indicam os crimes contra a liberdade pessoal."
+        },
+        {
+          "tema_id": 5149,
+          "pista": "A morte que decorre da violência sexual qualifica o próprio estupro ou o estupro de vulnerável, sem concurso com homicídio; enunciado sobre homicídio sem conjunção carnal ou ato libidinoso indica os crimes contra a vida."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Lesão corporal grave decorrente da violência sexual integra a forma qualificada do estupro, em vez de gerar concurso com as lesões corporais; lesão sem contexto libidinoso indica o tema das lesões."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "A presença de conjunção carnal, ato libidinoso ou exigência de favor sexual indica crime do título da dignidade sexual, ainda que em ambiente doméstico; agressão e ameaça contra a mulher sem elemento sexual indicam a violência doméstica da Lei Maria da Penha."
+        },
+        {
+          "tema_id": 5111,
+          "pista": "O incesto do art. 234-A do Código Penal pertence ao título da dignidade sexual; bigamia e os demais tipos que protegem o estado de família indicam os crimes contra a família."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 213,
+          "artigo_final": 234
+        }
+      ]
+    },
+    {
+      "tema_id": 5106,
+      "termos_distintivos": [
+        "assédio sexual",
+        "superior hierárquico",
+        "favorecimento sexual",
+        "hierarquia",
+        "exercício de emprego, cargo ou função",
+        "ambiente de trabalho",
+        "chantagem sexual",
+        "ameaça de demissão",
+        "chefe",
+        "constranger"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5105,
+          "pista": "Exigir vantagem ou favorecimento sexual prevalecendo-se de superioridade hierárquica inerente a emprego, cargo ou função, sem praticar o ato, indica assédio sexual; a prática de ato libidinoso sem anuência da vítima indica importunação sexual."
+        },
+        {
+          "tema_id": 5103,
+          "pista": "Chantagem do superior para obter favor sexual, sem conjunção carnal forçada, indica assédio sexual; constranger alguém, mediante violência ou grave ameaça, à conjunção carnal indica estupro."
+        },
+        {
+          "tema_id": 5110,
+          "pista": "Se o enunciado discute os elementares do tipo, como hierarquia e intuito de favorecimento sexual, indica assédio sexual; se discute a natureza da ação penal dos crimes do título, regida pelo art. 225 do Código Penal, indica as disposições gerais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 216,
+          "artigo_final": 216
+        }
+      ]
+    },
+    {
+      "tema_id": 5108,
+      "termos_distintivos": [
+        "corrupção de menores",
+        "satisfação de lascívia mediante presença de criança ou adolescente",
+        "lascívia",
+        "induzir",
+        "presenciar",
+        "adolescente",
+        "depravação",
+        "ato de libidinagem"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5103,
+          "pista": "Conjunção carnal ou ato libidinoso praticado com menor de 14 anos indica estupro de vulnerável; praticar ato lascivo apenas na presença de menor de 18 anos, ou induzi-lo a praticar ou presenciar, indica corrupção de menores, renomeada pela Lei 12.015/2009."
+        },
+        {
+          "tema_id": 5105,
+          "pista": "Se o menor apenas presencia o ato ou é induzido a presenciá-lo, indica corrupção de menores; se o agente encosta ou apalpa a vítima sem anuência, indica importunação sexual, com concurso reconhecido quando a vítima é menor de 18 anos."
+        },
+        {
+          "tema_id": 5109,
+          "pista": "Enunciado em que criança ou adolescente presencia ato lascivo ou é induzido a praticá-lo indica corrupção de menores; favorecer a prostituição de vulnerável, lenocínio e tráfico de pessoas indicam os outros crimes contra a dignidade sexual."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 218,
+          "artigo_final": 218
+        }
+      ]
+    },
+    {
+      "tema_id": 5110,
+      "termos_distintivos": [
+        "ação penal condicionada à representação",
+        "representação da vítima",
+        "ação penal pública incondicionada",
+        "crimes contra os costumes",
+        "sedução",
+        "rapto",
+        "atentado violento ao pudor",
+        "casamento da vítima",
+        "mulher honesta",
+        "perdão judicial",
+        "dignidade sexual"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5063,
+          "pista": "Se o enunciado pergunta pela representação exigida nos crimes sexuais, conforme o art. 225 do Código Penal, e pelas hipóteses de ação incondicionada introduzidas pela Lei 13.718/2018, indica as disposições gerais dos crimes contra a dignidade sexual; a teoria geral da ação penal, sem referência a crime sexual, indica o tema Ação Penal."
+        },
+        {
+          "tema_id": 5103,
+          "pista": "Pergunta sobre conjunção carnal com menor de 14 anos e presunção de violência indica estupro e estupro de vulnerável; pergunta sobre a natureza da ação penal desses tipos indica as disposições gerais."
+        },
+        {
+          "tema_id": 5106,
+          "pista": "Os elementares do assédio, como hierarquia e intuito de favorecimento sexual, indicam assédio sexual; a necessidade de representação para processar o assédio e os demais crimes do título indica as disposições gerais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 225,
+          "artigo_final": 225
+        }
+      ]
+    },
+    {
+      "tema_id": 5103,
+      "termos_distintivos": [
+        "conjunção carnal",
+        "grave ameaça",
+        "ato libidinoso",
+        "constranger",
+        "estupro de vulnerável",
+        "menor de 14 anos",
+        "presunção de violência",
+        "consentimento da vítima",
+        "lesão corporal de natureza grave",
+        "morte da vítima",
+        "erro quanto à idade",
+        "hediondo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5104,
+          "pista": "Obter conjunção carnal ou ato libidinoso mediante violência ou grave ameaça indica estupro; obtê-los por engano, sem violência, indica violação sexual mediante fraude; vítima menor de 14 anos indica estupro de vulnerável ainda que ludibriada."
+        },
+        {
+          "tema_id": 5105,
+          "pista": "Conjunção carnal ou ato libidinoso mais grave, obtido contra a vontade manifesta da vítima, indica estupro; encostar, apalpar ou beijar sem anuência, sem configurar tipo mais grave, indica importunação sexual, expressamente subsidiária."
+        },
+        {
+          "tema_id": 5108,
+          "pista": "Conjunção carnal ou ato libidinoso praticado com menor de 14 anos indica estupro de vulnerável, com presunção de violência; ato lascivo praticado apenas na presença de menor de 18 anos, ou indução do menor a presenciar, indica corrupção de menores."
+        },
+        {
+          "tema_id": 5149,
+          "pista": "Morte resultante da violência sexual qualifica o estupro ou o estupro de vulnerável, sem concurso com homicídio; enunciado de homicídio sem violência sexual indica os crimes contra a vida."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Lesão corporal de natureza grave resultante do estupro qualifica o próprio tipo, sem concurso com lesão corporal; enunciado de lesão sem fim libidinoso indica o tema das lesões corporais."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 213,
+          "artigo_final": 213
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 217,
+          "artigo_final": 217
+        },
+        {
+          "norma_id": "lei:8072:1990",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        }
+      ]
+    },
+    {
+      "tema_id": 5105,
+      "termos_distintivos": [
+        "importunação sexual",
+        "sem anuência",
+        "ato libidinoso",
+        "encostar",
+        "apalpar",
+        "beijo não consentido",
+        "importunação ofensiva ao pudor",
+        "contravenção penal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5103,
+          "pista": "Ato libidinoso sem conjunção carnal e sem violência ou grave ameaça, praticado contra quem não anui, como apalpar ou encostar, indica importunação sexual; conjunção carnal mediante violência indica estupro."
+        },
+        {
+          "tema_id": 5106,
+          "pista": "Prática de ato libidinoso sem anuência da vítima indica importunação sexual; a exigência de favor sexual por superior hierárquico, sem praticar o ato, indica assédio sexual, admitido o concurso quando o chefe constrange e também toca a vítima."
+        },
+        {
+          "tema_id": 5108,
+          "pista": "Vítima direta encostada ou apalpada sem anuência indica importunação sexual; ato lascivo praticado apenas na presença de criança ou adolescente, ou indução a presenciar, indica corrupção de menores, com concurso possível quando a vítima é menor de 18 anos."
+        },
+        {
+          "tema_id": 5109,
+          "pista": "Masturbação ou exibição em lugar público sem vítima determinada indica ato obsceno; encostar ou apalpar pessoa determinada sem anuência indica importunação sexual, tipo criado pela Lei 13.718/2018 para conduta antes tratada como contravenção penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 213,
+          "artigo_final": 213
+        },
+        {
+          "norma_id": "decreto-lei:3688:1941",
+          "artigo_inicial": 61,
+          "artigo_final": 61
+        }
+      ]
+    },
+    {
+      "tema_id": 5109,
+      "termos_distintivos": [
+        "mediação para servir a lascívia de outrem",
+        "casa de prostituição",
+        "rufianismo",
+        "lenocínio",
+        "tráfico internacional de pessoas",
+        "tráfico interno de pessoas",
+        "ato obsceno",
+        "espetáculo obsceno",
+        "incesto",
+        "favorecimento da prostituição ou de outra exploração sexual de vulnerável",
+        "agenciar, aliciar ou atrair"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5105,
+          "pista": "Ato obsceno praticado em lugar público, sem vítima determinada, indica este bloco; encostar ou apalpar vítima determinada sem anuência indica importunação sexual."
+        },
+        {
+          "tema_id": 5107,
+          "pista": "Manter casa de prostituição, rufianismo e mediação para servir a lascívia de outrem indicam este bloco; gravar ou divulgar cena íntima sem consentimento indica o registro não autorizado da intimidade sexual."
+        },
+        {
+          "tema_id": 5111,
+          "pista": "O incesto, conjunção carnal ou ato libidinoso entre ascendente, descendente, irmão ou meio-irmão do art. 234-A do Código Penal, pertence à dignidade sexual; bigamia e os demais tipos contra o estado de família indicam os crimes contra a família."
+        },
+        {
+          "tema_id": 6728,
+          "pista": "O tráfico internacional ou interno de pessoas, dos arts. 231 e 231-A do Código Penal, para fim de exploração sexual ou outra privação da liberdade, pertence a este bloco; tráfico de drogas exige substância entorpecente e rege-se pela Lei 11.343/2006."
+        },
+        {
+          "tema_id": 5108,
+          "pista": "Favorecer, facilitar ou auxiliar a prostituição ou a exploração sexual de vulnerável indica este bloco; a corrupção de menores exige ato lascivo na presença de menor ou indução a presenciar."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 218,
+          "artigo_final": 218
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 227,
+          "artigo_final": 230
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 231,
+          "artigo_final": 231
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 233,
+          "artigo_final": 234
+        }
+      ]
+    },
+    {
+      "tema_id": 5107,
+      "termos_distintivos": [
+        "registro não autorizado da intimidade sexual",
+        "cena de sexo",
+        "cena de pornografia",
+        "cena de estupro",
+        "sem consentimento da vítima",
+        "divulgação",
+        "montagem",
+        "intimidade sexual",
+        "pornografia de vingança",
+        "vantagem pecuniária",
+        "vídeo íntimo",
+        "redes sociais"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5109,
+          "pista": "Gravar ou divulgar, sem consentimento da vítima, cena de sexo, de pornografia ou de estupro, nos arts. 216-B e 216-C do Código Penal, indica o registro não autorizado da intimidade sexual; casa de prostituição, rufianismo e tráfico de pessoas indicam o bloco de outros crimes."
+        },
+        {
+          "tema_id": 5103,
+          "pista": "A divulgação, sem autorização, de cena de estupro ou de estupro de vulnerável é crime próprio deste tema; a prática do ato sexual contra a vítima indica estupro e estupro de vulnerável."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 216,
+          "artigo_final": 216
+        }
+      ]
+    },
+    {
+      "tema_id": 5104,
+      "termos_distintivos": [
+        "fraude",
+        "violação sexual mediante fraude",
+        "engano",
+        "livre manifestação de vontade",
+        "posse sexual mediante fraude",
+        "atentado ao pudor mediante fraude",
+        "erro sobre a identidade do agente",
+        "promessa de casamento",
+        "vício de consentimento"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5103,
+          "pista": "Engano sobre a natureza ou a autoria do ato, sem violência nem grave ameaça, indica violação sexual mediante fraude; violência ou grave ameaça indica estupro, e vítima menor de 14 anos indica estupro de vulnerável mesmo com fraude."
+        },
+        {
+          "tema_id": 5105,
+          "pista": "Na violação mediante fraude a vítima anui por erro, desconhecendo a natureza ou a autoria do ato; na importunação sexual a vítima não anui e o agente pratica mesmo assim ato libidinoso menos grave."
+        },
+        {
+          "tema_id": 5108,
+          "pista": "Induzir menor de 18 anos a praticar ou presenciar ato lascivo indica corrupção de menores; o engano que suprime a vontade de quem desconhece a natureza do ato indica violação sexual mediante fraude."
+        },
+        {
+          "tema_id": 5109,
+          "pista": "Fraude para aliciar ou recrutar a vítima à prostituição ou à exploração sexual indica lenocínio ou tráfico de pessoas; a violação sexual mediante fraude do art. 215 do Código Penal exige erro sobre o próprio ato libidinoso."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 215,
+          "artigo_final": 215
+        }
+      ]
+    }
+  ]
+}

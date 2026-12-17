@@ -1,0 +1,211 @@
+{
+  "tema_id": 5063,
+  "prompt_sha256": "bdd9280d01f36a8ea21dfcdc6cb0c118f7e4a01311fc8bad65f3dc45bc1d0762",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aea1b5cffeIiiubxove4KVSA",
+      "inicio_utc": "2026-12-17T17:38:53+00:00",
+      "segundos": 224.4,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1924,
+        "output": 1861,
+        "reasoning": 25628,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5063, \"termos_distintivos\": [\"ação penal\", \"condições da ação\", \"legitimidade ativa\", \"interesse de agir\", \"substituição processual\", \"princípio da inércia\", \"princípio da obrigatoriedade\", \"princípio da oportunidade\", \"indisponibilidade\", \"divisibilidade\", \"indivisibilidade\", \"representação\", \"requisição do Ministro da Justiça\", \"queixa-crime\", \"denúncia\"], \"nao_confundir_com\": [{\"tema_id\": 5191, \"pista\": \"Indica Ação Penal o enunciado que pergunta quem tem legitimidade para denunciar ou queixar-se, ou que discute representação, requisição, queixa e denúncia (arts. 24 a 62 do Código de Processo Penal); a morte do agente, a anistia e o perdão judicial no rol do art. 107 do Código Penal indicam Punibilidade.\"}, {\"tema_id\": 5185, \"pista\": \"A perda do prazo da vítima para representar-se ou queixar-se é decadência e indica Ação Penal; a perda da pretensão punitiva do Estado pelo decurso do tempo, antes da denúncia ou após a sentença, é matéria de Prescrição.\"}, {\"tema_id\": 5120, \"pista\": \"Calúnia, difamação ou injúria citadas apenas como exemplo de crime de queixa indicam Ação Penal; se o enunciado pergunta pela falsidade do fato imputado, pela exceção da verdade ou pela retratação, o tema é Dos Crimes Contra a Honra.\"}, {\"tema_id\": 5102, \"pista\": \"Crime sexual usado apenas como pretexto para perguntar sobre representação ou titularidade da acusação indica Ação Penal; a dúvida sobre violência, grave ameaça ou consentimento no estupro indica Dos Crimes Contra a Dignidade Sexual.\"}, {\"tema_id\": 6724, \"pista\": \"A pergunta sobre quem promove a acusação e sob quais condições, em regra geral, indica Ação Penal; a controvérsia sobre a representação na lesão corporal contra a mulher no âmbito doméstico, sob a Lei 11.340/2006, indica Lei Maria da Penha.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 24, \"artigo_final\": 62}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 100, \"artigo_final\": 102}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 129, \"artigo_final\": 129}]}, {\"tema_id\": 5064, \"termos_distintivos\": [\"denúncia\", \"ação penal pública\", \"ação penal pública incondicionada\", \"ação penal pública condicionada\", \"condição de procedibilidade\", \"representação do ofendido\", \"requisição do Ministro da Justiça\", \"Ministério Público\", \"procurador-geral de justiça\", \"requerimento de arquivamento\", \"princípio da obrigatoriedade\", \"princípio da oportunidade\", \"titular privativo da ação penal\", \"acordo de não persecução penal\"], \"nao_confundir_com\": [{\"tema_id\": 5065, \"pista\": \"Denúncia oferecida pelo Ministério Público, com ou sem representação ou requisição do Ministro da Justiça, indica Ação Penal Pública; queixa-crime do ofendido, com renúncia, perdão e perempção, indica Ação Penal Privada.\"}, {\"tema_id\": 6724, \"pista\": \"A representação como condição genérica de procedibilidade da denúncia indica Ação Penal Pública; a discussão sobre a representação na lesão corporal contra a mulher no ambiente doméstico, sob a Lei 11.340/2006, indica Lei Maria da Penha.\"}, {\"tema_id\": 5102, \"pista\": \"Crime contra a dignidade sexual citado apenas para exemplificar ação pública condicionada indica Ação Penal Pública; se a pergunta é sobre os elementos do estupro, do estupro de vulnerável ou do assédio sexual, o tema é Dos Crimes Contra a Dignidade Sexual.\"}, {\"tema_id\": 6716, \"pista\": \"Se o enunciado usa o abuso de autoridade somente como exemplo de ação pública incondicionada, o tema é Ação Penal Pública; se exige a conduta dolosa do agente público com abuso de cargo ou função da Lei 13.869/2019, é Abuso de Autoridade.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 24, \"artigo_final\": 28}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 46, \"artigo_final\": 46}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 100, \"artigo_final\": 100}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 129, \"artigo_final\": 129}]}, {\"tema_id\": 5065, \"termos_distintivos\": [\"queixa-crime\", \"queixoso\", \"querelante\", \"querelado\", \"renúncia\", \"perdão do ofendido\", \"perdão aceito\", \"perempção\", \"decadência\", \"ação penal privada subsidiária da pública\", \"ação penal personalíssima\", \"representante legal do ofendido\", \"transmissão do direito de queixa\", \"procurador com poderes especiais\", \"curador especial\"], \"nao_confundir_com\": [{\"tema_id\": 5064, \"pista\": \"Queixa-crime oferecida pelo ofendido ou por quem tenha qualidade para representá-lo, com renúncia, perdão e perempção, indica Ação Penal Privada; denúncia do Ministério Público, com representação ou requisição como condição, indica Ação Penal Pública.\"}, {\"tema_id\": 5191, \"pista\": \"Perguntar quem sucede o ofendido morto no direito de queixa, ou quando a queixa é julgada perempta, indica Ação Penal Privada; o efeito extintivo da renúncia ou do perdão aceito dentro do art. 107 do Código Penal é matéria de Punibilidade.\"}, {\"tema_id\": 5185, \"pista\": \"A decadência, perda do prazo do ofendido para exercer o direito de queixa, indica Ação Penal Privada; a perda da pretensão punitiva do Estado pelo decurso do tempo, com causas interruptivas ou sem elas, é Prescrição.\"}, {\"tema_id\": 5120, \"pista\": \"Injúria e difamação citadas só como exemplos de crimes de queixa indicam Ação Penal Privada; se o enunciado pergunta sobre o teor da ofensa, o juízo de valor na injúria ou a exceção da verdade, o tema é Dos Crimes Contra a Honra.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 29, \"artigo_final\": 45}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 48, \"artigo_final\": 50}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 100, \"artigo_final\": 102}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}]}",
+      "custo_lista_usd": 0.12376,
+      "prompt_sha256": "bdd9280d01f36a8ea21dfcdc6cb0c118f7e4a01311fc8bad65f3dc45bc1d0762",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5063,
+      "termos_distintivos": [
+        "ação penal",
+        "condições da ação",
+        "legitimidade ativa",
+        "interesse de agir",
+        "substituição processual",
+        "princípio da inércia",
+        "princípio da obrigatoriedade",
+        "princípio da oportunidade",
+        "indisponibilidade",
+        "divisibilidade",
+        "indivisibilidade",
+        "representação",
+        "requisição do Ministro da Justiça",
+        "queixa-crime",
+        "denúncia"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5191,
+          "pista": "Indica Ação Penal o enunciado que pergunta quem tem legitimidade para denunciar ou queixar-se, ou que discute representação, requisição, queixa e denúncia (arts. 24 a 62 do Código de Processo Penal); a morte do agente, a anistia e o perdão judicial no rol do art. 107 do Código Penal indicam Punibilidade."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "A perda do prazo da vítima para representar-se ou queixar-se é decadência e indica Ação Penal; a perda da pretensão punitiva do Estado pelo decurso do tempo, antes da denúncia ou após a sentença, é matéria de Prescrição."
+        },
+        {
+          "tema_id": 5120,
+          "pista": "Calúnia, difamação ou injúria citadas apenas como exemplo de crime de queixa indicam Ação Penal; se o enunciado pergunta pela falsidade do fato imputado, pela exceção da verdade ou pela retratação, o tema é Dos Crimes Contra a Honra."
+        },
+        {
+          "tema_id": 5102,
+          "pista": "Crime sexual usado apenas como pretexto para perguntar sobre representação ou titularidade da acusação indica Ação Penal; a dúvida sobre violência, grave ameaça ou consentimento no estupro indica Dos Crimes Contra a Dignidade Sexual."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "A pergunta sobre quem promove a acusação e sob quais condições, em regra geral, indica Ação Penal; a controvérsia sobre a representação na lesão corporal contra a mulher no âmbito doméstico, sob a Lei 11.340/2006, indica Lei Maria da Penha."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 24,
+          "artigo_final": 62
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 100,
+          "artigo_final": 102
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 129,
+          "artigo_final": 129
+        }
+      ]
+    },
+    {
+      "tema_id": 5064,
+      "termos_distintivos": [
+        "denúncia",
+        "ação penal pública",
+        "ação penal pública incondicionada",
+        "ação penal pública condicionada",
+        "condição de procedibilidade",
+        "representação do ofendido",
+        "requisição do Ministro da Justiça",
+        "Ministério Público",
+        "procurador-geral de justiça",
+        "requerimento de arquivamento",
+        "princípio da obrigatoriedade",
+        "princípio da oportunidade",
+        "titular privativo da ação penal",
+        "acordo de não persecução penal"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5065,
+          "pista": "Denúncia oferecida pelo Ministério Público, com ou sem representação ou requisição do Ministro da Justiça, indica Ação Penal Pública; queixa-crime do ofendido, com renúncia, perdão e perempção, indica Ação Penal Privada."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "A representação como condição genérica de procedibilidade da denúncia indica Ação Penal Pública; a discussão sobre a representação na lesão corporal contra a mulher no ambiente doméstico, sob a Lei 11.340/2006, indica Lei Maria da Penha."
+        },
+        {
+          "tema_id": 5102,
+          "pista": "Crime contra a dignidade sexual citado apenas para exemplificar ação pública condicionada indica Ação Penal Pública; se a pergunta é sobre os elementos do estupro, do estupro de vulnerável ou do assédio sexual, o tema é Dos Crimes Contra a Dignidade Sexual."
+        },
+        {
+          "tema_id": 6716,
+          "pista": "Se o enunciado usa o abuso de autoridade somente como exemplo de ação pública incondicionada, o tema é Ação Penal Pública; se exige a conduta dolosa do agente público com abuso de cargo ou função da Lei 13.869/2019, é Abuso de Autoridade."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 24,
+          "artigo_final": 28
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 46,
+          "artigo_final": 46
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 100,
+          "artigo_final": 100
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 129,
+          "artigo_final": 129
+        }
+      ]
+    },
+    {
+      "tema_id": 5065,
+      "termos_distintivos": [
+        "queixa-crime",
+        "queixoso",
+        "querelante",
+        "querelado",
+        "renúncia",
+        "perdão do ofendido",
+        "perdão aceito",
+        "perempção",
+        "decadência",
+        "ação penal privada subsidiária da pública",
+        "ação penal personalíssima",
+        "representante legal do ofendido",
+        "transmissão do direito de queixa",
+        "procurador com poderes especiais",
+        "curador especial"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5064,
+          "pista": "Queixa-crime oferecida pelo ofendido ou por quem tenha qualidade para representá-lo, com renúncia, perdão e perempção, indica Ação Penal Privada; denúncia do Ministério Público, com representação ou requisição como condição, indica Ação Penal Pública."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Perguntar quem sucede o ofendido morto no direito de queixa, ou quando a queixa é julgada perempta, indica Ação Penal Privada; o efeito extintivo da renúncia ou do perdão aceito dentro do art. 107 do Código Penal é matéria de Punibilidade."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "A decadência, perda do prazo do ofendido para exercer o direito de queixa, indica Ação Penal Privada; a perda da pretensão punitiva do Estado pelo decurso do tempo, com causas interruptivas ou sem elas, é Prescrição."
+        },
+        {
+          "tema_id": 5120,
+          "pista": "Injúria e difamação citadas só como exemplos de crimes de queixa indicam Ação Penal Privada; se o enunciado pergunta sobre o teor da ofensa, o juízo de valor na injúria ou a exceção da verdade, o tema é Dos Crimes Contra a Honra."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 29,
+          "artigo_final": 45
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 48,
+          "artigo_final": 50
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 100,
+          "artigo_final": 102
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    }
+  ]
+}

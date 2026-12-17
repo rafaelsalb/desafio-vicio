@@ -1,0 +1,314 @@
+{
+  "tema_id": 5149,
+  "prompt_sha256": "4905834d137f706f9855eea8667e42a7e1000b7d2ddf76d6c25695dd22b0d795",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae27701ffeLkOnpUDMjX25QD",
+      "inicio_utc": "2026-12-17T17:47:14+00:00",
+      "segundos": 406.1,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1713,
+        "output": 3064,
+        "reasoning": 39889,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5149, \"termos_distintivos\": [\"crimes contra a vida\", \"crimes dolosos contra a vida\", \"Tribunal do Júri\", \"crimes conexos\", \"homicídio\", \"homicídio privilegiado\", \"homicídio qualificado\", \"feminicídio\", \"infanticídio\", \"estado puerperal\", \"aborto\", \"induzimento ao suicídio\", \"suicídio assistido\"], \"nao_confundir_com\": [{\"tema_id\": 5077, \"pista\": \"Enunciado que exige apenas a ofensa ao corpo ou à saúde, sem intenção de matar, e a majoração da lesão pela morte da vítima (art. 129 do Código Penal) é Das Lesões Corporais; a conduta dirigida à morte, consumada ou tentada, indica Crimes Contra a Vida, de arts. 121 a 128 do Código Penal.\"}, {\"tema_id\": 5138, \"pista\": \"Expor a vida a perigo direto e iminente, abandonar incapaz ou transmitir doença grave, sem intenção de matar, aponta para Dos Crimes Contra a Periclitação da Vida e da Saúde; matar, destruir o feto ou induzir ao suicídio são crimes contra a vida.\"}, {\"tema_id\": 6724, \"pista\": \"Quando o enunciado trata de medidas protetivas de urgência ou dos conceitos da Lei 11.340/2006, é Lei Maria da Penha; a qualificadora do feminicídio no Código Penal pertence aos Crimes Contra a Vida.\"}, {\"tema_id\": 5102, \"pista\": \"A morte da vítima que qualifica o estupro ou o ato libidinoso pertence aos Crimes Contra a Dignidade Sexual; matar para assegurar a impunidade ou a fuga de crime sexual é homicídio qualificado, tema deste.\"}, {\"tema_id\": 5157, \"pista\": \"Morte ocorrida no curso de roubo configura a forma qualificada do roubo com resultado morte (art. 157 do Código Penal), tema do Patrimônio; o dolo autônomo de matar configura homicídio deste tema, julgado pelo Tribunal do Júri por conexão.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 121, \"artigo_final\": 128}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 406, \"artigo_final\": 497}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 5, \"artigo_final\": 5}]}, {\"tema_id\": 5150, \"termos_distintivos\": [\"homicídio\", \"animus necandi\", \"homicídio privilegiado\", \"relevante valor social ou moral\", \"domínio de violenta emoção\", \"reação imediata\", \"homicídio qualificado\", \"motivo fútil ou torpe\", \"traição\", \"emboscada\", \"meio cruel\", \"queima de arquivo\", \"tentativa de homicídio\", \"legítima defesa sucessiva\", \"conexão com violência doméstica e familiar\"], \"nao_confundir_com\": [{\"tema_id\": 5153, \"pista\": \"Se o enunciado descreve a mãe que mata o próprio filho, sob influência do estado puerperal, durante o parto ou logo após, é Infanticídio (art. 123 do Código Penal); sem estado puerperal ou sem autoria materna, é homicídio, ainda que a vítima seja recém-nascida.\"}, {\"tema_id\": 5151, \"pista\": \"O homicídio qualificado pela traição, pela emboscada ou contra menor de 14 anos vale para vítima de qualquer sexo; quando a vítima é mulher morta em razão da condição feminina ou por violência doméstica e familiar, a qualificadora específica é do Feminicídio (art. 121 do Código Penal).\"}, {\"tema_id\": 5154, \"pista\": \"Conduta praticada contra o produto da concepção antes do início do parto é Aborto (arts. 124 a 128 do Código Penal); a vítima do homicídio é a pessoa já nascida, e a morte da própria gestante é homicídio, não aborto.\"}, {\"tema_id\": 5077, \"pista\": \"Quando o agente visa apenas ofender a integridade física e a morte decorre de desvio causal, o enunciado é de lesão corporal qualificada (art. 129 do Código Penal); o animus necandi, ainda que a vítima sobreviva, indica tentativa de homicídio.\"}, {\"tema_id\": 5138, \"pista\": \"Expor a vida a perigo ou abandonar incapaz sem intenção de matar pertence à Periclitação da Vida e da Saúde; matar, ainda por omissão com dever de garantia, é homicídio deste tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 121, \"artigo_final\": 121}]}, {\"tema_id\": 5151, \"termos_distintivos\": [\"feminicídio\", \"condição feminina\", \"razões da condição da mulher\", \"violência doméstica e familiar\", \"menosprezo ou discriminação à condição da mulher\", \"assassinato de mulher\", \"violência contra a mulher\", \"marcador de feminicídio\", \"feminicídio tentado\", \"motivação de gênero\"], \"nao_confundir_com\": [{\"tema_id\": 5150, \"pista\": \"Enunciado que qualifica o assassinato pela traição, pela emboscada ou contra menor de 14 anos, sem o elemento de gênero, é Homicídio; feminicídio exige vítima mulher e razões da condição feminina, com violência doméstica e familiar ou menosprezo e discriminação (art. 121 do Código Penal).\"}, {\"tema_id\": 6724, \"pista\": \"Quando o enunciado pergunta sobre medidas protetivas de urgência, formas de violência doméstica e dispositivo da Lei 11.340/2006, é Lei Maria da Penha; a classificação da morte da mulher como feminicídio no Código Penal é deste tema.\"}, {\"tema_id\": 5154, \"pista\": \"A destruição do produto da concepção, com ou sem consentimento da gestante, é Aborto; a morte da própria gestante, em razão da condição feminina, é feminicídio, com pena aumentada pela gravidez.\"}, {\"tema_id\": 5077, \"pista\": \"Agressões contra mulher que não resultam em morte nem visam matá-la indicam Lesões Corporais ou a Lei Maria da Penha; o feminicídio pressupõe a morte (ou sua tentativa) de mulher em razão da condição feminina.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 121, \"artigo_final\": 121}, {\"norma_id\": \"lei:11340:2006\", \"artigo_inicial\": 5, \"artigo_final\": 7}, {\"norma_id\": \"lei:8072:1990\", \"artigo_inicial\": 1, \"artigo_final\": 1}]}, {\"tema_id\": 5152, \"termos_distintivos\": [\"suicídio\", \"induzimento ao suicídio\", \"instigação\", \"auxílio ao suicídio\", \"suicídio assistido\", \"automutilação\", \"tentativa de suicídio\", \"eutanásia\", \"mal de amor\", \"consentimento da vítima\"], \"nao_confundir_com\": [{\"tema_id\": 5150, \"pista\": \"Se o próprio agente executa a morte, ainda que a pedido ou com consentimento da vítima, é Homicídio; no induzimento, instigação ou auxílio, a vítima tira a própria vida (art. 122 do Código Penal).\"}, {\"tema_id\": 5154, \"pista\": \"O consentimento da gestante para a destruição do feto é matéria de Aborto; aqui o consentimento e a morte autoinfligida são da própria vítima induzida ou auxiliada.\"}, {\"tema_id\": 5077, \"pista\": \"A lesão corporal pressupõe ofensa ao corpo ou à saúde de outrem; a tentativa de suicídio e a automutilação da própria vítima não a configuram, respondendo apenas o terceiro que as induz ou auxilia.\"}, {\"tema_id\": 5128, \"pista\": \"Perseguição reiterada que perturba (stalking) e ameaça são crimes contra a liberdade pessoal; a conduta destinada a levar a vítima ao suicídio ou à automutilação pertence a este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 122, \"artigo_final\": 122}]}, {\"tema_id\": 5153, \"termos_distintivos\": [\"infanticídio\", \"estado puerperal\", \"próprio filho\", \"durante o parto\", \"logo após o parto\", \"crime de mão própria\", \"mãe biológica\", \"recém-nascido\", \"puerpério\", \"psicose puerperal\", \"mãe adotiva\"], \"nao_confundir_com\": [{\"tema_id\": 5150, \"pista\": \"Se o enunciado descreve a morte do recém-nascido pelo pai, por terceiro ou pela mãe sem influência do estado puerperal, é Homicídio; infanticídio exige a mãe sob puerpério, durante o parto ou logo depois (art. 123 do Código Penal).\"}, {\"tema_id\": 5154, \"pista\": \"Conduta praticada durante a gravidez, antes do início do parto, é Aborto; após o início do parto, a morte do próprio filho causada pela mãe sob puerpério é infanticídio.\"}, {\"tema_id\": 5138, \"pista\": \"Abandonar recém-nascido sem intenção de matar é abandono de incapaz (art. 133 do Código Penal), da Periclitação da Vida e da Saúde; a conduta da mãe dirigida à morte do filho, sob puerpério, é infanticídio.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 123, \"artigo_final\": 123}]}, {\"tema_id\": 5154, \"termos_distintivos\": [\"aborto\", \"gestante\", \"produto da concepção\", \"feto\", \"interrupção da gravidez\", \"consentimento da gestante\", \"autoaborto\", \"aborto necessário\", \"aborto terapêutico\", \"aborto sentimental\", \"feto anencéfalo\", \"aborto eugênico\", \"Cytotec\", \"clínica clandestina\"], \"nao_confundir_com\": [{\"tema_id\": 5153, \"pista\": \"Conduta praticada após o início do parto, contra o nascituro já nascido, é infanticídio ou homicídio; aborto pressupõe a morte do produto da concepção antes do início do parto (arts. 124 a 128 do Código Penal).\"}, {\"tema_id\": 5150, \"pista\": \"Matar a gestante é homicídio; o bem jurídico do aborto é a vida intrauterine do feto, e a conduta de terceiro sem consentimento configura o art. 125 do Código Penal.\"}, {\"tema_id\": 5151, \"pista\": \"A morte da gestante em razão da condição feminina é Feminicídio, com pena aumentada; a morte buscada no aborto é a do feto.\"}, {\"tema_id\": 5077, \"pista\": \"Se do aborto resulta lesão grave ou morte da gestante, permanece o crime de aborto com pena aumentada (art. 127 do Código Penal), sem se converter em lesão ou homicídio; agressões à mulher sem destruição do feto indicam Lesões Corporais.\"}, {\"tema_id\": 5144, \"pista\": \"Exercício clandestino da medicina e venda de substância abortiva sem autorização pertencem aos crimes contra a saúde pública (art. 282 do Código Penal); a eliminação do produto da concepção é aborto, deste tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 124, \"artigo_final\": 128}]}]}",
+      "custo_lista_usd": 0.19151,
+      "prompt_sha256": "4905834d137f706f9855eea8667e42a7e1000b7d2ddf76d6c25695dd22b0d795",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5149,
+      "termos_distintivos": [
+        "crimes contra a vida",
+        "crimes dolosos contra a vida",
+        "Tribunal do Júri",
+        "crimes conexos",
+        "homicídio",
+        "homicídio privilegiado",
+        "homicídio qualificado",
+        "feminicídio",
+        "infanticídio",
+        "estado puerperal",
+        "aborto",
+        "induzimento ao suicídio",
+        "suicídio assistido"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5077,
+          "pista": "Enunciado que exige apenas a ofensa ao corpo ou à saúde, sem intenção de matar, e a majoração da lesão pela morte da vítima (art. 129 do Código Penal) é Das Lesões Corporais; a conduta dirigida à morte, consumada ou tentada, indica Crimes Contra a Vida, de arts. 121 a 128 do Código Penal."
+        },
+        {
+          "tema_id": 5138,
+          "pista": "Expor a vida a perigo direto e iminente, abandonar incapaz ou transmitir doença grave, sem intenção de matar, aponta para Dos Crimes Contra a Periclitação da Vida e da Saúde; matar, destruir o feto ou induzir ao suicídio são crimes contra a vida."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "Quando o enunciado trata de medidas protetivas de urgência ou dos conceitos da Lei 11.340/2006, é Lei Maria da Penha; a qualificadora do feminicídio no Código Penal pertence aos Crimes Contra a Vida."
+        },
+        {
+          "tema_id": 5102,
+          "pista": "A morte da vítima que qualifica o estupro ou o ato libidinoso pertence aos Crimes Contra a Dignidade Sexual; matar para assegurar a impunidade ou a fuga de crime sexual é homicídio qualificado, tema deste."
+        },
+        {
+          "tema_id": 5157,
+          "pista": "Morte ocorrida no curso de roubo configura a forma qualificada do roubo com resultado morte (art. 157 do Código Penal), tema do Patrimônio; o dolo autônomo de matar configura homicídio deste tema, julgado pelo Tribunal do Júri por conexão."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 121,
+          "artigo_final": 128
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 406,
+          "artigo_final": 497
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 5,
+          "artigo_final": 5
+        }
+      ]
+    },
+    {
+      "tema_id": 5150,
+      "termos_distintivos": [
+        "homicídio",
+        "animus necandi",
+        "homicídio privilegiado",
+        "relevante valor social ou moral",
+        "domínio de violenta emoção",
+        "reação imediata",
+        "homicídio qualificado",
+        "motivo fútil ou torpe",
+        "traição",
+        "emboscada",
+        "meio cruel",
+        "queima de arquivo",
+        "tentativa de homicídio",
+        "legítima defesa sucessiva",
+        "conexão com violência doméstica e familiar"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5153,
+          "pista": "Se o enunciado descreve a mãe que mata o próprio filho, sob influência do estado puerperal, durante o parto ou logo após, é Infanticídio (art. 123 do Código Penal); sem estado puerperal ou sem autoria materna, é homicídio, ainda que a vítima seja recém-nascida."
+        },
+        {
+          "tema_id": 5151,
+          "pista": "O homicídio qualificado pela traição, pela emboscada ou contra menor de 14 anos vale para vítima de qualquer sexo; quando a vítima é mulher morta em razão da condição feminina ou por violência doméstica e familiar, a qualificadora específica é do Feminicídio (art. 121 do Código Penal)."
+        },
+        {
+          "tema_id": 5154,
+          "pista": "Conduta praticada contra o produto da concepção antes do início do parto é Aborto (arts. 124 a 128 do Código Penal); a vítima do homicídio é a pessoa já nascida, e a morte da própria gestante é homicídio, não aborto."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Quando o agente visa apenas ofender a integridade física e a morte decorre de desvio causal, o enunciado é de lesão corporal qualificada (art. 129 do Código Penal); o animus necandi, ainda que a vítima sobreviva, indica tentativa de homicídio."
+        },
+        {
+          "tema_id": 5138,
+          "pista": "Expor a vida a perigo ou abandonar incapaz sem intenção de matar pertence à Periclitação da Vida e da Saúde; matar, ainda por omissão com dever de garantia, é homicídio deste tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 121,
+          "artigo_final": 121
+        }
+      ]
+    },
+    {
+      "tema_id": 5151,
+      "termos_distintivos": [
+        "feminicídio",
+        "condição feminina",
+        "razões da condição da mulher",
+        "violência doméstica e familiar",
+        "menosprezo ou discriminação à condição da mulher",
+        "assassinato de mulher",
+        "violência contra a mulher",
+        "marcador de feminicídio",
+        "feminicídio tentado",
+        "motivação de gênero"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5150,
+          "pista": "Enunciado que qualifica o assassinato pela traição, pela emboscada ou contra menor de 14 anos, sem o elemento de gênero, é Homicídio; feminicídio exige vítima mulher e razões da condição feminina, com violência doméstica e familiar ou menosprezo e discriminação (art. 121 do Código Penal)."
+        },
+        {
+          "tema_id": 6724,
+          "pista": "Quando o enunciado pergunta sobre medidas protetivas de urgência, formas de violência doméstica e dispositivo da Lei 11.340/2006, é Lei Maria da Penha; a classificação da morte da mulher como feminicídio no Código Penal é deste tema."
+        },
+        {
+          "tema_id": 5154,
+          "pista": "A destruição do produto da concepção, com ou sem consentimento da gestante, é Aborto; a morte da própria gestante, em razão da condição feminina, é feminicídio, com pena aumentada pela gravidez."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Agressões contra mulher que não resultam em morte nem visam matá-la indicam Lesões Corporais ou a Lei Maria da Penha; o feminicídio pressupõe a morte (ou sua tentativa) de mulher em razão da condição feminina."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 121,
+          "artigo_final": 121
+        },
+        {
+          "norma_id": "lei:11340:2006",
+          "artigo_inicial": 5,
+          "artigo_final": 7
+        },
+        {
+          "norma_id": "lei:8072:1990",
+          "artigo_inicial": 1,
+          "artigo_final": 1
+        }
+      ]
+    },
+    {
+      "tema_id": 5152,
+      "termos_distintivos": [
+        "suicídio",
+        "induzimento ao suicídio",
+        "instigação",
+        "auxílio ao suicídio",
+        "suicídio assistido",
+        "automutilação",
+        "tentativa de suicídio",
+        "eutanásia",
+        "mal de amor",
+        "consentimento da vítima"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5150,
+          "pista": "Se o próprio agente executa a morte, ainda que a pedido ou com consentimento da vítima, é Homicídio; no induzimento, instigação ou auxílio, a vítima tira a própria vida (art. 122 do Código Penal)."
+        },
+        {
+          "tema_id": 5154,
+          "pista": "O consentimento da gestante para a destruição do feto é matéria de Aborto; aqui o consentimento e a morte autoinfligida são da própria vítima induzida ou auxiliada."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "A lesão corporal pressupõe ofensa ao corpo ou à saúde de outrem; a tentativa de suicídio e a automutilação da própria vítima não a configuram, respondendo apenas o terceiro que as induz ou auxilia."
+        },
+        {
+          "tema_id": 5128,
+          "pista": "Perseguição reiterada que perturba (stalking) e ameaça são crimes contra a liberdade pessoal; a conduta destinada a levar a vítima ao suicídio ou à automutilação pertence a este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 122,
+          "artigo_final": 122
+        }
+      ]
+    },
+    {
+      "tema_id": 5153,
+      "termos_distintivos": [
+        "infanticídio",
+        "estado puerperal",
+        "próprio filho",
+        "durante o parto",
+        "logo após o parto",
+        "crime de mão própria",
+        "mãe biológica",
+        "recém-nascido",
+        "puerpério",
+        "psicose puerperal",
+        "mãe adotiva"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5150,
+          "pista": "Se o enunciado descreve a morte do recém-nascido pelo pai, por terceiro ou pela mãe sem influência do estado puerperal, é Homicídio; infanticídio exige a mãe sob puerpério, durante o parto ou logo depois (art. 123 do Código Penal)."
+        },
+        {
+          "tema_id": 5154,
+          "pista": "Conduta praticada durante a gravidez, antes do início do parto, é Aborto; após o início do parto, a morte do próprio filho causada pela mãe sob puerpério é infanticídio."
+        },
+        {
+          "tema_id": 5138,
+          "pista": "Abandonar recém-nascido sem intenção de matar é abandono de incapaz (art. 133 do Código Penal), da Periclitação da Vida e da Saúde; a conduta da mãe dirigida à morte do filho, sob puerpério, é infanticídio."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 123,
+          "artigo_final": 123
+        }
+      ]
+    },
+    {
+      "tema_id": 5154,
+      "termos_distintivos": [
+        "aborto",
+        "gestante",
+        "produto da concepção",
+        "feto",
+        "interrupção da gravidez",
+        "consentimento da gestante",
+        "autoaborto",
+        "aborto necessário",
+        "aborto terapêutico",
+        "aborto sentimental",
+        "feto anencéfalo",
+        "aborto eugênico",
+        "Cytotec",
+        "clínica clandestina"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5153,
+          "pista": "Conduta praticada após o início do parto, contra o nascituro já nascido, é infanticídio ou homicídio; aborto pressupõe a morte do produto da concepção antes do início do parto (arts. 124 a 128 do Código Penal)."
+        },
+        {
+          "tema_id": 5150,
+          "pista": "Matar a gestante é homicídio; o bem jurídico do aborto é a vida intrauterine do feto, e a conduta de terceiro sem consentimento configura o art. 125 do Código Penal."
+        },
+        {
+          "tema_id": 5151,
+          "pista": "A morte da gestante em razão da condição feminina é Feminicídio, com pena aumentada; a morte buscada no aborto é a do feto."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Se do aborto resulta lesão grave ou morte da gestante, permanece o crime de aborto com pena aumentada (art. 127 do Código Penal), sem se converter em lesão ou homicídio; agressões à mulher sem destruição do feto indicam Lesões Corporais."
+        },
+        {
+          "tema_id": 5144,
+          "pista": "Exercício clandestino da medicina e venda de substância abortiva sem autorização pertencem aos crimes contra a saúde pública (art. 282 do Código Penal); a eliminação do produto da concepção é aborto, deste tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 124,
+          "artigo_final": 128
+        }
+      ]
+    }
+  ]
+}

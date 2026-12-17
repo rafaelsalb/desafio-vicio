@@ -1,0 +1,360 @@
+{
+  "tema_id": 5498,
+  "prompt_sha256": "39c8997d842491fe93b56a643e1af06d0e87265c4e7b1e4a75b6294f8b0afdfe",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aceb88bffeKXjOYeW1llEUea",
+      "inicio_utc": "2026-12-17T18:08:48+00:00",
+      "segundos": 340.4,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1428,
+        "output": 3257,
+        "reasoning": 40816,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5498, \"termos_distintivos\": [\"inquérito policial\", \"polícia judiciária\", \"autoridade policial\", \"delegado de polícia\", \"notitia criminis\", \"procedimento administrativo\", \"peça informativa\", \"elementos informativos\", \"inquisitivo\", \"sigiloso\", \"dispensável\", \"indiciamento\", \"portaria\", \"relatório\"], \"nao_confundir_com\": [{\"tema_id\": 5466, \"pista\": \"Enunciado centrado na fase administrativa de colheita de elementos informativos pela autoridade policial, regulada pelos arts. 4º a 23 do CPP, indica Inquérito Policial; questões sobre denúncia, queixa e condições da ação indicam Ação Penal.\"}, {\"tema_id\": 5590, \"pista\": \"Perguntar se elementos colhidos sem contraditório têm valor probatório na sentença aponta para Teoria Geral das Provas; perguntar o que é o inquérito, quem o conduz e quando é dispensável aponta para Inquérito Policial.\"}, {\"tema_id\": 5580, \"pista\": \"Usar o inquérito apenas como exemplo para classificar o sistema processual penal como acusatório ou inquisitivo indica Sistemas e Princípios Processuais; enunciado que tem a investigação policial e suas características como objeto central indica Inquérito Policial.\"}, {\"tema_id\": 5583, \"pista\": \"O papel do assistente de acusação, do querelante e do defensor como partes indica Sujeitos do Processo; a atuação do delegado de polícia como autoridade policial na investigação indica Inquérito Policial.\"}, {\"tema_id\": 5584, \"pista\": \"A prisão em flagrante como medida cautelar e a audiência de custódia do art. 310 do CPP indicam Teoria Geral das Prisões; o flagrante delito como notitia criminis que deflagra a investigação indica Inquérito Policial.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 4, \"artigo_final\": 23}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 144, \"artigo_final\": 144}]}, {\"tema_id\": 5502, \"termos_distintivos\": [\"acordo de não persecução penal\", \"ANPP\", \"proposta do Ministério Público\", \"aceitação do investigado\", \"assistência de defensor\", \"homologação judicial\", \"reparação do dano\", \"prestação pecuniária\", \"serviço à comunidade\", \"comparecimento mensal\", \"descumprimento das condições\", \"oferecimento da denúncia\"], \"nao_confundir_com\": [{\"tema_id\": 5501, \"pista\": \"Acordo com condições aceitas pelo investigado e homologado antes da denúncia (art. 28-A do CPP), cabível quando não couber arquivamento, indica este tema; o requerimento de arquivamento com remessa ao Procurador-Geral (art. 28 do CPP) indica Conclusão e Arquivamento.\"}, {\"tema_id\": 5466, \"pista\": \"Questão sobre proposta de acordo na fase pré-processual indica este tema; questões sobre a denúncia já oferecida e as condições da ação indicam Ação Penal.\"}, {\"tema_id\": 5539, \"pista\": \"A transação penal (art. 76 da Lei 9.099/1995) e a suspensão condicional do processo (art. 89 da Lei 9.099/1995), aplicadas nos Juizados Especiais Criminais, indicam Procedimento Sumaríssimo; o acordo do art. 28-A do CPP, que afasta a própria denúncia, indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 28, \"artigo_final\": 28}]}, {\"tema_id\": 5499, \"termos_distintivos\": [\"inquérito policial\", \"procedimento administrativo\", \"inquisitivo\", \"preparatório\", \"escrito\", \"sigiloso\", \"dispensável\", \"indisponível\", \"oficioso\", \"peça informativa\", \"notitia criminis\", \"polícia judiciária\", \"elementos informativos\"], \"nao_confundir_com\": [{\"tema_id\": 5500, \"pista\": \"Enunciado que descreve a natureza da peça (administrativa, escrita, sigilosa, dispensável e indisponível) indica este tema; o que pergunta como o inquérito se inicia e que diligências a autoridade policial realiza indica Procedimento do Inquérito Policial.\"}, {\"tema_id\": 5580, \"pista\": \"Questão sobre o sistema processual adotado no Brasil e sobre princípios como o do juiz natural indica Sistemas e Princípios Processuais; questão que classifica o próprio inquérito como inquisitivo indica este tema.\"}, {\"tema_id\": 5466, \"pista\": \"Enunciado sobre condições da ação, prazo para denunciar e aditamento indica Ação Penal; a assertiva de que o inquérito é peça preparatória e dispensável para o oferecimento da denúncia indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 4, \"artigo_final\": 5}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 20, \"artigo_final\": 20}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 144, \"artigo_final\": 144}]}, {\"tema_id\": 5501, \"termos_distintivos\": [\"relatório\", \"conclusão do inquérito\", \"remessa dos autos ao juiz\", \"requerimento de arquivamento\", \"arquivamento implícito\", \"desarquivamento\", \"novas provas\", \"prevenção do juízo\", \"Procurador-Geral de Justiça\", \"reabertura das investigações\", \"homologação do arquivamento\"], \"nao_confundir_com\": [{\"tema_id\": 5466, \"pista\": \"Requisitos da denúncia e condições da ação indicam Ação Penal; o requerimento do Ministério Público para arquivar e a discordância do juiz, no rito do art. 28 do CPP, indicam este tema.\"}, {\"tema_id\": 5502, \"pista\": \"Proposta de acordo com condições aceitas pelo investigado (art. 28-A do CPP) indica Acordo de Não Persecução Penal; o enunciado sobre remessa dos autos ao Procurador-Geral de Justiça indica este tema.\"}, {\"tema_id\": 5500, \"pista\": \"Instauração e diligências da polícia indicam Procedimento do Inquérito Policial; o destino dos autos encerrados, com relatório e arquivamento, indica este tema.\"}, {\"tema_id\": 5476, \"pista\": \"Cabimento do habeas corpus para coação ilegal em geral indica Ações Autônomas de Impugnação; o enunciado sobre novas provas autorizando o desarquivamento (art. 18 do CPP) indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 10, \"artigo_final\": 11}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 17, \"artigo_final\": 18}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 28, \"artigo_final\": 28}]}, {\"tema_id\": 5504, \"termos_distintivos\": [\"inquérito civil\", \"ação civil pública\", \"órgão do Ministério Público\", \"interesses difusos e coletivos\", \"termo de ajustamento de conduta\", \"TAC\", \"notificação\", \"requisição de informações\", \"procedimento investigatório criminal\", \"investigação conduzida pelo Ministério Público\", \"instauração pelo Ministério Público\", \"patrimônio público\", \"meio ambiente\"], \"nao_confundir_com\": [{\"tema_id\": 5499, \"pista\": \"Investigação presidida pelo próprio órgão do Ministério Público, voltada à ação civil pública (art. 129 da Constituição Federal), indica este tema; a peça administrativa conduzida por delegado de polícia para embasar a denúncia indica o conceito de inquérito policial.\"}, {\"tema_id\": 5500, \"pista\": \"Oitivas, notificações e requisições presididas pelo promotor indicam este tema; portaria e diligências conduzidas pela autoridade policial indicam Procedimento do Inquérito Policial.\"}, {\"tema_id\": 5466, \"pista\": \"A preparação da ação civil pública e do termo de ajustamento de conduta indica este tema; denúncia, queixa e condições da ação penal indicam Ação Penal.\"}, {\"tema_id\": 5583, \"pista\": \"Enunciado que pergunta quem preside o inquérito civil indica este tema; o papel do Ministério Público como fiscal da ordem jurídica na relação processual penal indica Sujeitos do Processo.\"}], \"artigos\": [{\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 129, \"artigo_final\": 129}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 2, \"artigo_final\": 2}]}, {\"tema_id\": 5503, \"termos_distintivos\": [\"juiz das garantias\", \"juiz da instrução criminal\", \"direitos e garantias individuais\", \"fase pré-processual\", \"investigação criminal\", \"supervisão da investigação\", \"audiência de custódia\", \"medidas cautelares\", \"busca e apreensão domiciliar\", \"recebimento da denúncia\", \"encaminhamento dos autos\"], \"nao_confundir_com\": [{\"tema_id\": 5480, \"pista\": \"Fixação de foro e competência pelo lugar da infração e pela conexão indica Competência; a divisão de funções entre o juiz que acompanha a fase pré-processual e o juiz da instrução indica este tema.\"}, {\"tema_id\": 5584, \"pista\": \"O regime da prisão cautelar e da audiência de custódia (art. 310 do CPP) indica Teoria Geral das Prisões; o enunciado que pergunta a qual juiz cabe decidir sobre medidas cautelares antes do recebimento da denúncia indica este tema.\"}, {\"tema_id\": 5500, \"pista\": \"Atos da autoridade policial na investigação indicam Procedimento do Inquérito Policial; o controle judicial dos direitos do investigado na fase pré-processual indica este tema.\"}, {\"tema_id\": 5580, \"pista\": \"Enunciado sobre princípios gerais como juiz natural e contraditório indica Sistemas e Princípios Processuais; enunciado sobre os arts. 3º-A e seguintes do CPP, cuja eficácia chegou a ser suspensa pelo STF, indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 3, \"artigo_final\": 3}]}, {\"tema_id\": 5500, \"termos_distintivos\": [\"notitia criminis\", \"portaria\", \"instauração do inquérito\", \"diligências policiais\", \"auto de prisão em flagrante\", \"interrogatório do indiciado\", \"indiciamento\", \"reconhecimento de pessoas e coisas\", \"acareação\", \"reprodução simulada\", \"representação do ofendido\", \"requisição do Ministério Público\", \"denúncia anônima\"], \"nao_confundir_com\": [{\"tema_id\": 5499, \"pista\": \"Enunciado sobre instauração de ofício, portaria e diligências preliminares indica este tema; a descrição das características abstratas da peça indica Conceito e Características do Inquérito Policial.\"}, {\"tema_id\": 5543, \"pista\": \"Reconhecimento de pessoas e coisas e acareação como meios de prova produzidos em juízo (arts. 226 e 229 do CPP) indicam Provas em Espécies; os mesmos atos como diligências colhidas pela polícia na investigação indicam este tema.\"}, {\"tema_id\": 5501, \"pista\": \"Encerramento com relatório e pedido de arquivamento indicam Conclusão e Arquivamento; instauração, indiciação e colheita de elementos informativos indicam este tema.\"}, {\"tema_id\": 5530, \"pista\": \"Rito que se abre com o recebimento da denúncia e segue para audiência de instrução indica Procedimento Ordinário; o rito administrativo pré-processual da investigação indica este tema.\"}, {\"tema_id\": 5584, \"pista\": \"O flagrante delito estudado como prisão cautelar, com audiência de custódia, indica Teoria Geral das Prisões; a lavratura do auto de prisão em flagrante como primeiro ato da investigação indica este tema.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 5, \"artigo_final\": 11}]}]}",
+      "custo_lista_usd": 0.19604,
+      "prompt_sha256": "39c8997d842491fe93b56a643e1af06d0e87265c4e7b1e4a75b6294f8b0afdfe",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5498,
+      "termos_distintivos": [
+        "inquérito policial",
+        "polícia judiciária",
+        "autoridade policial",
+        "delegado de polícia",
+        "notitia criminis",
+        "procedimento administrativo",
+        "peça informativa",
+        "elementos informativos",
+        "inquisitivo",
+        "sigiloso",
+        "dispensável",
+        "indiciamento",
+        "portaria",
+        "relatório"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5466,
+          "pista": "Enunciado centrado na fase administrativa de colheita de elementos informativos pela autoridade policial, regulada pelos arts. 4º a 23 do CPP, indica Inquérito Policial; questões sobre denúncia, queixa e condições da ação indicam Ação Penal."
+        },
+        {
+          "tema_id": 5590,
+          "pista": "Perguntar se elementos colhidos sem contraditório têm valor probatório na sentença aponta para Teoria Geral das Provas; perguntar o que é o inquérito, quem o conduz e quando é dispensável aponta para Inquérito Policial."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Usar o inquérito apenas como exemplo para classificar o sistema processual penal como acusatório ou inquisitivo indica Sistemas e Princípios Processuais; enunciado que tem a investigação policial e suas características como objeto central indica Inquérito Policial."
+        },
+        {
+          "tema_id": 5583,
+          "pista": "O papel do assistente de acusação, do querelante e do defensor como partes indica Sujeitos do Processo; a atuação do delegado de polícia como autoridade policial na investigação indica Inquérito Policial."
+        },
+        {
+          "tema_id": 5584,
+          "pista": "A prisão em flagrante como medida cautelar e a audiência de custódia do art. 310 do CPP indicam Teoria Geral das Prisões; o flagrante delito como notitia criminis que deflagra a investigação indica Inquérito Policial."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 4,
+          "artigo_final": 23
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 144,
+          "artigo_final": 144
+        }
+      ]
+    },
+    {
+      "tema_id": 5502,
+      "termos_distintivos": [
+        "acordo de não persecução penal",
+        "ANPP",
+        "proposta do Ministério Público",
+        "aceitação do investigado",
+        "assistência de defensor",
+        "homologação judicial",
+        "reparação do dano",
+        "prestação pecuniária",
+        "serviço à comunidade",
+        "comparecimento mensal",
+        "descumprimento das condições",
+        "oferecimento da denúncia"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5501,
+          "pista": "Acordo com condições aceitas pelo investigado e homologado antes da denúncia (art. 28-A do CPP), cabível quando não couber arquivamento, indica este tema; o requerimento de arquivamento com remessa ao Procurador-Geral (art. 28 do CPP) indica Conclusão e Arquivamento."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "Questão sobre proposta de acordo na fase pré-processual indica este tema; questões sobre a denúncia já oferecida e as condições da ação indicam Ação Penal."
+        },
+        {
+          "tema_id": 5539,
+          "pista": "A transação penal (art. 76 da Lei 9.099/1995) e a suspensão condicional do processo (art. 89 da Lei 9.099/1995), aplicadas nos Juizados Especiais Criminais, indicam Procedimento Sumaríssimo; o acordo do art. 28-A do CPP, que afasta a própria denúncia, indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 28,
+          "artigo_final": 28
+        }
+      ]
+    },
+    {
+      "tema_id": 5499,
+      "termos_distintivos": [
+        "inquérito policial",
+        "procedimento administrativo",
+        "inquisitivo",
+        "preparatório",
+        "escrito",
+        "sigiloso",
+        "dispensável",
+        "indisponível",
+        "oficioso",
+        "peça informativa",
+        "notitia criminis",
+        "polícia judiciária",
+        "elementos informativos"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5500,
+          "pista": "Enunciado que descreve a natureza da peça (administrativa, escrita, sigilosa, dispensável e indisponível) indica este tema; o que pergunta como o inquérito se inicia e que diligências a autoridade policial realiza indica Procedimento do Inquérito Policial."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Questão sobre o sistema processual adotado no Brasil e sobre princípios como o do juiz natural indica Sistemas e Princípios Processuais; questão que classifica o próprio inquérito como inquisitivo indica este tema."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "Enunciado sobre condições da ação, prazo para denunciar e aditamento indica Ação Penal; a assertiva de que o inquérito é peça preparatória e dispensável para o oferecimento da denúncia indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 4,
+          "artigo_final": 5
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 20,
+          "artigo_final": 20
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 144,
+          "artigo_final": 144
+        }
+      ]
+    },
+    {
+      "tema_id": 5501,
+      "termos_distintivos": [
+        "relatório",
+        "conclusão do inquérito",
+        "remessa dos autos ao juiz",
+        "requerimento de arquivamento",
+        "arquivamento implícito",
+        "desarquivamento",
+        "novas provas",
+        "prevenção do juízo",
+        "Procurador-Geral de Justiça",
+        "reabertura das investigações",
+        "homologação do arquivamento"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5466,
+          "pista": "Requisitos da denúncia e condições da ação indicam Ação Penal; o requerimento do Ministério Público para arquivar e a discordância do juiz, no rito do art. 28 do CPP, indicam este tema."
+        },
+        {
+          "tema_id": 5502,
+          "pista": "Proposta de acordo com condições aceitas pelo investigado (art. 28-A do CPP) indica Acordo de Não Persecução Penal; o enunciado sobre remessa dos autos ao Procurador-Geral de Justiça indica este tema."
+        },
+        {
+          "tema_id": 5500,
+          "pista": "Instauração e diligências da polícia indicam Procedimento do Inquérito Policial; o destino dos autos encerrados, com relatório e arquivamento, indica este tema."
+        },
+        {
+          "tema_id": 5476,
+          "pista": "Cabimento do habeas corpus para coação ilegal em geral indica Ações Autônomas de Impugnação; o enunciado sobre novas provas autorizando o desarquivamento (art. 18 do CPP) indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 10,
+          "artigo_final": 11
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 17,
+          "artigo_final": 18
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 28,
+          "artigo_final": 28
+        }
+      ]
+    },
+    {
+      "tema_id": 5504,
+      "termos_distintivos": [
+        "inquérito civil",
+        "ação civil pública",
+        "órgão do Ministério Público",
+        "interesses difusos e coletivos",
+        "termo de ajustamento de conduta",
+        "TAC",
+        "notificação",
+        "requisição de informações",
+        "procedimento investigatório criminal",
+        "investigação conduzida pelo Ministério Público",
+        "instauração pelo Ministério Público",
+        "patrimônio público",
+        "meio ambiente"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5499,
+          "pista": "Investigação presidida pelo próprio órgão do Ministério Público, voltada à ação civil pública (art. 129 da Constituição Federal), indica este tema; a peça administrativa conduzida por delegado de polícia para embasar a denúncia indica o conceito de inquérito policial."
+        },
+        {
+          "tema_id": 5500,
+          "pista": "Oitivas, notificações e requisições presididas pelo promotor indicam este tema; portaria e diligências conduzidas pela autoridade policial indicam Procedimento do Inquérito Policial."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "A preparação da ação civil pública e do termo de ajustamento de conduta indica este tema; denúncia, queixa e condições da ação penal indicam Ação Penal."
+        },
+        {
+          "tema_id": 5583,
+          "pista": "Enunciado que pergunta quem preside o inquérito civil indica este tema; o papel do Ministério Público como fiscal da ordem jurídica na relação processual penal indica Sujeitos do Processo."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 129,
+          "artigo_final": 129
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 2,
+          "artigo_final": 2
+        }
+      ]
+    },
+    {
+      "tema_id": 5503,
+      "termos_distintivos": [
+        "juiz das garantias",
+        "juiz da instrução criminal",
+        "direitos e garantias individuais",
+        "fase pré-processual",
+        "investigação criminal",
+        "supervisão da investigação",
+        "audiência de custódia",
+        "medidas cautelares",
+        "busca e apreensão domiciliar",
+        "recebimento da denúncia",
+        "encaminhamento dos autos"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5480,
+          "pista": "Fixação de foro e competência pelo lugar da infração e pela conexão indica Competência; a divisão de funções entre o juiz que acompanha a fase pré-processual e o juiz da instrução indica este tema."
+        },
+        {
+          "tema_id": 5584,
+          "pista": "O regime da prisão cautelar e da audiência de custódia (art. 310 do CPP) indica Teoria Geral das Prisões; o enunciado que pergunta a qual juiz cabe decidir sobre medidas cautelares antes do recebimento da denúncia indica este tema."
+        },
+        {
+          "tema_id": 5500,
+          "pista": "Atos da autoridade policial na investigação indicam Procedimento do Inquérito Policial; o controle judicial dos direitos do investigado na fase pré-processual indica este tema."
+        },
+        {
+          "tema_id": 5580,
+          "pista": "Enunciado sobre princípios gerais como juiz natural e contraditório indica Sistemas e Princípios Processuais; enunciado sobre os arts. 3º-A e seguintes do CPP, cuja eficácia chegou a ser suspensa pelo STF, indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 3,
+          "artigo_final": 3
+        }
+      ]
+    },
+    {
+      "tema_id": 5500,
+      "termos_distintivos": [
+        "notitia criminis",
+        "portaria",
+        "instauração do inquérito",
+        "diligências policiais",
+        "auto de prisão em flagrante",
+        "interrogatório do indiciado",
+        "indiciamento",
+        "reconhecimento de pessoas e coisas",
+        "acareação",
+        "reprodução simulada",
+        "representação do ofendido",
+        "requisição do Ministério Público",
+        "denúncia anônima"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5499,
+          "pista": "Enunciado sobre instauração de ofício, portaria e diligências preliminares indica este tema; a descrição das características abstratas da peça indica Conceito e Características do Inquérito Policial."
+        },
+        {
+          "tema_id": 5543,
+          "pista": "Reconhecimento de pessoas e coisas e acareação como meios de prova produzidos em juízo (arts. 226 e 229 do CPP) indicam Provas em Espécies; os mesmos atos como diligências colhidas pela polícia na investigação indicam este tema."
+        },
+        {
+          "tema_id": 5501,
+          "pista": "Encerramento com relatório e pedido de arquivamento indicam Conclusão e Arquivamento; instauração, indiciação e colheita de elementos informativos indicam este tema."
+        },
+        {
+          "tema_id": 5530,
+          "pista": "Rito que se abre com o recebimento da denúncia e segue para audiência de instrução indica Procedimento Ordinário; o rito administrativo pré-processual da investigação indica este tema."
+        },
+        {
+          "tema_id": 5584,
+          "pista": "O flagrante delito estudado como prisão cautelar, com audiência de custódia, indica Teoria Geral das Prisões; a lavratura do auto de prisão em flagrante como primeiro ato da investigação indica este tema."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 5,
+          "artigo_final": 11
+        }
+      ]
+    }
+  ]
+}

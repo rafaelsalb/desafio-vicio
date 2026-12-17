@@ -1,0 +1,82 @@
+{
+  "tema_id": 6724,
+  "prompt_sha256": "6d1c25a15e8629ad03c002005cd459e8d6e0af0391af49730a3aecc7c6cc040e",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad8e9e1ffex32m5AbLbNMPDt",
+      "inicio_utc": "2026-12-17T17:57:40+00:00",
+      "segundos": 73.3,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1657,
+        "output": 614,
+        "reasoning": 9552,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 6724, \"termos_distintivos\": [\"violência doméstica e familiar contra a mulher\", \"medidas protetivas de urgência\", \"agressor\", \"ofendida\", \"relação de afeto\", \"violência psicológica\", \"violência patrimonial\", \"Casa da Mulher Brasileira\", \"Patrulha Maria da Penha\", \"afastamento do lar\", \"proibição de contato\", \"monitoramento eletrônico\", \"cestas básicas\", \"descumprimento de medidas protetivas\", \"Lei 9.099/1995\"], \"nao_confundir_com\": [{\"tema_id\": 5077, \"pista\": \"Enunciado que envolve lesão corporal contra mulher em contexto doméstico, com medidas protetivas de urgência e afastamento do agressor do lar, aponta para a Lei Maria da Penha; quando o foco está nas elementares e qualificadoras do art. 129 do Código Penal, sem esse enquadramento, é o tema Das Lesões Corporais.\"}, {\"tema_id\": 5120, \"pista\": \"A violência moral praticada contra a mulher no âmbito doméstico e familiar é tratada pela Lei Maria da Penha, que veda composição civil e transação penal; injúria, difamação e calúnia como tipos penais, com suas elementares e a exceção da verdade, pertencem ao tema Dos Crimes Contra a Honra.\"}, {\"tema_id\": 5128, \"pista\": \"Ameaça ou constrangimento ilegal contra companheira que gera medidas protetivas de urgência e possibilidade de prisão em flagrante pelo descumprimento indica a Lei Maria da Penha; as elementares dos tipos penais contra a liberdade pessoal fora da relação doméstica formam o outro tema.\"}, {\"tema_id\": 5149, \"pista\": \"Feminicídio e homicídio qualificado pertencem aos Crimes Contra a Vida; a Lei Maria da Penha rege a violência doméstica não letal, com suas medidas protetivas e regras processuais próprias.\"}, {\"tema_id\": 5063, \"pista\": \"A incondicionalidade da ação penal por lesão corporal contra mulher em situação de violência doméstica decorre da Lei Maria da Penha; questões sobre condições da ação, legitimidade e ação penal pública ou privada em geral pertencem ao tema Ação Penal.\"}], \"artigos\": [{\"norma_id\": \"lei:11340:2006\", \"artigo_inicial\": 1, \"artigo_final\": 46}]}]}",
+      "custo_lista_usd": 0.04717,
+      "prompt_sha256": "6d1c25a15e8629ad03c002005cd459e8d6e0af0391af49730a3aecc7c6cc040e",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 6724,
+      "termos_distintivos": [
+        "violência doméstica e familiar contra a mulher",
+        "medidas protetivas de urgência",
+        "agressor",
+        "ofendida",
+        "relação de afeto",
+        "violência psicológica",
+        "violência patrimonial",
+        "Casa da Mulher Brasileira",
+        "Patrulha Maria da Penha",
+        "afastamento do lar",
+        "proibição de contato",
+        "monitoramento eletrônico",
+        "cestas básicas",
+        "descumprimento de medidas protetivas",
+        "Lei 9.099/1995"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5077,
+          "pista": "Enunciado que envolve lesão corporal contra mulher em contexto doméstico, com medidas protetivas de urgência e afastamento do agressor do lar, aponta para a Lei Maria da Penha; quando o foco está nas elementares e qualificadoras do art. 129 do Código Penal, sem esse enquadramento, é o tema Das Lesões Corporais."
+        },
+        {
+          "tema_id": 5120,
+          "pista": "A violência moral praticada contra a mulher no âmbito doméstico e familiar é tratada pela Lei Maria da Penha, que veda composição civil e transação penal; injúria, difamação e calúnia como tipos penais, com suas elementares e a exceção da verdade, pertencem ao tema Dos Crimes Contra a Honra."
+        },
+        {
+          "tema_id": 5128,
+          "pista": "Ameaça ou constrangimento ilegal contra companheira que gera medidas protetivas de urgência e possibilidade de prisão em flagrante pelo descumprimento indica a Lei Maria da Penha; as elementares dos tipos penais contra a liberdade pessoal fora da relação doméstica formam o outro tema."
+        },
+        {
+          "tema_id": 5149,
+          "pista": "Feminicídio e homicídio qualificado pertencem aos Crimes Contra a Vida; a Lei Maria da Penha rege a violência doméstica não letal, com suas medidas protetivas e regras processuais próprias."
+        },
+        {
+          "tema_id": 5063,
+          "pista": "A incondicionalidade da ação penal por lesão corporal contra mulher em situação de violência doméstica decorre da Lei Maria da Penha; questões sobre condições da ação, legitimidade e ação penal pública ou privada em geral pertencem ao tema Ação Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:11340:2006",
+          "artigo_inicial": 1,
+          "artigo_final": 46
+        }
+      ]
+    }
+  ]
+}

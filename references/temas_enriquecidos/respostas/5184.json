@@ -1,0 +1,88 @@
+{
+  "tema_id": 5184,
+  "prompt_sha256": "ed3e98a65e4a0d3e8239affea3a9b9ecb5faeade9abe55cc5b7e9bb1aca86610",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ad7bba9ffepoDZmuA68ZCJEq",
+      "inicio_utc": "2026-12-17T17:58:57+00:00",
+      "segundos": 222.0,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1653,
+        "output": 609,
+        "reasoning": 27180,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5184, \"termos_distintivos\": [\"medida de segurança\", \"internação\", \"hospital de custódia e tratamento psiquiátrico\", \"tratamento ambulatorial\", \"inimputável\", \"semi-imputável\", \"periculosidade\", \"doença mental\", \"desenvolvimento mental incompleto ou retardado\", \"desinternação\", \"absolvição imprópria\", \"incidente de insanidade mental\", \"exame de verificação de cessação da periculosidade\", \"sistema vicariante\", \"manicômio judiciário\"], \"nao_confundir_com\": [{\"tema_id\": 5211, \"pista\": \"Enunciado que discute a imputabilidade como pressuposto da culpabilidade, com fundamento no art. 26 do Código Penal, é de culpabilidade; quando a pergunta recai sobre a sanção a impor ao inimputável ou semi-imputável — internação ou tratamento ambulatorial, sua execução, reavaliação e desinternação —, o tema é medida de segurança.\"}, {\"tema_id\": 5199, \"pista\": \"Questões sobre espécies de pena, dosimetria, substituição por restritivas de direitos e regime de cumprimento pertencem à teoria da pena; só há medida de segurança quando o enunciado menciona inimputabilidade ou periculosidade e indaga sobre internação ou tratamento ambulatorial.\"}, {\"tema_id\": 5191, \"pista\": \"Enunciado centrado nas causas extintivas da punibilidade do art. 107 do Código Penal (morte do agente, anistia, abolitio criminis) cai em punibilidade; se pede a providência a impor a quem se reputa inimputável, é medida de segurança.\"}, {\"tema_id\": 5185, \"pista\": \"Pergunta sobre prazos prescricionais, marcos interruptivos e causas de redução ou aumento do prazo é de prescrição; enunciado que fala em internação, exame de cessação de periculosidade e desinternação indica medida de segurança.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 96, \"artigo_final\": 99}, {\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 181, \"artigo_final\": 186}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 149, \"artigo_final\": 154}]}]}",
+      "custo_lista_usd": 0.1247,
+      "prompt_sha256": "ed3e98a65e4a0d3e8239affea3a9b9ecb5faeade9abe55cc5b7e9bb1aca86610",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5184,
+      "termos_distintivos": [
+        "medida de segurança",
+        "internação",
+        "hospital de custódia e tratamento psiquiátrico",
+        "tratamento ambulatorial",
+        "inimputável",
+        "semi-imputável",
+        "periculosidade",
+        "doença mental",
+        "desenvolvimento mental incompleto ou retardado",
+        "desinternação",
+        "absolvição imprópria",
+        "incidente de insanidade mental",
+        "exame de verificação de cessação da periculosidade",
+        "sistema vicariante",
+        "manicômio judiciário"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5211,
+          "pista": "Enunciado que discute a imputabilidade como pressuposto da culpabilidade, com fundamento no art. 26 do Código Penal, é de culpabilidade; quando a pergunta recai sobre a sanção a impor ao inimputável ou semi-imputável — internação ou tratamento ambulatorial, sua execução, reavaliação e desinternação —, o tema é medida de segurança."
+        },
+        {
+          "tema_id": 5199,
+          "pista": "Questões sobre espécies de pena, dosimetria, substituição por restritivas de direitos e regime de cumprimento pertencem à teoria da pena; só há medida de segurança quando o enunciado menciona inimputabilidade ou periculosidade e indaga sobre internação ou tratamento ambulatorial."
+        },
+        {
+          "tema_id": 5191,
+          "pista": "Enunciado centrado nas causas extintivas da punibilidade do art. 107 do Código Penal (morte do agente, anistia, abolitio criminis) cai em punibilidade; se pede a providência a impor a quem se reputa inimputável, é medida de segurança."
+        },
+        {
+          "tema_id": 5185,
+          "pista": "Pergunta sobre prazos prescricionais, marcos interruptivos e causas de redução ou aumento do prazo é de prescrição; enunciado que fala em internação, exame de cessação de periculosidade e desinternação indica medida de segurança."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 96,
+          "artigo_final": 99
+        },
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 181,
+          "artigo_final": 186
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 149,
+          "artigo_final": 154
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "tema_id": 4374,
+  "prompt_sha256": "9f9a1d9209deba9afe10ae23bfae3760e2c0719ec188ad6eb0d103bb8f4e7461",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b181ec3ffejrzQcYBSvKUsUw",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:48:32+00:00",
+      "segundos": 273.2,
+      "tokens": {
+        "input": 1298,
+        "output": 1586,
+        "reasoning": 30175,
+        "cache": {
+          "read": 256,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4374, \"termos_distintivos\": [\"política criminal\", \"controle da criminalidade\", \"prevenção criminal\", \"prevenção primária\", \"prevenção situacional\", \"Franz von Liszt\", \"Programa de Marburgo\", \"opção político-criminal\", \"guerra às drogas\", \"encarceramento em massa\", \"segurança pública\", \"reforma penal\", \"política penitenciária\"], \"nao_confundir_com\": [{\"tema_id\": 4384, \"pista\": \"Quando o enunciado pergunta pela definição de política criminal ou pelas estratégias e decisões do Estado para prevenir e reprimir a criminalidade, é política criminal; se a pergunta é sobre o fundamento ou a finalidade da pena, como retribuição e prevenção geral e especial, são as teorias legitimadoras da pena.\"}, {\"tema_id\": 4371, \"pista\": \"A menção a Franz von Liszt e ao Programa de Marburgo como marco da política criminal moderna, ou a perguntas sobre o conceito e as funções da política criminal, indica este tema; a referência às escolas clássica e positiva, com Beccaria, Lombroso e Ferri, indica etapas evolutivas e escolas criminológicas.\"}, {\"tema_id\": 4377, \"pista\": \"Enunciados sobre estratégias estatais de controle da criminalidade, como reformas penais e programas de prevenção, indicam política criminal; quando o foco recai sobre a cifra negra e a criminalização primária, secundária e terciária, o tema é processos de criminalização e cifras criminais.\"}, {\"tema_id\": 4368, \"pista\": \"Quando se discutem as escolhas concretas do Estado em matéria penal, é política criminal; enunciados centrados em garantias constitucionais e direitos humanos como limites da intervenção penal indicam a criminologia no Estado Democrático de Direito.\"}, {\"tema_id\": 4385, \"pista\": \"Se o enunciado pergunta o que o Estado deve fazer diante da criminalidade, é política criminal; se pergunta por que o delito ocorre, com menções a anomia e desorganização social, são as teorias sociológicas explicativas da criminalidade.\"}], \"artigos\": []}, {\"tema_id\": 4375, \"termos_distintivos\": [\"abolicionismo penal\", \"garantismo\", \"direito penal mínimo\", \"tolerância zero\", \"janelas quebradas\", \"movimento Lei e Ordem\", \"realismo de esquerda\", \"realismo de direita\", \"nova defesa social\", \"justiça restaurativa\", \"descriminalização\", \"depenalização\", \"punitivismo\", \"expansão do direito penal\", \"Luigi Ferrajoli\"], \"nao_confundir_com\": [{\"tema_id\": 4376, \"pista\": \"Quando o enunciado pergunta por tendências de intervenção penal, como abolicionismo, garantismo, direito penal mínimo e movimento Lei e Ordem, são correntes da política criminal; a citação de Jakobs e da oposição entre cidadão e inimigo indica direito penal do inimigo.\"}, {\"tema_id\": 4384, \"pista\": \"Propostas de organização da intervenção penal, como descriminalização, depenalização e justiça restaurativa, indicam correntes da política criminal; perguntas sobre a justificativa da pena indicam teorias legitimadoras da pena.\"}, {\"tema_id\": 4371, \"pista\": \"Correntes contemporâneas, como abolicionismo, garantismo e tolerância zero, indicam este tema; escolas históricas com Beccaria, Lombroso e Ferri indicam etapas evolutivas e escolas criminológicas.\"}, {\"tema_id\": 4385, \"pista\": \"Quando o enunciado pergunta pela resposta estatal ao delito, com expressões como tolerância zero e janelas quebradas, são correntes da política criminal; quando busca a explicação causal da criminalidade, com menções a Merton e ao etiquetamento, são teorias sociológicas explicativas.\"}, {\"tema_id\": 4377, \"pista\": \"Descriminalização e depenalização como programas estatais indicam correntes da política criminal; menções à cifra negra e à criminalização primária e secundária indicam processos de criminalização e cifras criminais.\"}], \"artigos\": []}, {\"tema_id\": 4376, \"termos_distintivos\": [\"direito penal do inimigo\", \"Günther Jakobs\", \"Feindstrafrecht\", \"direito penal do cidadão\", \"garantia cognitiva\", \"comportamento pessoal\", \"medidas de coação\", \"Escola de Kiel\", \"antecipação da punibilidade\", \"restrição de garantias processuais\", \"regime disciplinar diferenciado\", \"terrorismo\", \"direito penal do autor\", \"Hegel\", \"Hobbes\"], \"nao_confundir_com\": [{\"tema_id\": 4375, \"pista\": \"A oposição entre cidadão e inimigo, com a substituição da pena por medidas de coação, indica direito penal do inimigo; abolicionismo, garantismo e movimento Lei e Ordem indicam correntes da política criminal.\"}, {\"tema_id\": 4384, \"pista\": \"Quando Jakobs é citado pela separação entre cidadãos e inimigos, é direito penal do inimigo; quando é citado pela prevenção geral positiva, como função de integração e de fortalecimento da fidelidade ao direito, são teorias legitimadoras da pena.\"}, {\"tema_id\": 4371, \"pista\": \"A comparação com a Escola de Kiel e o tratamento dispensado ao inimigo indicam direito penal do inimigo; menções às escolas clássica e positiva, com Beccaria, Lombroso e Ferri, indicam etapas evolutivas e escolas criminológicas.\"}, {\"tema_id\": 4368, \"pista\": \"Quando o enunciado trata da exclusão do inimigo da condição de pessoa e das críticas a essa proposta, é direito penal do inimigo; discussões gerais sobre garantias e limites constitucionais da intervenção penal indicam a criminologia no Estado Democrático de Direito.\"}, {\"tema_id\": 4367, \"pista\": \"A separação jurídica entre cidadãos e inimigos indica direito penal do inimigo; tipologias de delinquentes, como criminoso nato, habitual e profissional, indicam classificação dos criminosos.\"}], \"artigos\": [{\"norma_id\": \"lei:7210:1984\", \"artigo_inicial\": 52, \"artigo_final\": 54}]}]}",
+      "custo_lista_usd": 0.14163,
+      "prompt_sha256": "9f9a1d9209deba9afe10ae23bfae3760e2c0719ec188ad6eb0d103bb8f4e7461",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4374,
+      "termos_distintivos": [
+        "política criminal",
+        "controle da criminalidade",
+        "prevenção criminal",
+        "prevenção primária",
+        "prevenção situacional",
+        "Franz von Liszt",
+        "Programa de Marburgo",
+        "opção político-criminal",
+        "guerra às drogas",
+        "encarceramento em massa",
+        "segurança pública",
+        "reforma penal",
+        "política penitenciária"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4384,
+          "pista": "Quando o enunciado pergunta pela definição de política criminal ou pelas estratégias e decisões do Estado para prevenir e reprimir a criminalidade, é política criminal; se a pergunta é sobre o fundamento ou a finalidade da pena, como retribuição e prevenção geral e especial, são as teorias legitimadoras da pena."
+        },
+        {
+          "tema_id": 4371,
+          "pista": "A menção a Franz von Liszt e ao Programa de Marburgo como marco da política criminal moderna, ou a perguntas sobre o conceito e as funções da política criminal, indica este tema; a referência às escolas clássica e positiva, com Beccaria, Lombroso e Ferri, indica etapas evolutivas e escolas criminológicas."
+        },
+        {
+          "tema_id": 4377,
+          "pista": "Enunciados sobre estratégias estatais de controle da criminalidade, como reformas penais e programas de prevenção, indicam política criminal; quando o foco recai sobre a cifra negra e a criminalização primária, secundária e terciária, o tema é processos de criminalização e cifras criminais."
+        },
+        {
+          "tema_id": 4368,
+          "pista": "Quando se discutem as escolhas concretas do Estado em matéria penal, é política criminal; enunciados centrados em garantias constitucionais e direitos humanos como limites da intervenção penal indicam a criminologia no Estado Democrático de Direito."
+        },
+        {
+          "tema_id": 4385,
+          "pista": "Se o enunciado pergunta o que o Estado deve fazer diante da criminalidade, é política criminal; se pergunta por que o delito ocorre, com menções a anomia e desorganização social, são as teorias sociológicas explicativas da criminalidade."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 4375,
+      "termos_distintivos": [
+        "abolicionismo penal",
+        "garantismo",
+        "direito penal mínimo",
+        "tolerância zero",
+        "janelas quebradas",
+        "movimento Lei e Ordem",
+        "realismo de esquerda",
+        "realismo de direita",
+        "nova defesa social",
+        "justiça restaurativa",
+        "descriminalização",
+        "depenalização",
+        "punitivismo",
+        "expansão do direito penal",
+        "Luigi Ferrajoli"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4376,
+          "pista": "Quando o enunciado pergunta por tendências de intervenção penal, como abolicionismo, garantismo, direito penal mínimo e movimento Lei e Ordem, são correntes da política criminal; a citação de Jakobs e da oposição entre cidadão e inimigo indica direito penal do inimigo."
+        },
+        {
+          "tema_id": 4384,
+          "pista": "Propostas de organização da intervenção penal, como descriminalização, depenalização e justiça restaurativa, indicam correntes da política criminal; perguntas sobre a justificativa da pena indicam teorias legitimadoras da pena."
+        },
+        {
+          "tema_id": 4371,
+          "pista": "Correntes contemporâneas, como abolicionismo, garantismo e tolerância zero, indicam este tema; escolas históricas com Beccaria, Lombroso e Ferri indicam etapas evolutivas e escolas criminológicas."
+        },
+        {
+          "tema_id": 4385,
+          "pista": "Quando o enunciado pergunta pela resposta estatal ao delito, com expressões como tolerância zero e janelas quebradas, são correntes da política criminal; quando busca a explicação causal da criminalidade, com menções a Merton e ao etiquetamento, são teorias sociológicas explicativas."
+        },
+        {
+          "tema_id": 4377,
+          "pista": "Descriminalização e depenalização como programas estatais indicam correntes da política criminal; menções à cifra negra e à criminalização primária e secundária indicam processos de criminalização e cifras criminais."
+        }
+      ],
+      "artigos": []
+    },
+    {
+      "tema_id": 4376,
+      "termos_distintivos": [
+        "direito penal do inimigo",
+        "Günther Jakobs",
+        "Feindstrafrecht",
+        "direito penal do cidadão",
+        "garantia cognitiva",
+        "comportamento pessoal",
+        "medidas de coação",
+        "Escola de Kiel",
+        "antecipação da punibilidade",
+        "restrição de garantias processuais",
+        "regime disciplinar diferenciado",
+        "terrorismo",
+        "direito penal do autor",
+        "Hegel",
+        "Hobbes"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4375,
+          "pista": "A oposição entre cidadão e inimigo, com a substituição da pena por medidas de coação, indica direito penal do inimigo; abolicionismo, garantismo e movimento Lei e Ordem indicam correntes da política criminal."
+        },
+        {
+          "tema_id": 4384,
+          "pista": "Quando Jakobs é citado pela separação entre cidadãos e inimigos, é direito penal do inimigo; quando é citado pela prevenção geral positiva, como função de integração e de fortalecimento da fidelidade ao direito, são teorias legitimadoras da pena."
+        },
+        {
+          "tema_id": 4371,
+          "pista": "A comparação com a Escola de Kiel e o tratamento dispensado ao inimigo indicam direito penal do inimigo; menções às escolas clássica e positiva, com Beccaria, Lombroso e Ferri, indicam etapas evolutivas e escolas criminológicas."
+        },
+        {
+          "tema_id": 4368,
+          "pista": "Quando o enunciado trata da exclusão do inimigo da condição de pessoa e das críticas a essa proposta, é direito penal do inimigo; discussões gerais sobre garantias e limites constitucionais da intervenção penal indicam a criminologia no Estado Democrático de Direito."
+        },
+        {
+          "tema_id": 4367,
+          "pista": "A separação jurídica entre cidadãos e inimigos indica direito penal do inimigo; tipologias de delinquentes, como criminoso nato, habitual e profissional, indicam classificação dos criminosos."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:7210:1984",
+          "artigo_inicial": 52,
+          "artigo_final": 54
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "tema_id": 5138,
+  "prompt_sha256": "172e99dd3c8760bfd4eb7ab98d0cf492bf8bf3de64d5472640d58a1334078ab7",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ae352bfffeNKs9CIB6CEZfyu",
+      "inicio_utc": "2026-12-17T17:46:18+00:00",
+      "segundos": 251.8,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1747,
+        "output": 2916,
+        "reasoning": 27390,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5138, \"termos_distintivos\": [\"periclitação da vida e da saúde\", \"crimes de perigo\", \"perigo direto e iminente\", \"exposição a perigo\", \"omissão de socorro\", \"abandono de incapaz\", \"maus-tratos\", \"contágio venéreo\", \"moléstia grave\", \"recém-nascido\", \"perigo concreto\", \"pessoa determinada\"], \"nao_confundir_com\": [{\"tema_id\": 5149, \"pista\": \"Enunciado que descreve a exposição de alguém a perigo, sem consumar a morte (contágio, abandono de incapaz, omissão de socorro, maus-tratos), indica periclitação; homicídio, induzimento ao suicídio e infanticídio pertencem aos crimes contra a vida.\"}, {\"tema_id\": 5077, \"pista\": \"Se o enunciado descreve dano corporal já consumado na vítima e discute suas qualificadoras, é lesão corporal; os crimes de periclitação punem a colocação da vida ou da saúde em risco.\"}, {\"tema_id\": 5125, \"pista\": \"Incêndio, explosão, inundação e outros perigos que ameaçam número indeterminado de pessoas apontam para a incolumidade pública; os crimes de periclitação se dirigem a vítima determinada.\"}, {\"tema_id\": 5111, \"pista\": \"Deixar de prover a subsistência do cônjuge ou do filho é abandono material (art. 244 do Código Penal), crime contra a família; o abandono de incapaz (art. 133 do Código Penal) pune o risco à incolumidade física de quem não pode defender-se.\"}, {\"tema_id\": 5144, \"pista\": \"Epidemia, corrupção de substância alimentícia e poluição que expõem a coletividade indicam crimes contra a saúde pública; o contágio visando pessoa determinada fica na periclitação.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 130, \"artigo_final\": 136}]}, {\"tema_id\": 5141, \"termos_distintivos\": [\"abandono de incapaz\", \"cuidado, guarda, vigilância ou autoridade\", \"incapaz de defender-se\", \"exposição ou abandono de recém-nascido\", \"recém-nascido\", \"expor ou abandonar\", \"riscos resultantes do abandono\", \"grave dano à vítima\", \"crime próprio\"], \"nao_confundir_com\": [{\"tema_id\": 5142, \"pista\": \"Se o agente não tem vínculo com a vítima e apenas deixa de socorrê-la, é omissão de socorro (art. 135 do Código Penal); o abandono de incapaz (art. 133 do Código Penal) pressupõe pessoa sob cuidado, guarda, vigilância ou autoridade do agente.\"}, {\"tema_id\": 5143, \"pista\": \"Privar de alimentação, brutalizar, aplicar castigo imoderado ou sujeitar a trabalho excessivo descreve maus-tratos (art. 136 do Código Penal); abandonar é deixar sem assistência quem não pode defender-se dos riscos resultantes.\"}, {\"tema_id\": 5111, \"pista\": \"Deveres de assistência material e educacional da família, como o abandono material do art. 244 do Código Penal, apontam crimes contra a família; o risco à incolumidade física do incapaz (art. 133 do Código Penal) é periclitação.\"}, {\"tema_id\": 5149, \"pista\": \"Conduta com dolo de matar, ou a morte do próprio filho pela mãe sob influência do estado puerperal (infanticídio, art. 123 do Código Penal), pertence aos crimes contra a vida; a exposição ou o abandono de recém-nascido (art. 134 do Código Penal) é crime de perigo, em que a morte ou o grave dano qualifica a pena a título de culpa.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 133, \"artigo_final\": 134}]}, {\"tema_id\": 5143, \"termos_distintivos\": [\"maus-tratos\", \"sob sua autoridade, guarda ou vigilância\", \"fim de educação, ensino, tratamento ou custódia\", \"privando-a de alimentação\", \"cuidados indispensáveis\", \"trabalho excessivo ou inadequado\", \"brutalizando\", \"castigo imoderado\", \"integridade ou a saúde de pessoa\"], \"nao_confundir_com\": [{\"tema_id\": 5141, \"pista\": \"Deixar sem assistência pessoa incapaz de defender-se sob sua guarda é abandono de incapaz (art. 133 do Código Penal); os maus-tratos (art. 136 do Código Penal) exigem conduta ativa de exposição a perigo, como privação de alimentação ou cuidados, trabalho excessivo, brutalização ou castigo imoderado.\"}, {\"tema_id\": 5140, \"pista\": \"Crime comum contra vítima sem vínculo de subordinação e sem finalidade educativa ou de custódia é perigo para a vida ou saúde de outrem (art. 132 do Código Penal); os maus-tratos pressupõem pessoa sob autoridade, guarda ou vigilância do agente.\"}, {\"tema_id\": 5077, \"pista\": \"Se há dolo de lesionar e o enunciado discute debilidade permanente ou risco de vida como qualificadoras, é lesão corporal (art. 129 do Código Penal); nos maus-tratos a lesão grave ou a morte qualifica a pena a título de culpa.\"}, {\"tema_id\": 6722, \"pista\": \"Se a vítima é pessoa idosa e o enunciado remete aos crimes do Estatuto do Idoso (Lei 10.741/2003), o fato é do tema desse diploma especial; maus-tratos do Código Penal é a regra geral contra pessoa sob autoridade, guarda ou vigilância do agente.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 136, \"artigo_final\": 136}]}, {\"tema_id\": 5142, \"termos_distintivos\": [\"omissão de socorro\", \"prestar assistência\", \"sem risco pessoal\", \"criança abandonada ou extraviada\", \"pessoa inválida ou ferida\", \"perigo iminente de vida\", \"grave dano à saúde\", \"pedir socorro à autoridade pública\", \"providenciar socorro\", \"dever de solidariedade\"], \"nao_confundir_com\": [{\"tema_id\": 5141, \"pista\": \"O abandono de incapaz exige vítima sob cuidado, guarda, vigilância ou autoridade do agente (art. 133 do Código Penal); a omissão de socorro (art. 135 do Código Penal) alcança qualquer pessoa que deixa de ajudar criança abandonada ou extraviada, inválida ou ferida, ou alguém em perigo iminente de vida.\"}, {\"tema_id\": 5140, \"pista\": \"O perigo para a vida ou saúde de outrem (art. 132 do Código Penal) pune quem cria a situação de risco; a omissão de socorro pressupõe perigo já existente e socorro possível sem risco pessoal.\"}, {\"tema_id\": 5143, \"pista\": \"Condutas ativas de brutalização, castigo imoderado ou privação de alimentação contra pessoa sob guarda indicam maus-tratos (art. 136 do Código Penal); a omissão de socorro é mera inércia diante de vítima em perigo.\"}, {\"tema_id\": 5149, \"pista\": \"Se a vítima morre por conduta dolosa do agente, o fato pertence aos crimes contra a vida; na omissão de socorro a morte decorre de culpa e apenas majora a pena.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 135, \"artigo_final\": 135}]}, {\"tema_id\": 5139, \"termos_distintivos\": [\"perigo de contágio venéreo\", \"moléstia venérea\", \"relações sexuais ou qualquer ato libidinoso\", \"sabe ou deve saber que está contaminado\", \"intenção de transmitir a moléstia\", \"perigo de contágio de moléstia grave\", \"fim de transmitir\", \"atos capazes de produzir o contágio\", \"moléstia grave\"], \"nao_confundir_com\": [{\"tema_id\": 5102, \"pista\": \"Se a relação sexual ou o ato libidinoso ocorre contra a vontade da vítima, o enunciado aponta crimes contra a dignidade sexual; no perigo de contágio venéreo (art. 130 do Código Penal) a relação é consentida e o bem protegido é a saúde.\"}, {\"tema_id\": 5144, \"pista\": \"Disseminar doença capaz de gerar epidemia (art. 267 do Código Penal) expõe a coletividade e pertence aos crimes contra a saúde pública; o perigo de contágio de moléstia grave (art. 131 do Código Penal) mira vítima determinada.\"}, {\"tema_id\": 5077, \"pista\": \"Enunciado que descreve transmissão consumada de moléstia com dolo de lesionar aponta lesão corporal; o perigo de contágio pune quem, sabendo-se contaminado, expõe outrem ao risco de contrair a doença.\"}, {\"tema_id\": 5140, \"pista\": \"O perigo para a vida ou saúde de outrem (art. 132 do Código Penal) independe de o agente estar contaminado; os crimes de contágio exigem contaminado que expõe a vítima por relações sexuais ou por atos capazes de produzir o contágio.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 130, \"artigo_final\": 131}]}, {\"tema_id\": 5140, \"termos_distintivos\": [\"perigo para a vida ou saúde de outrem\", \"perigo direto e iminente\", \"expor a vida ou a saúde\", \"crime subsidiário\", \"fato não constitui crime mais grave\", \"perigo concreto\", \"subsidiariedade expressa\", \"vítima determinada\"], \"nao_confundir_com\": [{\"tema_id\": 5125, \"pista\": \"Perigo comum a número indeterminado de pessoas (incêndio, explosão, inundação) indica crime contra a incolumidade pública; o perigo para a vida ou saúde de outrem (art. 132 do Código Penal) atinge vítima determinada e só se aplica se o fato não constitui crime mais grave.\"}, {\"tema_id\": 5142, \"pista\": \"Se a vítima já sofreu acidente ou mal súbito e o agente apenas deixa de socorrê-la, o enunciado aponta omissão de socorro (art. 135 do Código Penal); o art. 132 pune quem cria o perigo direto e iminente.\"}, {\"tema_id\": 5143, \"pista\": \"Se a vítima está sob autoridade, guarda ou vigilância do agente para fim de educação, ensino, tratamento ou custódia, é maus-tratos (art. 136 do Código Penal); o perigo para a vida ou saúde de outrem é crime comum, sem esses vínculos.\"}, {\"tema_id\": 5077, \"pista\": \"Enunciado centrado em lesão corporal consumada e suas qualificadoras indica lesões (art. 129 do Código Penal); no perigo para a vida ou saúde de outrem basta o risco direto e iminente.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 132, \"artigo_final\": 132}]}]}",
+      "custo_lista_usd": 0.13591,
+      "prompt_sha256": "172e99dd3c8760bfd4eb7ab98d0cf492bf8bf3de64d5472640d58a1334078ab7",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5138,
+      "termos_distintivos": [
+        "periclitação da vida e da saúde",
+        "crimes de perigo",
+        "perigo direto e iminente",
+        "exposição a perigo",
+        "omissão de socorro",
+        "abandono de incapaz",
+        "maus-tratos",
+        "contágio venéreo",
+        "moléstia grave",
+        "recém-nascido",
+        "perigo concreto",
+        "pessoa determinada"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5149,
+          "pista": "Enunciado que descreve a exposição de alguém a perigo, sem consumar a morte (contágio, abandono de incapaz, omissão de socorro, maus-tratos), indica periclitação; homicídio, induzimento ao suicídio e infanticídio pertencem aos crimes contra a vida."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Se o enunciado descreve dano corporal já consumado na vítima e discute suas qualificadoras, é lesão corporal; os crimes de periclitação punem a colocação da vida ou da saúde em risco."
+        },
+        {
+          "tema_id": 5125,
+          "pista": "Incêndio, explosão, inundação e outros perigos que ameaçam número indeterminado de pessoas apontam para a incolumidade pública; os crimes de periclitação se dirigem a vítima determinada."
+        },
+        {
+          "tema_id": 5111,
+          "pista": "Deixar de prover a subsistência do cônjuge ou do filho é abandono material (art. 244 do Código Penal), crime contra a família; o abandono de incapaz (art. 133 do Código Penal) pune o risco à incolumidade física de quem não pode defender-se."
+        },
+        {
+          "tema_id": 5144,
+          "pista": "Epidemia, corrupção de substância alimentícia e poluição que expõem a coletividade indicam crimes contra a saúde pública; o contágio visando pessoa determinada fica na periclitação."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 130,
+          "artigo_final": 136
+        }
+      ]
+    },
+    {
+      "tema_id": 5141,
+      "termos_distintivos": [
+        "abandono de incapaz",
+        "cuidado, guarda, vigilância ou autoridade",
+        "incapaz de defender-se",
+        "exposição ou abandono de recém-nascido",
+        "recém-nascido",
+        "expor ou abandonar",
+        "riscos resultantes do abandono",
+        "grave dano à vítima",
+        "crime próprio"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5142,
+          "pista": "Se o agente não tem vínculo com a vítima e apenas deixa de socorrê-la, é omissão de socorro (art. 135 do Código Penal); o abandono de incapaz (art. 133 do Código Penal) pressupõe pessoa sob cuidado, guarda, vigilância ou autoridade do agente."
+        },
+        {
+          "tema_id": 5143,
+          "pista": "Privar de alimentação, brutalizar, aplicar castigo imoderado ou sujeitar a trabalho excessivo descreve maus-tratos (art. 136 do Código Penal); abandonar é deixar sem assistência quem não pode defender-se dos riscos resultantes."
+        },
+        {
+          "tema_id": 5111,
+          "pista": "Deveres de assistência material e educacional da família, como o abandono material do art. 244 do Código Penal, apontam crimes contra a família; o risco à incolumidade física do incapaz (art. 133 do Código Penal) é periclitação."
+        },
+        {
+          "tema_id": 5149,
+          "pista": "Conduta com dolo de matar, ou a morte do próprio filho pela mãe sob influência do estado puerperal (infanticídio, art. 123 do Código Penal), pertence aos crimes contra a vida; a exposição ou o abandono de recém-nascido (art. 134 do Código Penal) é crime de perigo, em que a morte ou o grave dano qualifica a pena a título de culpa."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 133,
+          "artigo_final": 134
+        }
+      ]
+    },
+    {
+      "tema_id": 5143,
+      "termos_distintivos": [
+        "maus-tratos",
+        "sob sua autoridade, guarda ou vigilância",
+        "fim de educação, ensino, tratamento ou custódia",
+        "privando-a de alimentação",
+        "cuidados indispensáveis",
+        "trabalho excessivo ou inadequado",
+        "brutalizando",
+        "castigo imoderado",
+        "integridade ou a saúde de pessoa"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5141,
+          "pista": "Deixar sem assistência pessoa incapaz de defender-se sob sua guarda é abandono de incapaz (art. 133 do Código Penal); os maus-tratos (art. 136 do Código Penal) exigem conduta ativa de exposição a perigo, como privação de alimentação ou cuidados, trabalho excessivo, brutalização ou castigo imoderado."
+        },
+        {
+          "tema_id": 5140,
+          "pista": "Crime comum contra vítima sem vínculo de subordinação e sem finalidade educativa ou de custódia é perigo para a vida ou saúde de outrem (art. 132 do Código Penal); os maus-tratos pressupõem pessoa sob autoridade, guarda ou vigilância do agente."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Se há dolo de lesionar e o enunciado discute debilidade permanente ou risco de vida como qualificadoras, é lesão corporal (art. 129 do Código Penal); nos maus-tratos a lesão grave ou a morte qualifica a pena a título de culpa."
+        },
+        {
+          "tema_id": 6722,
+          "pista": "Se a vítima é pessoa idosa e o enunciado remete aos crimes do Estatuto do Idoso (Lei 10.741/2003), o fato é do tema desse diploma especial; maus-tratos do Código Penal é a regra geral contra pessoa sob autoridade, guarda ou vigilância do agente."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 136,
+          "artigo_final": 136
+        }
+      ]
+    },
+    {
+      "tema_id": 5142,
+      "termos_distintivos": [
+        "omissão de socorro",
+        "prestar assistência",
+        "sem risco pessoal",
+        "criança abandonada ou extraviada",
+        "pessoa inválida ou ferida",
+        "perigo iminente de vida",
+        "grave dano à saúde",
+        "pedir socorro à autoridade pública",
+        "providenciar socorro",
+        "dever de solidariedade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5141,
+          "pista": "O abandono de incapaz exige vítima sob cuidado, guarda, vigilância ou autoridade do agente (art. 133 do Código Penal); a omissão de socorro (art. 135 do Código Penal) alcança qualquer pessoa que deixa de ajudar criança abandonada ou extraviada, inválida ou ferida, ou alguém em perigo iminente de vida."
+        },
+        {
+          "tema_id": 5140,
+          "pista": "O perigo para a vida ou saúde de outrem (art. 132 do Código Penal) pune quem cria a situação de risco; a omissão de socorro pressupõe perigo já existente e socorro possível sem risco pessoal."
+        },
+        {
+          "tema_id": 5143,
+          "pista": "Condutas ativas de brutalização, castigo imoderado ou privação de alimentação contra pessoa sob guarda indicam maus-tratos (art. 136 do Código Penal); a omissão de socorro é mera inércia diante de vítima em perigo."
+        },
+        {
+          "tema_id": 5149,
+          "pista": "Se a vítima morre por conduta dolosa do agente, o fato pertence aos crimes contra a vida; na omissão de socorro a morte decorre de culpa e apenas majora a pena."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 135,
+          "artigo_final": 135
+        }
+      ]
+    },
+    {
+      "tema_id": 5139,
+      "termos_distintivos": [
+        "perigo de contágio venéreo",
+        "moléstia venérea",
+        "relações sexuais ou qualquer ato libidinoso",
+        "sabe ou deve saber que está contaminado",
+        "intenção de transmitir a moléstia",
+        "perigo de contágio de moléstia grave",
+        "fim de transmitir",
+        "atos capazes de produzir o contágio",
+        "moléstia grave"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5102,
+          "pista": "Se a relação sexual ou o ato libidinoso ocorre contra a vontade da vítima, o enunciado aponta crimes contra a dignidade sexual; no perigo de contágio venéreo (art. 130 do Código Penal) a relação é consentida e o bem protegido é a saúde."
+        },
+        {
+          "tema_id": 5144,
+          "pista": "Disseminar doença capaz de gerar epidemia (art. 267 do Código Penal) expõe a coletividade e pertence aos crimes contra a saúde pública; o perigo de contágio de moléstia grave (art. 131 do Código Penal) mira vítima determinada."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Enunciado que descreve transmissão consumada de moléstia com dolo de lesionar aponta lesão corporal; o perigo de contágio pune quem, sabendo-se contaminado, expõe outrem ao risco de contrair a doença."
+        },
+        {
+          "tema_id": 5140,
+          "pista": "O perigo para a vida ou saúde de outrem (art. 132 do Código Penal) independe de o agente estar contaminado; os crimes de contágio exigem contaminado que expõe a vítima por relações sexuais ou por atos capazes de produzir o contágio."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 130,
+          "artigo_final": 131
+        }
+      ]
+    },
+    {
+      "tema_id": 5140,
+      "termos_distintivos": [
+        "perigo para a vida ou saúde de outrem",
+        "perigo direto e iminente",
+        "expor a vida ou a saúde",
+        "crime subsidiário",
+        "fato não constitui crime mais grave",
+        "perigo concreto",
+        "subsidiariedade expressa",
+        "vítima determinada"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5125,
+          "pista": "Perigo comum a número indeterminado de pessoas (incêndio, explosão, inundação) indica crime contra a incolumidade pública; o perigo para a vida ou saúde de outrem (art. 132 do Código Penal) atinge vítima determinada e só se aplica se o fato não constitui crime mais grave."
+        },
+        {
+          "tema_id": 5142,
+          "pista": "Se a vítima já sofreu acidente ou mal súbito e o agente apenas deixa de socorrê-la, o enunciado aponta omissão de socorro (art. 135 do Código Penal); o art. 132 pune quem cria o perigo direto e iminente."
+        },
+        {
+          "tema_id": 5143,
+          "pista": "Se a vítima está sob autoridade, guarda ou vigilância do agente para fim de educação, ensino, tratamento ou custódia, é maus-tratos (art. 136 do Código Penal); o perigo para a vida ou saúde de outrem é crime comum, sem esses vínculos."
+        },
+        {
+          "tema_id": 5077,
+          "pista": "Enunciado centrado em lesão corporal consumada e suas qualificadoras indica lesões (art. 129 do Código Penal); no perigo para a vida ou saúde de outrem basta o risco direto e iminente."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 132,
+          "artigo_final": 132
+        }
+      ]
+    }
+  ]
+}

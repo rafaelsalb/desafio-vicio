@@ -1,0 +1,69 @@
+{
+  "tema_id": 4698,
+  "prompt_sha256": "d508ef5089354142134e70769f36f93d681141513241886f039f3f370ee51110",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aef95e3ffeToUgVNJrRPz5J8",
+      "inicio_utc": "2026-12-17T17:32:53+00:00",
+      "segundos": 99.8,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1279,
+        "output": 476,
+        "reasoning": 10587,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4698, \"termos_distintivos\": [\"genocídio\", \"grupo nacional, étnico, racial ou religioso\", \"intenção de destruir, no todo ou em parte\", \"matar membros do grupo\", \"lesão grave à integridade física ou mental\", \"submeter intencionalmente o grupo a condições de existência\", \"impedir nascimentos dentro do grupo\", \"transferência forçada de crianças\", \"incitar o público a cometer genocídio\", \"Convenção para a Prevenção e Repressão do Crime de Genocídio\"], \"nao_confundir_com\": [{\"tema_id\": 4690, \"pista\": \"Enunciado que fala em destruir, no todo ou em parte, grupo nacional, étnico, racial ou religioso indica genocídio, da Lei 2.889/1956; discriminar ou impedir o acesso de alguém por raça, cor, etnia, religião ou procedência nacional, típico da Lei 7.716/1989, é crime de racismo.\"}, {\"tema_id\": 4693, \"pista\": \"Enunciado sobre as figuras típicas da Lei 2.889/1956, como matar membros do grupo ou impedir nascimentos, indica genocídio; perguntas sobre regime inicial fechado, progressão e catálogo de crimes da Lei 8.072/1990, que qualifica o genocídio como hediondo, pertencem a crimes hediondos.\"}, {\"tema_id\": 4709, \"pista\": \"A transferência forçada de crianças de um grupo para outro, como meio de destruir o grupo, é modalidade do genocídio; enunciados sobre maus-tratos, exploração ou abuso sexual de menores indicam violência contra criança e adolescente.\"}], \"artigos\": [{\"norma_id\": \"lei:2889:1956\", \"artigo_inicial\": 1, \"artigo_final\": 3}]}]}",
+      "custo_lista_usd": 0.05058,
+      "prompt_sha256": "d508ef5089354142134e70769f36f93d681141513241886f039f3f370ee51110",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4698,
+      "termos_distintivos": [
+        "genocídio",
+        "grupo nacional, étnico, racial ou religioso",
+        "intenção de destruir, no todo ou em parte",
+        "matar membros do grupo",
+        "lesão grave à integridade física ou mental",
+        "submeter intencionalmente o grupo a condições de existência",
+        "impedir nascimentos dentro do grupo",
+        "transferência forçada de crianças",
+        "incitar o público a cometer genocídio",
+        "Convenção para a Prevenção e Repressão do Crime de Genocídio"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4690,
+          "pista": "Enunciado que fala em destruir, no todo ou em parte, grupo nacional, étnico, racial ou religioso indica genocídio, da Lei 2.889/1956; discriminar ou impedir o acesso de alguém por raça, cor, etnia, religião ou procedência nacional, típico da Lei 7.716/1989, é crime de racismo."
+        },
+        {
+          "tema_id": 4693,
+          "pista": "Enunciado sobre as figuras típicas da Lei 2.889/1956, como matar membros do grupo ou impedir nascimentos, indica genocídio; perguntas sobre regime inicial fechado, progressão e catálogo de crimes da Lei 8.072/1990, que qualifica o genocídio como hediondo, pertencem a crimes hediondos."
+        },
+        {
+          "tema_id": 4709,
+          "pista": "A transferência forçada de crianças de um grupo para outro, como meio de destruir o grupo, é modalidade do genocídio; enunciados sobre maus-tratos, exploração ou abuso sexual de menores indicam violência contra criança e adolescente."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:2889:1956",
+          "artigo_inicial": 1,
+          "artigo_final": 3
+        }
+      ]
+    }
+  ]
+}

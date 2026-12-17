@@ -1,0 +1,70 @@
+{
+  "tema_id": 4383,
+  "prompt_sha256": "c4c833f58c9e9914f318e2f93bc6941f156a1edf3f07b0b7a0527af2abe9a439",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7b1754ecffe313qWRh42SfeoZ",
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "inicio_utc": "2026-12-17T16:49:29+00:00",
+      "segundos": 61.2,
+      "tokens": {
+        "input": 1107,
+        "output": 529,
+        "reasoning": 5889,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "texto": "{\"fichas\": [{\"tema_id\": 4383, \"termos_distintivos\": [\"síndrome de Estocolmo\", \"síndrome da mulher maltratada\", \"vitimodutria\", \"vitimização primária\", \"vitimização secundária\", \"vitimização terciária\", \"revitimização\", \"desamparo aprendido\", \"ciclo da violência doméstica\", \"culpa da vítima\", \"precipitação da vítima\", \"vítima ideal\", \"teoria da oportunidade\", \"exposição ao risco\"], \"nao_confundir_com\": [{\"tema_id\": 4389, \"pista\": \"Enunciado que nomeia síndromes específicas (Estocolmo, mulher maltratada), graus de vitimização ou vitimodutria aponta este tema; se a pergunta é sobre o conceito, o surgimento e os fundadores da vitimologia (Mendelsohn, von Hentig), é Vitimologia.\"}, {\"tema_id\": 4366, \"pista\": \"Menção a vitimodutria, culpa da vítima ou síndromes nomeadas indica este tema; se o enunciado distribui as vítimas em tipos (completamente inocente, provocadora, oculta, imaginária), é Classificação das Vítimas.\"}, {\"tema_id\": 4377, \"pista\": \"Quando 'primária, secundária e terciária' qualificam a vitimização, isto é, o sofrimento direto do delito, o causado por instituições ou o posterior à vitimação, o tema é este; se qualificam a criminalização (norma incriminadora, persecução, execução) ou se o enunciado fala em cifra negra ou oculta, é aquele tema.\"}, {\"tema_id\": 4385, \"pista\": \"Se a teoria da oportunidade, do estilo de vida ou das atividades rotineiras é invocada para explicar a vitimização (exposição da vítima ao risco, alvo adequado, guardião capaz), o tema é este; se o enunciado explica a conduta criminosa por anomia, rotulação, associação diferencial ou conflito cultural, é aquele tema.\"}], \"artigos\": []}]}",
+      "custo_lista_usd": 0.02991,
+      "prompt_sha256": "c4c833f58c9e9914f318e2f93bc6941f156a1edf3f07b0b7a0527af2abe9a439",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4383,
+      "termos_distintivos": [
+        "síndrome de Estocolmo",
+        "síndrome da mulher maltratada",
+        "vitimodutria",
+        "vitimização primária",
+        "vitimização secundária",
+        "vitimização terciária",
+        "revitimização",
+        "desamparo aprendido",
+        "ciclo da violência doméstica",
+        "culpa da vítima",
+        "precipitação da vítima",
+        "vítima ideal",
+        "teoria da oportunidade",
+        "exposição ao risco"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4389,
+          "pista": "Enunciado que nomeia síndromes específicas (Estocolmo, mulher maltratada), graus de vitimização ou vitimodutria aponta este tema; se a pergunta é sobre o conceito, o surgimento e os fundadores da vitimologia (Mendelsohn, von Hentig), é Vitimologia."
+        },
+        {
+          "tema_id": 4366,
+          "pista": "Menção a vitimodutria, culpa da vítima ou síndromes nomeadas indica este tema; se o enunciado distribui as vítimas em tipos (completamente inocente, provocadora, oculta, imaginária), é Classificação das Vítimas."
+        },
+        {
+          "tema_id": 4377,
+          "pista": "Quando 'primária, secundária e terciária' qualificam a vitimização, isto é, o sofrimento direto do delito, o causado por instituições ou o posterior à vitimação, o tema é este; se qualificam a criminalização (norma incriminadora, persecução, execução) ou se o enunciado fala em cifra negra ou oculta, é aquele tema."
+        },
+        {
+          "tema_id": 4385,
+          "pista": "Se a teoria da oportunidade, do estilo de vida ou das atividades rotineiras é invocada para explicar a vitimização (exposição da vítima ao risco, alvo adequado, guardião capaz), o tema é este; se o enunciado explica a conduta criminosa por anomia, rotulação, associação diferencial ou conflito cultural, é aquele tema."
+        }
+      ],
+      "artigos": []
+    }
+  ]
+}

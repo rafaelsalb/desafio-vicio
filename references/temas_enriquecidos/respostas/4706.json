@@ -1,0 +1,78 @@
+{
+  "tema_id": 4706,
+  "prompt_sha256": "4a0bb2329d066c9b663b842b90c96e3415ab85dd274602e6ed56321220b6d7d5",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aecb7abffeq5jUrozIqUh2b4",
+      "inicio_utc": "2026-12-17T17:36:02+00:00",
+      "segundos": 179.3,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1277,
+        "output": 591,
+        "reasoning": 20016,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 4706, \"termos_distintivos\": [\"Lei Antiterrorismo\", \"estado de terror\", \"organização terrorista\", \"terrorista individual\", \"extremismo\", \"fundamentalismo\", \"subversão da ordem política\", \"movimentos sociais\", \"manifestações populares\", \"financiamento do terrorismo\", \"financiar o terrorismo\"], \"nao_confundir_com\": [{\"tema_id\": 4705, \"pista\": \"Se o enunciado menciona a Lei 13.260/2016, organização terrorista ou terrorista individual, com finalidade de provocar estado de terror, é terrorismo; a definição de quatro ou mais pessoas estruturadas com o fim de obter vantagem, da Lei 12.850/2013, aponta para organizações criminosas.\"}, {\"tema_id\": 4702, \"pista\": \"Atos destinados a provocar estado de terror, ainda que envolvam captação ou entrega de recursos, indicam terrorismo da Lei 13.260/2016; ocultar ou dissimular bens, direitos e valores de origem ilícita, com menção ao COAF e à Lei 9.613/1998, indica lavagem de dinheiro.\"}, {\"tema_id\": 4693, \"pista\": \"Enunciado que pergunta pelo regime de cumprimento inicialmente fechado ou pelo rol da Lei 8.072/1990 indica crimes hediondos, cujo rol não inclui os crimes de terrorismo; menções à Lei 13.260/2016 e à finalidade de provocar estado de terror indicam terrorismo.\"}, {\"tema_id\": 4698, \"pista\": \"A finalidade de provocar estado de terror, própria do terrorismo da Lei 13.260/2016, difere do genocídio, que exige a intenção de destruir, no todo ou em parte, grupo nacional, étnico, racial ou religioso, da Lei 2.889/1956.\"}, {\"tema_id\": 4707, \"pista\": \"Provocar estado de terror com motivação de extremismo ou fundamentalismo indica terrorismo da Lei 13.260/2016; constranger alguém com violência ou grave ameaça para obter informação ou confissão, ou com fim discriminatório, indica tortura da Lei 9.455/1997.\"}], \"artigos\": [{\"norma_id\": \"lei:13260:2016\", \"artigo_inicial\": 1, \"artigo_final\": 2}]}]}",
+      "custo_lista_usd": 0.09258,
+      "prompt_sha256": "4a0bb2329d066c9b663b842b90c96e3415ab85dd274602e6ed56321220b6d7d5",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 4706,
+      "termos_distintivos": [
+        "Lei Antiterrorismo",
+        "estado de terror",
+        "organização terrorista",
+        "terrorista individual",
+        "extremismo",
+        "fundamentalismo",
+        "subversão da ordem política",
+        "movimentos sociais",
+        "manifestações populares",
+        "financiamento do terrorismo",
+        "financiar o terrorismo"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 4705,
+          "pista": "Se o enunciado menciona a Lei 13.260/2016, organização terrorista ou terrorista individual, com finalidade de provocar estado de terror, é terrorismo; a definição de quatro ou mais pessoas estruturadas com o fim de obter vantagem, da Lei 12.850/2013, aponta para organizações criminosas."
+        },
+        {
+          "tema_id": 4702,
+          "pista": "Atos destinados a provocar estado de terror, ainda que envolvam captação ou entrega de recursos, indicam terrorismo da Lei 13.260/2016; ocultar ou dissimular bens, direitos e valores de origem ilícita, com menção ao COAF e à Lei 9.613/1998, indica lavagem de dinheiro."
+        },
+        {
+          "tema_id": 4693,
+          "pista": "Enunciado que pergunta pelo regime de cumprimento inicialmente fechado ou pelo rol da Lei 8.072/1990 indica crimes hediondos, cujo rol não inclui os crimes de terrorismo; menções à Lei 13.260/2016 e à finalidade de provocar estado de terror indicam terrorismo."
+        },
+        {
+          "tema_id": 4698,
+          "pista": "A finalidade de provocar estado de terror, própria do terrorismo da Lei 13.260/2016, difere do genocídio, que exige a intenção de destruir, no todo ou em parte, grupo nacional, étnico, racial ou religioso, da Lei 2.889/1956."
+        },
+        {
+          "tema_id": 4707,
+          "pista": "Provocar estado de terror com motivação de extremismo ou fundamentalismo indica terrorismo da Lei 13.260/2016; constranger alguém com violência ou grave ameaça para obter informação ou confissão, ou com fim discriminatório, indica tortura da Lei 9.455/1997."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "lei:13260:2016",
+          "artigo_inicial": 1,
+          "artigo_final": 2
+        }
+      ]
+    }
+  ]
+}

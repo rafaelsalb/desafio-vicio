@@ -1,0 +1,75 @@
+{
+  "tema_id": 5538,
+  "prompt_sha256": "4e2b05e8b3d384506be0ba9c63c70fdf05685910f69515d95e73d2f1639df5aa",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7aca2398ffesp6bIvtJN82zRi",
+      "inicio_utc": "2026-12-17T18:13:49+00:00",
+      "segundos": 54.5,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1342,
+        "output": 501,
+        "reasoning": 6048,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5538, \"termos_distintivos\": [\"procedimento comum sumário\", \"rito sumário\", \"sanção máxima cominada\", \"alegações preliminares\", \"defesa preliminar escrita\", \"audiência de instrução e julgamento\", \"instrução em audiência única\", \"debates orais\", \"juiz singular\", \"decisão na própria audiência\", \"concentração dos atos probatórios\"], \"nao_confundir_com\": [{\"tema_id\": 5530, \"pista\": \"Enunciado que fixa o rito por crime cuja sanção máxima cominada é inferior a 4 anos e descreve defesa preliminar escrita, instrução concentrada em audiência e debates orais indica o sumário (CPP, arts. 531 a 538); sanção máxima igual ou superior a 4 anos, resposta preliminar e alegações finais escritas (memoriais) indicam o ordinário.\"}, {\"tema_id\": 5539, \"pista\": \"Juizados Especiais Criminais, infração de menor potencial ofensivo, transação penal e composição civil dos danos indicam o sumaríssimo da Lei 9.099/1995; o sumário é rito comum do CPP, perante juiz singular, para crime de maior gravidade e sem institutos consensuais.\"}, {\"tema_id\": 5524, \"pista\": \"Crime doloso contra a vida, pronúncia, quesitação e julgamento pelo Conselho de Sentença indicam o rito do júri; o sumário alcança apenas infrações de competência do juiz singular, sem pronúncia e com sentença proferida pelo próprio juiz em audiência ou logo após os debates.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 394, \"artigo_final\": 394}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 531, \"artigo_final\": 538}]}]}",
+      "custo_lista_usd": 0.03081,
+      "prompt_sha256": "4e2b05e8b3d384506be0ba9c63c70fdf05685910f69515d95e73d2f1639df5aa",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5538,
+      "termos_distintivos": [
+        "procedimento comum sumário",
+        "rito sumário",
+        "sanção máxima cominada",
+        "alegações preliminares",
+        "defesa preliminar escrita",
+        "audiência de instrução e julgamento",
+        "instrução em audiência única",
+        "debates orais",
+        "juiz singular",
+        "decisão na própria audiência",
+        "concentração dos atos probatórios"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5530,
+          "pista": "Enunciado que fixa o rito por crime cuja sanção máxima cominada é inferior a 4 anos e descreve defesa preliminar escrita, instrução concentrada em audiência e debates orais indica o sumário (CPP, arts. 531 a 538); sanção máxima igual ou superior a 4 anos, resposta preliminar e alegações finais escritas (memoriais) indicam o ordinário."
+        },
+        {
+          "tema_id": 5539,
+          "pista": "Juizados Especiais Criminais, infração de menor potencial ofensivo, transação penal e composição civil dos danos indicam o sumaríssimo da Lei 9.099/1995; o sumário é rito comum do CPP, perante juiz singular, para crime de maior gravidade e sem institutos consensuais."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Crime doloso contra a vida, pronúncia, quesitação e julgamento pelo Conselho de Sentença indicam o rito do júri; o sumário alcança apenas infrações de competência do juiz singular, sem pronúncia e com sentença proferida pelo próprio juiz em audiência ou logo após os debates."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 394,
+          "artigo_final": 394
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 531,
+          "artigo_final": 538
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "tema_id": 5572,
+  "prompt_sha256": "d588177deea2bd8b16f4f57521b5b2b5eff43f0f6fb3cdcb68747fd7ef15676d",
+  "sistema_sha256": "61a3063334ec49a60bfa0c80d79d0a45ffbe8ea838c840c471cf3f860841e1b4",
+  "status": "ok",
+  "tentativas": [
+    {
+      "session_id": "ses_d7ac6310cffezBnT4oxH2ziM8b",
+      "inicio_utc": "2026-12-17T18:18:07+00:00",
+      "segundos": 290.7,
+      "modelos": [
+        "opencode-go/glm-5.3#default"
+      ],
+      "desfecho": "succeeded",
+      "tokens": {
+        "input": 1454,
+        "output": 3560,
+        "reasoning": 36279,
+        "cache": {
+          "read": 448,
+          "write": 0
+        }
+      },
+      "erros_transporte": [],
+      "texto": "{\"fichas\": [{\"tema_id\": 5572, \"termos_distintivos\": [\"sentença penal\", \"requisitos da sentença\", \"relatório\", \"fundamentação\", \"motivação das decisões\", \"dispositivo\", \"espécies de sentença\", \"sentença absolutória\", \"sentença condenatória\", \"emendatio libelli\", \"mutatio libelli\", \"intimação da sentença\", \"proferimento da sentença\", \"efeitos da condenação\"], \"nao_confundir_com\": [{\"tema_id\": 5530, \"pista\": \"Enunciado que pergunta sobre requisitos, espécies ou efeitos da sentença indica este tema; se o foco é a sequência de atos da instrução e do debate antes do julgamento, é procedimento ordinário.\"}, {\"tema_id\": 5509, \"pista\": \"Se a questão versa sobre o ato sentencial em si, é este tema; se pede vícios do processo, prejuízo e ocasião de decretar invalidade, é nulidades.\"}, {\"tema_id\": 5512, \"pista\": \"Se o enunciado pergunta o que a sentença deve conter e quando pode ser proferida, é este tema; se pergunta prazo, cabimento e efeitos dos recursos contra a decisão, é parte geral dos recursos.\"}, {\"tema_id\": 6734, \"pista\": \"Julgamento de mérito em primeira instância indica este tema; atos posteriores ao trânsito em julgado, como guia de execução, progressão e livramento condicional, são da Lei de Execução Penal.\"}, {\"tema_id\": 5524, \"pista\": \"Sentença do rito comum, com os requisitos do art. 381 do Código de Processo Penal, indica este tema; pronúncia, quesitos e veredito do conselho de sentença são do procedimento do tribunal do júri.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 381, \"artigo_final\": 392}, {\"norma_id\": \"constituicao:0:1988\", \"artigo_inicial\": 93, \"artigo_final\": 93}]}, {\"tema_id\": 5573, \"termos_distintivos\": [\"provimentos judiciais\", \"provimentos jurisdicionais\", \"classificação das decisões\", \"decisão interlocutória\", \"decisão interlocutória simples\", \"decisão interlocutória mista\", \"interlocutória mista terminativa\", \"despacho de mero expediente\", \"mérito\", \"definitividade\", \"sentença terminativa\", \"acórdão\", \"decisum\"], \"nao_confundir_com\": [{\"tema_id\": 5574, \"pista\": \"Enunciado que pede a natureza de um provimento (interlocutória, despacho) indica este tema; se pergunta as hipóteses de absolvição do art. 386 do Código de Processo Penal, é sentença absolutória.\"}, {\"tema_id\": 5575, \"pista\": \"Se a questão cobra a classificação da decisão quanto à terminatividade e ao mérito, é este tema; se pergunta o que a condenatória deve determinar, é sentença condenatória.\"}, {\"tema_id\": 5512, \"pista\": \"Se a dúvida é tipologiar a decisão, é este tema; se é o recurso cabível e o prazo para impugnar, é parte geral dos recursos.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 381, \"artigo_final\": 382}, {\"norma_id\": \"lei:13105:2015\", \"artigo_inicial\": 203, \"artigo_final\": 203}]}, {\"tema_id\": 5574, \"termos_distintivos\": [\"sentença absolutória\", \"absolvição\", \"absolvição imprópria\", \"absolvição desde logo\", \"inexistência do fato\", \"insuficiência de provas\", \"negativa de autoria\", \"excludente de antijuridicidade\", \"inimputabilidade\", \"medida de segurança\", \"in dubio pro reo\", \"cessação das medidas cautelares\", \"réu em liberdade\"], \"nao_confundir_com\": [{\"tema_id\": 5575, \"pista\": \"Enunciado sobre as hipóteses de absolvição do art. 386 do Código de Processo Penal indica este tema; se pergunta o que a sentença condenatória deve fixar, é sentença condenatória.\"}, {\"tema_id\": 5577, \"pista\": \"Se o enunciado trata de absolvição, in dubio pro reo ou medida de segurança, é este tema; se de reincidência, interdições e perda de função pública, são os efeitos da condenatória.\"}, {\"tema_id\": 5573, \"pista\": \"Se o enunciado pergunta quando o juiz pode absolver, é este tema; se pede a classificação do provimento quanto à natureza, é classificação dos provimentos judiciais.\"}, {\"tema_id\": 5524, \"pista\": \"Absolvição na sentença do rito comum indica este tema; se o enunciado trata da absolvição sumária antes da pronúncia, é procedimento do tribunal do júri.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 386, \"artigo_final\": 386}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 397, \"artigo_final\": 397}]}, {\"tema_id\": 5575, \"termos_distintivos\": [\"sentença condenatória\", \"condenação\", \"título executivo judicial\", \"executividade\", \"regime inicial de cumprimento\", \"reparação do dano\", \"início do cumprimento da pena\", \"imediato recolhimento do réu\", \"pena privativa de liberdade\"], \"nao_confundir_com\": [{\"tema_id\": 5574, \"pista\": \"Enunciado sobre o que a sentença condenatória determina indica este tema; se pergunta as hipóteses de absolvição, é sentença absolutória.\"}, {\"tema_id\": 5576, \"pista\": \"Se a questão cobra o conteúdo da sentença condenatória, como título executivo e valor da reparação, é este tema; se o modo de calcular a pena e escolher o regime, é fixação da pena.\"}, {\"tema_id\": 5577, \"pista\": \"Se pergunta o que a condenatória fixa na sentença, é este tema; se as consequências automáticas da condenação, nos arts. 91 e 92 do Código Penal, são os efeitos da sentença condenatória.\"}, {\"tema_id\": 6734, \"pista\": \"Conteúdo do ato sentencial indica este tema; execução posterior ao trânsito em julgado, com progressão e regressão, é da Lei de Execução Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 387, \"artigo_final\": 387}]}, {\"tema_id\": 5576, \"termos_distintivos\": [\"dosimetria\", \"individualização da pena\", \"circunstâncias judiciais\", \"pena-base\", \"culpabilidade\", \"antecedentes\", \"conduta social\", \"personalidade do agente\", \"motivos do crime\", \"atenuantes e agravantes\", \"sistema trifásico\", \"regime inicial de cumprimento\", \"regime semiaberto\", \"substituição por pena restritiva de direitos\", \"suspensão condicional da pena\"], \"nao_confundir_com\": [{\"tema_id\": 5575, \"pista\": \"Enunciado sobre o cálculo trifásico e a escolha do regime inicial indica este tema; se pergunta o que a sentença condenatória deve conter em geral, é sentença condenatória.\"}, {\"tema_id\": 5577, \"pista\": \"Se o enunciado pergunta como o juiz gradua a pena e fixa o regime, é este tema; se pergunta interdições, reincidência e perda de cargo, são os efeitos da condenatória.\"}, {\"tema_id\": 6734, \"pista\": \"Fixação da pena e do regime inicial na sentença indica este tema; progressão e regressão posteriores ao início da execução são da Lei de Execução Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 33, \"artigo_final\": 36}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 44, \"artigo_final\": 45}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 59, \"artigo_final\": 68}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 76, \"artigo_final\": 77}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 387, \"artigo_final\": 387}]}, {\"tema_id\": 5577, \"termos_distintivos\": [\"efeitos da condenação\", \"efeitos penais\", \"efeitos extrapenais\", \"obrigação de indenizar o dano\", \"instrumentos do crime\", \"produto do crime\", \"perda de cargo público\", \"mandato eletivo\", \"incapacidade para o exercício de função pública\", \"interdição do pátrio poder\", \"tutela ou curatela\", \"inabilitação para dirigir veículo\", \"reincidência\", \"maus antecedentes\"], \"nao_confundir_com\": [{\"tema_id\": 5575, \"pista\": \"Enunciado sobre as consequências automáticas da condenação indica este tema; se pergunta o que a sentença condenatória deve determinar, como regime inicial e reparação, é sentença condenatória.\"}, {\"tema_id\": 5576, \"pista\": \"Se o foco são os efeitos extrapenais e a reincidência, é este tema; se é o cálculo trifásico e o regime inicial, é fixação da pena.\"}, {\"tema_id\": 5574, \"pista\": \"Menção a perda de função pública, interdição do pátrio poder ou inabilitação para dirigir veículo indica este tema; se o enunciado versa sobre hipóteses de absolvição, é sentença absolutória.\"}, {\"tema_id\": 6734, \"pista\": \"Efeitos que a condenação produz de imediato indicam este tema; a fase executiva posterior, com benefícios e alteração do regime, é da Lei de Execução Penal.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 91, \"artigo_final\": 92}, {\"norma_id\": \"decreto-lei:2848:1940\", \"artigo_inicial\": 64, \"artigo_final\": 64}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 387, \"artigo_final\": 387}, {\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 63, \"artigo_final\": 63}]}, {\"tema_id\": 5578, \"termos_distintivos\": [\"princípio da correlação\", \"congruência\", \"identidade entre acusação e sentença\", \"fato narrado na denúncia\", \"imputação\", \"julgamento surpresa\", \"ultra petita\", \"extra petita\", \"citra petita\", \"sentença adstrita à acusação\"], \"nao_confundir_com\": [{\"tema_id\": 5579, \"pista\": \"Enunciado que cobra o princípio e seus limites, de identidade entre o fato imputado e o julgado, indica este tema; se nomeia emendatio ou mutatio libelli e aditamento, é emendatio e mutatio libelli.\"}, {\"tema_id\": 5509, \"pista\": \"Se o enunciado pergunta a vinculação da sentença à acusação, é este tema; se pede requisitos, prejuízo e efeitos do reconhecimento de vícios processuais, é nulidades.\"}, {\"tema_id\": 5524, \"pista\": \"Correlação entre a denúncia e a sentença do juiz singular indica este tema; se a vinculação é entre pronúncia, quesitos e veredito, é procedimento do tribunal do júri.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 383, \"artigo_final\": 384}]}, {\"tema_id\": 5579, \"termos_distintivos\": [\"emendatio libelli\", \"mutatio libelli\", \"aditamento da denúncia\", \"aditamento da queixa\", \"definição jurídica diversa\", \"erro na capitulação\", \"capitulação do crime\", \"descrição do fato\", \"elementar ou circunstância nova\", \"modificação da imputação\", \"novos fatos\", \"prosseguimento da instrução\"], \"nao_confundir_com\": [{\"tema_id\": 5578, \"pista\": \"Enunciado que cita expressamente emendatio ou mutatio libelli, ou aditamento da denúncia, indica este tema; se cobra o princípio e seus desdobramentos de vinculação da sentença à acusação, é princípio da correlação.\"}, {\"tema_id\": 5466, \"pista\": \"Se o juiz corrige a capitulação ou amplia a imputação feita pela acusação, é este tema; se a questão versa sobre titularidade e forma da ação penal, é ação penal.\"}, {\"tema_id\": 5530, \"pista\": \"Enunciado sobre alteração da definição jurídica ou da imputação indica este tema; se descreve a ordem dos atos da instrução e do julgamento, é procedimento ordinário.\"}, {\"tema_id\": 5524, \"pista\": \"Se a alteração da imputação ocorre na sentença do rito comum, é este tema; se o problema é situado na pronúncia ou na desclassificação no júri, é procedimento do tribunal do júri.\"}], \"artigos\": [{\"norma_id\": \"decreto-lei:3689:1941\", \"artigo_inicial\": 383, \"artigo_final\": 384}]}]}",
+      "custo_lista_usd": 0.17744,
+      "prompt_sha256": "d588177deea2bd8b16f4f57521b5b2b5eff43f0f6fb3cdcb68747fd7ef15676d",
+      "erros": []
+    }
+  ],
+  "fichas": [
+    {
+      "tema_id": 5572,
+      "termos_distintivos": [
+        "sentença penal",
+        "requisitos da sentença",
+        "relatório",
+        "fundamentação",
+        "motivação das decisões",
+        "dispositivo",
+        "espécies de sentença",
+        "sentença absolutória",
+        "sentença condenatória",
+        "emendatio libelli",
+        "mutatio libelli",
+        "intimação da sentença",
+        "proferimento da sentença",
+        "efeitos da condenação"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5530,
+          "pista": "Enunciado que pergunta sobre requisitos, espécies ou efeitos da sentença indica este tema; se o foco é a sequência de atos da instrução e do debate antes do julgamento, é procedimento ordinário."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Se a questão versa sobre o ato sentencial em si, é este tema; se pede vícios do processo, prejuízo e ocasião de decretar invalidade, é nulidades."
+        },
+        {
+          "tema_id": 5512,
+          "pista": "Se o enunciado pergunta o que a sentença deve conter e quando pode ser proferida, é este tema; se pergunta prazo, cabimento e efeitos dos recursos contra a decisão, é parte geral dos recursos."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Julgamento de mérito em primeira instância indica este tema; atos posteriores ao trânsito em julgado, como guia de execução, progressão e livramento condicional, são da Lei de Execução Penal."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Sentença do rito comum, com os requisitos do art. 381 do Código de Processo Penal, indica este tema; pronúncia, quesitos e veredito do conselho de sentença são do procedimento do tribunal do júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 381,
+          "artigo_final": 392
+        },
+        {
+          "norma_id": "constituicao:0:1988",
+          "artigo_inicial": 93,
+          "artigo_final": 93
+        }
+      ]
+    },
+    {
+      "tema_id": 5573,
+      "termos_distintivos": [
+        "provimentos judiciais",
+        "provimentos jurisdicionais",
+        "classificação das decisões",
+        "decisão interlocutória",
+        "decisão interlocutória simples",
+        "decisão interlocutória mista",
+        "interlocutória mista terminativa",
+        "despacho de mero expediente",
+        "mérito",
+        "definitividade",
+        "sentença terminativa",
+        "acórdão",
+        "decisum"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5574,
+          "pista": "Enunciado que pede a natureza de um provimento (interlocutória, despacho) indica este tema; se pergunta as hipóteses de absolvição do art. 386 do Código de Processo Penal, é sentença absolutória."
+        },
+        {
+          "tema_id": 5575,
+          "pista": "Se a questão cobra a classificação da decisão quanto à terminatividade e ao mérito, é este tema; se pergunta o que a condenatória deve determinar, é sentença condenatória."
+        },
+        {
+          "tema_id": 5512,
+          "pista": "Se a dúvida é tipologiar a decisão, é este tema; se é o recurso cabível e o prazo para impugnar, é parte geral dos recursos."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 381,
+          "artigo_final": 382
+        },
+        {
+          "norma_id": "lei:13105:2015",
+          "artigo_inicial": 203,
+          "artigo_final": 203
+        }
+      ]
+    },
+    {
+      "tema_id": 5574,
+      "termos_distintivos": [
+        "sentença absolutória",
+        "absolvição",
+        "absolvição imprópria",
+        "absolvição desde logo",
+        "inexistência do fato",
+        "insuficiência de provas",
+        "negativa de autoria",
+        "excludente de antijuridicidade",
+        "inimputabilidade",
+        "medida de segurança",
+        "in dubio pro reo",
+        "cessação das medidas cautelares",
+        "réu em liberdade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5575,
+          "pista": "Enunciado sobre as hipóteses de absolvição do art. 386 do Código de Processo Penal indica este tema; se pergunta o que a sentença condenatória deve fixar, é sentença condenatória."
+        },
+        {
+          "tema_id": 5577,
+          "pista": "Se o enunciado trata de absolvição, in dubio pro reo ou medida de segurança, é este tema; se de reincidência, interdições e perda de função pública, são os efeitos da condenatória."
+        },
+        {
+          "tema_id": 5573,
+          "pista": "Se o enunciado pergunta quando o juiz pode absolver, é este tema; se pede a classificação do provimento quanto à natureza, é classificação dos provimentos judiciais."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Absolvição na sentença do rito comum indica este tema; se o enunciado trata da absolvição sumária antes da pronúncia, é procedimento do tribunal do júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 386,
+          "artigo_final": 386
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 397,
+          "artigo_final": 397
+        }
+      ]
+    },
+    {
+      "tema_id": 5575,
+      "termos_distintivos": [
+        "sentença condenatória",
+        "condenação",
+        "título executivo judicial",
+        "executividade",
+        "regime inicial de cumprimento",
+        "reparação do dano",
+        "início do cumprimento da pena",
+        "imediato recolhimento do réu",
+        "pena privativa de liberdade"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5574,
+          "pista": "Enunciado sobre o que a sentença condenatória determina indica este tema; se pergunta as hipóteses de absolvição, é sentença absolutória."
+        },
+        {
+          "tema_id": 5576,
+          "pista": "Se a questão cobra o conteúdo da sentença condenatória, como título executivo e valor da reparação, é este tema; se o modo de calcular a pena e escolher o regime, é fixação da pena."
+        },
+        {
+          "tema_id": 5577,
+          "pista": "Se pergunta o que a condenatória fixa na sentença, é este tema; se as consequências automáticas da condenação, nos arts. 91 e 92 do Código Penal, são os efeitos da sentença condenatória."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Conteúdo do ato sentencial indica este tema; execução posterior ao trânsito em julgado, com progressão e regressão, é da Lei de Execução Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 387,
+          "artigo_final": 387
+        }
+      ]
+    },
+    {
+      "tema_id": 5576,
+      "termos_distintivos": [
+        "dosimetria",
+        "individualização da pena",
+        "circunstâncias judiciais",
+        "pena-base",
+        "culpabilidade",
+        "antecedentes",
+        "conduta social",
+        "personalidade do agente",
+        "motivos do crime",
+        "atenuantes e agravantes",
+        "sistema trifásico",
+        "regime inicial de cumprimento",
+        "regime semiaberto",
+        "substituição por pena restritiva de direitos",
+        "suspensão condicional da pena"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5575,
+          "pista": "Enunciado sobre o cálculo trifásico e a escolha do regime inicial indica este tema; se pergunta o que a sentença condenatória deve conter em geral, é sentença condenatória."
+        },
+        {
+          "tema_id": 5577,
+          "pista": "Se o enunciado pergunta como o juiz gradua a pena e fixa o regime, é este tema; se pergunta interdições, reincidência e perda de cargo, são os efeitos da condenatória."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Fixação da pena e do regime inicial na sentença indica este tema; progressão e regressão posteriores ao início da execução são da Lei de Execução Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 33,
+          "artigo_final": 36
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 44,
+          "artigo_final": 45
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 59,
+          "artigo_final": 68
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 76,
+          "artigo_final": 77
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 387,
+          "artigo_final": 387
+        }
+      ]
+    },
+    {
+      "tema_id": 5577,
+      "termos_distintivos": [
+        "efeitos da condenação",
+        "efeitos penais",
+        "efeitos extrapenais",
+        "obrigação de indenizar o dano",
+        "instrumentos do crime",
+        "produto do crime",
+        "perda de cargo público",
+        "mandato eletivo",
+        "incapacidade para o exercício de função pública",
+        "interdição do pátrio poder",
+        "tutela ou curatela",
+        "inabilitação para dirigir veículo",
+        "reincidência",
+        "maus antecedentes"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5575,
+          "pista": "Enunciado sobre as consequências automáticas da condenação indica este tema; se pergunta o que a sentença condenatória deve determinar, como regime inicial e reparação, é sentença condenatória."
+        },
+        {
+          "tema_id": 5576,
+          "pista": "Se o foco são os efeitos extrapenais e a reincidência, é este tema; se é o cálculo trifásico e o regime inicial, é fixação da pena."
+        },
+        {
+          "tema_id": 5574,
+          "pista": "Menção a perda de função pública, interdição do pátrio poder ou inabilitação para dirigir veículo indica este tema; se o enunciado versa sobre hipóteses de absolvição, é sentença absolutória."
+        },
+        {
+          "tema_id": 6734,
+          "pista": "Efeitos que a condenação produz de imediato indicam este tema; a fase executiva posterior, com benefícios e alteração do regime, é da Lei de Execução Penal."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 91,
+          "artigo_final": 92
+        },
+        {
+          "norma_id": "decreto-lei:2848:1940",
+          "artigo_inicial": 64,
+          "artigo_final": 64
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 387,
+          "artigo_final": 387
+        },
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 63,
+          "artigo_final": 63
+        }
+      ]
+    },
+    {
+      "tema_id": 5578,
+      "termos_distintivos": [
+        "princípio da correlação",
+        "congruência",
+        "identidade entre acusação e sentença",
+        "fato narrado na denúncia",
+        "imputação",
+        "julgamento surpresa",
+        "ultra petita",
+        "extra petita",
+        "citra petita",
+        "sentença adstrita à acusação"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5579,
+          "pista": "Enunciado que cobra o princípio e seus limites, de identidade entre o fato imputado e o julgado, indica este tema; se nomeia emendatio ou mutatio libelli e aditamento, é emendatio e mutatio libelli."
+        },
+        {
+          "tema_id": 5509,
+          "pista": "Se o enunciado pergunta a vinculação da sentença à acusação, é este tema; se pede requisitos, prejuízo e efeitos do reconhecimento de vícios processuais, é nulidades."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Correlação entre a denúncia e a sentença do juiz singular indica este tema; se a vinculação é entre pronúncia, quesitos e veredito, é procedimento do tribunal do júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 383,
+          "artigo_final": 384
+        }
+      ]
+    },
+    {
+      "tema_id": 5579,
+      "termos_distintivos": [
+        "emendatio libelli",
+        "mutatio libelli",
+        "aditamento da denúncia",
+        "aditamento da queixa",
+        "definição jurídica diversa",
+        "erro na capitulação",
+        "capitulação do crime",
+        "descrição do fato",
+        "elementar ou circunstância nova",
+        "modificação da imputação",
+        "novos fatos",
+        "prosseguimento da instrução"
+      ],
+      "nao_confundir_com": [
+        {
+          "tema_id": 5578,
+          "pista": "Enunciado que cita expressamente emendatio ou mutatio libelli, ou aditamento da denúncia, indica este tema; se cobra o princípio e seus desdobramentos de vinculação da sentença à acusação, é princípio da correlação."
+        },
+        {
+          "tema_id": 5466,
+          "pista": "Se o juiz corrige a capitulação ou amplia a imputação feita pela acusação, é este tema; se a questão versa sobre titularidade e forma da ação penal, é ação penal."
+        },
+        {
+          "tema_id": 5530,
+          "pista": "Enunciado sobre alteração da definição jurídica ou da imputação indica este tema; se descreve a ordem dos atos da instrução e do julgamento, é procedimento ordinário."
+        },
+        {
+          "tema_id": 5524,
+          "pista": "Se a alteração da imputação ocorre na sentença do rito comum, é este tema; se o problema é situado na pronúncia ou na desclassificação no júri, é procedimento do tribunal do júri."
+        }
+      ],
+      "artigos": [
+        {
+          "norma_id": "decreto-lei:3689:1941",
+          "artigo_inicial": 383,
+          "artigo_final": 384
+        }
+      ]
+    }
+  ]
+}
