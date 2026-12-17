@@ -75,6 +75,11 @@ normas: requirements
 	$(PYTHON_INTERPRETER) scripts/update_normas.py
 
 
+## Rebuild references/normas/faixas_artigos.csv from the versioned Planalto texts (offline)
+.PHONY: faixas
+faixas: requirements
+	$(PYTHON_INTERPRETER) scripts/build_faixas.py
+
 ## Build versioned embedding matrices in references/embeddings/ (CPU, isolated group)
 .PHONY: embeddings
 embeddings:

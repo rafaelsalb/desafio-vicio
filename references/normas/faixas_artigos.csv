@@ -1,0 +1,584 @@
+codigo,grupo,tipo,nivel,rotulo,nome,art_ini,art_fim,n_artigos,bloco
+CP,estrutural,parte,0,PARTE GERAL,PARTE GERAL,1,120,121,0
+CP,estrutural,titulo,1,TÍTULO I,DA APLICAÇÃO DA LEI PENAL,1,12,12,1
+CP,rubrica,rubrica,5,rubrica,Anterioridade da Lei,1,1,1,4
+CP,rubrica,rubrica,5,rubrica,Lei penal no tempo,2,2,1,6
+CP,rubrica,rubrica,5,rubrica,Lei excepcional ou temporária,3,3,1,9
+CP,rubrica,rubrica,5,rubrica,Tempo do crime,4,4,1,11
+CP,rubrica,rubrica,5,rubrica,Territorialidade,5,5,1,13
+CP,rubrica,rubrica,5,rubrica,Lugar do crime,6,6,1,17
+CP,rubrica,rubrica,5,rubrica,Extraterritorialidade,7,8,2,19
+CP,rubrica,rubrica,5,rubrica,Eficácia de sentença estrangeira,9,9,1,42
+CP,rubrica,rubrica,5,rubrica,Contagem de prazo,10,10,1,49
+CP,rubrica,rubrica,5,rubrica,Frações não computáveis da pena,11,11,1,51
+CP,rubrica,rubrica,5,rubrica,Legislação especial,12,12,1,53
+CP,estrutural,titulo,1,TÍTULO II,DO CRIME,13,25,13,55
+CP,rubrica,rubrica,5,rubrica,Relação de causalidade,13,14,2,57
+CP,rubrica,rubrica,5,rubrica,Desistência voluntária e arrependimento eficaz,15,15,1,73
+CP,rubrica,rubrica,5,rubrica,Arrependimento posterior,16,16,1,75
+CP,rubrica,rubrica,5,rubrica,Crime impossível,17,18,2,77
+CP,rubrica,rubrica,5,rubrica,Agravação pelo resultado,19,19,1,85
+CP,rubrica,rubrica,5,rubrica,Erro sobre elementos do tipo,20,20,1,87
+CP,rubrica,rubrica,5,rubrica,Erro sobre a ilicitude do fato,21,21,1,95
+CP,rubrica,rubrica,5,rubrica,Coação irresistível e obediência hierárquica,22,22,1,98
+CP,rubrica,rubrica,5,rubrica,Exclusão de ilicitude,23,23,1,100
+CP,rubrica,rubrica,5,rubrica,Estado de necessidade,24,24,1,107
+CP,rubrica,rubrica,5,rubrica,Legítima defesa,25,25,1,111
+CP,estrutural,titulo,1,TÍTULO III,DA IMPUTABILIDADE PENAL,26,28,3,114
+CP,rubrica,rubrica,5,rubrica,Inimputáveis,26,26,1,116
+CP,rubrica,rubrica,5,rubrica,Menores de dezoito anos,27,27,1,120
+CP,rubrica,rubrica,5,rubrica,Emoção e paixão,28,28,1,122
+CP,estrutural,titulo,1,TÍTULO IV,DO CONCURSO DE PESSOAS,29,31,3,129
+CP,rubrica,rubrica,5,rubrica,Circunstâncias incomunicáveis,30,30,1,134
+CP,rubrica,rubrica,5,rubrica,Casos de impunibilidade,31,31,1,136
+CP,estrutural,titulo,1,TÍTULO V,DAS PENAS,32,95,65,138
+CP,estrutural,capitulo,2,CAPÍTULO I,DAS ESPÉCIES DE PENA,32,52,21,140
+CP,estrutural,secao,3,SEÇÃO I,DAS PENAS PRIVATIVAS DE LIBERDADE,33,42,10,146
+CP,rubrica,rubrica,5,rubrica,Reclusão e detenção,33,33,1,148
+CP,rubrica,rubrica,5,rubrica,Regras do regime fechado,34,34,1,160
+CP,rubrica,rubrica,5,rubrica,Regras do regime semi-aberto,35,35,1,165
+CP,rubrica,rubrica,5,rubrica,Regras do regime aberto,36,36,1,169
+CP,rubrica,rubrica,5,rubrica,Regime especial,37,37,1,173
+CP,rubrica,rubrica,5,rubrica,Direitos do preso,38,38,1,175
+CP,rubrica,rubrica,5,rubrica,Trabalho do preso,39,39,1,177
+CP,rubrica,rubrica,5,rubrica,Legislação especial,40,40,1,179
+CP,rubrica,rubrica,5,rubrica,Superveniência de doença mental,41,41,1,181
+CP,rubrica,rubrica,5,rubrica,Detração,42,42,1,183
+CP,estrutural,secao,3,SEÇÃO II,DAS PENAS RESTRITIVAS DE DIREITOS,43,48,6,185
+CP,rubrica,rubrica,5,rubrica,Penas restritivas de direitos,43,44,2,187
+CP,rubrica,rubrica,5,rubrica,Conversão das penas restritivas de direitos,45,45,1,204
+CP,rubrica,rubrica,5,rubrica,Prestação de serviços à comunidade ou a entidades públicas,46,46,1,210
+CP,rubrica,rubrica,5,rubrica,Interdição temporária de direitos,47,47,1,216
+CP,rubrica,rubrica,5,rubrica,Limitação de fim de semana,48,48,1,223
+CP,estrutural,secao,3,SEÇÃO III,DA PENA DE MULTA,49,52,4,226
+CP,rubrica,rubrica,5,rubrica,Multa,49,49,1,228
+CP,rubrica,rubrica,5,rubrica,Pagamento da multa,50,50,1,232
+CP,rubrica,rubrica,5,rubrica,Conversão da Multa e revogação,51,51,1,239
+CP,rubrica,rubrica,5,rubrica,Suspensão da execução da multa,52,52,1,243
+CP,estrutural,capitulo,2,CAPÍTULO II,DA COMINAÇÃO DAS PENAS,53,58,6,245
+CP,rubrica,rubrica,5,rubrica,Penas privativas de liberdade,53,53,1,247
+CP,rubrica,rubrica,5,rubrica,Penas restritivas de direitos,54,58,5,249
+CP,estrutural,capitulo,2,CAPÍTULO III,DA APLICAÇÃO DA PENA,59,76,18,257
+CP,rubrica,rubrica,5,rubrica,Fixação da pena,59,59,1,259
+CP,rubrica,rubrica,5,rubrica,Critérios especiais da pena de multa,60,60,1,265
+CP,rubrica,rubrica,5,rubrica,Circunstâncias agravantes,61,61,1,270
+CP,rubrica,rubrica,5,rubrica,Agravantes no caso de concurso de pessoas,62,62,1,286
+CP,rubrica,rubrica,5,rubrica,Reincidência,63,64,2,292
+CP,rubrica,rubrica,5,rubrica,Circunstâncias atenuantes,65,66,2,297
+CP,rubrica,rubrica,5,rubrica,Concurso de circunstâncias agravantes e atenuantes,67,67,1,308
+CP,rubrica,rubrica,5,rubrica,Cálculo da pena,68,68,1,310
+CP,rubrica,rubrica,5,rubrica,Concurso material,69,69,1,313
+CP,rubrica,rubrica,5,rubrica,Concurso formal,70,70,1,317
+CP,rubrica,rubrica,5,rubrica,Crime continuado,71,71,1,320
+CP,rubrica,rubrica,5,rubrica,Multas no concurso de crimes,72,72,1,323
+CP,rubrica,rubrica,5,rubrica,Erro na execução,73,73,1,325
+CP,rubrica,rubrica,5,rubrica,Resultado diverso do pretendido,74,74,1,327
+CP,rubrica,rubrica,5,rubrica,Limite das penas,75,75,1,329
+CP,rubrica,rubrica,5,rubrica,Concurso de infrações,76,76,1,333
+CP,estrutural,capitulo,2,CAPÍTULO IV,DA SUSPENSÃO CONDICIONAL DA PENA,77,82,6,335
+CP,rubrica,rubrica,5,rubrica,Requisitos da suspensão da pena,77,80,4,337
+CP,rubrica,rubrica,5,rubrica,Revogação obrigatória,81,81,1,352
+CP,rubrica,rubrica,5,rubrica,Cumprimento das condições,82,82,1,362
+CP,estrutural,capitulo,2,CAPÍTULO V,DO LIVRAMENTO CONDICIONAL,83,90,8,364
+CP,rubrica,rubrica,5,rubrica,Requisitos do livramento condicional,83,83,1,366
+CP,rubrica,rubrica,5,rubrica,Soma de penas,84,84,1,378
+CP,rubrica,rubrica,5,rubrica,Especificações das condições,85,85,1,380
+CP,rubrica,rubrica,5,rubrica,Revogação do livramento,86,86,1,382
+CP,rubrica,rubrica,5,rubrica,Revogação facultativa,87,87,1,386
+CP,rubrica,rubrica,5,rubrica,Efeitos da revogação,88,88,1,388
+CP,rubrica,rubrica,5,rubrica,Extinção,89,90,2,390
+CP,estrutural,capitulo,2,CAPÍTULO VI,DOS EFEITOS DA CONDENAÇÃO,91,92,3,393
+CP,rubrica,rubrica,5,rubrica,Efeitos genéricos e específicos,91,92,3,395
+CP,estrutural,capitulo,2,CAPÍTULO VII,DA REABILITAÇÃO,93,95,3,425
+CP,rubrica,rubrica,5,rubrica,Reabilitação,93,95,3,427
+CP,estrutural,titulo,1,TÍTULO VI,DAS MEDIDAS DE SEGURANÇA,96,99,4,436
+CP,rubrica,rubrica,5,rubrica,Espécies de medidas de segurança,96,96,1,438
+CP,rubrica,rubrica,5,rubrica,Imposição da medida de segurança para inimputável,97,97,1,443
+CP,rubrica,rubrica,5,rubrica,Substituição da pena por medida de segurança para o semi-imputável,98,98,1,452
+CP,rubrica,rubrica,5,rubrica,Direitos do internado,99,99,1,454
+CP,estrutural,titulo,1,TÍTULO VII,DA AÇÃO PENAL,100,106,7,456
+CP,rubrica,rubrica,5,rubrica,Ação pública e de iniciativa privada,100,100,1,458
+CP,rubrica,rubrica,5,rubrica,A ação penal no crime complexo,101,101,1,464
+CP,rubrica,rubrica,5,rubrica,Irretratabilidade da representação,102,102,1,466
+CP,rubrica,rubrica,5,rubrica,Decadência do direito de queixa ou de representação,103,103,1,468
+CP,rubrica,rubrica,5,rubrica,Renúncia expressa ou tácita do direito de queixa,104,104,1,471
+CP,rubrica,rubrica,5,rubrica,Perdão do ofendido,105,106,2,474
+CP,estrutural,titulo,1,TÍTULO VIII,DA EXTINÇÃO DA PUNIBILIDADE,107,120,14,482
+CP,rubrica,rubrica,5,rubrica,Extinção da punibilidade,107,108,2,484
+CP,rubrica,rubrica,5,rubrica,Prescrição antes de transitar em julgado a sentença,109,109,1,496
+CP,rubrica,rubrica,5,rubrica,Prescrição depois de transitar em julgado sentença final condenatória,110,110,1,506
+CP,rubrica,rubrica,5,rubrica,Termo inicial da prescrição antes de transitar em julgado a sentença final,111,111,1,510
+CP,rubrica,rubrica,5,rubrica,Termo inicial da prescrição após a sentença condenatória irrecorrível,112,112,1,517
+CP,rubrica,rubrica,5,rubrica,Prescrição no caso de evasão do condenado ou de revogação do livramento condicional,113,113,1,521
+CP,rubrica,rubrica,5,rubrica,Prescrição da multa,114,114,1,523
+CP,rubrica,rubrica,5,rubrica,Redução dos prazos de prescrição,115,115,1,527
+CP,rubrica,rubrica,5,rubrica,Causas impeditivas da prescrição,116,116,1,529
+CP,rubrica,rubrica,5,rubrica,Causas interruptivas da prescrição,117,119,3,536
+CP,rubrica,rubrica,5,rubrica,Perdão judicial,120,120,1,548
+CP,estrutural,parte,0,PARTE ESPECIAL,PARTE ESPECIAL,121,361,313,550
+CP,estrutural,titulo,1,TÍTULO I,DOS CRIMES CONTRA A PESSOA,121,154-B,44,552
+CP,estrutural,capitulo,2,CAPÍTULO I,DOS CRIMES CONTRA A VIDA,121,128,10,554
+CP,rubrica,rubrica,5,rubrica,Homicídio simples,121,121,1,556
+CP,rubrica,rubrica,5,rubrica,Feminicídio,121-A,121-A,1,597
+CP,rubrica,rubrica,5,rubrica,Vicaricídio,121-B,121-B,1,611
+CP,rubrica,rubrica,5,rubrica,"Induzimento, instigação ou auxílio a suicídio ou a automutilação",122,122,1,618
+CP,rubrica,rubrica,5,rubrica,Infanticídio,123,123,1,632
+CP,rubrica,rubrica,5,rubrica,Aborto provocado pela gestante ou com seu consentimento,124,124,1,635
+CP,rubrica,rubrica,5,rubrica,Aborto provocado por terceiro,125,126,2,638
+CP,rubrica,rubrica,5,rubrica,Forma qualificada,127,128,2,644
+CP,estrutural,capitulo,2,CAPÍTULO II,DAS LESÕES CORPORAIS,129,129,1,651
+CP,rubrica,rubrica,5,rubrica,Lesão corporal,129,129,1,653
+CP,estrutural,capitulo,2,CAPÍTULO III,DA PERICLITAÇÃO DA VIDA E DA SAÚDE,130,136,8,703
+CP,rubrica,rubrica,5,rubrica,Perigo de contágio venéreo,130,130,1,705
+CP,rubrica,rubrica,5,rubrica,Perigo de contágio de moléstia grave,131,131,1,711
+CP,rubrica,rubrica,5,rubrica,Perigo para a vida ou saúde de outrem,132,132,1,714
+CP,rubrica,rubrica,5,rubrica,Abandono de incapaz,133,133,1,718
+CP,rubrica,rubrica,5,rubrica,Exposição ou abandono de recém-nascido,134,134,1,730
+CP,rubrica,rubrica,5,rubrica,Omissão de socorro,135,135,1,737
+CP,rubrica,rubrica,5,rubrica,Condicionamento de atendimento médico-hospitalar emergencial,135-A,135-A,1,741
+CP,rubrica,rubrica,5,rubrica,Maus-tratos,136,136,1,745
+CP,estrutural,capitulo,2,CAPÍTULO IV,DA RIXA,137,137,1,753
+CP,rubrica,rubrica,5,rubrica,Rixa,137,137,1,755
+CP,estrutural,capitulo,2,CAPÍTULO V,DOS CRIMES CONTRA A HONRA,138,145,8,759
+CP,rubrica,rubrica,5,rubrica,Calúnia,138,138,1,761
+CP,rubrica,rubrica,5,rubrica,Difamação,139,139,1,771
+CP,rubrica,rubrica,5,rubrica,Injúria,140,140,1,776
+CP,rubrica,rubrica,5,rubrica,Disposições comuns,141,141,1,786
+CP,rubrica,rubrica,5,rubrica,Exclusão do crime,142,142,1,795
+CP,rubrica,rubrica,5,rubrica,Retratação,143,145,3,801
+CP,estrutural,capitulo,2,CAPÍTULO VI,DOS CRIMES CONTRA A LIBERDADE INDIVIDUAL,146,154-B,16,807
+CP,estrutural,secao,3,SEÇÃO I,DOS CRIMES CONTRA A LIBERDADE PESSOAL,146,149-A,9,809
+CP,rubrica,rubrica,5,rubrica,Constrangimento ilegal,146,146,1,811
+CP,rubrica,rubrica,5,rubrica,Intimidação sistemática (bullying),146-A,146-A,1,820
+CP,rubrica,rubrica,5,rubrica,Ameaça,147,147,1,826
+CP,rubrica,rubrica,5,rubrica,Perseguição,147-A,147-A,1,831
+CP,rubrica,rubrica,5,rubrica,Violência psicológica contra a mulher,147-B,147-C,2,840
+CP,rubrica,rubrica,5,rubrica,Seqüestro e cárcere privado,148,148,1,846
+CP,rubrica,rubrica,5,rubrica,Redução a condição análoga à de escravo,149,149,1,859
+CP,rubrica,rubrica,5,rubrica,Tráfico de Pessoas,149-A,149-A,1,868
+CP,estrutural,secao,3,SEÇÃO II,DOS CRIMES CONTRA A INVIOLABILIDADE DO DOMICÍLIO,150,150,1,882
+CP,rubrica,rubrica,5,rubrica,Violação de domicílio,150,150,1,884
+CP,estrutural,secao,3,SEÇÃO III,DOS CRIMES CONTRA A INVIOLABILIDADE DE CORRESPONDÊNCIA,151,152,2,900
+CP,rubrica,rubrica,5,rubrica,Violação de correspondência,151,151,1,903
+CP,rubrica,rubrica,5,rubrica,Correspondência comercial,152,152,1,917
+CP,estrutural,secao,3,SEÇÃO IV,DOS CRIMES CONTRA A INVIOLABILIDADE DOS SEGREDOS,153,154-B,4,921
+CP,rubrica,rubrica,5,rubrica,Divulgação de segredo,153,153,1,923
+CP,rubrica,rubrica,5,rubrica,Violação do segredo profissional,154,154,1,930
+CP,rubrica,rubrica,5,rubrica,Invasão de dispositivo informático Vigência,154-A,154-A,1,934
+CP,rubrica,rubrica,5,rubrica,Ação penal Vigência,154-B,154-B,1,947
+CP,estrutural,titulo,1,TÍTULO II,DOS CRIMES CONTRA O PATRIMÔNIO,155,183-A,33,949
+CP,estrutural,capitulo,2,CAPÍTULO I,DO FURTO,155,156,2,951
+CP,rubrica,rubrica,5,rubrica,Furto,155,155,1,953
+CP,rubrica,rubrica,5,rubrica,Furto de coisa comum,156,156,1,993
+CP,estrutural,capitulo,2,CAPÍTULO II,DO ROUBO E DA EXTORSÃO,157,160,4,998
+CP,rubrica,rubrica,5,rubrica,Roubo,157,157,1,1000
+CP,rubrica,rubrica,5,rubrica,Extorsão,158,158,1,1033
+CP,rubrica,rubrica,5,rubrica,Extorsão mediante seqüestro,159,159,1,1040
+CP,rubrica,rubrica,5,rubrica,Extorsão indireta,160,160,1,1051
+CP,estrutural,capitulo,2,CAPÍTULO III,DA USURPAÇÃO,161,162,2,1054
+CP,rubrica,rubrica,5,rubrica,Alteração de limites,161,161,1,1056
+CP,rubrica,rubrica,5,rubrica,Supressão ou alteração de marca em animais,162,162,1,1066
+CP,estrutural,capitulo,2,CAPÍTULO IV,DO DANO,163,167,5,1069
+CP,rubrica,rubrica,5,rubrica,Dano,163,163,1,1071
+CP,rubrica,rubrica,5,rubrica,Introdução ou abandono de animais em propriedade alheia,164,164,1,1081
+CP,rubrica,rubrica,5,rubrica,"Dano em coisa de valor artístico, arqueológico ou histórico",165,165,1,1084
+CP,rubrica,rubrica,5,rubrica,Alteração de local especialmente protegido,166,166,1,1087
+CP,rubrica,rubrica,5,rubrica,Ação penal,167,167,1,1090
+CP,estrutural,capitulo,2,CAPÍTULO V,DA APROPRIAÇÃO INDÉBITA,168,170,4,1092
+CP,rubrica,rubrica,5,rubrica,Apropriação indébita,168,168,1,1094
+CP,rubrica,rubrica,5,rubrica,Apropriação indébita previdenciária,168-A,168-A,1,1102
+CP,rubrica,rubrica,5,rubrica,"Apropriação de coisa havida por erro, caso fortuito ou força da natureza",169,170,2,1116
+CP,estrutural,capitulo,2,CAPÍTULO VI,DO ESTELIONATO E OUTRAS FRAUDES,171,179,10,1125
+CP,rubrica,rubrica,5,rubrica,Estelionato,171,171,1,1127
+CP,rubrica,rubrica,5,rubrica,IV,171-A,171-A,1,1156
+CP,rubrica,rubrica,5,rubrica,Duplicata simulada,172,172,1,1159
+CP,rubrica,rubrica,5,rubrica,Abuso de incapazes,173,173,1,1163
+CP,rubrica,rubrica,5,rubrica,Induzimento à especulação,174,174,1,1166
+CP,rubrica,rubrica,5,rubrica,Fraude no comércio,175,175,1,1169
+CP,rubrica,rubrica,5,rubrica,Outras fraudes,176,176,1,1177
+CP,rubrica,rubrica,5,rubrica,Fraudes e abusos na fundação ou administração de sociedade por ações,177,177,1,1181
+CP,rubrica,rubrica,5,rubrica,"Emissão irregular de conhecimento de depósito ou ""warrant",178,178,1,1195
+CP,rubrica,rubrica,5,rubrica,Fraude à execução,179,179,1,1198
+CP,estrutural,capitulo,2,CAPÍTULO VII,DA RECEPTAÇÃO,180,180-A,2,1202
+CP,rubrica,rubrica,5,rubrica,Receptação,180,180,1,1204
+CP,rubrica,rubrica,5,rubrica,Receptação de animal,180-A,180-A,1,1218
+CP,estrutural,capitulo,2,CAPÍTULO VIII,DISPOSIÇÕES GERAIS,181,183-A,4,1221
+CP,estrutural,titulo,1,TÍTULO III,DOS CRIMES CONTRA A PROPRIEDADE IMATERIAL,184,196,13,1235
+CP,estrutural,capitulo,2,CAPÍTULO I,DOS CRIMES CONTRA A PROPRIEDADE INTELECTUAL,184,186,3,1237
+CP,rubrica,rubrica,5,rubrica,Violação de direito autoral,184,184,1,1239
+CP,rubrica,rubrica,5,rubrica,Usurpação de nome ou pseudônimo alheio,185,186,2,1248
+CP,estrutural,capitulo,2,CAPÍTULO II,DOS CRIMES CONTRA O PRIVILÉGIO DE INVENÇÃO,187,191,5,1255
+CP,rubrica,rubrica,5,rubrica,Violação de privilégio de invenção,187,187,1,1257
+CP,rubrica,rubrica,5,rubrica,Falsa atribuição de privilégio,188,188,1,1259
+CP,rubrica,rubrica,5,rubrica,Usurpação ou indevida exploração de modelo ou desenho privilegiado,189,189,1,1261
+CP,rubrica,rubrica,5,rubrica,Falsa declaração de depósito em modelo ou desenho,190,191,2,1263
+CP,estrutural,capitulo,2,CAPÍTULO III,DOS CRIMES CONTRA AS MARCAS DE INDÚSTRIA E COMÉRCIO,192,195,4,1266
+CP,rubrica,rubrica,5,rubrica,Violação do direito de marca,192,192,1,1269
+CP,rubrica,rubrica,5,rubrica,"Uso indevido de armas, brasões e distintivos públicos",193,193,1,1271
+CP,rubrica,rubrica,5,rubrica,Marca com falsa indicação de procedência,194,195,2,1273
+CP,estrutural,capitulo,2,CAPÍTULO IV,DOS CRIMES DE CONCORRÊNCIA DESLEAL,196,196,1,1276
+CP,rubrica,rubrica,5,rubrica,Concorrência desleal,196,196,1,1278
+CP,estrutural,titulo,1,TÍTULO IV,DOS CRIMES CONTRA A ORGANIZAÇÃO DO TRABALHO,197,207,11,1280
+CP,rubrica,rubrica,5,rubrica,Atentado contra a liberdade de trabalho,197,197,1,1283
+CP,rubrica,rubrica,5,rubrica,Atentado contra a liberdade de contrato de trabalho e boicotagem violenta,198,198,1,1289
+CP,rubrica,rubrica,5,rubrica,Atentado contra a liberdade de associação,199,199,1,1292
+CP,rubrica,rubrica,5,rubrica,"Paralisação de trabalho, seguida de violência ou perturbação da ordem",200,200,1,1295
+CP,rubrica,rubrica,5,rubrica,Paralisação de trabalho de interesse coletivo,201,201,1,1299
+CP,rubrica,rubrica,5,rubrica,"Invasão de estabelecimento industrial, comercial ou agrícola. Sabotagem",202,202,1,1302
+CP,rubrica,rubrica,5,rubrica,Frustração de direito assegurado por lei trabalhista,203,203,1,1305
+CP,rubrica,rubrica,5,rubrica,Frustração de lei sobre a nacionalização do trabalho,204,204,1,1312
+CP,rubrica,rubrica,5,rubrica,Exercício de atividade com infração de decisão administrativa,205,205,1,1315
+CP,rubrica,rubrica,5,rubrica,Aliciamento para o fim de emigração,206,206,1,1318
+CP,rubrica,rubrica,5,rubrica,Aliciamento de trabalhadores de um local para outro do território nacional,207,207,1,1321
+CP,estrutural,titulo,1,TÍTULO V,DOS CRIMES CONTRA O SENTIMENTO RELIGIOSO E CONTRA O RESPEITO AOS MORTOS,208,212,5,1326
+CP,estrutural,capitulo,2,CAPÍTULO I,DOS CRIMES CONTRA O SENTIMENTO RELIGIOSO,208,208,1,1329
+CP,rubrica,rubrica,5,rubrica,Ultraje a culto e impedimento ou perturbação de ato a ele relativo,208,208,1,1331
+CP,estrutural,capitulo,2,CAPÍTULO II,DOS CRIMES CONTRA O RESPEITO AOS MORTOS,209,212,4,1335
+CP,rubrica,rubrica,5,rubrica,Impedimento ou perturbação de cerimônia funerária,209,209,1,1337
+CP,rubrica,rubrica,5,rubrica,Violação de sepultura,210,210,1,1341
+CP,rubrica,rubrica,5,rubrica,"Destruição, subtração ou ocultação de cadáver",211,211,1,1344
+CP,rubrica,rubrica,5,rubrica,Vilipêndio a cadáver,212,212,1,1347
+CP,estrutural,titulo,1,TÍTULO VI,DOS CRIMES CONTRA A DIGNIDADE SEXUAL,213,234-C,34,1350
+CP,estrutural,capitulo,2,CAPÍTULO I,DOS CRIMES CONTRA A LIBERDADE SEXUAL,213,216-A,6,1353
+CP,rubrica,rubrica,5,rubrica,Estupro,213,214,2,1356
+CP,rubrica,rubrica,5,rubrica,Violação sexual mediante fraude,215,215,1,1364
+CP,rubrica,rubrica,5,rubrica,Importunação sexual,215-A,216,2,1368
+CP,rubrica,rubrica,5,rubrica,Assédio sexual,216-A,216-A,1,1372
+CP,estrutural,capitulo,2,CAPÍTULO I-A,DA EXPOSIÇÃO DA INTIMIDADE SEXUAL,216-B,216-B,1,1377
+CP,rubrica,rubrica,5,rubrica,Registro não autorizado da intimidade sexual,216-B,216-B,1,1380
+CP,estrutural,capitulo,2,CAPÍTULO II,DOS CRIMES SEXUAIS CONTRA VULNERÁVEL,217,218-C,6,1384
+CP,rubrica,rubrica,5,rubrica,Sedução,217,217,1,1387
+CP,rubrica,rubrica,5,rubrica,Estupro de vulnerável,217-A,217-A,1,1389
+CP,rubrica,rubrica,5,rubrica,Corrupção de menores,218,218,1,1400
+CP,rubrica,rubrica,5,rubrica,Satisfação de lascívia mediante presença de criança ou adolescente,218-A,218-A,1,1404
+CP,rubrica,rubrica,5,rubrica,Favorecimento da prostituição ou de outra forma de exploração sexual de criança ou adolescente ou de vulnerável,218-B,218-B,1,1407
+CP,rubrica,rubrica,5,rubrica,"Divulgação de cena de estupro ou de cena de estupro de vulnerável, de cena de sexo ou de pornografia",218-C,218-C,1,1415
+CP,estrutural,capitulo,2,CAPÍTULO III,DO RAPTO,219,222,4,1422
+CP,rubrica,rubrica,5,rubrica,Rapto violento ou mediante fraude,219,219,1,1424
+CP,rubrica,rubrica,5,rubrica,Rapto consensual,220,220,1,1426
+CP,rubrica,rubrica,5,rubrica,Diminuição de pena,221,221,1,1428
+CP,rubrica,rubrica,5,rubrica,Concurso de rapto e outro crime,222,222,1,1430
+CP,estrutural,capitulo,2,CAPÍTULO IV,DISPOSIÇÕES GERAIS,223,226,4,1432
+CP,rubrica,rubrica,5,rubrica,Ação penal,225,225,1,1436
+CP,rubrica,rubrica,5,rubrica,Aumento de pena,226,226,1,1439
+CP,estrutural,capitulo,2,CAPÍTULO V,DO LENOCÍNIO E DO TRÁFICO DE PESSOA PARA FIM DE PROSTITUIÇÃO OU OUTRA FORMA DE EXPLORAÇÃO SEXUAL,227,232-A,8,1449
+CP,rubrica,rubrica,5,rubrica,Mediação para servir a lascívia de outrem,227,227,1,1454
+CP,rubrica,rubrica,5,rubrica,Favorecimento da prostituição ou outra forma de exploração sexual,228,228,1,1462
+CP,rubrica,rubrica,5,rubrica,Casa de prostituição,229,229,1,1470
+CP,rubrica,rubrica,5,rubrica,Rufianismo,230,230,1,1473
+CP,rubrica,rubrica,5,rubrica,Tráfico internacional de pessoa para fim de exploração sexual,231,232,3,1480
+CP,rubrica,rubrica,5,rubrica,Promoção de migração ilegal,232-A,232-A,1,1484
+CP,estrutural,capitulo,2,CAPÍTULO VI,DO ULTRAJE PÚBLICO AO PUDOR,233,234,2,1492
+CP,rubrica,rubrica,5,rubrica,Ato obsceno,233,233,1,1494
+CP,rubrica,rubrica,5,rubrica,Escrito ou objeto obsceno,234,234,1,1497
+CP,estrutural,capitulo,2,CAPÍTULO VII,DISPOSIÇÕES GERAIS,234-A,234-C,3,1504
+CP,rubrica,rubrica,5,rubrica,Aumento de pena,234-A,234-C,3,1507
+CP,estrutural,titulo,1,TÍTULO VII,DOS CRIMES CONTRA A FAMÍLIA,235,249,15,1518
+CP,estrutural,capitulo,2,CAPÍTULO I,DOS CRIMES CONTRA O CASAMENTO,235,240,6,1520
+CP,rubrica,rubrica,5,rubrica,Bigamia,235,235,1,1522
+CP,rubrica,rubrica,5,rubrica,Induzimento a erro essencial e ocultação de impedimento,236,236,1,1527
+CP,rubrica,rubrica,5,rubrica,Conhecimento prévio de impedimento,237,237,1,1531
+CP,rubrica,rubrica,5,rubrica,Simulação de autoridade para celebração de casamento,238,238,1,1534
+CP,rubrica,rubrica,5,rubrica,Simulação de casamento,239,239,1,1537
+CP,rubrica,rubrica,5,rubrica,Adultério,240,240,1,1540
+CP,estrutural,capitulo,2,CAPÍTULO II,DOS CRIMES CONTRA O ESTADO DE FILIAÇÃO,241,243,3,1542
+CP,rubrica,rubrica,5,rubrica,Registro de nascimento inexistente,241,241,1,1544
+CP,rubrica,rubrica,5,rubrica,Parto suposto. Supressão ou alteração de direito inerente ao estado civil de recém-nascido,242,242,1,1547
+CP,rubrica,rubrica,5,rubrica,Sonegação de estado de filiação,243,243,1,1552
+CP,estrutural,capitulo,2,CAPÍTULO III,DOS CRIMES CONTRA A ASSISTÊNCIA FAMILIAR,244,247,4,1555
+CP,rubrica,rubrica,5,rubrica,Abandono material,244,244,1,1557
+CP,rubrica,rubrica,5,rubrica,Entrega de filho menor a pessoa inidônea,245,245,1,1561
+CP,rubrica,rubrica,5,rubrica,Abandono intelectual,246,247,2,1566
+CP,estrutural,capitulo,2,CAPÍTULO IV,"DOS CRIMES CONTRA O PÁTRIO PODER, TUTELA CURATELA",248,249,2,1575
+CP,rubrica,rubrica,5,rubrica,"Induzimento a fuga, entrega arbitrária ou sonegação de incapazes",248,248,1,1578
+CP,rubrica,rubrica,5,rubrica,Subtração de incapazes,249,249,1,1581
+CP,estrutural,titulo,1,TÍTULO VIII,DOS CRIMES CONTRA A INCOLUMIDADE PÚBLICA,250,285,36,1586
+CP,estrutural,capitulo,2,CAPÍTULO I,DOS CRIMES DE PERIGO COMUM,250,259,10,1588
+CP,rubrica,rubrica,5,rubrica,Incêndio,250,250,1,1590
+CP,rubrica,rubrica,5,rubrica,Explosão,251,251,1,1607
+CP,rubrica,rubrica,5,rubrica,Uso de gás tóxico ou asfixiante,252,252,1,1616
+CP,rubrica,rubrica,5,rubrica,"Fabrico, fornecimento, aquisição posse ou transporte de explosivos ou gás tóxico, ou asfixiante",253,253,1,1622
+CP,rubrica,rubrica,5,rubrica,Inundação,254,254,1,1625
+CP,rubrica,rubrica,5,rubrica,Perigo de inundação,255,255,1,1628
+CP,rubrica,rubrica,5,rubrica,Desabamento ou desmoronamento,256,256,1,1631
+CP,rubrica,rubrica,5,rubrica,"Subtração, ocultação ou inutilização de material de salvamento",257,257,1,1637
+CP,rubrica,rubrica,5,rubrica,Formas qualificadas de crime de perigo comum,258,258,1,1640
+CP,rubrica,rubrica,5,rubrica,Difusão de doença ou praga,259,259,1,1642
+CP,estrutural,capitulo,2,CAPÍTULO II,DOS CRIMES CONTRA A SEGURANÇA DOS MEIOS DE COMUNICAÇÃO E TRANSPORTE E OUTROS SERVIÇOS PÚBLICOS,260,266,7,1647
+CP,rubrica,rubrica,5,rubrica,Perigo de desastre ferroviário,260,260,1,1651
+CP,rubrica,rubrica,5,rubrica,"Atentado contra a segurança de transporte marítimo, fluvial ou aéreo",261,261,1,1664
+CP,rubrica,rubrica,5,rubrica,Atentado contra a segurança de outro meio de transporte,262,262,1,1675
+CP,rubrica,rubrica,5,rubrica,Forma qualificada,263,263,1,1681
+CP,rubrica,rubrica,5,rubrica,Arremesso de projétil,264,264,1,1683
+CP,rubrica,rubrica,5,rubrica,Atentado contra a segurança de serviço de utilidade pública,265,265,1,1687
+CP,rubrica,rubrica,5,rubrica,"Interrupção ou perturbação de serviço telegráfico, telefônico, informático, telemático ou de informação de utilidade pública Vigência",266,266,1,1691
+CP,estrutural,capitulo,2,CAPÍTULO III,DOS CRIMES CONTRA A SAÚDE PÚBLICA,267,285,19,1698
+CP,rubrica,rubrica,5,rubrica,Epidemia,267,267,1,1700
+CP,rubrica,rubrica,5,rubrica,Infração de medida sanitária preventiva,268,268,1,1705
+CP,rubrica,rubrica,5,rubrica,Omissão de notificação de doença,269,269,1,1709
+CP,rubrica,rubrica,5,rubrica,Envenenamento de água potável ou de substância alimentícia ou medicinal,270,270,1,1712
+CP,rubrica,rubrica,5,rubrica,Corrupção ou poluição de água potável,271,271,1,1719
+CP,rubrica,rubrica,5,rubrica,"Falsificação, corrupção, adulteração ou alteração de substância ou produtos alimentícios",272,272,1,1725
+CP,rubrica,rubrica,5,rubrica,"Falsificação, corrupção, adulteração ou alteração de produto destinado a fins terapêuticos ou medicinais",273,273,1,1733
+CP,rubrica,rubrica,5,rubrica,Emprego de processo proibido ou de substância não permitida,274,274,1,1748
+CP,rubrica,rubrica,5,rubrica,Invólucro ou recipiente com falsa indicação,275,275,1,1751
+CP,rubrica,rubrica,5,rubrica,Produto ou substância nas condições dos dois artigos anteriores,276,276,1,1754
+CP,rubrica,rubrica,5,rubrica,Substância destinada à falsificação,277,277,1,1757
+CP,rubrica,rubrica,5,rubrica,Outras substâncias nocivas à saúde pública,278,278,1,1760
+CP,rubrica,rubrica,5,rubrica,Substância avariada,279,279,1,1766
+CP,rubrica,rubrica,5,rubrica,Medicamento em desacordo com receita médica,280,280,1,1768
+CP,rubrica,rubrica,5,rubrica,"COMÉRCIO, POSSE OU USO DE ENTORPECENTE OU SUBSTÂNCIA QUE DETERMINE DEPENDÊNCIA FÍSICA OU PSÍQUICA",281,281,1,1774
+CP,rubrica,rubrica,5,rubrica,"Exercício ilegal da medicina, medicina veterinária, arte dentária ou farmacêutica",282,282,1,1776
+CP,rubrica,rubrica,5,rubrica,Charlatanismo,283,283,1,1784
+CP,rubrica,rubrica,5,rubrica,Curandeirismo,284,284,1,1787
+CP,rubrica,rubrica,5,rubrica,Forma qualificada,285,285,1,1794
+CP,estrutural,titulo,1,TÍTULO IX,DOS CRIMES CONTRA A PAZ PÚBLICA,286,288-A,4,1796
+CP,rubrica,rubrica,5,rubrica,Incitação ao crime,286,286,1,1798
+CP,rubrica,rubrica,5,rubrica,Apologia de crime ou criminoso,287,287,1,1802
+CP,rubrica,rubrica,5,rubrica,Associação Criminosa,288,288,1,1805
+CP,rubrica,rubrica,5,rubrica,Constituição de milícia privada,288-A,288-A,1,1810
+CP,estrutural,titulo,1,TÍTULO X,DOS CRIMES CONTRA A FÉ PÚBLICA,289,311-A,24,1813
+CP,estrutural,capitulo,2,CAPÍTULO I,DA MOEDA FALSA,289,292,4,1815
+CP,rubrica,rubrica,5,rubrica,Moeda Falsa,289,289,1,1817
+CP,rubrica,rubrica,5,rubrica,Crimes assimilados ao de moeda falsa,290,290,1,1826
+CP,rubrica,rubrica,5,rubrica,Petrechos para falsificação de moeda,291,291,1,1830
+CP,rubrica,rubrica,5,rubrica,Emissão de título ao portador sem permissão legal,292,292,1,1833
+CP,estrutural,capitulo,2,CAPÍTULO II,DA FALSIDADE DE TÍTULOS E OUTROS PAPÉIS PÚBLICOS,293,295,3,1837
+CP,rubrica,rubrica,5,rubrica,Falsificação de papéis públicos,293,293,1,1839
+CP,rubrica,rubrica,5,rubrica,Petrechos de falsificação,294,295,2,1859
+CP,estrutural,capitulo,2,CAPÍTULO III,DA FALSIDADE DOCUMENTAL,296,305,10,1863
+CP,rubrica,rubrica,5,rubrica,Falsificação do selo ou sinal público,296,296,1,1865
+CP,rubrica,rubrica,5,rubrica,Falsificação de documento público,297,297,1,1875
+CP,rubrica,rubrica,5,rubrica,Falsificação de documento particular Vigência,298,298,1,1885
+CP,rubrica,rubrica,5,rubrica,Falsidade ideológica,299,299,1,1890
+CP,rubrica,rubrica,5,rubrica,Falso reconhecimento de firma ou letra,300,300,1,1894
+CP,rubrica,rubrica,5,rubrica,Certidão ou atestado ideologicamente falso,301,301,1,1897
+CP,rubrica,rubrica,5,rubrica,Falsidade de atestado médico,302,302,1,1904
+CP,rubrica,rubrica,5,rubrica,Reprodução ou adulteração de selo ou peça filatélica,303,303,1,1908
+CP,rubrica,rubrica,5,rubrica,Uso de documento falso,304,304,1,1912
+CP,rubrica,rubrica,5,rubrica,Supressão de documento,305,305,1,1915
+CP,estrutural,capitulo,2,CAPÍTULO IV,DE OUTRAS FALSIDADES,306,311,6,1918
+CP,rubrica,rubrica,5,rubrica,"Falsificação do sinal empregado no contraste de metal precioso ou na fiscalização alfandegária, ou para outros fins",306,306,1,1920
+CP,rubrica,rubrica,5,rubrica,Falsa identidade,307,308,2,1925
+CP,rubrica,rubrica,5,rubrica,Fraude de lei sobre estrangeiro,309,310,2,1930
+CP,rubrica,rubrica,5,rubrica,Adulteração de sinal identificador de veículo,311,311,1,1937
+CP,estrutural,capitulo,2,CAPÍTULO V,das fraudes em certames de interesse público,311-A,311-A,1,1948
+CP,rubrica,rubrica,5,rubrica,Fraudes em certames de interesse público,311-A,311-A,1,1952
+CP,estrutural,titulo,1,TÍTULO XI,DOS CRIMES CONTRA A ADMINISTRAÇÃO PÚBLICA,312,359-H,78,1963
+CP,estrutural,capitulo,2,CAPÍTULO I,DOS CRIMES PRATICADOS POR FUNCIONÁRIO PÚBLICO CONTRA A ADMINISTRAÇÃO EM GERAL,312,327,19,1965
+CP,rubrica,rubrica,5,rubrica,Peculato,312,312,1,1969
+CP,rubrica,rubrica,5,rubrica,Peculato mediante erro de outrem,313,313,1,1977
+CP,rubrica,rubrica,5,rubrica,Inserção de dados falsos em sistema de informações,313-A,313-A,1,1980
+CP,rubrica,rubrica,5,rubrica,Modificação ou alteração não autorizada de sistema de informações,313-B,313-B,1,1983
+CP,rubrica,rubrica,5,rubrica,"Extravio, sonegação ou inutilização de livro ou documento",314,314,1,1987
+CP,rubrica,rubrica,5,rubrica,Emprego irregular de verbas ou rendas públicas,315,315,1,1990
+CP,rubrica,rubrica,5,rubrica,Concussão,316,316,1,1993
+CP,rubrica,rubrica,5,rubrica,Corrupção passiva,317,317,1,2001
+CP,rubrica,rubrica,5,rubrica,Facilitação de contrabando ou descaminho,318,318,1,2007
+CP,rubrica,rubrica,5,rubrica,Prevaricação,319,319-A,2,2010
+CP,rubrica,rubrica,5,rubrica,Condescendência criminosa,320,320,1,2015
+CP,rubrica,rubrica,5,rubrica,Advocacia administrativa,321,321,1,2018
+CP,rubrica,rubrica,5,rubrica,Violência arbitrária,322,322,1,2023
+CP,rubrica,rubrica,5,rubrica,Abandono de função,323,323,1,2026
+CP,rubrica,rubrica,5,rubrica,Exercício funcional ilegalmente antecipado ou prolongado,324,324,1,2033
+CP,rubrica,rubrica,5,rubrica,Violação de sigilo funcional,325,325,1,2036
+CP,rubrica,rubrica,5,rubrica,Violação do sigilo de proposta de concorrência,326,326,1,2044
+CP,rubrica,rubrica,5,rubrica,Funcionário público,327,327,1,2047
+CP,estrutural,capitulo,2,CAPÍTULO II,DOS CRIMES PRATICADOS POR PARTICULAR CONTRA A ADMINISTRAÇÃO EM GERAL,328,337-A,12,2051
+CP,rubrica,rubrica,5,rubrica,Usurpação de função pública,328,328,1,2054
+CP,rubrica,rubrica,5,rubrica,Resistência,329,329,1,2059
+CP,rubrica,rubrica,5,rubrica,Desobediência,330,330,1,2065
+CP,rubrica,rubrica,5,rubrica,Desacato,331,331,1,2068
+CP,rubrica,rubrica,5,rubrica,Tráfico de Influência,332,332,1,2071
+CP,rubrica,rubrica,5,rubrica,Corrupção ativa,333,333,1,2075
+CP,rubrica,rubrica,5,rubrica,Descaminho,334,334,1,2079
+CP,rubrica,rubrica,5,rubrica,Contrabando,334-A,334-A,1,2089
+CP,rubrica,rubrica,5,rubrica,"Impedimento, perturbação ou fraude de concorrência",335,335,1,2100
+CP,rubrica,rubrica,5,rubrica,Inutilização de edital ou de sinal,336,336,1,2104
+CP,rubrica,rubrica,5,rubrica,Subtração ou inutilização de livro ou documento,337,337,1,2107
+CP,rubrica,rubrica,5,rubrica,Sonegação de contribuição previdenciária,337-A,337-A,1,2110
+CP,estrutural,capitulo,2,CAPÍTULO II-A,DOS CRIMES PRATICADOS POR PARTICULAR CONTRA A ADMINISTRAÇÃO PÚBLICA ESTRANGEIRA,337-B,337-D,3,2124
+CP,rubrica,rubrica,5,rubrica,Corrupção ativa em transação comercial internacional,337-B,337-B,1,2127
+CP,rubrica,rubrica,5,rubrica,Tráfico de influência em transação comercial internacional,337-C,337-C,1,2131
+CP,rubrica,rubrica,5,rubrica,Funcionário público estrangeiro,337-D,337-D,1,2135
+CP,estrutural,capitulo,2,CAPÍTULO II-B,DOS CRIMES EM LICITAÇÕES E CONTRATOS ADMINISTRATIVOS,337-E,337-P,12,2138
+CP,rubrica,rubrica,5,rubrica,Contratação direta ilegal,337-E,337-E,1,2141
+CP,rubrica,rubrica,5,rubrica,Frustração do caráter competitivo de licitação,337-F,337-F,1,2144
+CP,rubrica,rubrica,5,rubrica,Patrocínio de contratação indevida,337-G,337-G,1,2147
+CP,rubrica,rubrica,5,rubrica,Modificação ou pagamento irregular em contrato administrativo,337-H,337-H,1,2150
+CP,rubrica,rubrica,5,rubrica,Perturbação de processo licitatório,337-I,337-I,1,2153
+CP,rubrica,rubrica,5,rubrica,Violação de sigilo em licitação,337-J,337-J,1,2156
+CP,rubrica,rubrica,5,rubrica,Afastamento de licitante,337-K,337-K,1,2159
+CP,rubrica,rubrica,5,rubrica,Fraude em licitação ou contrato,337-L,337-L,1,2163
+CP,rubrica,rubrica,5,rubrica,Contratação inidônea,337-M,337-M,1,2171
+CP,rubrica,rubrica,5,rubrica,Impedimento indevido,337-N,337-N,1,2177
+CP,rubrica,rubrica,5,rubrica,Omissão grave de dado ou de informação por projetista,337-O,337-P,2,2180
+CP,estrutural,capitulo,2,CAPÍTULO III,DOS CRIMES CONTRA A ADMINISTRAÇÃO DA JUSTIÇA,338,359,24,2186
+CP,rubrica,rubrica,5,rubrica,Reingresso de estrangeiro expulso,338,338,1,2188
+CP,rubrica,rubrica,5,rubrica,Descumprimento de medidas protetivas de urgência,338-A,338-A,1,2191
+CP,rubrica,rubrica,5,rubrica,Denunciação caluniosa,339,339,1,2197
+CP,rubrica,rubrica,5,rubrica,Comunicação falsa de crime ou de contravenção,340,340,1,2202
+CP,rubrica,rubrica,5,rubrica,Auto-acusação falsa,341,341,1,2205
+CP,rubrica,rubrica,5,rubrica,Falso testemunho ou falsa perícia,342,343,2,2208
+CP,rubrica,rubrica,5,rubrica,Coação no curso do processo,344,344,1,2216
+CP,rubrica,rubrica,5,rubrica,Exercício arbitrário das próprias razões,345,346,2,2220
+CP,rubrica,rubrica,5,rubrica,Fraude processual,347,347,1,2226
+CP,rubrica,rubrica,5,rubrica,Favorecimento pessoal,348,348,1,2230
+CP,rubrica,rubrica,5,rubrica,Favorecimento real,349,349-A,2,2236
+CP,rubrica,rubrica,5,rubrica,Exercício arbitrário ou abuso de poder,350,350,1,2241
+CP,rubrica,rubrica,5,rubrica,Fuga de pessoa presa ou submetida a medida de segurança,351,351,1,2243
+CP,rubrica,rubrica,5,rubrica,Evasão mediante violência contra a pessoa,352,352,1,2250
+CP,rubrica,rubrica,5,rubrica,Arrebatamento de preso,353,353,1,2253
+CP,rubrica,rubrica,5,rubrica,Motim de presos,354,354,1,2256
+CP,rubrica,rubrica,5,rubrica,Patrocínio infiel,355,355,1,2259
+CP,rubrica,rubrica,5,rubrica,Sonegação de papel ou objeto de valor probatório,356,356,1,2264
+CP,rubrica,rubrica,5,rubrica,Exploração de prestígio,357,357,1,2267
+CP,rubrica,rubrica,5,rubrica,Violência ou fraude em arrematação judicial,358,358,1,2271
+CP,rubrica,rubrica,5,rubrica,Desobediência a decisão judicial sobre perda ou suspensão de direito,359,359,1,2274
+CP,estrutural,capitulo,2,CAPÍTULO IV,DOS CRIMES CONTRA AS FINANÇAS PÚBLICAS,359-A,359-H,8,2277
+CP,rubrica,rubrica,5,rubrica,Contratação de operação de crédito,359-A,359-A,1,2280
+CP,rubrica,rubrica,5,rubrica,Inscrição de despesas não empenhadas em restos a pagar,359-B,359-B,1,2286
+CP,rubrica,rubrica,5,rubrica,Assunção de obrigação no último ano do mandato ou legislatura,359-C,359-C,1,2289
+CP,rubrica,rubrica,5,rubrica,Ordenação de despesa não autorizada,359-D,359-D,1,2292
+CP,rubrica,rubrica,5,rubrica,Prestação de garantia graciosa,359-E,359-E,1,2295
+CP,rubrica,rubrica,5,rubrica,Não cancelamento de restos a pagar,359-F,359-F,1,2298
+CP,rubrica,rubrica,5,rubrica,Aumento de despesa total com pessoal no último ano do mandato ou legislatura,359-G,359-G,1,2301
+CP,rubrica,rubrica,5,rubrica,Oferta pública ou colocação de títulos no mercado,359-H,359-H,1,2304
+CP,estrutural,titulo,1,TÍTULO XII,DOS CRIMES CONTRA O ESTADO DEMOCRÁTICO DE DIREITO,359-I,361,16,2307
+CP,estrutural,capitulo,2,CAPÍTULO I,DOS CRIMES CONTRA A SOBERANIA NACIONAL,359-I,359-K,3,2311
+CP,rubrica,rubrica,5,rubrica,Atentado à soberania,359-I,359-I,1,2314
+CP,rubrica,rubrica,5,rubrica,Atentado à integridade nacional,359-J,359-J,1,2320
+CP,rubrica,rubrica,5,rubrica,Espionagem,359-K,359-K,1,2323
+CP,estrutural,capitulo,2,CAPÍTULO II,DOS CRIMES CONTRA AS INSTITUIÇÕES DEMOCRÁTICAS,359-L,359-M-B,4,2332
+CP,rubrica,rubrica,5,rubrica,Abolição violenta do Estado Democrático de Direito,359-L,359-L,1,2335
+CP,rubrica,rubrica,5,rubrica,Golpe de Estado,359-M,359-M-B,3,2338
+CP,estrutural,capitulo,2,CAPÍTULO III,DOS CRIMES CONTRA O FUNCIONAMENTO DAS INSTITUIÇÕES DEMOCRÁTICAS NO PROCESSO ELEITORAL,359-N,359-Q,4,2343
+CP,rubrica,rubrica,5,rubrica,Interrupção do processo eleitoral,359-N,359-O,2,2346
+CP,rubrica,rubrica,5,rubrica,Violência política,359-P,359-Q,2,2351
+CP,estrutural,capitulo,2,CAPÍTULO IV,DOS CRIMES CONTRA O FUNCIONAMENTO DOS SERVIÇOS ESSENCIAIS,359-R,359-R,1,2356
+CP,rubrica,rubrica,5,rubrica,Sabotagem,359-R,359-R,1,2360
+CP,estrutural,capitulo,2,CAPÍTULO VI,DISPOSIÇÕES COMUNS,359-T,361,4,2366
+CP,rubrica,rubrica,5,rubrica,DISPOSIÇÕES FINAIS,360,361,2,2372
+CPP,estrutural,livro,0,LIVRO I,DO PROCESSO EM GERAL,1,393,419,0
+CPP,estrutural,titulo,1,TÍTULO I,DISPOSIÇÕES PRELIMINARES,1,3-F,9,2
+CPP,rubrica,rubrica,5,rubrica,Juiz das Garantias,3-A,3-F,6,13
+CPP,estrutural,titulo,1,TÍTULO II,DO INQUÉRITO POLICIAL,4,23,23,52
+CPP,estrutural,titulo,1,TÍTULO III,DA AÇÃO PENAL,24,62,40,124
+CPP,estrutural,titulo,1,TÍTULO IV,DA AÇÃO CIVIL,63,68,6,211
+CPP,estrutural,titulo,1,TÍTULO V,DA COMPETÊNCIA,69,91,23,224
+CPP,estrutural,capitulo,2,CAPÍTULO I,DA COMPETÊNCIA PELO LUGAR DA INFRAÇÃO,70,71,2,234
+CPP,estrutural,capitulo,2,CAPÍTULO II,DA COMPETÊNCIA PELO DOMICÍLIO OU RESIDÊNCIA DO RÉU,72,73,2,242
+CPP,estrutural,capitulo,2,CAPÍTULO III,DA COMPETÊNCIA PELA NATUREZA DA INFRAÇÃO,74,74,1,248
+CPP,estrutural,capitulo,2,CAPÍTULO IV,DA COMPETÊNCIA POR DISTRIBUIÇÃO,75,75,1,254
+CPP,estrutural,capitulo,2,CAPÍTULO V,DA COMPETÊNCIA POR CONEXÃO OU CONTINÊNCIA,76,82,7,258
+CPP,estrutural,capitulo,2,CAPÍTULO VI,DA COMPETÊNCIA POR PREVENÇÃO,83,83,1,284
+CPP,estrutural,capitulo,2,CAPÍTULO VII,DA COMPETÊNCIA PELA PRERROGATIVA DE FUNÇÃO,84,87,4,287
+CPP,estrutural,capitulo,2,CAPÍTULO VIII,DISPOSIÇÕES ESPECIAIS,88,91,4,298
+CPP,estrutural,titulo,1,TÍTULO VI,DAS QUESTÕES E PROCESSOS INCIDENTES,92,154,66,304
+CPP,estrutural,capitulo,2,CAPÍTULO I,DAS QUESTÕES PREJUDICIAIS,92,94,3,306
+CPP,estrutural,capitulo,2,CAPÍTULO II,DAS EXCEÇÕES,95,111,17,315
+CPP,estrutural,capitulo,2,CAPÍTULO III,DAS INCOMPATIBILIDADES E IMPEDIMENTOS,112,112,1,350
+CPP,estrutural,capitulo,2,CAPÍTULO IV,DO CONFLITO DE JURISDIÇÃO,113,117,5,353
+CPP,estrutural,capitulo,2,CAPÍTULO V,DA RESTITUIÇÃO DAS COISAS APREENDIDAS,118,124-A,8,371
+CPP,estrutural,capitulo,2,CAPÍTULO VI,DAS MEDIDAS ASSECURATÓRIAS,125,144-A,22,387
+CPP,estrutural,capitulo,2,CAPÍTULO VII,DO INCIDENTE DE FALSIDADE,145,148,4,438
+CPP,estrutural,capitulo,2,CAPÍTULO VIII,DA INSANIDADE MENTAL DO ACUSADO,149,154,6,448
+CPP,estrutural,titulo,1,TÍTULO VII,DA PROVA,155,250,102,462
+CPP,estrutural,capitulo,2,CAPÍTULO I,DISPOSIÇÕES GERAIS,155,157,3,464
+CPP,estrutural,capitulo,2,CAPÍTULO II,"DO EXAME DE CORPO DE DELITO, DA CADEIA DE CUSTÓDIA E DAS PERÍCIAS EM GERAL",158,184,33,477
+CPP,estrutural,capitulo,2,CAPÍTULO III,DO INTERROGATÓRIO DO ACUSADO,185,196,11,567
+CPP,estrutural,capitulo,2,CAPÍTULO IV,DA CONFISSÃO,197,200,4,609
+CPP,estrutural,capitulo,2,CAPÍTULO V,DO OFENDIDO,201,201,1,615
+CPP,estrutural,capitulo,2,CAPÍTULO VI,DAS TESTEMUNHAS,202,225,25,625
+CPP,estrutural,capitulo,2,CAPÍTULO VII,DO RECONHECIMENTO DE PESSOAS E COISAS,226,228,3,667
+CPP,estrutural,capitulo,2,CAPÍTULO VIII,DA ACAREAÇÃO,229,230,2,677
+CPP,estrutural,capitulo,2,CAPÍTULO IX,DOS DOCUMENTOS,231,238,8,682
+CPP,estrutural,capitulo,2,CAPÍTULO X,DOS INDÍCIOS,239,239,1,694
+CPP,estrutural,capitulo,2,CAPÍTULO XI,DA BUSCA E DA APREENSÃO,240,250,11,697
+CPP,estrutural,titulo,1,TÍTULO VIII,"DO JUIZ, DO MINISTÉRIO PÚBLICO, DO ACUSADO E DEFENSOR, DOS ASSISTENTES E AUXILIARES DA JUSTIÇA",251,281,31,736
+CPP,estrutural,capitulo,2,CAPÍTULO I,DO JUIZ,251,256,6,739
+CPP,estrutural,capitulo,2,CAPÍTULO II,DO MINISTÉRIO PÚBLICO,257,258,2,757
+CPP,estrutural,capitulo,2,CAPÍTULO III,DO ACUSADO E SEU DEFENSOR,259,267,9,763
+CPP,estrutural,capitulo,2,CAPÍTULO IV,DOS ASSISTENTES,268,273,6,780
+CPP,estrutural,capitulo,2,CAPÍTULO V,DOS FUNCIONÁRIOS DA JUSTIÇA,274,274,1,790
+CPP,estrutural,capitulo,2,CAPÍTULO VI,DOS PERITOS E INTÉRPRETES,275,281,7,793
+CPP,estrutural,titulo,1,TÍTULO IX,"DA PRISÃO, DAS MEDIDAS CAUTELARES E DA LIBERDADE PROVISÓRIA",282,350,74,809
+CPP,estrutural,capitulo,2,CAPÍTULO I,DISPOSIÇÕES GERAIS,282,300-A,21,812
+CPP,estrutural,capitulo,2,CAPÍTULO II,DA PRISÃO EM FLAGRANTE,301,310-A,11,884
+CPP,estrutural,capitulo,2,CAPÍTULO III,DA PRISÃO PREVENTIVA,311,316,6,931
+CPP,estrutural,capitulo,2,CAPÍTULO IV,DA PRISÃO DOMICILIAR,317,318-B,4,964
+CPP,estrutural,capitulo,2,CAPÍTULO V,DAS OUTRAS MEDIDAS CAUTELARES,319,320,2,980
+CPP,estrutural,capitulo,2,CAPÍTULO VI,"DA LIBERDADE PROVISÓRIA, COM OU SEM FIANÇA",321,350,30,998
+CPP,rubrica,rubrica,5,rubrica,II,322,323,2,1002
+CPP,rubrica,rubrica,5,rubrica,V,324,325,2,1010
+CPP,rubrica,rubrica,5,rubrica,III,326,350,25,1029
+CPP,estrutural,titulo,1,TÍTULO IX-A,DAS MEDIDAS PROTETIVAS DE URGÊNCIA,350-A,350-B,2,1070
+CPP,estrutural,titulo,1,TÍTULO X,DAS CITAÇÕES E INTIMAÇÕES,351,372,22,1091
+CPP,estrutural,capitulo,2,CAPÍTULO I,DAS CITAÇÕES,351,369,19,1093
+CPP,estrutural,capitulo,2,CAPÍTULO II,DAS INTIMAÇÕES,370,372,3,1144
+CPP,estrutural,titulo,1,TÍTULO XI,DA APLICAÇÃO PROVISÓRIA DE INTERDIÇÕES DE DIREITOS E MEDIDAS DE SEGURANÇA,373,380,8,1153
+CPP,estrutural,titulo,1,TÍTULO XII,DA SENTENÇA,381,393,13,1177
+CPP,estrutural,livro,0,LIVRO II,DOS PROCESSOS EM ESPÉCIE,394,561,177,1232
+CPP,estrutural,titulo,1,TÍTULO I,DO PROCESSO COMUM,394,502,113,1234
+CPP,estrutural,capitulo,2,CAPÍTULO I,DA INSTRUÇÃO CRIMINAL,394,405,15,1236
+CPP,estrutural,capitulo,2,CAPÍTULO II,DO PROCEDIMENTO RELATIVO AOS PROCESSOS DA COMPETÊNCIA DO TRIBUNAL DO JÚRI,406,497,93,1288
+CPP,estrutural,secao,3,SEÇÃO I,Da Acusação e da Instrução Preliminar,406,412,7,1291
+CPP,estrutural,secao,3,SEÇÃO II,"Da Pronúncia, da Impronúncia e da Absolvição Sumária",413,421,9,1312
+CPP,estrutural,secao,3,SEÇÃO III,Da Preparação do Processo para Julgamento em Plenário,422,424,3,1339
+CPP,estrutural,secao,3,SEÇÃO IV,Do Alistamento dos Jurados,425,426,2,1348
+CPP,estrutural,secao,3,SEÇÃO V,Do Desaforamento,427,428,2,1360
+CPP,estrutural,secao,3,SEÇÃO VI,Da Organização da Pauta,429,431,3,1371
+CPP,estrutural,secao,3,SEÇÃO VII,Do Sorteio e da Convocação dos Jurados,432,435,4,1382
+CPP,estrutural,secao,3,SEÇÃO VIII,Da Função do Jurado,436,446,11,1393
+CPP,estrutural,secao,3,SEÇÃO IX,Da Composição do Tribunal do Júri e da Formação do Conselho de Sentença,447,452,6,1421
+CPP,estrutural,secao,3,SEÇÃO X,Da reunião e das sessões do Tribunal do Júri,453,472,20,1441
+CPP,estrutural,secao,3,SEÇÃO XI,Da Instrução em Plenário,473,475,4,1482
+CPP,estrutural,secao,3,SEÇÃO XII,Dos Debates,476,481,6,1498
+CPP,estrutural,secao,3,SEÇÃO XIII,Do Questionário e sua Votação,482,491,10,1520
+CPP,estrutural,secao,3,SEÇÃO XIV,Da sentença,492,493,2,1553
+CPP,estrutural,secao,3,SEÇÃO XV,Da Ata dos Trabalhos,494,496,3,1577
+CPP,estrutural,secao,3,SEÇÃO XVI,Das Atribuições do Presidente do Tribunal do Júri,497,497,1,1600
+CPP,estrutural,capitulo,2,CAPÍTULO III,DO PROCESSO E DO JULGAMENTO DOS CRIMES DA COMPETÊNCIA DO JUIZ SINGULAR,498,502,5,1616
+CPP,estrutural,titulo,1,TÍTULO II,DOS PROCESSOS ESPECIAIS,503,555,62,1624
+CPP,estrutural,capitulo,2,CAPÍTULO I,DO PROCESSO E DO JULGAMENTO DOS CRIMES DE FALÊNCIA,503,512,10,1626
+CPP,estrutural,capitulo,2,CAPÍTULO II,DO PROCESSO E DO JULGAMENTO DOS CRIMES DE RESPONSABILIDADE DOS FUNCIONÁRIOS PÚBLICOS,513,518,6,1638
+CPP,estrutural,capitulo,2,CAPÍTULO III,"DO PROCESSO E DO JULGAMENTO DOS CRIMES DE CALÚNIA E INJÚRIA, DE COMPETÊNCIA DO JUIZ SINGULAR",519,523,5,1649
+CPP,estrutural,capitulo,2,CAPÍTULO IV,DO PROCESSO E DO JULGAMENTO DOS CRIMES CONTRA A PROPRIEDADE IMATERIAL,524,530-I,16,1657
+CPP,estrutural,capitulo,2,CAPÍTULO V,DO PROCESSO SUMÁRIO,531,540,10,1678
+CPP,estrutural,capitulo,2,CAPÍTULO VI,DO PROCESSO DE RESTAURAÇÃO DE AUTOS EXTRAVIADOS OU DESTRUÍDOS,541,548,8,1702
+CPP,estrutural,capitulo,2,CAPÍTULO VII,DO PROCESSO DE APLICAÇÃO DE MEDIDA DE SEGURANÇA POR FATO NÃO CRIMINOSO,549,555,7,1725
+CPP,estrutural,titulo,1,TÍTULO III,DOS PROCESSOS DE COMPETÊNCIA DO SUPREMO TRIBUNAL FEDERAL E DOS TRIBUNAIS DE APELAÇÃO,556,561,2,1737
+CPP,estrutural,capitulo,2,CAPÍTULO I,DA INSTRUÇÃO,556,556,1,1740
+CPP,estrutural,capitulo,2,CAPÍTULO II,DO JULGAMENTO,561,561,1,1744
+CPP,estrutural,livro,0,LIVRO III,DAS NULIDADES E DOS RECURSOS EM GERAL,563,667,105,1748
+CPP,estrutural,titulo,1,TÍTULO I,DAS NULIDADES,563,573,11,1750
+CPP,estrutural,titulo,1,TÍTULO II,DOS RECURSOS EM GERAL,574,667,94,1798
+CPP,estrutural,capitulo,2,CAPÍTULO I,DISPOSIÇÕES GERAIS,574,580,7,1800
+CPP,estrutural,capitulo,2,CAPÍTULO II,DO RECURSO EM SENTIDO ESTRITO,581,592,12,1816
+CPP,estrutural,capitulo,2,CAPÍTULO III,DA APELAÇÃO,593,606,14,1868
+CPP,estrutural,capitulo,2,CAPÍTULO IV,DO PROTESTO POR NOVO JÚRI,607,608,2,1903
+CPP,estrutural,capitulo,2,CAPÍTULO V,"DO PROCESSO E DO JULGAMENTO DOS RECURSOS EM SENTIDO ESTRITO E DAS APELAÇÕES, NOS TRIBUNAIS DE APELAÇÃO",609,618,9,1908
+CPP,estrutural,capitulo,2,CAPÍTULO VI,DOS EMBARGOS,619,620,2,1927
+CPP,estrutural,capitulo,2,CAPÍTULO VII,DA REVISÃO,621,631,11,1933
+CPP,estrutural,capitulo,2,CAPÍTULO VIII,DO RECURSO EXTRAORDINÁRIO,632,638,7,1965
+CPP,estrutural,capitulo,2,CAPÍTULO IX,DA CARTA TESTEMUNHÁVEL,639,646,8,1974
+CPP,estrutural,capitulo,2,CAPÍTULO X,DO HABEAS CORPUS E SEU PROCESSO,647,667,22,1986
+CPP,estrutural,livro,0,LIVRO IV,DA EXECUÇÃO,668,779,112,2041
+CPP,estrutural,titulo,1,TÍTULO I,DISPOSIÇÕES GERAIS,668,673,6,2043
+CPP,estrutural,titulo,1,TÍTULO II,DA EXECUÇÃO DAS PENAS EM ESPÉCIE,674,695,22,2057
+CPP,estrutural,capitulo,2,CAPÍTULO I,DAS PENAS PRIVATIVAS DE LIBERDADE,674,685,12,2059
+CPP,estrutural,capitulo,2,CAPÍTULO II,DAS PENAS PECUNIÁRIAS,686,690,5,2084
+CPP,estrutural,capitulo,2,CAPÍTULO III,DAS PENAS ACESSÓRIAS,691,695,5,2113
+CPP,estrutural,titulo,1,TÍTULO III,DOS INCIDENTES DA EXECUÇÃO,696,733,38,2120
+CPP,estrutural,capitulo,2,CAPÍTULO I,DA SUSPENSÃO CONDICIONAL DA PENA,696,709,14,2122
+CPP,estrutural,capitulo,2,CAPÍTULO II,DO LIVRAMENTO CONDICIONAL,710,733,24,2159
+CPP,estrutural,titulo,1,TÍTULO IV,"DA GRAÇA, DO INDULTO, DA ANISTIA E DA REHABILITAÇÃO",734,750,17,2217
+CPP,estrutural,capitulo,2,CAPÍTULO I,"DA GRAÇA, DO INDULTO E DA ANISTIA",734,742,9,2219
+CPP,estrutural,capitulo,2,CAPÍTULO II,DA REABILITAÇÃO,743,750,8,2230
+CPP,estrutural,titulo,1,TÍTULO V,DA EXECUÇÃO DAS MEDIDAS DE SEGURANÇA,751,779,29,2245
+CPP,estrutural,livro,0,LIVRO V,DAS RELAÇÕES JURISDICIONAIS COM AUTORIDADE ESTRANGEIRA,780,790,11,2313
+CPP,estrutural,titulo,1,TÍTULO ÚNICO,TÍTULO ÚNICO,780,790,11,2315
+CPP,estrutural,capitulo,2,CAPÍTULO I,DISPOSIÇÕES GERAIS,780,782,3,2316
+CPP,estrutural,capitulo,2,CAPÍTULO II,DAS CARTAS ROGATÓRIAS,783,786,4,2321
+CPP,estrutural,capitulo,2,CAPÍTULO III,DA HOMOLOGAÇÃO DAS SENTENÇAS ESTRANGEIRAS,787,790,4,2331
+CPP,estrutural,livro,0,LIVRO VI,DISPOSIÇÕES GERAIS,791,811,22,2349

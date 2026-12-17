@@ -1,0 +1,2 @@
+# Official statute snapshots: keep the exact bytes, their SHA-256 is checked.
+references/normas/planalto/*.htm -text

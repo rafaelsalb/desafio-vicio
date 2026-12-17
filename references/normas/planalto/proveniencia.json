@@ -1,0 +1,23 @@
+{
+  "fonte": "Planalto (Presidência da República), texto compilado",
+  "aprovado_por": "Rafael, 17/12/2026 (Spec 007, requisito 9 e etapa 1a)",
+  "codificacao": "cp1252",
+  "arquivos": {
+    "del2848compilado.htm": {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "baixado_em": "Thu, 17 Dec 2026 15:28:47 GMT",
+      "last_modified": "Wed, 09 Dec 2026 13:22:36 GMT",
+      "bytes": 684080,
+      "sha256": "824ab1d13558a6b18738e53b35c04b3eb0f21a196957a6b628fd95d94f431d6f",
+      "comando": "curl -sSL -A 'Mozilla/5.0 (compatible; research-client)' -o del2848compilado.htm https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    "del3689compilado.htm": {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+      "baixado_em": "Thu, 17 Dec 2026 15:28:50 GMT",
+      "last_modified": "Fri, 07 Aug 2026 09:35:06 GMT",
+      "bytes": 908608,
+      "sha256": "3ea67947fc6447a9b00db18317719864060aa9388fc0e3258e369090d10d3133",
+      "comando": "curl -sSL -A 'Mozilla/5.0 (compatible; research-client)' -o del3689compilado.htm https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+    }
+  }
+}
