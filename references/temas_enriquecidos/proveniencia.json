@@ -11,11 +11,11 @@
     "config.json": "c2ad779178b22b5c5384b279a74051ef7689fba8f58c5fa0dc15ce62d3d54b04",
     "prompt_sistema.md": "72b2322ba7129d9e506f4c6565ad82b8806c2a3e1303f1f246800355dcb37a06",
     "prompt_usuario.md": "2a4ace0017e078199f426e40d19ea74fb867f8f987760562c8eabca64b1e637f",
-    "filtro_citacoes.json": "a9712c24e836237b0050177397fc846e7b7e6d3b0c9f626e926f6dad31c75c79",
+    "filtro_citacoes.json": "dc604a8b1e138965f99681fe617896cda723759490bd3f7f3218489a43d9ead9",
     "temas.csv": "9c6e98a6cd568816671c0fa14e2449b152cee10e20cb1327b3b097c1c5ce4cbc",
     "normas.csv": "58cfece29b4b3356868c6db6aedb97c50edcb33df4e4fc06d462226fdd2fcb8a",
     "faixas_artigos.csv": "0b456421107de65cee126dc633d4d61bdf8a655ef5da1ec93dd6dcbdde943f3b",
-    "fichas.jsonl": "e1e4457b7d3100b3f809c635ae6bfd04dc11af752f6a1ac4502884b13741dbf3",
+    "fichas.jsonl": "f7837b6100c71a4ed1edb672a58bc3f37bf74dbf5fbd75096c6ac257687266e3",
     "respostas/4366.json": "3941341b02c113e768f6ef37e2695d499c3c7b324d66ced44e49f6a70fcfe7ef",
     "respostas/4367.json": "e6c255be6ad3634bf1129d7a669c925b76da89e1ab37576adfd7d56739bdf0a0",
     "respostas/4368.json": "a3226412f8d0b2937484a50a18a175a9e94908d9a51cd62bc7ad83bc4a366b29",
@@ -130,11 +130,12 @@
   "fichas": 371,
   "chamadas": 110,
   "erros_transporte": 0,
-  "filtro_termos_removidos": 2,
-  "filtro_pistas_removidas": 16,
+  "filtro_termos_removidos": 0,
+  "filtro_pistas_removidas": 4,
   "filtro_regras_disparadas": {
-    "norma_fora_do_registro": 18
+    "norma_fora_do_registro": 4
   },
+  "artigos_sem_faixa_e30": 101,
   "tokens": {
     "input": 168804,
     "output": 182804,
@@ -145,5 +146,6 @@
   "janela_5h_usd": 40.0,
   "fracao_janela_5h": 0.3611,
   "segundos_ultima_execucao": 3068.6,
-  "segundos_somados_chamadas": 26613.3
+  "segundos_somados_chamadas": 26613.3,
+  "remontado_em_utc": "2026-12-17T18:35:19+00:00"
 }

@@ -85,6 +85,12 @@ Rebuild the versioned `intfloat/multilingual-e5-small` embedding matrices (`refe
 make embeddings
 ```
 
+Encode the E27 topic cards (their `termos_distintivos` only, question 13 of Spec 007) into `references/embeddings/fichas.npy` and `fichas_metadata.json`, with the SHA-256 of the `fichas.jsonl` it read; same model and isolated group, and the Spec 006 matrices are left untouched. Rerun it after any change to `fichas.jsonl`:
+
+```bash
+make embeddings-fichas
+```
+
 Build the contrastive topic cards of Spec 007 (`E27`) with an LLM, at build time only, through the `opencode` CLI (OpenCode Go, `opencode-go/glm-5.3`; values and prompts in `references/temas_enriquecidos/`). Run the 5-topic pilot first (into `data/interim/fichas_piloto/`), then the full build (resumable; never overwrites hand-reviewed cards). Both are Rafael's to run, since they use his Go allowance:
 
 ```bash
@@ -95,11 +101,17 @@ make fichas-piloto
 make fichas
 ```
 
+Re-assemble `fichas.jsonl` from the saved responses after a change to the citation filter or the `artigos` triage (question 14); it never calls the model and refuses to overwrite hand-reviewed cards:
+
+```bash
+make fichas-remontar
+```
+
 No test suite is configured yet.
 
 ## State of the code
 
-Exploration is in `notebooks/01-eda.ipynb` and `notebooks/02-tfidf-knn.ipynb`. Spec 001 runs in `notebooks/1.0-ra-spec001-modelos-simples.ipynb`, Spec 002 (text cleaning) in `notebooks/1.1-ra-spec002-limpeza-texto.ipynb`. Spec 003 (structure for comparing several models) runs in `notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb`, Spec 004 (diagnosis, calibration and decision on `E12`) in `notebooks/1.3-ra-spec004-calibracao-decisao.ipynb`, Spec 005 (statute registry `E19`, ranking extensions `E20`/`E21`, level-2 descent `E24`) in `notebooks/1.4-ra-spec005-ordenacao-especificidade.ipynb`, Spec 006 (topic descriptions `E22`, mined profiles `E23`, dense embeddings `E25`/`E26`) in `notebooks/1.5-ra-spec006-representacao-temas.ipynb`, and Spec 007 (coverage: official article ranges `E30`, contrastive topic cards `E27`, pre-registered final model `E31`, agreement gate `E32`) in `notebooks/1.6-ra-spec007-cobertura.ipynb`. The repository follows the Cookiecutter Data Science (CCDS v2) layout with `desafio_vde/` as the source package and `RAW_DATA_DIR` pointing to `data/raw/`. Approved code reused across notebooks and scripts lives in the package, not in notebooks (see "Notebook first, package after approval"):
+Exploration is in `notebooks/01-eda.ipynb` and `notebooks/02-tfidf-knn.ipynb`. Spec 001 runs in `notebooks/1.0-ra-spec001-modelos-simples.ipynb`, Spec 002 (text cleaning) in `notebooks/1.1-ra-spec002-limpeza-texto.ipynb`. Spec 003 (structure for comparing several models) runs in `notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb`, Spec 004 (diagnosis, calibration and decision on `E12`) in `notebooks/1.3-ra-spec004-calibracao-decisao.ipynb`, Spec 005 (statute registry `E19`, ranking extensions `E20`/`E21`, level-2 descent `E24`) in `notebooks/1.4-ra-spec005-ordenacao-especificidade.ipynb`, Spec 006 (topic descriptions `E22`, mined profiles `E23`, dense embeddings `E25`/`E26`) in `notebooks/1.5-ra-spec006-representacao-temas.ipynb`, and Spec 007 (coverage: official article ranges `E30`, contrastive topic cards `E27`, pre-registered final model `E31`, agreement gate `E32`) in `notebooks/1.6-ra-spec007-cobertura.ipynb` (closed 17/12/2026: `E31` `inconclusivo`, `E32` not entered, production unchanged). Since no Spec 007 component entered, its Stage 2 code (`LeaveOutFeatureReranker`, the feature builders, `E31Reranker`, `ListwiseE31Reranker`) and Stage 3 code (`dense_agrees`, `gate_folds`, `select_gate_threshold`) stay in that notebook, like the code of the experiments that did not enter in Specs 005–006; Spec 008 (`docs/specs/008-confianca-e-rotulos-recentes.md`) imports or copies them from there. The repository follows the Cookiecutter Data Science (CCDS v2) layout with `desafio_vde/` as the source package and `RAW_DATA_DIR` pointing to `data/raw/`. Approved code reused across notebooks and scripts lives in the package, not in notebooks (see "Notebook first, package after approval"):
 
 - `article_ranges.py`: official CP/CPP article ranges (`E30`), promoted in Spec 007 (Stage 1a, approved by Rafael on 17/12/2026): `read_code_texts` (Planalto texts checked against `proveniencia.json`), `parse_code` (structural headings and rubricas with their article ranges, revoked text dropped), `build_ranges` / `write_ranges` / `load_ranges` (`references/normas/faixas_artigos.csv`, `make faixas`), `link_ranges` (heading words vs. topic title within the code's tree discipline, recomputed from `temas.csv`), `bare_article_code` and `load_bare_rule` (bare "art. N" resolved by `disciplina_origem`, broad reading in `artigo_sem_lei.csv`), `cited_articles` and `artigo_no_candidato` (the `E31` feature, both variants via `with_rubricas`). Codes, files, URLs and tree disciplines live in `references/normas/codigos_planalto.csv`; no law or `tema_id` is hardcoded.
 - `cache.py`: disk cache for label-free score matrices in `data/interim/score_matrices/` (`ScoreCache`, `raw_data_hash`, `DEFAULT_CACHE_DIR`, `CACHE_SCHEMA_VERSION = 1`), approved in Spec 003 (Stage 4): `.npy` files (`allow_pickle=False`) with atomic writes, keyed by the SHA-256 of `questoes.jsonl` and `temas.csv` (excluding `folha_verdade.csv`) and canonical matrix parameters.

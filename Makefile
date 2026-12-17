@@ -90,10 +90,20 @@ fichas-piloto: requirements
 fichas: requirements
 	PYTHONUNBUFFERED=1 $(PYTHON_INTERPRETER) scripts/build_fichas.py
 
+## Re-assemble the topic cards (E27) from the saved responses (never calls the model)
+.PHONY: fichas-remontar
+fichas-remontar: requirements
+	PYTHONUNBUFFERED=1 $(PYTHON_INTERPRETER) scripts/build_fichas.py --remontar
+
 ## Build versioned embedding matrices in references/embeddings/ (CPU, isolated group)
 .PHONY: embeddings
 embeddings:
 	uv run --frozen --isolated --group embeddings python scripts/build_embeddings.py
+
+## Encode the E27 topic cards (terms only) into references/embeddings/fichas.npy (CPU, isolated group)
+.PHONY: embeddings-fichas
+embeddings-fichas:
+	uv run --frozen --isolated --group embeddings python scripts/build_card_embeddings.py
 
 
 #################################################################################

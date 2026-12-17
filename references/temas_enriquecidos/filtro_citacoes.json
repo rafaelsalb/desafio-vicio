@@ -35,5 +35,16 @@
   },
   "artigo_inexistente": {
     "descricao": "Artigo citado junto do CP ou do CPP (pela gramática do E19) cujo número não cai em nenhuma faixa estrutural do E30 (references/normas/faixas_artigos.csv). Os artigos com letra contam pelo número base."
+  },
+  "normas_reais_fora_do_registro": {
+    "descricao": "Leis reais que faltam no registro do E19 e que a regra norma_fora_do_registro não deve tirar. Lista conferida pelo Claude depois do build completo (17/12/2026), item por item do que o filtro tirou, e devolvida por decisão de Rafael. Casa o norma_id exato ou, quando a citação vem sem ano, o tipo e o número. Ficaram de fora: Lei 10.741/2002 (o Estatuto do Idoso é de 2003), Lei 7.493 (provável confusão com a Lei 7.492/1986) e Lei 15.161/2025 (posterior ao que o Claude conhece, não conferida).",
+    "norma_ids": [
+      "lei:13344:2016",
+      "lei:13431:2017",
+      "lei:13718:2018",
+      "lei:14132:2021",
+      "lei:14188:2021",
+      "lei:14197:2021"
+    ]
   }
 }

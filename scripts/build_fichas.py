@@ -23,6 +23,13 @@ from the E19 registry, or a CP/CPP article outside every structural E30 range. I
 ``filtro_citacoes.json``; what it removes is kept in ``termos_removidos`` and ``pistas_removidas``
 with the rule that fired. The responses keep the model's raw cards, so changing the filter needs
 no new calls.
+
+In a card of a code's own tree discipline (CP in Penal, CPP in Processo Penal), the article ranges
+of that code are also moved out of ``artigos`` (into ``artigos_sem_faixa_e30``) when the E30 links
+no official range of the code to the card's family (a level-1 topic with its children; a subtopic
+with its parent): the triage of question 14, chosen by Rafael on 17/12/2026. The E30 never links a
+code outside its discipline, so ranges cited there are left as they are.
+``--remontar`` re-assembles the cards from the saved responses and refuses to call the model.
 """
 
 from __future__ import annotations
@@ -53,6 +60,7 @@ from desafio_vde.article_ranges import (
     DEFAULT_RANGES_CSV,
     STRUCTURAL,
     code_ids,
+    link_ranges,
     load_codes,
     load_ranges,
 )
@@ -470,6 +478,49 @@ def split_unknown_norms(card: dict, norm_ids: set[str]) -> dict:
     }
 
 
+def e30_linked_codes(
+    cands: pd.DataFrame, registry: NormaRegistry
+) -> tuple[dict[str, str], dict[int, set[str]]]:
+    """CP/CPP ``norma_id`` -> tree discipline, and topic -> codes the E30 links to its family.
+
+    The E30 links are those of the variant chosen for the E31 (structural + rubricas, question 11),
+    recomputed from ``temas.csv`` like the notebook does. The family of a level-1 topic is the
+    topic and its children; that of a subtopic, the subtopic and its parent.
+    """
+    codes = load_codes()
+    norma_of = code_ids(codes, registry)
+    links = link_ranges(load_ranges(DEFAULT_RANGES_CSV), codes, cands)
+    direct: dict[int, set[str]] = {}
+    for r in links.itertuples():
+        direct.setdefault(int(r.tema_id), set()).add(norma_of[r.codigo])
+    linked = {}
+    for tid in cands.index:
+        tid = int(tid)
+        if int(cands.at[tid, "nivel"]) == 1:
+            family = [tid, *children_of(cands, tid)]
+        else:
+            family = [tid, int(cands.at[tid, "parent_id"])]
+        linked[tid] = set().union(*(direct.get(t, set()) for t in family))
+    discipline_of = {norma_of[c.sigla]: c.disciplina_arvore for c in codes.itertuples()}
+    return discipline_of, linked
+
+
+def split_unlinked_code_ranges(
+    card: dict, discipline: str, code_discipline: dict[str, str], linked: set[str]
+) -> dict:
+    """Move ranges of the card's own code when the E30 links none of it to its family (Q14)."""
+    ranges = card["artigos"] + card.get("artigos_sem_faixa_e30", [])
+    unlinked = [
+        a
+        for a in ranges
+        if code_discipline.get(a["norma_id"]) == discipline and a["norma_id"] not in linked
+    ]
+    return card | {
+        "artigos": [a for a in ranges if a not in unlinked],
+        "artigos_sem_faixa_e30": unlinked,
+    }
+
+
 # --- citation filter (route B of question 12) -------------------------------------------------
 
 
@@ -481,16 +532,21 @@ class CitationFilter:
     registry: NormaRegistry
     matchers: CompiledRegistryMatchers
     code_spans: dict[str, tuple[tuple[int, int], ...]]  # CP/CPP norma_id -> structural ranges
+    known_real: frozenset[str] = frozenset()  # real statutes missing from the registry
+
+    def unknown_norm(self, norma_id: str) -> bool:
+        if norma_id in self.registry.entries or norma_id in self.known_real:
+            return False
+        # A citation without a year resolves to "tipo:numero:?": match type and number only.
+        prefix, _, year = norma_id.rpartition(":")
+        return not (year == "?" and prefix in {k.rpartition(":")[0] for k in self.known_real})
 
     def rules(self, text: str) -> list[str]:
         fired = []
         if any(p.search(text) for p in self.precedents):
             fired.append(RULE_PRECEDENT)
         refs = parse_citations(text, self.registry, matchers=self.matchers)
-        if any(
-            r.via == "numero" and (r.resolved_id or r.norma_id) not in self.registry.entries
-            for r in refs
-        ):
+        if any(r.via == "numero" and self.unknown_norm(r.resolved_id or r.norma_id) for r in refs):
             fired.append(RULE_UNKNOWN_NORM)
         for r in refs:
             spans = self.code_spans.get(r.resolved_id or r.norma_id)
@@ -517,7 +573,10 @@ def load_citation_filter(registry: NormaRegistry, path: Path) -> CitationFilter:
         )
         for sigla, norma_id in code_ids(load_codes(), registry).items()
     }
-    return CitationFilter(precedents, registry, compile_registry_matchers(registry), code_spans)
+    known_real = frozenset(spec.get("normas_reais_fora_do_registro", {}).get("norma_ids", []))
+    return CitationFilter(
+        precedents, registry, compile_registry_matchers(registry), code_spans, known_real
+    )
 
 
 def filter_card(card: dict, flt: CitationFilter) -> dict:
@@ -562,13 +621,22 @@ def pilot_topics(cands: pd.DataFrame, seed: int) -> list[int]:
 
 
 def assemble_cards(
-    cands: pd.DataFrame, records: dict[int, dict], norm_ids: set[str], flt: CitationFilter
+    cands: pd.DataFrame,
+    records: dict[int, dict],
+    norm_ids: set[str],
+    flt: CitationFilter,
+    e30_links: tuple[dict[str, str], dict[int, set[str]]],
 ) -> list[dict]:
+    code_discipline, linked_codes = e30_links
     rows = []
     for l1_id in sorted(records):
         by_id = {c["tema_id"]: c for c in records[l1_id]["fichas"]}
         for tid in [l1_id, *children_of(cands, l1_id)]:
-            card = filter_card(split_unknown_norms(by_id[tid], norm_ids), flt)
+            card = split_unknown_norms(by_id[tid], norm_ids)
+            card = split_unlinked_code_ranges(
+                card, cands.at[tid, "disciplina"], code_discipline, linked_codes[tid]
+            )
+            card = filter_card(card, flt)
             rows.append(
                 {
                     "tema_id": tid,
@@ -583,6 +651,7 @@ def assemble_cards(
                     "pistas_removidas": card["pistas_removidas"],
                     "artigos": card["artigos"],
                     "artigos_fora_do_registro": card["artigos_fora_do_registro"],
+                    "artigos_sem_faixa_e30": card["artigos_sem_faixa_e30"],
                     "revisao": REVIEW_AUTOMATIC,
                     "revisao_data": None,
                 }
@@ -621,6 +690,12 @@ def main(
     ] = False,
     so_prompts: Annotated[
         bool, typer.Option(help="Write the prompts only; call no model.")
+    ] = False,
+    remontar: Annotated[
+        bool,
+        typer.Option(
+            help="Re-assemble from the saved responses; fail instead of calling the model."
+        ),
     ] = False,
 ) -> None:
     """Build the contrastive topic cards (Spec 007, E27)."""
@@ -677,6 +752,9 @@ def main(
                 records[l1_id] = old
                 continue
         todo.append(l1_id)
+    if remontar and todo:
+        logger.error(f"--remontar: topics without a valid saved response {sorted(todo)}")
+        raise typer.Exit(1)
     logger.info(
         f"{len(selected)} topics: {len(records)} already valid, {len(todo)} to ask "
         f"({cfg['modelo']}, {cfg['paralelo']} at a time, cap {cfg['teto_usd']} USD)"
@@ -741,7 +819,13 @@ def main(
         logger.error(f"No {CARDS_FILE} written: topics without a valid response {failed}")
         raise typer.Exit(1)
 
-    cards = assemble_cards(cands, {t: records[t] for t in selected}, norm_ids, citation_filter)
+    cards = assemble_cards(
+        cands,
+        {t: records[t] for t in selected},
+        norm_ids,
+        citation_filter,
+        e30_linked_codes(cands, registry),
+    )
     removed = Counter(
         rule
         for c in cards
@@ -785,6 +869,7 @@ def main(
         "filtro_termos_removidos": sum(len(c["termos_removidos"]) for c in cards),
         "filtro_pistas_removidas": sum(len(c["pistas_removidas"]) for c in cards),
         "filtro_regras_disparadas": dict(sorted(removed.items())),
+        "artigos_sem_faixa_e30": sum(len(c["artigos_sem_faixa_e30"]) for c in cards),
         "tokens": tokens,
         "custo_lista_usd": round(cost, 4),
         "janela_5h_usd": window,
@@ -792,6 +877,14 @@ def main(
         "segundos_ultima_execucao": round(wall, 1),
         "segundos_somados_chamadas": round(sum(a["segundos"] for a in calls), 1),
     }
+    previous = out_dir / PROVENANCE_FILE
+    if not todo and previous.is_file():
+        # Re-assembly with no model call (e.g. after a filter change): keep the build's own
+        # date and timing, and record when the cards were assembled again.
+        old = json.loads(previous.read_text(encoding="utf-8"))
+        for key in ("construido_em_utc", "segundos_ultima_execucao"):
+            provenance[key] = old.get(key, provenance[key])
+        provenance["remontado_em_utc"] = datetime.now(UTC).isoformat(timespec="seconds")
     write_json(out_dir / PROVENANCE_FILE, provenance)
     logger.success(f"Wrote {len(cards)} cards to {cards_path}")
 
