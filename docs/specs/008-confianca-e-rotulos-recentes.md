@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 | --- | --- |
-| Status | Em andamento desde 17/12/2026 (Rafael pediu que o Claude executasse a spec etapa por etapa, seguindo as recomendações do Claude onde a spec deixa escolha). Perguntas em aberto 1–8 respondidas por Rafael em 17/12/2026 |
+| Status | **Encerrada** em 17/12/2026 sem o teste único: Rafael disse que não consegue rotular as questões (fora da área dele), e o Claude não pode rotular (seção 4 do PDF). Etapas 0 e 2 feitas; etapas 1 e 3 descartadas; etapa 4 reduzida ao que não depende dos rótulos novos. O campeão `e17-dup-title` segue em produção, com o `publicacao.csv` inalterado. Perguntas em aberto 1–8 respondidas por Rafael em 17/12/2026 |
 | Criada em | 17/12/2026 |
 | Origem | Proposta do Claude (Claude Code) em 17/12/2026, a pedido de Rafael, depois da análise do que já foi testado e da pergunta dele sobre a cobertura baixa e as questões recentes. As rotas, valores e regras são sugestões do Claude; as escolhas de Rafael nas perguntas em aberto estão em `Resultados` |
 | Notebook | `notebooks/1.7-ra-spec008-confianca-rotulos-recentes.ipynb` |
@@ -136,10 +136,10 @@ Publicar bem mais questões certas sem publicar mais erradas, usando o ganho de 
 Uma etapa por vez. Aprovada por Rafael em 17/12/2026; ele indica quando começar, depois das etapas 3 e 4 da Spec 007 (pergunta 5).
 
 - [x] Etapa 0: conferência do Contexto, sorteio e folha de rotulação.
-- [ ] Etapa 1: rotulação por Rafael, conferência do formato, concordância do rotulador e SHA-256 dos rótulos.
+- [ ] ~~Etapa 1: rotulação por Rafael, conferência do formato, concordância do rotulador e SHA-256 dos rótulos.~~ Descartada: Rafael não consegue rotular.
 - [x] Etapa 2: candidatos `C0`–`C4` e curva de aprendizado nos 100 rótulos, escolha do desafiante e pré-registro commitado (feita antes da etapa 1, porque não usa os rótulos novos).
-- [ ] Etapa 3: abertura do envelope, teste único e deriva entre coortes.
-- [ ] Etapa 4: incorporação dos rótulos (se o portão passar), produção, tabelas do `previsao.txt` e próximos candidatos.
+- [ ] ~~Etapa 3: abertura do envelope, teste único e deriva entre coortes.~~ Descartada: sem rótulos novos.
+- [x] Etapa 4, reduzida: sem incorporação nem troca de produção; consequências para o `previsao.txt` e próximos candidatos registradas abaixo.
 - [ ] Ao fim: código aprovado no pacote, hash do `publicacao.csv` conferido, `AGENTS.md` e `Resultados` atualizados.
 
 ## Critérios de conclusão
@@ -202,3 +202,10 @@ Executada pelo Claude antes da etapa 1, porque não lê `rotulos.csv` (seções 
 - **Desafiante (regra fixada pelo Claude na seção 6 antes de rodar, por delegação de Rafael):** nenhum candidato teve precisão pontual ≥ 95% a 95%, e o critério de reserva (maior Wilson inferior) escolheu o **`C2`** (`E34` *listwise*, regra A, τ `0,9857`). Pré-registro em `references/rotulos_recentes/preregistro.json`, com os SHA-256 das decisões do `C0` e do `C2` para as `80` (as decisões não ficam legíveis, para a rotulação seguir cega).
 - **Avaliação do Claude:** a etapa está correta, mas a chance de o `C2` entrar é pequena. Ele publica quase o mesmo que o `C0` nas 559 (`94` contra `92`), e com menos de `20` publicadas nas `80` a regra de entrada admite `0` erros.
 - **Pré-registro commitado** em `b786179` (17/12/2026), antes de qualquer rótulo novo; SHA-256 de `preregistro.json`: `21d169377c9b147a0d85b5343f1975380087e3fe62ce22b3d652d5194852ae7e`, conferido por `assert` na etapa 3 (`PREREG_SHA256`).
+
+### Encerramento sem o teste único (17/12/2026)
+
+- **17/12/2026:** Rafael disse que não consegue rotular as `100` questões, por estarem fora da área dele, e perguntou o que fazer. O Claude listou três caminhos: (1) encerrar sem os rótulos novos; (2) outra pessoa com conhecimento de direito penal rotular a mesma folha; (3) uma conferência sim/não só das publicadas, por uma pessoa com conhecimento de direito penal, o que exigiria revisar a spec. Recomendou o (1) e o aplicou, pela delegação de Rafael (seguir as recomendações do Claude). Os caminhos (2) e (3) ficam em aberto; se um deles for retomado, a folha, o sorteio e o pré-registro commitado (`b786179`) continuam válidos, e o notebook `1.7` já tem as seções 15 e 16 prontas.
+- **Produção:** nenhuma troca. Na etapa 2 nenhum desafiante publicou mais certas que o `C0` a 95% nos 100 rótulos, e o `C2` pré-registrado não foi testado. `publicacao.csv` inalterado.
+- **Para o `previsao.txt` (requisito 8, sem editar o arquivo):** a precisão nas recentes continua extrapolação, sem medida direta; o que se tem são as conferências sem rótulos (a projeção da etapa 2 não mostra diferença de taxa de publicação entre o banco e as recentes em nenhum candidato, Fisher `p ≥ 0,14`; `C0` `40/259` contra `52/300`). O texto deve dizer isso e não citar um teste nas recentes.
+- **Próximos candidatos de cobertura (sugestões do Claude, não decididas):** o ganho de ordenação do `E31`/`E34` só aparece em alvos mais frouxos (a 90%, `C2` `30/32` e `C4` `38/44` contra `22/25` do `C0`), e a curva de aprendizado plana indica que o limite é o τ com `100` rótulos, não a ordenação. Sem rótulos novos, nenhum candidato pode ser testado sem reusar os mesmos `100`. Os caminhos (2) e (3) acima são os únicos que trazem informação nova; as adições do rascunho (`E36`–`E38`) seguem sem aprovação e teriam o mesmo limite.
