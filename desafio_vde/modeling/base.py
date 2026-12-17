@@ -2,7 +2,8 @@
 
 Promoted from ``notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb``: ``Predictions`` after
 Rafael approved Stage 1 on 16/12/2026, and ``CaseData``, ``Model``, ``take`` and ``concat``
-after he approved Stage 2 on the same day.
+after he approved Stage 2 on the same day. ``Model.confidence_is_probability`` was added in
+Stage 3 (approved on the same day).
 """
 
 from collections.abc import Sequence
@@ -175,6 +176,9 @@ class Model(Protocol):
 
     name: str
     uses_labels: bool  # False: fit ignores train_ids, so grouped_loo calls predict once
+    # True when confidence is a probability of a top-1 hit, so make comparar shows its log-loss.
+    # Declared by each model from its definition: a cosine in [0, 1] is not a probability.
+    confidence_is_probability: bool
 
     def fit(self, data: CaseData, train_ids: Sequence[str]) -> "Model":
         """Fit on the labels of ``train_ids`` only and return the model itself."""

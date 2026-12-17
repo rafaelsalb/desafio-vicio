@@ -6,10 +6,16 @@ Approved by Rafael on 16/12/2026: builds the top-15 level-1 candidate pool from
 raw ``E4 TF-IDF`` support, and soft ``disciplina_origem`` signal), fits an L2 logistic
 regression (``C = 1.0``), and calibrates the publication threshold for 95% precision strictly
 on out-of-fold 100-fold grouped LOO probabilities.
+
+Since Spec 003 (Stage 3, approved by Rafael on 16/12/2026), ``fit_reranker`` is a thin layer over
+``E12Reranker``, ``grouped_loo`` and ``calibrate_threshold``, kept because the Spec 004 notebook
+imports it, and ``train --model NAME`` reports any registered model. Those modules import this
+one, so they are imported inside the functions that need them (no circular import).
 """
 
 from dataclasses import dataclass
 import re
+from typing import TYPE_CHECKING, Annotated
 
 from loguru import logger
 import numpy as np
@@ -19,7 +25,6 @@ from sklearn.preprocessing import StandardScaler
 import typer
 
 from desafio_vde import scoring
-from desafio_vde.dataset import load_folha_verdade, load_questoes, load_temas
 from desafio_vde.features import question_text
 from desafio_vde.hierarchy import build_hierarchy, lift_to_theme, standardize
 from desafio_vde.retrieval import (
@@ -30,6 +35,9 @@ from desafio_vde.retrieval import (
     subtree_paths,
     tfidf_scores,
 )
+
+if TYPE_CHECKING:
+    from desafio_vde.modeling.base import CaseData, Model
 
 app = typer.Typer()
 
@@ -221,52 +229,28 @@ def fit_reranker(
     target_precision: float = TARGET_PRECISION,
     min_pub: int = MIN_TRAIN_PUB,
 ) -> TrainedReranker:
-    """Fit E12 on ``truth`` and calibrate the publication threshold via grouped 100-fold LOO."""
-    truth_rows, X_truth, y_truth, q_groups = build_pair_labels(pool, questions, topics, truth)
-    cand_cols_truth = pool.top15_cand_col[truth_rows]
-    cand_disc = pool.candidates["disciplina"].astype(str).to_numpy()
+    """Fit E12 on ``truth`` and calibrate the publication threshold via grouped 100-fold LOO.
 
-    n_truth = len(truth)
-    oof_p_top1 = np.zeros(n_truth, dtype=float)
-    oof_hits = np.zeros(n_truth, dtype=bool)
-    oof_blocked = np.zeros(n_truth, dtype=bool)
+    A thin layer over the Spec 003 interface: the out-of-fold confidence, hits and guardrails
+    come from ``grouped_loo``, the threshold from ``calibrate_threshold`` and the final model
+    from ``E12Reranker.fit`` on all of ``truth``, with ``pool`` reused.
+    """
+    from desafio_vde.modeling.base import CaseData
+    from desafio_vde.modeling.models import E12Reranker
+    from desafio_vde.modeling.validation import calibrate_threshold, grouped_loo, top1_hits
 
-    for i in range(n_truth):
-        tr_mask = q_groups != i
-        te_mask = q_groups == i
-        scaler_loo = StandardScaler()
-        clf_loo = LogisticRegression(C=C, max_iter=1000)
-        clf_loo.fit(scaler_loo.fit_transform(X_truth[tr_mask]), y_truth[tr_mask])
-        p_te = clf_loo.predict_proba(scaler_loo.transform(X_truth[te_mask]))[:, 1]
-
-        ord_te = np.argsort(-p_te, kind="stable")
-        top1_pos = int(ord_te[0])
-        oof_p_top1[i] = float(p_te[top1_pos])
-        oof_hits[i] = bool(y_truth[te_mask][top1_pos] == 1)
-
-        q_row = truth_rows[i]
-        pred_disc = cand_disc[cand_cols_truth[i, top1_pos]]
-        oof_blocked[i] = bool(
-            pool.has_img[q_row]
-            or pool.unknown_disc[q_row]
-            or has_discipline_conflict(pool.disc_clean[q_row], pred_disc)
-        )
-
-    threshold = select_threshold_for_target(
-        oof_p_top1, oof_hits, oof_blocked, target=target_precision, min_pub=min_pub
-    )
-
-    scaler_full = StandardScaler()
-    model_full = LogisticRegression(C=C, max_iter=1000)
-    model_full.fit(scaler_full.fit_transform(X_truth), y_truth)
-
+    data = CaseData(questions, topics, truth)
+    model = E12Reranker(C=C).use_pool(data, pool)
+    loo = grouped_loo(model, data)
+    threshold = calibrate_threshold(loo, data, target=target_precision, min_pub=min_pub)
+    scaler, regression = model.fit(data, data.truth.index).fitted
     return TrainedReranker(
-        scaler=scaler_full,
-        model=model_full,
+        scaler=scaler,
+        model=regression,
         threshold=threshold,
-        oof_p_top1=oof_p_top1,
-        oof_hits=oof_hits,
-        oof_blocked=oof_blocked,
+        oof_p_top1=loo.confidence,
+        oof_hits=top1_hits(loo, data),
+        oof_blocked=loo.blocked,
     )
 
 
@@ -287,16 +271,41 @@ def score_reranker(
     return probs_top15, top1_col, top2_col, p_top1
 
 
+def coefficients(model: "Model") -> dict[str, float] | None:
+    """Standardized coefficients of a fitted model that has them (E12), None otherwise."""
+    return getattr(model, "coefficients", None)
+
+
+def train_report(model: "Model", data: "CaseData", *, target: float = TARGET_PRECISION) -> dict:
+    """LOO top-1 hits, LOO-calibrated threshold and coefficients of ``model`` on all labels."""
+    from desafio_vde.modeling.validation import calibrate_threshold, grouped_loo, top1_hits
+
+    loo = grouped_loo(model, data)
+    hits = top1_hits(loo, data)
+    return {
+        "modelo": model.name,
+        "acertos_loo": int(hits.sum()),
+        "rotuladas": len(hits),
+        "limiar": calibrate_threshold(loo, data, target=target),
+        "coeficientes": coefficients(model.fit(data, data.truth.index)),
+    }
+
+
 @app.command()
-def main() -> None:
-    """Fit E12 on ``data/raw/`` and log standardized coefficients and LOO calibration."""
-    questions, topics, truth = load_questoes(), load_temas(), load_folha_verdade()
-    pool = build_reranker_pool(questions, topics)
-    reranker = fit_reranker(pool, questions, topics, truth)
-    coefs = dict(zip(FEATURE_NAMES, np.round(reranker.model.coef_[0], 4), strict=True))
-    logger.info(f"E12 LOO top-1 hits: {int(reranker.oof_hits.sum())}/{len(truth)}")
-    logger.info(f"E12 LOO threshold (target {TARGET_PRECISION:.0%}): {reranker.threshold:.4f}")
-    logger.info(f"E12 standardized coefficients (C={RERANKER_C}): {coefs}")
+def main(
+    # registry.DEFAULT_MODEL, written out because registry imports this module.
+    model: Annotated[str, typer.Option(help="Registered model name.")] = "e12-reranker",
+) -> None:
+    """Fit ``model`` on ``data/raw/`` and log its LOO hits, threshold and coefficients."""
+    from desafio_vde.modeling.base import CaseData
+    from desafio_vde.modeling.registry import check_registered, get_model
+
+    check_registered([model])
+    report = train_report(get_model(model), CaseData.load())
+    logger.info(f"{model} LOO top-1 hits: {report['acertos_loo']}/{report['rotuladas']}")
+    logger.info(f"{model} LOO threshold (target {TARGET_PRECISION:.0%}): {report['limiar']:.4f}")
+    if report["coeficientes"] is not None:
+        logger.info(f"{model} standardized coefficients: {report['coeficientes']}")
 
 
 if __name__ == "__main__":

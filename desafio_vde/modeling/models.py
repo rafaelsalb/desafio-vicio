@@ -3,6 +3,8 @@
 Promoted from ``notebooks/1.2-ra-spec003-estrutura-multimodelos.ipynb`` after Rafael approved
 Stage 2 on 16/12/2026: the label-free rankers ``TfidfBaseline`` and ``E8RrfE1a`` and the
 ``E12Reranker`` approved in Spec 001, plus the ``revisar`` guardrails shared by every model.
+Stage 3 (approved on the same day) added ``confidence_is_probability`` and the public
+``E12Reranker.use_pool``, ``fitted`` and ``coefficients``.
 """
 
 from collections.abc import Callable, Sequence
@@ -82,6 +84,7 @@ class ScoreMatrixModel:
 
     name = ""
     uses_labels = False
+    confidence_is_probability = False  # a cosine or an RRF sum, not P(hit)
 
     def __init__(self, k: int = PREDICTION_DEPTH) -> None:
         self.k = k
@@ -173,6 +176,7 @@ class E12Reranker:
 
     name = "e12-reranker"
     uses_labels = True
+    confidence_is_probability = True  # the logistic P(hit) of the top-1 pair
 
     def __init__(self, C: float = RERANKER_C) -> None:
         self.C = C
@@ -182,6 +186,24 @@ class E12Reranker:
     def pool(self, data: CaseData) -> RerankerPool:
         """Label-free pool, features and guardrail inputs, computed once per ``CaseData``."""
         return self._pool.get(data, lambda: build_reranker_pool(data.questions, data.topics))
+
+    def use_pool(self, data: CaseData, pool: RerankerPool) -> "E12Reranker":
+        """Use an already computed ``pool`` for ``data`` instead of building it again."""
+        self._pool.get(data, lambda: pool)
+        return self
+
+    @property
+    def fitted(self) -> tuple[StandardScaler, LogisticRegression]:
+        """The standardizer and the logistic regression of the last ``fit``."""
+        if self._fitted is None:
+            raise RuntimeError(f"{self.name}: fit before reading the fitted model")
+        return self._fitted
+
+    @property
+    def coefficients(self) -> dict[str, float]:
+        """Standardized coefficients of the last ``fit``, rounded to 4 decimals, by feature."""
+        coef = np.round(self.fitted[1].coef_[0], 4).tolist()
+        return dict(zip(FEATURE_NAMES, coef, strict=True))
 
     def fit(self, data: CaseData, train_ids: Sequence[str]) -> "E12Reranker":
         """Fit on the pairs of ``train_ids`` only, in the given order."""

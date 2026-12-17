@@ -1,19 +1,23 @@
 """Generates ``publicacao.csv`` from ``data/raw/`` without calling a language model.
 
-Usage: ``make publicacao`` (or ``uv run python -m desafio_vde.modeling.predict``).
+Usage: ``make publicacao`` (or ``uv run python -m desafio_vde.modeling.predict``). Since Spec 003
+(Stage 3, approved by Rafael on 16/12/2026), ``--model NAME`` runs any registered model: the
+default ``e12-reranker`` writes ``publicacao.csv`` at the repository root, any other model writes
+``reports/publicacao-<NAME>.csv`` unless ``--output-path`` is given.
 """
 
 from pathlib import Path
+from typing import Annotated
 
 from loguru import logger
 import numpy as np
 import pandas as pd
 import typer
 
-from desafio_vde.config import PROJ_ROOT
-from desafio_vde.dataset import load_folha_verdade, load_questoes, load_temas
+from desafio_vde.config import PROJ_ROOT, REPORTS_DIR
 from desafio_vde.modeling.base import CaseData, Model, Predictions
 from desafio_vde.modeling.models import E12Reranker
+from desafio_vde.modeling.registry import DEFAULT_MODEL, check_registered, get_model
 from desafio_vde.modeling.train import TARGET_PRECISION
 from desafio_vde.modeling.validation import calibrate_threshold, grouped_loo
 
@@ -125,13 +129,37 @@ def write_publicacao(publicacao: pd.DataFrame, path: Path) -> None:
     output.to_csv(path)
 
 
+def default_output(model_name: str) -> Path:
+    """``publicacao.csv`` at the repository root for the default model, ``reports/`` otherwise."""
+    if model_name == DEFAULT_MODEL:
+        return PROJ_ROOT / "publicacao.csv"
+    return REPORTS_DIR / f"publicacao-{model_name}.csv"
+
+
+def run_predict(
+    model_name: str = DEFAULT_MODEL, output_path: Path | None = None
+) -> tuple[Path, float]:
+    """Writes the decisions of ``model_name`` for every question; returns the path and threshold."""
+    data = CaseData.load()
+    publicacao, threshold = classify_with(get_model(model_name), data)
+    validate_publicacao(publicacao, data.questions, data.topics)
+    path = default_output(model_name) if output_path is None else output_path
+    path.parent.mkdir(parents=True, exist_ok=True)
+    write_publicacao(publicacao, path)
+    return path, threshold
+
+
 @app.command()
-def main(output_path: Path = PROJ_ROOT / "publicacao.csv"):
-    questions, topics, truth = load_questoes(), load_temas(), load_folha_verdade()
-    publicacao = classify(questions, topics, truth)
-    validate_publicacao(publicacao, questions, topics)
-    write_publicacao(publicacao, output_path)
-    logger.success(f"{len(publicacao)} questions written to {output_path}")
+def main(
+    model: Annotated[str, typer.Option(help="Registered model name.")] = DEFAULT_MODEL,
+    output_path: Annotated[
+        Path | None,
+        typer.Option(help="Default: publicacao.csv for e12-reranker, reports/ otherwise."),
+    ] = None,
+) -> None:
+    check_registered([model])
+    path, threshold = run_predict(model, output_path)
+    logger.success(f"{model} (threshold {threshold:.4f}): decisions written to {path}")
 
 
 if __name__ == "__main__":

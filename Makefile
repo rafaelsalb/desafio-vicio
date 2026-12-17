@@ -63,6 +63,12 @@ publicacao: requirements
 	$(PYTHON_INTERPRETER) -m desafio_vde.modeling.predict
 
 
+## Compare the registered models; writes reports/comparacao-modelos.csv and .md
+.PHONY: comparar
+comparar: requirements
+	$(PYTHON_INTERPRETER) -m desafio_vde.modeling.compare
+
+
 #################################################################################
 # Self Documenting Commands                                                     #
 #################################################################################
