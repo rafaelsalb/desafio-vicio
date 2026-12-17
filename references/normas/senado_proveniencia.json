@@ -1,0 +1,28 @@
+{
+  "fonte": "API de Dados Abertos do Senado Federal (Legislação Federal)",
+  "endpoint": "https://legis.senado.leg.br/dadosabertos/legislacao/lista",
+  "documentacao": "https://legis.senado.leg.br/dadosabertos/docs/index.html",
+  "coletado_em_utc": "2026-12-17T01:35:26Z",
+  "consultas": {
+    "CON": [
+      1988
+    ],
+    "DEL": "1937-1946, 1965-1988",
+    "LCP": "1967-2026",
+    "LEI": "1946-2026"
+  },
+  "total_consultas": 176,
+  "total_normas_varridas": 28337,
+  "total_normas_com_apelido": 763,
+  "arquivo": "senado_apelidos.csv",
+  "sha256": "6a69f144aa4a746e5a1c7d19d6800521880cd3f7e1b5b32788c1873cfa27c1ab",
+  "duracao_segundos": 79.4,
+  "endpoint_detalhe": "https://legis.senado.leg.br/dadosabertos/legislacao/{senado_id}",
+  "detalhe_enriquecido_em_utc": "2026-12-17T01:39:03Z",
+  "normas_com_detalhe_consultado": 656,
+  "normas_periodicas_puladas_detalhe": 107,
+  "normas_revogadas_senado": 79,
+  "normas_com_sucessora_senado": 84,
+  "erros_detalhe": 0,
+  "duracao_detalhe_segundos": 155.35
+}

@@ -69,6 +69,12 @@ comparar: requirements
 	$(PYTHON_INTERPRETER) -m desafio_vde.modeling.compare
 
 
+## Update references/normas/normas.csv and reports/normas-diff.md
+.PHONY: normas
+normas: requirements
+	$(PYTHON_INTERPRETER) scripts/update_normas.py
+
+
 #################################################################################
 # Self Documenting Commands                                                     #
 #################################################################################
