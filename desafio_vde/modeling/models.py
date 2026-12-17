@@ -11,16 +11,20 @@ added ``cached_tfidf`` and ``cached_bm25`` so the three models share cached scor
 from collections.abc import Callable, Sequence
 import copy
 from dataclasses import replace
+import json
+from pathlib import Path
 from typing import Literal
 
 import numpy as np
+from scipy.optimize import minimize
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 
 from desafio_vde import scoring
 from desafio_vde.cache import CACHE_TEXT_CLEANING
+from desafio_vde.config import PROJ_ROOT
 from desafio_vde.features import clean_topic_text
-from desafio_vde.hierarchy import lift_to_theme
+from desafio_vde.hierarchy import lift_to_theme, standardize
 from desafio_vde.modeling.base import CaseData, Predictions, predictions_from_scores
 from desafio_vde.modeling.train import (
     FEATURE_NAMES,
@@ -46,6 +50,7 @@ from desafio_vde.retrieval import (
 PREDICTION_DEPTH: int = TOP_K_RERANK
 # Fixed a priori in Spec 004 (Stage 2): motivo of the zero-parameter duplicate-title guardrail.
 DUP_TITLE_REASON: str = "titulo_duplicado_entre_disciplinas"
+DEFAULT_CARDS_PATH: Path = PROJ_ROOT / "references" / "temas_enriquecidos" / "fichas.jsonl"
 
 
 class PerDataCache:
@@ -76,7 +81,8 @@ def guardrails(data: CaseData, top1_ids: np.ndarray) -> tuple[np.ndarray, tuple[
         if has_image:
             reasons.append("enunciado contém imagem (<img>)")
         elif disc_src not in IN_TREE_DISCIPLINE_MAP:
-            reasons.append(f"disciplina_origem fora da taxonomia ({disc_src or 'vazia'})")
+            suffix = " — sugerir fora" if "militar" in disc_src.lower() else ""
+            reasons.append(f"disciplina_origem fora da taxonomia ({disc_src or 'vazia'}){suffix}")
         elif has_discipline_conflict(disc_src, pred_disc):
             reasons.append(
                 f"conflito entre disciplina_origem ({disc_src}) e tema previsto ({pred_disc})"
@@ -346,6 +352,20 @@ def dup_title_unconfirmed(
     return triggered
 
 
+def _apply_dup_title_guardrail(
+    data: CaseData, pred: Predictions, twins_cache: PerDataCache
+) -> Predictions:
+    """Apply the zero-parameter duplicate-title guardrail on top of existing guardrails."""
+    twins = twins_cache.get(data, lambda: duplicate_title_twins(data))
+    triggered = dup_title_unconfirmed(data, pred.candidate_ids[:, 0], twins)
+    blocked = pred.blocked | triggered
+    reasons = tuple(
+        reason if was_blocked else (DUP_TITLE_REASON if trig else "")
+        for was_blocked, reason, trig in zip(pred.blocked, pred.reasons, triggered, strict=True)
+    )
+    return replace(pred, blocked=blocked, reasons=reasons)
+
+
 class E17DupTitleReranker:
     """E12 + zero-parameter unconfirmed duplicate-title guardrail (Spec 004, Stage 2)."""
 
@@ -370,14 +390,135 @@ class E17DupTitleReranker:
 
     def predict(self, data: CaseData) -> Predictions:
         """E12 predictions with unconfirmed duplicate-title top-1 predictions routed to revisar."""
-        pred = self._base.predict(data)
-        twins = self._twins.get(data, lambda: duplicate_title_twins(data))
-        triggered = dup_title_unconfirmed(data, pred.candidate_ids[:, 0], twins)
-        blocked = pred.blocked | triggered
-        reasons = tuple(
-            reason if was_blocked else (DUP_TITLE_REASON if trig else "")
-            for was_blocked, reason, trig in zip(
-                pred.blocked, pred.reasons, triggered, strict=True
-            )
+        return _apply_dup_title_guardrail(data, self._base.predict(data), self._twins)
+
+
+def _load_ficha_docs(data: CaseData, cards_path: Path) -> list[str]:
+    """One document per level-1 theme with the ``termos_distintivos`` of its subtree."""
+    l1_order = [int(data.candidate_ids[c]) for c in np.flatnonzero(data.hierarchy.level == 1)]
+    children_of_l1: dict[int, set[int]] = {tid: {tid} for tid in l1_order}
+    for child, parent in data.parents.items():
+        if int(parent) in children_of_l1:
+            children_of_l1[int(parent)].add(int(child))
+    cards = {
+        int(row["tema_id"]): row
+        for row in (
+            json.loads(line)
+            for line in cards_path.read_text(encoding="utf-8").splitlines()
+            if line.strip()
         )
-        return replace(pred, blocked=blocked, reasons=reasons)
+    }
+    return [
+        " ".join(t for tid in sorted(children_of_l1[l1]) for t in cards[tid]["termos_distintivos"])
+        for l1 in l1_order
+    ]
+
+
+class E34NullLexReranker:
+    """Listwise softmax over the top-15 pool + 1 scalar null logit ``s0`` (Spec 012).
+
+    Purely lexical (zero embeddings): combines E12's 5 generic features with ``z_bm25_ficha``
+    (BM25+ word (1,1) over reviewed ``termos_distintivos`` in ``fichas.jsonl``) and includes an
+    absorbing null/OOD logit ``s0`` in the softmax denominator, plus E17 duplicate-title
+    guardrails.
+    """
+
+    name = "e34-null-lex"
+    uses_labels = True
+    confidence_is_probability = True
+    feature_names: tuple[str, ...] = (*FEATURE_NAMES, "z_bm25_ficha")
+
+    def __init__(self, C: float = RERANKER_C, cards_path: Path = DEFAULT_CARDS_PATH) -> None:
+        self.C = C
+        self.cards_path = cards_path
+        self._base = E12Reranker(C=C)
+        self._twins = PerDataCache()
+        self._pairs_cache = PerDataCache()
+        self._fitted: tuple[StandardScaler, np.ndarray, float] | None = None
+
+    def _pairs(self, data: CaseData) -> np.ndarray:
+        """Top-15 pool feature tensor ``(questions, 15, 6)``, cached per ``CaseData``."""
+
+        def compute() -> np.ndarray:
+            pool = self._base.pool(data)
+            k1, b = BM25_DEFAULT
+            z_ficha = standardize(
+                bm25_scores(
+                    data.texts,
+                    _load_ficha_docs(data, self.cards_path),
+                    k1=k1,
+                    b=b,
+                    analyzer="word",
+                    ngram_range=(1, 1),
+                )
+            )
+            pos = np.searchsorted(pool.l1_cols, pool.top15_cand_col)
+            rows = np.arange(len(data.questions))[:, None]
+            return np.concatenate([pool.X_pairs, z_ficha[rows, pos][..., None]], axis=-1)
+
+        return self._pairs_cache.get(data, compute)
+
+    @property
+    def coefficients(self) -> dict[str, float]:
+        """Standardized feature weights and scalar null logit ``s0_null`` of the last ``fit``."""
+        if self._fitted is None:
+            raise RuntimeError(f"{self.name}: fit before reading coefficients")
+        _, w, s0 = self._fitted
+        out = dict(zip(self.feature_names, np.round(w, 4).tolist(), strict=True))
+        out["s0_null"] = round(s0, 4)
+        return out
+
+    def fit(self, data: CaseData, train_ids: Sequence[str]) -> "E34NullLexReranker":
+        """Fit listwise weights and absorbing null logit ``s0`` on ``train_ids``."""
+        n_feat = len(self.feature_names)
+        X_all = self._pairs(data)
+        rows = data.questions.index.get_indexer(train_ids)
+        X = X_all[rows]
+        Y = pair_labels(data, self._base.pool(data), train_ids).astype(bool)
+        Y_ext = np.concatenate([Y, (~Y.any(axis=1))[:, None]], axis=1)
+
+        scaler = StandardScaler().fit(X.reshape(-1, n_feat))
+        Z = scaler.transform(X.reshape(-1, n_feat)).reshape(X.shape)
+
+        def objective(params: np.ndarray) -> tuple[float, np.ndarray]:
+            w, s0 = params[:n_feat], params[n_feat]
+            s_ext = np.concatenate([Z @ w, np.full((len(Z), 1), s0)], axis=1)
+            s_ext = s_ext - s_ext.max(axis=1, keepdims=True)
+            p = np.exp(s_ext)
+            p /= p.sum(axis=1, keepdims=True)
+            mass = np.clip((p * Y_ext).sum(axis=1), 1e-15, 1.0)
+            diff = p - (p * Y_ext) / mass[:, None]
+            grad_w = np.einsum("nj,njf->f", diff[:, :TOP_K_RERANK], Z)
+            grad_s0 = float(diff[:, TOP_K_RERANK].sum())
+            loss = self.C * float(-np.log(mass).sum()) + 0.5 * float(w @ w)
+            grad = np.concatenate([self.C * grad_w + w, [self.C * grad_s0]])
+            return loss, grad
+
+        res = minimize(objective, np.zeros(n_feat + 1), jac=True, method="L-BFGS-B")
+        if not res.success:
+            raise RuntimeError(f"{self.name} optimization failed: {res.message}")
+        self._fitted = (scaler, res.x[:n_feat], float(res.x[n_feat]))
+        return self
+
+    def predict(self, data: CaseData) -> Predictions:
+        """Predict normalized probabilities over the top-15 pool and apply guardrails."""
+        if self._fitted is None:
+            raise RuntimeError(f"{self.name}: fit before predict")
+        scaler, w, s0 = self._fitted
+        n_feat = len(self.feature_names)
+        X_all = self._pairs(data)
+        Z = scaler.transform(X_all.reshape(-1, n_feat)).reshape(X_all.shape)
+        s_ext = np.concatenate([Z @ w, np.full((len(Z), 1), s0)], axis=1)
+        s_ext = s_ext - s_ext.max(axis=1, keepdims=True)
+        exp_s = np.exp(s_ext)
+        p_cand = exp_s[:, :TOP_K_RERANK] / exp_s.sum(axis=1, keepdims=True)
+
+        pool = self._base.pool(data)
+        order = np.argsort(-p_cand, axis=1, kind="stable")
+        ids = pool.candidate_ids[np.take_along_axis(pool.top15_cand_col, order, axis=1)]
+        ranked = np.take_along_axis(p_cand, order, axis=1)
+        blocked, reasons = guardrails(data, ids[:, 0])
+        pred = Predictions(
+            data.questions.index, ids, ranked, ranked[:, 0].copy(), blocked, reasons
+        )
+        return _apply_dup_title_guardrail(data, pred, self._twins)

@@ -1,660 +1,660 @@
 id,decisao,tema_central_id,extras_ids,confianca,motivo
-Q0001,publicar,5524,,0.9726,
-Q0002,revisar,4385,,0.6227,confiança 0.62 abaixo do limiar 0.88 (2º candidato: 4377)
-Q0003,publicar,5560,,0.9512,
-Q0004,revisar,5480,,0.8403,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 6732)
-Q0005,revisar,5199,,0.4534,confiança 0.45 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0006,revisar,5157,,0.5364,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0007,revisar,5063,,0.2989,confiança 0.30 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0008,revisar,5087,,0.5804,confiança 0.58 abaixo do limiar 0.88 (2º candidato: 6718)
-Q0009,revisar,5157,,0.8809,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5125)
-Q0010,revisar,6717,,0.3867,titulo_duplicado_entre_disciplinas
-Q0011,revisar,6723,,0.2432,titulo_duplicado_entre_disciplinas
-Q0012,publicar,5560,,0.9762,
-Q0013,publicar,5498,,0.9303,
-Q0014,revisar,5476,,0.4538,disciplina_origem fora da taxonomia (Disciplina Unificada)
-Q0015,revisar,5498,,0.5075,confiança 0.51 abaixo do limiar 0.88 (2º candidato: 5580)
-Q0016,revisar,5517,,0.5026,disciplina_origem fora da taxonomia (Direito Constitucional)
-Q0017,revisar,5530,,0.2034,confiança 0.20 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0018,revisar,5539,,0.8504,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5480)
-Q0019,publicar,5466,,0.9525,
-Q0020,revisar,5539,,0.1541,confiança 0.15 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0021,revisar,5498,,0.8223,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5584)
-Q0022,publicar,5079,,0.963,
-Q0023,revisar,5524,,0.8719,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0024,revisar,4385,,0.5014,confiança 0.50 abaixo do limiar 0.88 (2º candidato: 4377)
-Q0025,revisar,5087,,0.8742,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0026,revisar,5128,,0.1306,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0027,revisar,5466,,0.0815,confiança 0.08 abaixo do limiar 0.88 (2º candidato: 5480)
-Q0028,revisar,5530,,0.287,confiança 0.29 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0029,revisar,6716,,0.6771,titulo_duplicado_entre_disciplinas
-Q0030,revisar,5128,,0.6913,confiança 0.69 abaixo do limiar 0.88 (2º candidato: 5134)
-Q0031,revisar,4380,,0.3542,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0032,revisar,5543,,0.3145,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0033,revisar,5517,,0.8506,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5584)
-Q0034,publicar,5476,,0.9583,
-Q0035,revisar,4706,,0.7105,confiança 0.71 abaixo do limiar 0.88 (2º candidato: 5125)
-Q0036,revisar,5498,,0.1085,disciplina_origem fora da taxonomia (vazia)
-Q0037,revisar,5079,,0.8078,confiança 0.81 abaixo do limiar 0.88 (2º candidato: 5128)
-Q0038,revisar,5498,,0.2185,confiança 0.22 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0039,revisar,4687,,0.8592,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0040,revisar,5524,,0.5904,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0041,publicar,5184,,0.8921,
-Q0042,revisar,5218,,0.8442,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5191)
-Q0043,revisar,5199,,0.8262,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0044,revisar,5498,,0.1789,confiança 0.18 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0045,publicar,5087,,0.8952,
-Q0046,revisar,5509,,0.864,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5580)
-Q0047,revisar,5466,,0.1835,conflito entre disciplina_origem (Direito Penal) e tema previsto (Processo Penal)
-Q0048,revisar,5199,,0.3449,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5191)
-Q0049,publicar,5149,,0.9966,
-Q0050,revisar,5543,,0.1988,conflito entre disciplina_origem (Direito Penal) e tema previsto (Processo Penal)
-Q0051,revisar,5199,,0.1056,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5071)
-Q0052,revisar,5199,,0.1392,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 5170)
-Q0053,revisar,5539,,0.8606,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0054,revisar,5157,,0.2394,confiança 0.24 abaixo do limiar 0.88 (2º candidato: 5102)
-Q0055,revisar,5530,,0.7668,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5584)
-Q0056,publicar,5066,,0.9467,
-Q0057,publicar,5175,,0.9855,
-Q0058,revisar,4377,,0.3208,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 4389)
-Q0059,revisar,4368,,0.1297,confiança 0.13 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0060,publicar,5087,,0.9369,
-Q0061,revisar,5191,,0.111,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0062,revisar,5218,,0.0933,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0063,revisar,5517,,0.4756,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0064,revisar,5087,,0.0787,confiança 0.08 abaixo do limiar 0.88 (2º candidato: 5185)
-Q0065,publicar,5157,,0.9113,
-Q0066,revisar,4385,,0.1697,confiança 0.17 abaixo do limiar 0.88 (2º candidato: 4368)
-Q0067,revisar,5087,,0.7029,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 6718)
-Q0068,revisar,5087,,0.3234,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0069,revisar,5170,,0.7054,confiança 0.71 abaixo do limiar 0.88 (2º candidato: 5505)
-Q0070,revisar,5517,,0.0992,conflito entre disciplina_origem (Penal) e tema previsto (Processo Penal)
-Q0071,revisar,5128,,0.202,confiança 0.20 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0072,revisar,5498,,0.2926,confiança 0.29 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0073,revisar,5087,,0.6303,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0074,revisar,5199,,0.3613,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0075,revisar,5191,,0.4588,confiança 0.46 abaixo do limiar 0.88 (2º candidato: 5071)
-Q0076,revisar,4368,,0.301,confiança 0.30 abaixo do limiar 0.88 (2º candidato: 4380)
-Q0077,revisar,5170,,0.6317,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5191)
-Q0078,revisar,5087,,0.2165,confiança 0.22 abaixo do limiar 0.88 (2º candidato: 5128)
-Q0079,revisar,5580,,0.7582,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 5512)
-Q0080,publicar,4368,,0.9918,
-Q0081,revisar,4380,,0.6544,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 4371)
-Q0082,revisar,5087,,0.6509,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 5128)
-Q0083,publicar,5149,,0.9838,
-Q0084,revisar,5111,,0.0636,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0085,revisar,5071,,0.5993,confiança 0.60 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0086,revisar,5134,,0.5198,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0087,revisar,6722,,0.1744,titulo_duplicado_entre_disciplinas
-Q0088,revisar,4389,,0.7321,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 4380)
-Q0089,revisar,5170,,0.0984,confiança 0.10 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0090,revisar,5524,,0.5791,confiança 0.58 abaixo do limiar 0.88 (2º candidato: 5539)
-Q0091,revisar,5199,,0.4065,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5184)
-Q0092,revisar,5487,,0.4473,confiança 0.45 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0093,revisar,5138,,0.8158,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5149)
-Q0094,revisar,4380,,0.2442,confiança 0.24 abaixo do limiar 0.88 (2º candidato: 4389)
-Q0095,revisar,5191,,0.5135,confiança 0.51 abaixo do limiar 0.88 (2º candidato: 5149)
-Q0096,publicar,5480,,0.9913,
-Q0097,revisar,6728,,0.3223,titulo_duplicado_entre_disciplinas
-Q0098,revisar,5543,,0.2143,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0099,revisar,5077,,0.8382,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0100,revisar,5102,,0.8367,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0101,revisar,5480,,0.091,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 5128)
-Q0102,revisar,5572,,0.6817,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0103,revisar,5476,,0.4052,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0104,revisar,5498,,0.6773,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5476)
-Q0105,revisar,4371,,0.4847,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 4380)
-Q0106,revisar,5155,,0.1124,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5157)
-Q0107,revisar,4699,,0.1335,confiança 0.13 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0108,revisar,5560,,0.5698,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0109,revisar,5156,,0.247,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0110,revisar,5480,,0.6446,confiança 0.64 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0111,revisar,4371,,0.5607,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 4380)
-Q0112,revisar,5524,,0.1723,confiança 0.17 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0113,revisar,4694,,0.0817,confiança 0.08 abaixo do limiar 0.88 (2º candidato: 4696)
-Q0114,revisar,5498,,0.167,confiança 0.17 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0115,revisar,4385,,0.1861,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 4383)
-Q0116,revisar,4708,,0.4884,titulo_duplicado_entre_disciplinas
-Q0117,revisar,4384,,0.1185,confiança 0.12 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0118,publicar,5517,,0.9395,
-Q0119,revisar,5530,,0.5521,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0120,revisar,5590,,0.469,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0121,revisar,5466,,0.5543,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0122,revisar,5170,,0.6515,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 5134)
-Q0123,revisar,4385,,0.0551,confiança 0.06 abaixo do limiar 0.88 (2º candidato: 4374)
-Q0124,revisar,4385,,0.0872,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 4384)
-Q0125,revisar,5199,,0.0723,confiança 0.07 abaixo do limiar 0.88 (2º candidato: 4703)
-Q0126,revisar,5071,,0.1589,confiança 0.16 abaixo do limiar 0.88 (2º candidato: 5116)
-Q0127,revisar,5572,,0.2037,confiança 0.20 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0128,revisar,5184,,0.0862,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0129,revisar,5543,,0.5904,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0130,publicar,5199,,0.9641,
-Q0131,revisar,5218,,0.2496,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5071)
-Q0132,revisar,5543,,0.1119,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0133,revisar,5524,,0.8501,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0134,revisar,5199,,0.3484,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0135,revisar,5218,,0.294,confiança 0.29 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0136,revisar,6724,,0.1126,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0137,revisar,5498,,0.2373,disciplina_origem fora da taxonomia (Direito Civil - Legislação Especial)
-Q0138,publicar,5199,,0.9597,
-Q0139,publicar,5211,,0.9522,
-Q0140,revisar,5199,,0.1891,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0141,revisar,4380,,0.1369,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0142,revisar,5111,,0.0689,disciplina_origem fora da taxonomia (Direito Tributário)
-Q0143,publicar,5580,,0.938,
-Q0144,revisar,5524,,0.7596,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 5476)
-Q0145,revisar,5079,,0.2673,confiança 0.27 abaixo do limiar 0.88 (2º candidato: 6723)
-Q0146,revisar,5543,,0.6501,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 5590)
-Q0147,revisar,5498,,0.856,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0148,publicar,5199,,0.9936,
-Q0149,revisar,5498,,0.2576,confiança 0.26 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0150,revisar,6728,,0.5388,titulo_duplicado_entre_disciplinas
-Q0151,publicar,5517,,0.9872,
-Q0152,revisar,5466,,0.2733,confiança 0.27 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0153,revisar,5218,,0.7567,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 5191)
-Q0154,revisar,5134,,0.7282,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0155,revisar,5572,,0.0549,conflito entre disciplina_origem (Direito Penal) e tema previsto (Processo Penal)
-Q0156,revisar,5199,,0.7318,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 4688)
-Q0157,publicar,5517,,0.9303,
-Q0158,revisar,5079,,0.2142,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0159,revisar,5149,,0.806,confiança 0.81 abaixo do limiar 0.88 (2º candidato: 5175)
-Q0160,revisar,5199,,0.7259,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 5128)
-Q0161,publicar,5517,,0.8957,
-Q0162,revisar,4371,,0.0863,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 4380)
-Q0163,revisar,4694,,0.3243,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 4708)
-Q0164,revisar,5087,,0.2052,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0165,revisar,5524,,0.1429,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0166,revisar,5199,,0.2249,confiança 0.22 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0167,revisar,5524,,0.4647,confiança 0.46 abaixo do limiar 0.88 (2º candidato: 5505)
-Q0168,revisar,5087,,0.252,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5102)
-Q0169,publicar,5490,,0.9115,
-Q0170,revisar,5185,,0.5474,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0171,revisar,5498,,0.1438,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0172,revisar,5466,,0.1688,confiança 0.17 abaixo do limiar 0.88 (2º candidato: 5185)
-Q0173,revisar,5199,,0.5162,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0174,revisar,5218,,0.0871,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 5125)
-Q0175,revisar,5087,,0.8547,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0176,publicar,5079,,0.9889,
-Q0177,revisar,5543,,0.8611,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5480)
-Q0178,revisar,5079,,0.8019,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5191)
-Q0179,revisar,4377,,0.4664,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 4368)
-Q0180,revisar,5543,,0.5577,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0181,revisar,4695,,0.0888,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 4699)
-Q0182,revisar,5138,,0.8797,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5149)
-Q0183,revisar,5560,,0.5143,confiança 0.51 abaixo do limiar 0.88 (2º candidato: 5185)
-Q0184,revisar,5517,,0.2771,conflito entre disciplina_origem (Direito Penal - Legislação Especial) e tema previsto (Processo Penal)
-Q0185,revisar,5228,,0.0718,confiança 0.07 abaixo do limiar 0.88 (2º candidato: 4703)
-Q0186,publicar,5199,,0.9829,
-Q0187,revisar,5199,,0.1741,confiança 0.17 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0188,revisar,5211,,0.7717,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5191)
-Q0189,revisar,5505,,0.1862,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0190,revisar,5539,,0.8621,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0191,publicar,5560,,0.9925,
-Q0192,revisar,5087,,0.4104,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0193,revisar,5543,,0.8781,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0194,revisar,5087,,0.8465,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5157)
-Q0195,revisar,4368,,0.251,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 4371)
-Q0196,revisar,4385,,0.5084,confiança 0.51 abaixo do limiar 0.88 (2º candidato: 4380)
-Q0197,revisar,5498,,0.8687,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0198,revisar,5071,,0.5102,confiança 0.51 abaixo do limiar 0.88 (2º candidato: 5134)
-Q0199,revisar,5211,,0.5208,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0200,revisar,4705,,0.1455,conflito entre disciplina_origem (Processo Penal) e tema previsto (Direito Penal - Legislação Especial)
-Q0201,publicar,5102,,0.9871,
-Q0202,revisar,5102,,0.655,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 4709)
-Q0203,revisar,6723,,0.9627,titulo_duplicado_entre_disciplinas
-Q0204,revisar,5505,,0.71,confiança 0.71 abaixo do limiar 0.88 (2º candidato: 5580)
-Q0205,revisar,5560,,0.8496,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0206,revisar,5560,,0.7549,confiança 0.75 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0207,revisar,5199,,0.1797,confiança 0.18 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0208,revisar,5149,,0.5256,confiança 0.53 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0209,revisar,5590,,0.3216,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 5580)
-Q0210,revisar,4697,,0.2805,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 5066)
-Q0211,revisar,5584,,0.2889,confiança 0.29 abaixo do limiar 0.88 (2º candidato: 5487)
-Q0212,revisar,5543,,0.6629,confiança 0.66 abaixo do limiar 0.88 (2º candidato: 5487)
-Q0213,revisar,4694,,0.1964,confiança 0.20 abaixo do limiar 0.88 (2º candidato: 6728)
-Q0214,revisar,5490,,0.8244,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0215,revisar,5572,,0.4711,conflito entre disciplina_origem (Penal) e tema previsto (Processo Penal)
-Q0216,revisar,5539,,0.6337,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0217,revisar,4374,,0.1018,confiança 0.10 abaixo do limiar 0.88 (2º candidato: 4377)
-Q0218,revisar,5517,,0.8782,disciplina_origem fora da taxonomia (Direito Constitucional)
-Q0219,publicar,5071,,0.9713,
-Q0220,publicar,5498,,0.9832,
-Q0221,revisar,5199,,0.7387,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5184)
-Q0222,revisar,5199,,0.2456,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5170)
-Q0223,publicar,5079,,0.9706,
-Q0224,revisar,5199,,0.8469,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5071)
-Q0225,revisar,5560,,0.2262,confiança 0.23 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0226,revisar,5543,,0.4766,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0227,publicar,5102,,0.9181,
-Q0228,revisar,5560,,0.5571,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 5476)
-Q0229,revisar,5517,,0.7777,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5584)
-Q0230,revisar,5211,,0.5972,confiança 0.60 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0231,revisar,5218,,0.5631,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 4708)
-Q0232,publicar,5079,,0.9629,
-Q0233,publicar,5175,,0.9929,
-Q0234,revisar,4380,,0.6252,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 4371)
-Q0235,revisar,5560,,0.8324,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5512)
-Q0236,revisar,5498,,0.2952,confiança 0.30 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0237,publicar,5175,,0.9961,
-Q0238,revisar,5466,,0.3499,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0239,revisar,5199,,0.3461,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5071)
-Q0240,revisar,5498,,0.5877,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5517)
-Q0241,revisar,5218,,0.866,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5211)
-Q0242,revisar,5560,,0.6815,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5512)
-Q0243,publicar,5175,,0.9949,
-Q0244,publicar,5087,,0.9278,
-Q0245,publicar,5185,,0.9416,
-Q0246,revisar,5524,,0.8834,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5538)
-Q0247,publicar,5498,,0.9093,
-Q0248,revisar,5087,,0.8818,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0249,revisar,5498,,0.0913,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 5505)
-Q0250,revisar,5199,,0.7404,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5175)
-Q0251,publicar,5191,,0.9553,
-Q0252,revisar,5199,,0.3567,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0253,revisar,4371,,0.6681,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0254,revisar,5498,,0.2096,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0255,revisar,5211,,0.1158,confiança 0.12 abaixo do limiar 0.88 (2º candidato: 4707)
-Q0256,revisar,5191,,0.4491,confiança 0.45 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0257,revisar,5218,,0.3002,confiança 0.30 abaixo do limiar 0.88 (2º candidato: 5170)
-Q0258,revisar,5543,,0.7817,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0259,revisar,5170,,0.1851,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0260,revisar,4374,,0.3561,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 4368)
-Q0261,revisar,5466,,0.1677,conflito entre disciplina_origem (Direito Penal) e tema previsto (Processo Penal)
-Q0262,revisar,5184,,0.3923,confiança 0.39 abaixo do limiar 0.88 (2º candidato: 4703)
-Q0263,revisar,5498,,0.1681,confiança 0.17 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0264,publicar,5102,,0.9823,
-Q0265,publicar,5066,,0.9235,
-Q0266,revisar,5524,,0.723,confiança 0.72 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0267,revisar,5517,,0.5401,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0268,revisar,5120,,0.8341,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5116)
-Q0269,revisar,5170,,0.2566,confiança 0.26 abaixo do limiar 0.88 (2º candidato: 4684)
-Q0270,publicar,5087,,0.9387,
-Q0271,revisar,5572,,0.3384,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5512)
-Q0272,revisar,4703,,0.4975,confiança 0.50 abaixo do limiar 0.88 (2º candidato: 6734)
-Q0273,revisar,5087,,0.7228,confiança 0.72 abaixo do limiar 0.88 (2º candidato: 5102)
-Q0274,revisar,5175,,0.4002,confiança 0.40 abaixo do limiar 0.88 (2º candidato: 5191)
-Q0275,revisar,5490,,0.2409,confiança 0.24 abaixo do limiar 0.88 (2º candidato: 5539)
-Q0276,publicar,5543,,0.9467,
-Q0277,revisar,6722,,0.2795,disciplina_origem fora da taxonomia (Direito Civil - Legislação Especial)
-Q0278,revisar,5539,,0.5012,confiança 0.50 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0279,revisar,5175,,0.8124,confiança 0.81 abaixo do limiar 0.88 (2º candidato: 5185)
-Q0280,revisar,5466,,0.2312,confiança 0.23 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0281,revisar,5543,,0.8502,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0282,revisar,4697,,0.0888,conflito entre disciplina_origem (Processo Penal) e tema previsto (Direito Penal - Legislação Especial)
-Q0283,revisar,5490,,0.6431,confiança 0.64 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0284,revisar,5211,,0.5249,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0285,revisar,4685,,0.058,confiança 0.06 abaixo do limiar 0.88 (2º candidato: 4703)
-Q0286,revisar,5066,,0.831,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0287,publicar,5228,,0.9699,
-Q0288,revisar,5102,,0.3154,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 6717)
-Q0289,revisar,4709,,0.1172,confiança 0.12 abaixo do limiar 0.88 (2º candidato: 5128)
-Q0290,revisar,5466,,0.3045,confiança 0.30 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0291,revisar,6728,,0.6669,titulo_duplicado_entre_disciplinas
-Q0292,revisar,4374,,0.7827,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5584)
-Q0293,publicar,5185,,0.9105,
-Q0294,publicar,5211,,0.9365,
-Q0295,publicar,5487,,0.9186,
-Q0296,revisar,5466,,0.461,confiança 0.46 abaixo do limiar 0.88 (2º candidato: 5512)
-Q0297,revisar,4689,,0.3441,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 4695)
-Q0298,revisar,4694,,0.1264,confiança 0.13 abaixo do limiar 0.88 (2º candidato: 5148)
-Q0299,revisar,4368,,0.2614,confiança 0.26 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0300,publicar,5079,,0.9605,
-Q0301,revisar,5191,,0.8422,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5120)
-Q0302,publicar,5211,,0.944,
-Q0303,revisar,5199,,0.2721,confiança 0.27 abaixo do limiar 0.88 (2º candidato: 5180)
-Q0304,revisar,5539,,0.2357,conflito entre disciplina_origem (Direito Penal - Legislação Especial) e tema previsto (Processo Penal)
-Q0305,revisar,5466,,0.5449,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0306,revisar,4693,,0.1547,confiança 0.15 abaixo do limiar 0.88 (2º candidato: 5066)
-Q0307,revisar,5543,,0.1012,conflito entre disciplina_origem (Direito Penal - Legislação Especial) e tema previsto (Processo Penal)
-Q0308,revisar,5490,,0.4061,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0309,revisar,5199,,0.1469,disciplina_origem fora da taxonomia (Direito Ambiental)
-Q0310,revisar,5505,,0.6828,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5580)
-Q0311,revisar,5466,,0.2788,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 5487)
-Q0312,revisar,4377,,0.061,confiança 0.06 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0313,revisar,5466,,0.372,conflito entre disciplina_origem (Direito Penal) e tema previsto (Processo Penal)
-Q0314,revisar,5476,,0.3493,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5590)
-Q0315,revisar,5199,,0.3683,confiança 0.37 abaixo do limiar 0.88 (2º candidato: 4691)
-Q0316,revisar,5199,,0.1365,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 5175)
-Q0317,revisar,5191,,0.1617,confiança 0.16 abaixo do limiar 0.88 (2º candidato: 5170)
-Q0318,publicar,5175,,0.9409,
-Q0319,publicar,5218,,0.9038,
-Q0320,revisar,5543,,0.4294,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0321,revisar,5071,,0.8662,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 6728)
-Q0322,revisar,5560,,0.8776,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5517)
-Q0323,revisar,5530,,0.4487,confiança 0.45 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0324,revisar,5184,,0.0798,confiança 0.08 abaixo do limiar 0.88 (2º candidato: 5134)
-Q0325,revisar,5539,,0.1868,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0326,revisar,6728,,0.7458,titulo_duplicado_entre_disciplinas
-Q0327,publicar,5199,,0.9796,
-Q0328,revisar,4380,,0.6549,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 4374)
-Q0329,revisar,5543,,0.0667,confiança 0.07 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0330,publicar,5498,,0.8861,
-Q0331,publicar,5476,,0.9655,
-Q0332,revisar,5539,,0.52,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 5584)
-Q0333,revisar,5175,,0.8644,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5185)
-Q0334,revisar,4380,,0.2845,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0335,revisar,5218,,0.5633,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0336,revisar,5157,,0.5991,confiança 0.60 abaixo do limiar 0.88 (2º candidato: 5175)
-Q0337,revisar,6716,,0.6215,titulo_duplicado_entre_disciplinas
-Q0338,revisar,5543,,0.4416,confiança 0.44 abaixo do limiar 0.88 (2º candidato: 5590)
-Q0339,revisar,5572,,0.7934,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0340,publicar,5071,,0.9269,
-Q0341,revisar,5157,,0.5493,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 6720)
-Q0342,revisar,5543,,0.8298,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0343,revisar,5191,,0.1951,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0344,revisar,6717,,0.459,titulo_duplicado_entre_disciplinas
-Q0345,publicar,5102,,0.9237,
-Q0346,revisar,5530,,0.1031,confiança 0.10 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0347,revisar,5199,,0.5018,confiança 0.50 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0348,revisar,5087,,0.6682,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 5185)
-Q0349,revisar,5175,,0.3706,confiança 0.37 abaixo do limiar 0.88 (2º candidato: 4703)
-Q0350,revisar,4702,,0.3276,titulo_duplicado_entre_disciplinas
-Q0351,publicar,5116,,0.9254,
-Q0352,revisar,5512,,0.6558,confiança 0.66 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0353,revisar,5466,,0.1209,confiança 0.12 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0354,revisar,5218,,0.8597,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0355,revisar,6716,,0.111,titulo_duplicado_entre_disciplinas
-Q0356,publicar,5066,,0.9805,
-Q0357,revisar,5138,,0.5486,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0358,revisar,5184,,0.367,confiança 0.37 abaixo do limiar 0.88 (2º candidato: 5125)
-Q0359,revisar,5538,,0.0597,confiança 0.06 abaixo do limiar 0.88 (2º candidato: 5517)
-Q0360,revisar,4389,,0.1607,confiança 0.16 abaixo do limiar 0.88 (2º candidato: 4377)
-Q0361,revisar,5490,,0.3838,conflito entre disciplina_origem (Direito Penal) e tema previsto (Processo Penal)
-Q0362,publicar,5543,,0.9849,
-Q0363,revisar,5087,,0.7701,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0364,revisar,5211,,0.5887,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0365,revisar,5191,,0.3053,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0366,revisar,5199,,0.6844,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0367,publicar,5530,,0.9636,
-Q0368,revisar,5498,,0.6557,confiança 0.66 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0369,revisar,6723,,0.824,titulo_duplicado_entre_disciplinas
-Q0370,revisar,5517,,0.2798,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0371,revisar,5466,,0.5372,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0372,publicar,5543,,0.9914,
-Q0373,revisar,5180,,0.4612,confiança 0.46 abaixo do limiar 0.88 (2º candidato: 5170)
-Q0374,revisar,5147,,0.8223,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0375,revisar,5218,,0.803,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5211)
-Q0376,revisar,5218,,0.6704,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 5211)
-Q0377,revisar,5476,,0.3697,confiança 0.37 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0378,revisar,5199,,0.5002,confiança 0.50 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0379,revisar,5128,,0.3772,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0380,revisar,5487,,0.3004,confiança 0.30 abaixo do limiar 0.88 (2º candidato: 5580)
-Q0381,revisar,5498,,0.7443,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5512)
-Q0382,revisar,5199,,0.268,confiança 0.27 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0383,revisar,4702,,0.3569,titulo_duplicado_entre_disciplinas
-Q0384,publicar,5560,,0.936,
-Q0385,publicar,5543,,0.9244,
-Q0386,revisar,5125,,0.0172,conflito entre disciplina_origem (Criminologia) e tema previsto (Penal)
-Q0387,revisar,5590,,0.5502,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0388,revisar,5530,,0.7244,confiança 0.72 abaixo do limiar 0.88 (2º candidato: 5538)
-Q0389,publicar,5218,,0.9538,
-Q0390,revisar,4385,,0.2778,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 4374)
-Q0391,revisar,5498,,0.4479,confiança 0.45 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0392,revisar,5199,,0.7904,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0393,revisar,5543,,0.016,disciplina_origem fora da taxonomia (Direito Penal Militar)
-Q0394,revisar,5539,,0.4225,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5480)
-Q0395,revisar,5476,,0.8327,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5539)
-Q0396,revisar,5087,,0.3627,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0397,revisar,4689,,0.0733,confiança 0.07 abaixo do limiar 0.88 (2º candidato: 4688)
-Q0398,publicar,5175,,0.9956,
-Q0399,revisar,5087,,0.5515,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 5134)
-Q0400,revisar,5218,,0.1435,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 5180)
-Q0401,revisar,5199,,0.8815,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5191)
-Q0402,revisar,6716,,0.4571,titulo_duplicado_entre_disciplinas
-Q0403,revisar,5218,,0.1962,confiança 0.20 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0404,publicar,5116,,0.9349,
-Q0405,revisar,5560,,0.1532,confiança 0.15 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0406,publicar,5087,,0.9521,
-Q0407,publicar,5572,,0.8917,
-Q0408,publicar,5490,,0.9746,
-Q0409,publicar,5211,,0.9943,
-Q0410,publicar,5211,,0.9662,
-Q0411,revisar,5218,,0.298,confiança 0.30 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0412,revisar,5087,,0.8666,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 6718)
-Q0413,revisar,5087,,0.8725,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0414,revisar,5157,,0.2592,confiança 0.26 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0415,revisar,4695,,0.1134,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0416,revisar,5199,,0.0275,disciplina_origem fora da taxonomia (Direito Penal Militar)
-Q0417,revisar,5185,,0.056,conflito entre disciplina_origem (Criminologia) e tema previsto (Penal)
-Q0418,revisar,5128,,0.0932,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0419,revisar,4380,,0.2267,confiança 0.23 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0420,revisar,5539,,0.1266,confiança 0.13 abaixo do limiar 0.88 (2º candidato: 4704)
-Q0421,revisar,5498,,0.4408,confiança 0.44 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0422,revisar,5116,,0.3088,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0423,revisar,4695,,0.0805,confiança 0.08 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0424,revisar,5466,,0.5424,disciplina_origem fora da taxonomia (Direito Processual Penal Militar)
-Q0425,publicar,5572,,0.8912,
-Q0426,publicar,5175,,0.987,
-Q0427,revisar,5572,,0.8377,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0428,revisar,5466,,0.4303,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0429,publicar,5149,,0.9699,
-Q0430,revisar,5128,,0.1325,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0431,revisar,5530,,0.6299,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0432,revisar,5466,,0.6113,confiança 0.61 abaixo do limiar 0.88 (2º candidato: 5505)
-Q0433,revisar,5071,,0.8316,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5211)
-Q0434,revisar,5498,,0.613,confiança 0.61 abaixo do limiar 0.88 (2º candidato: 5517)
-Q0435,revisar,4371,,0.0923,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 4389)
-Q0436,revisar,6724,,0.0924,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0437,revisar,5180,,0.2623,confiança 0.26 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0438,revisar,5079,,0.1943,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5116)
-Q0439,revisar,5087,,0.4663,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 6718)
-Q0440,publicar,5498,,0.9947,
-Q0441,revisar,5476,,0.2775,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 5539)
-Q0442,revisar,5063,,0.6264,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0443,publicar,5211,,0.9165,
-Q0444,publicar,5543,,0.9748,
-Q0445,revisar,5524,,0.1125,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0446,revisar,5517,,0.7765,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0447,publicar,5185,,0.9571,
-Q0448,revisar,5572,,0.8009,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0449,publicar,5228,,0.9753,
-Q0450,revisar,5560,,0.6442,confiança 0.64 abaixo do limiar 0.88 (2º candidato: 5512)
-Q0451,publicar,5498,,0.9348,
-Q0452,publicar,5498,,0.9928,
-Q0453,revisar,4704,,0.0846,conflito entre disciplina_origem (Processo Penal) e tema previsto (Direito Penal - Legislação Especial)
-Q0454,revisar,5180,,0.1979,confiança 0.20 abaixo do limiar 0.88 (2º candidato: 5066)
-Q0455,revisar,5530,,0.3519,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0456,revisar,5218,,0.2434,confiança 0.24 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0457,revisar,5476,,0.8756,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5539)
-Q0458,publicar,5218,,0.9615,
-Q0459,revisar,5079,,0.1077,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0460,revisar,5144,,0.8422,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5138)
-Q0461,revisar,5572,,0.5507,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0462,revisar,5071,,0.3621,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 5128)
-Q0463,revisar,5087,,0.4333,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 4684)
-Q0464,revisar,4689,,0.6342,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5147)
-Q0465,revisar,5498,,0.1209,confiança 0.12 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0466,revisar,5218,,0.8635,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5211)
-Q0467,revisar,5490,,0.4617,disciplina_origem fora da taxonomia (Direito Processual Penal Militar)
-Q0468,revisar,5184,,0.5211,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0469,revisar,4374,,0.5507,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 4377)
-Q0470,revisar,5199,,0.4435,confiança 0.44 abaixo do limiar 0.88 (2º candidato: 4703)
-Q0471,revisar,5191,,0.2261,confiança 0.23 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0472,revisar,5116,,0.7699,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0473,publicar,5498,,0.9667,
-Q0474,revisar,4690,,0.0426,conflito entre disciplina_origem (Criminologia) e tema previsto (Direito Penal - Legislação Especial)
-Q0475,publicar,5175,,0.9673,
-Q0476,revisar,5524,,0.8239,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0477,revisar,5466,,0.6544,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0478,revisar,5480,,0.8191,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 6732)
-Q0479,revisar,5490,,0.0805,disciplina_origem fora da taxonomia (Direito Processual Penal Militar)
-Q0480,publicar,5199,,0.8919,
-Q0481,revisar,5170,,0.2808,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0482,publicar,5505,,0.9708,
-Q0483,publicar,5175,,0.9962,
-Q0484,revisar,4702,,0.0735,titulo_duplicado_entre_disciplinas
-Q0485,revisar,5199,,0.1304,confiança 0.13 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0486,revisar,5572,,0.2663,confiança 0.27 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0487,revisar,5157,,0.5154,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0488,publicar,5087,,0.9983,
-Q0489,revisar,5071,,0.2578,confiança 0.26 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0490,revisar,5211,,0.7999,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0491,revisar,5157,,0.8572,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0492,revisar,5066,,0.4607,confiança 0.46 abaixo do limiar 0.88 (2º candidato: 5071)
-Q0493,revisar,5498,,0.6005,confiança 0.60 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0494,revisar,5498,,0.3208,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 5584)
-Q0495,revisar,5530,,0.31,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5480)
-Q0496,revisar,5211,,0.8021,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0497,revisar,5476,,0.8831,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0498,revisar,5128,,0.0678,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0499,revisar,5218,,0.5372,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 5211)
-Q0500,revisar,4695,,0.1631,confiança 0.16 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0501,revisar,5498,,0.142,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0502,publicar,5087,,0.9748,
-Q0503,revisar,4377,,0.7919,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 4374)
-Q0504,revisar,5218,,0.6124,confiança 0.61 abaixo do limiar 0.88 (2º candidato: 5071)
-Q0505,publicar,5087,,0.9226,
-Q0506,revisar,5180,,0.4199,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5170)
-Q0507,revisar,5211,,0.8685,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0508,publicar,5543,,0.8946,
-Q0509,publicar,5498,,0.9819,
-Q0510,revisar,5590,,0.4133,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0511,revisar,5466,,0.2546,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5584)
-Q0512,revisar,5480,,0.3827,confiança 0.38 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0513,revisar,4688,,0.3324,titulo_duplicado_entre_disciplinas
-Q0514,revisar,5543,,0.0775,confiança 0.08 abaixo do limiar 0.88 (2º candidato: 4689)
-Q0515,revisar,5128,,0.0207,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0516,revisar,6723,,0.737,titulo_duplicado_entre_disciplinas
-Q0517,revisar,5466,,0.7365,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0518,revisar,5087,,0.7591,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 6718)
-Q0519,revisar,5498,,0.5821,confiança 0.58 abaixo do limiar 0.88 (2º candidato: 5590)
-Q0520,revisar,4694,,0.4414,confiança 0.44 abaixo do limiar 0.88 (2º candidato: 4701)
-Q0521,revisar,4385,,0.0648,confiança 0.06 abaixo do limiar 0.88 (2º candidato: 4384)
-Q0522,revisar,5572,,0.4291,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0523,revisar,5498,,0.8304,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0524,revisar,5185,,0.6954,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 5066)
-Q0525,publicar,5199,,0.9128,
-Q0526,revisar,4385,,0.3112,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 4374)
-Q0527,revisar,5199,,0.5769,disciplina_origem fora da taxonomia (Direito Penal Militar)
-Q0528,revisar,5134,,0.2807,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0529,revisar,5218,,0.2452,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0530,revisar,5543,,0.1901,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5476)
-Q0531,revisar,5466,,0.7315,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0532,revisar,5157,,0.5473,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 5120)
-Q0533,publicar,5134,,0.9192,
-Q0534,revisar,4377,,0.7562,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 4368)
-Q0535,revisar,4704,,0.1043,conflito entre disciplina_origem (Processo Penal) e tema previsto (Direito Penal - Legislação Especial)
-Q0536,publicar,5543,,0.9292,
-Q0537,revisar,5480,,0.8672,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0538,revisar,5228,,0.6463,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0539,publicar,5157,,0.9617,
-Q0540,revisar,5218,,0.6956,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 5071)
-Q0541,revisar,5087,,0.8217,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0542,publicar,5517,,0.9568,
-Q0543,revisar,5490,,0.424,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0544,revisar,5480,,0.1309,confiança 0.13 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0545,revisar,4374,,0.7627,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 4389)
-Q0546,revisar,5087,,0.4001,confiança 0.40 abaixo do limiar 0.88 (2º candidato: 6718)
-Q0547,revisar,4689,,0.3393,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0548,revisar,5560,,0.8211,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5512)
-Q0549,revisar,4703,,0.6188,confiança 0.62 abaixo do limiar 0.88 (2º candidato: 5157)
-Q0550,publicar,5157,,0.9138,
-Q0551,revisar,5466,,0.6926,confiança 0.69 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0552,revisar,5509,,0.6915,confiança 0.69 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0553,revisar,5530,,0.8437,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0554,publicar,5128,,0.918,
-Q0555,revisar,5199,,0.8818,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 4703)
-Q0556,revisar,4385,,0.5735,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 4380)
-Q0557,publicar,5498,,0.8873,
-Q0558,revisar,5580,,0.2149,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0559,revisar,5087,,0.8434,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0560,revisar,4697,,0.0671,conflito entre disciplina_origem (Processo Penal) e tema previsto (Direito Penal - Legislação Especial)
-Q0561,revisar,5116,,0.8114,confiança 0.81 abaixo do limiar 0.88 (2º candidato: 5125)
-Q0562,revisar,5087,,0.095,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0563,revisar,4377,,0.2178,confiança 0.22 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0564,revisar,4368,,0.1267,confiança 0.13 abaixo do limiar 0.88 (2º candidato: 4380)
-Q0565,revisar,5498,,0.6872,confiança 0.69 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0566,publicar,5087,,0.9229,
-Q0567,revisar,5199,,0.2538,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0568,revisar,5218,,0.6078,confiança 0.61 abaixo do limiar 0.88 (2º candidato: 5180)
-Q0569,revisar,4377,,0.0492,confiança 0.05 abaixo do limiar 0.88 (2º candidato: 5584)
-Q0570,revisar,5560,,0.8769,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5476)
-Q0571,publicar,5480,,0.9067,
-Q0572,revisar,4697,,0.0555,confiança 0.06 abaixo do limiar 0.88 (2º candidato: 4684)
-Q0573,revisar,5199,,0.2073,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5175)
-Q0574,revisar,5191,,0.3381,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5175)
-Q0575,revisar,5490,,0.1245,confiança 0.12 abaixo do limiar 0.88 (2º candidato: 5476)
-Q0576,revisar,5087,,0.3409,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5157)
-Q0577,revisar,5498,,0.1088,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0578,revisar,6723,,0.9306,titulo_duplicado_entre_disciplinas
-Q0579,revisar,5505,,0.4179,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0580,revisar,5199,,0.2957,confiança 0.30 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0581,revisar,5466,,0.4648,confiança 0.46 abaixo do limiar 0.88 (2º candidato: 5505)
-Q0582,revisar,5128,,0.4606,confiança 0.46 abaixo do limiar 0.88 (2º candidato: 5157)
-Q0583,revisar,5199,,0.6615,confiança 0.66 abaixo do limiar 0.88 (2º candidato: 5185)
-Q0584,revisar,5185,,0.6454,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 5066)
-Q0585,revisar,5218,,0.3615,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 5228)
-Q0586,publicar,5517,,0.9428,
-Q0587,revisar,5185,,0.7544,confiança 0.75 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0588,revisar,4385,,0.5712,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 4371)
-Q0589,revisar,5572,,0.0735,confiança 0.07 abaixo do limiar 0.88 (2º candidato: 5517)
-Q0590,revisar,5228,,0.8512,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5211)
-Q0591,revisar,5560,,0.8527,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5524)
-Q0592,revisar,5087,,0.4151,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5156)
-Q0593,revisar,5199,,0.3589,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 5066)
-Q0594,revisar,5191,,0.0989,confiança 0.10 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0595,publicar,5498,,0.954,
-Q0596,revisar,5170,,0.3514,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5218)
-Q0597,revisar,5584,,0.4315,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5530)
-Q0598,revisar,4368,,0.3372,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0599,revisar,5170,,0.0308,disciplina_origem fora da taxonomia (Direito Processual Penal Militar)
-Q0600,revisar,5185,,0.3115,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0601,revisar,5539,,0.8312,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5572)
-Q0602,revisar,5466,,0.0756,confiança 0.08 abaixo do limiar 0.88 (2º candidato: 5580)
-Q0603,publicar,5087,,0.968,
-Q0604,revisar,5087,,0.6673,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 6717)
-Q0605,revisar,5590,,0.1961,confiança 0.20 abaixo do limiar 0.88 (2º candidato: 5539)
-Q0606,revisar,5087,,0.555,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0607,revisar,4368,,0.3723,confiança 0.37 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0608,revisar,5180,,0.6869,confiança 0.69 abaixo do limiar 0.88 (2º candidato: 4703)
-Q0609,revisar,5199,,0.1044,confiança 0.10 abaixo do limiar 0.88 (2º candidato: 4695)
-Q0610,revisar,5530,,0.2543,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0611,revisar,5116,,0.747,confiança 0.75 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0612,revisar,5063,,0.2424,confiança 0.24 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0613,revisar,5116,,0.1337,confiança 0.13 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0614,revisar,5157,,0.1786,confiança 0.18 abaixo do limiar 0.88 (2º candidato: 5087)
-Q0615,revisar,5498,,0.1074,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0616,revisar,5218,,0.144,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0617,revisar,5505,,0.0858,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 5512)
-Q0618,revisar,5218,,0.7793,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5211)
-Q0619,revisar,5530,,0.5884,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5539)
-Q0620,revisar,5147,,0.6517,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 4689)
-Q0621,revisar,5071,,0.2261,confiança 0.23 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0622,revisar,5180,,0.8605,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5134)
-Q0623,revisar,5543,,0.8182,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5590)
-Q0624,revisar,5517,,0.1126,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5490)
-Q0625,revisar,5087,,0.8803,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0626,revisar,5466,,0.0919,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 5584)
-Q0627,publicar,5125,,0.9769,
-Q0628,revisar,5498,,0.6359,confiança 0.64 abaixo do limiar 0.88 (2º candidato: 5543)
-Q0629,revisar,4371,,0.6496,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0630,publicar,5079,,0.9809,
-Q0631,revisar,5199,,0.5727,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 5066)
-Q0632,publicar,5087,,0.9501,
-Q0633,revisar,5087,,0.2061,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5157)
-Q0634,revisar,5498,,0.3735,confiança 0.37 abaixo do limiar 0.88 (2º candidato: 5487)
-Q0635,revisar,5543,,0.1328,conflito entre disciplina_origem (Direito Penal) e tema previsto (Processo Penal)
-Q0636,revisar,5087,,0.1131,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5079)
-Q0637,publicar,5087,,0.9554,
-Q0638,revisar,5087,,0.8417,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 6718)
-Q0639,revisar,4707,,0.7061,confiança 0.71 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0640,publicar,5218,,0.9615,
-Q0641,revisar,5087,,0.977,enunciado contém imagem (<img>)
-Q0642,revisar,6724,,0.0826,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0643,revisar,4374,,0.4282,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0644,revisar,5087,,0.7552,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 6718)
-Q0645,revisar,5218,,0.8366,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5199)
-Q0646,revisar,4374,,0.6091,confiança 0.61 abaixo do limiar 0.88 (2º candidato: 4380)
-Q0647,revisar,5487,,0.4273,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5466)
-Q0648,revisar,5543,,0.2523,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5560)
-Q0649,revisar,5199,,0.6567,disciplina_origem fora da taxonomia (Direito Penal Militar)
-Q0650,revisar,5111,,0.058,disciplina_origem fora da taxonomia (Direito Penal Militar)
-Q0651,revisar,5539,,0.099,confiança 0.10 abaixo do limiar 0.88 (2º candidato: 5128)
-Q0652,revisar,5530,,0.1443,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 5538)
-Q0653,revisar,5517,,0.1907,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5498)
-Q0654,revisar,5517,,0.1674,disciplina_origem fora da taxonomia (Direito Processual Penal Militar)
-Q0655,revisar,4380,,0.4683,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 4385)
-Q0656,revisar,6724,,0.0912,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
-Q0657,revisar,6716,,0.5033,titulo_duplicado_entre_disciplinas
-Q0658,revisar,4374,,0.2697,confiança 0.27 abaixo do limiar 0.88 (2º candidato: 4380)
-Q0659,revisar,4689,,0.359,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 4702)
+Q0001,revisar,5524,,0.8542,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0002,revisar,4385,,0.3795,confiança 0.38 abaixo do limiar 0.88 (2º candidato: 4377)
+Q0003,publicar,5560,,0.9254,
+Q0004,publicar,5480,,0.9655,
+Q0005,revisar,5199,,0.8408,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0006,revisar,5157,,0.8256,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5175)
+Q0007,revisar,5063,,0.3777,confiança 0.38 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0008,revisar,5087,,0.2587,confiança 0.26 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0009,publicar,5157,,0.9831,
+Q0010,revisar,5218,,0.3883,confiança 0.39 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0011,revisar,4702,,0.8981,titulo_duplicado_entre_disciplinas
+Q0012,publicar,5560,,0.9509,
+Q0013,publicar,5498,,0.9171,
+Q0014,revisar,5476,,0.6499,disciplina_origem fora da taxonomia (Disciplina Unificada)
+Q0015,revisar,5498,,0.7505,confiança 0.75 abaixo do limiar 0.88 (2º candidato: 5505)
+Q0016,revisar,5517,,0.2832,disciplina_origem fora da taxonomia (Direito Constitucional)
+Q0017,revisar,5530,,0.7916,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 5524)
+Q0018,revisar,5539,,0.3107,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5480)
+Q0019,revisar,5466,,0.7208,confiança 0.72 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0020,revisar,5572,,0.0913,confiança 0.09 abaixo do limiar 0.88 (2º candidato: 5524)
+Q0021,revisar,5498,,0.6285,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5524)
+Q0022,revisar,5087,,0.5624,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0023,revisar,5524,,0.7976,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0024,publicar,4385,,0.9799,
+Q0025,publicar,5087,,0.9758,
+Q0026,revisar,5102,,0.1402,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0027,revisar,5487,,0.4747,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0028,revisar,5530,,0.5951,confiança 0.60 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0029,revisar,4684,,0.7824,titulo_duplicado_entre_disciplinas
+Q0030,revisar,5134,,0.8495,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5128)
+Q0031,revisar,4385,,0.8515,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 4380)
+Q0032,revisar,5498,,0.6882,confiança 0.69 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0033,publicar,5517,,0.9504,
+Q0034,publicar,5476,,0.9388,
+Q0035,publicar,4706,,0.9366,
+Q0036,revisar,5498,,0.2951,disciplina_origem fora da taxonomia (vazia)
+Q0037,revisar,5079,,0.808,confiança 0.81 abaixo do limiar 0.88 (2º candidato: 5128)
+Q0038,revisar,5498,,0.7736,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0039,revisar,4687,,0.7874,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0040,publicar,5560,,0.8852,
+Q0041,publicar,5184,,0.9185,
+Q0042,publicar,5218,,0.9604,
+Q0043,publicar,5199,,0.9652,
+Q0044,revisar,5487,,0.5589,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0045,publicar,5087,,0.9805,
+Q0046,revisar,5509,,0.8171,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5580)
+Q0047,revisar,5157,,0.2356,confiança 0.24 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0048,revisar,5191,,0.6611,confiança 0.66 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0049,publicar,5149,,0.9782,
+Q0050,revisar,5543,,0.337,conflito entre disciplina_origem (Direito Penal) e tema previsto (Processo Penal)
+Q0051,revisar,5087,,0.1569,confiança 0.16 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0052,revisar,5199,,0.3095,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5185)
+Q0053,revisar,5539,,0.7337,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0054,revisar,5102,,0.3718,confiança 0.37 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0055,revisar,5530,,0.4125,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0056,publicar,5066,,0.9967,
+Q0057,publicar,5175,,0.9993,
+Q0058,revisar,4377,,0.7214,confiança 0.72 abaixo do limiar 0.88 (2º candidato: 4385)
+Q0059,revisar,5128,,0.1085,conflito entre disciplina_origem (Criminologia) e tema previsto (Penal)
+Q0060,publicar,5087,,0.9481,
+Q0061,revisar,4703,,0.285,confiança 0.29 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0062,revisar,4706,,0.178,confiança 0.18 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0063,revisar,5517,,0.3333,confiança 0.33 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0064,revisar,5185,,0.3961,confiança 0.40 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0065,revisar,5157,,0.5965,confiança 0.60 abaixo do limiar 0.88 (2º candidato: 6720)
+Q0066,publicar,4371,,0.9651,
+Q0067,revisar,5087,,0.7705,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0068,revisar,5116,,0.6988,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 4699)
+Q0069,revisar,5170,,0.6824,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5505)
+Q0070,revisar,5199,,0.2025,confiança 0.20 abaixo do limiar 0.88 (2º candidato: 5191)
+Q0071,revisar,5199,,0.3169,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0072,revisar,5498,,0.7708,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5590)
+Q0073,publicar,5087,,0.9338,
+Q0074,revisar,5199,,0.3716,confiança 0.37 abaixo do limiar 0.88 (2º candidato: 5480)
+Q0075,revisar,5191,,0.5656,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 5071)
+Q0076,publicar,4371,,0.9708,
+Q0077,revisar,5170,,0.3496,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0078,revisar,4691,,0.3448,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0079,revisar,5580,,0.851,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0080,publicar,4368,,0.9981,
+Q0081,publicar,4371,,0.9343,
+Q0082,revisar,5087,,0.3627,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 5128)
+Q0083,revisar,5149,,0.8603,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5134)
+Q0084,revisar,6724,,0.0853,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0085,revisar,5071,,0.8006,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0086,revisar,5087,,0.8192,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0087,revisar,6722,,0.2752,titulo_duplicado_entre_disciplinas
+Q0088,publicar,4380,,0.9297,
+Q0089,revisar,5170,,0.6001,confiança 0.60 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0090,revisar,5530,,0.675,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 5539)
+Q0091,revisar,5199,,0.7703,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5149)
+Q0092,revisar,5509,,0.7587,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 5490)
+Q0093,revisar,5138,,0.3655,confiança 0.37 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0094,revisar,4385,,0.5424,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 4371)
+Q0095,revisar,5077,,0.3058,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5191)
+Q0096,revisar,6732,,0.5067,confiança 0.51 abaixo do limiar 0.88 (2º candidato: 5480)
+Q0097,revisar,4708,,0.1508,titulo_duplicado_entre_disciplinas
+Q0098,revisar,5543,,0.5593,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0099,revisar,5228,,0.4102,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5077)
+Q0100,publicar,5102,,0.9209,
+Q0101,revisar,5539,,0.4804,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 6724)
+Q0102,revisar,5572,,0.8713,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 6738)
+Q0103,revisar,5476,,0.7448,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0104,publicar,5476,,0.9442,
+Q0105,revisar,4385,,0.7944,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 4380)
+Q0106,revisar,5157,,0.7769,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0107,revisar,5079,,0.1945,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5102)
+Q0108,revisar,5560,,0.8643,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5512)
+Q0109,revisar,4708,,0.9204,titulo_duplicado_entre_disciplinas
+Q0110,revisar,5480,,0.8583,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0111,revisar,4371,,0.6659,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 4385)
+Q0112,revisar,6725,,0.3839,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0113,revisar,5185,,0.407,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0114,revisar,5560,,0.4876,confiança 0.49 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0115,publicar,4385,,0.9663,
+Q0116,revisar,6728,,0.2802,titulo_duplicado_entre_disciplinas
+Q0117,revisar,4385,,0.7798,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 4384)
+Q0118,publicar,5517,,0.9704,
+Q0119,revisar,5530,,0.3391,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0120,revisar,5590,,0.5947,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0121,revisar,5466,,0.7727,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0122,revisar,5199,,0.2841,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 5170)
+Q0123,revisar,4385,,0.1038,confiança 0.10 abaixo do limiar 0.88 (2º candidato: 4374)
+Q0124,revisar,4384,,0.4306,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 4385)
+Q0125,revisar,5199,,0.2692,confiança 0.27 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0126,revisar,5071,,0.4914,confiança 0.49 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0127,revisar,5530,,0.6175,confiança 0.62 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0128,revisar,5184,,0.3022,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0129,revisar,5543,,0.5577,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0130,revisar,5199,,0.8521,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0131,publicar,5071,,0.9093,
+Q0132,revisar,5498,,0.3985,confiança 0.40 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0133,revisar,5524,,0.8119,confiança 0.81 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0134,publicar,5087,,0.9816,
+Q0135,revisar,5079,,0.2895,confiança 0.29 abaixo do limiar 0.88 (2º candidato: 5191)
+Q0136,revisar,5572,,0.1005,confiança 0.10 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0137,revisar,5498,,0.937,disciplina_origem fora da taxonomia (Direito Civil - Legislação Especial)
+Q0138,revisar,5199,,0.8601,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5185)
+Q0139,publicar,5211,,0.9827,
+Q0140,revisar,5157,,0.6544,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0141,publicar,4385,,0.9855,
+Q0142,revisar,5228,,0.0696,disciplina_origem fora da taxonomia (Direito Tributário)
+Q0143,revisar,5505,,0.6618,confiança 0.66 abaixo do limiar 0.88 (2º candidato: 5580)
+Q0144,revisar,5560,,0.7128,confiança 0.71 abaixo do limiar 0.88 (2º candidato: 5524)
+Q0145,revisar,4702,,0.6926,titulo_duplicado_entre_disciplinas
+Q0146,revisar,5543,,0.8748,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5590)
+Q0147,revisar,5498,,0.857,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0148,publicar,5199,,0.9881,
+Q0149,revisar,5498,,0.5052,confiança 0.51 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0150,revisar,4708,,0.3027,titulo_duplicado_entre_disciplinas
+Q0151,publicar,5517,,0.9931,
+Q0152,revisar,5466,,0.1854,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5490)
+Q0153,publicar,5218,,0.9844,
+Q0154,revisar,5134,,0.445,confiança 0.45 abaixo do limiar 0.88 (2º candidato: 5111)
+Q0155,revisar,4705,,0.0879,titulo_duplicado_entre_disciplinas
+Q0156,revisar,5199,,0.4339,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5185)
+Q0157,revisar,5517,,0.839,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0158,revisar,5199,,0.3276,confiança 0.33 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0159,revisar,5149,,0.5731,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 5175)
+Q0160,revisar,5199,,0.7767,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0161,revisar,5517,,0.8686,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5584)
+Q0162,revisar,4385,,0.4202,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 4380)
+Q0163,revisar,4708,,0.1904,titulo_duplicado_entre_disciplinas
+Q0164,revisar,5138,,0.2078,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0165,revisar,5543,,0.3342,confiança 0.33 abaixo do limiar 0.88 (2º candidato: 6725)
+Q0166,revisar,5199,,0.3498,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0167,revisar,5524,,0.7342,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 5480)
+Q0168,revisar,5102,,0.1799,confiança 0.18 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0169,publicar,5490,,0.944,
+Q0170,revisar,5185,,0.7701,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0171,revisar,5543,,0.1858,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0172,revisar,5466,,0.2461,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0173,revisar,5199,,0.4802,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 4703)
+Q0174,revisar,5102,,0.3081,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0175,revisar,5087,,0.5183,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 4691)
+Q0176,publicar,5079,,0.9938,
+Q0177,publicar,5543,,0.9338,
+Q0178,revisar,5079,,0.6682,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 5111)
+Q0179,publicar,4368,,0.9344,
+Q0180,revisar,5543,,0.3169,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0181,revisar,4695,,0.4812,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 5125)
+Q0182,revisar,5138,,0.8291,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5071)
+Q0183,revisar,5185,,0.3658,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0184,revisar,4684,,0.3232,titulo_duplicado_entre_disciplinas
+Q0185,revisar,5199,,0.2414,confiança 0.24 abaixo do limiar 0.88 (2º candidato: 4703)
+Q0186,publicar,5199,,0.8974,
+Q0187,revisar,5199,,0.415,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0188,revisar,5211,,0.4331,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0189,revisar,5584,,0.2868,confiança 0.29 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0190,publicar,5539,,0.971,
+Q0191,publicar,5560,,0.9679,
+Q0192,publicar,5087,,0.944,
+Q0193,revisar,5543,,0.6277,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0194,publicar,5087,,0.9351,
+Q0195,revisar,4380,,0.5836,confiança 0.58 abaixo do limiar 0.88 (2º candidato: 4371)
+Q0196,publicar,4385,,0.9926,
+Q0197,revisar,5498,,0.813,confiança 0.81 abaixo do limiar 0.88 (2º candidato: 5590)
+Q0198,publicar,5071,,0.9575,
+Q0199,revisar,5218,,0.5358,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0200,revisar,6725,,0.2628,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0201,publicar,5102,,0.9968,
+Q0202,revisar,5102,,0.8439,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 4709)
+Q0203,revisar,6723,,0.9593,titulo_duplicado_entre_disciplinas
+Q0204,publicar,5505,,0.9841,
+Q0205,revisar,5560,,0.7411,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0206,revisar,5560,,0.2388,confiança 0.24 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0207,revisar,5199,,0.5048,confiança 0.50 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0208,revisar,5149,,0.3994,confiança 0.40 abaixo do limiar 0.88 (2º candidato: 5071)
+Q0209,revisar,5498,,0.3277,confiança 0.33 abaixo do limiar 0.88 (2º candidato: 5580)
+Q0210,publicar,4697,,0.8966,
+Q0211,revisar,5584,,0.1606,confiança 0.16 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0212,publicar,5487,,0.9049,
+Q0213,revisar,5530,,0.721,conflito entre disciplina_origem (Penal) e tema previsto (Processo Penal)
+Q0214,publicar,5490,,0.9516,
+Q0215,revisar,5199,,0.6085,confiança 0.61 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0216,revisar,5539,,0.817,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0217,revisar,4374,,0.8362,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 4368)
+Q0218,revisar,5517,,0.4357,disciplina_origem fora da taxonomia (Direito Constitucional)
+Q0219,publicar,5071,,0.9826,
+Q0220,publicar,5498,,0.9204,
+Q0221,publicar,5199,,0.9449,
+Q0222,revisar,5199,,0.1235,confiança 0.12 abaixo do limiar 0.88 (2º candidato: 5170)
+Q0223,publicar,5079,,0.9778,
+Q0224,revisar,5199,,0.8299,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5185)
+Q0225,revisar,5560,,0.5034,confiança 0.50 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0226,revisar,5543,,0.775,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0227,publicar,5102,,0.9798,
+Q0228,revisar,5560,,0.4824,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 5476)
+Q0229,revisar,5517,,0.8204,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5584)
+Q0230,revisar,5211,,0.8032,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0231,revisar,5218,,0.4326,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5211)
+Q0232,publicar,5079,,0.998,
+Q0233,publicar,5175,,0.9995,
+Q0234,publicar,4380,,0.9932,
+Q0235,revisar,5560,,0.8625,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5512)
+Q0236,revisar,5490,,0.3421,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0237,publicar,5175,,0.9997,
+Q0238,revisar,5466,,0.1461,confiança 0.15 abaixo do limiar 0.88 (2º candidato: 6737)
+Q0239,revisar,5199,,0.557,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 5071)
+Q0240,revisar,5498,,0.6036,confiança 0.60 abaixo do limiar 0.88 (2º candidato: 5487)
+Q0241,publicar,5218,,0.9806,
+Q0242,revisar,5560,,0.7141,confiança 0.71 abaixo do limiar 0.88 (2º candidato: 5512)
+Q0243,publicar,5175,,0.9883,
+Q0244,publicar,5087,,0.9942,
+Q0245,publicar,5185,,0.9859,
+Q0246,revisar,5524,,0.8349,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0247,revisar,5498,,0.4709,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 5517)
+Q0248,publicar,5087,,0.9954,
+Q0249,revisar,5079,,0.1584,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0250,revisar,5199,,0.8331,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0251,publicar,5191,,0.955,
+Q0252,revisar,5199,,0.2465,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0253,publicar,4371,,0.9969,
+Q0254,revisar,5498,,0.1133,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 5490)
+Q0255,publicar,5211,,0.967,
+Q0256,revisar,5211,,0.5155,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0257,revisar,5218,,0.7807,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5170)
+Q0258,revisar,5543,,0.7386,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5524)
+Q0259,revisar,5157,,0.4115,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5170)
+Q0260,revisar,4374,,0.5425,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 4368)
+Q0261,revisar,5063,,0.3221,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 5102)
+Q0262,revisar,5184,,0.7617,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 4703)
+Q0263,revisar,5490,,0.4035,confiança 0.40 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0264,publicar,5102,,0.9987,
+Q0265,publicar,5185,,0.8883,
+Q0266,revisar,5480,,0.7878,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 5524)
+Q0267,revisar,5517,,0.18,confiança 0.18 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0268,publicar,5120,,0.9669,
+Q0269,revisar,5170,,0.4792,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0270,publicar,5087,,0.9123,
+Q0271,revisar,5512,,0.712,confiança 0.71 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0272,revisar,4703,,0.2856,confiança 0.29 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0273,revisar,5116,,0.373,confiança 0.37 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0274,revisar,5175,,0.5901,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5191)
+Q0275,revisar,5539,,0.5269,confiança 0.53 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0276,publicar,5543,,0.9392,
+Q0277,revisar,4696,,0.6688,disciplina_origem fora da taxonomia (Direito Civil - Legislação Especial)
+Q0278,revisar,5539,,0.6358,confiança 0.64 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0279,revisar,5175,,0.7208,confiança 0.72 abaixo do limiar 0.88 (2º candidato: 5185)
+Q0280,revisar,5466,,0.4584,confiança 0.46 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0281,revisar,5543,,0.4521,confiança 0.45 abaixo do limiar 0.88 (2º candidato: 5517)
+Q0282,revisar,5517,,0.1048,confiança 0.10 abaixo do limiar 0.88 (2º candidato: 5539)
+Q0283,revisar,5560,,0.4246,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5490)
+Q0284,revisar,5211,,0.2997,confiança 0.30 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0285,revisar,4374,,0.4312,conflito entre disciplina_origem (Direito Penal) e tema previsto (Criminologia)
+Q0286,revisar,5066,,0.5734,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 5175)
+Q0287,revisar,5211,,0.573,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0288,revisar,5102,,0.4703,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0289,revisar,6724,,0.3333,titulo_duplicado_entre_disciplinas
+Q0290,revisar,5539,,0.3304,confiança 0.33 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0291,revisar,6728,,0.3053,titulo_duplicado_entre_disciplinas
+Q0292,publicar,4374,,0.8984,
+Q0293,publicar,5185,,0.884,
+Q0294,publicar,5211,,0.9758,
+Q0295,publicar,5487,,0.9867,
+Q0296,revisar,5466,,0.7017,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0297,revisar,4695,,0.337,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0298,revisar,4694,,0.7784,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5144)
+Q0299,revisar,4385,,0.7005,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 4371)
+Q0300,revisar,5079,,0.6743,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 5071)
+Q0301,revisar,5191,,0.5004,confiança 0.50 abaixo do limiar 0.88 (2º candidato: 4691)
+Q0302,publicar,5211,,0.9691,
+Q0303,revisar,5180,,0.4857,confiança 0.49 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0304,revisar,4701,,0.2675,confiança 0.27 abaixo do limiar 0.88 (2º candidato: 5539)
+Q0305,revisar,5466,,0.7276,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0306,revisar,5071,,0.5364,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0307,revisar,4707,,0.2649,confiança 0.26 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0308,revisar,5498,,0.4258,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0309,revisar,5199,,0.5345,disciplina_origem fora da taxonomia (Direito Ambiental)
+Q0310,publicar,5505,,0.9805,
+Q0311,publicar,5487,,0.9764,
+Q0312,revisar,4385,,0.1059,confiança 0.11 abaixo do limiar 0.88 (2º candidato: 4377)
+Q0313,revisar,5191,,0.2569,confiança 0.26 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0314,publicar,5476,,0.9866,
+Q0315,publicar,5185,,0.9151,
+Q0316,revisar,5111,,0.2633,confiança 0.26 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0317,revisar,5191,,0.3573,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0318,publicar,5175,,0.9854,
+Q0319,revisar,5071,,0.6315,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0320,revisar,5543,,0.6706,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0321,revisar,5071,,0.7861,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0322,revisar,5560,,0.8245,confiança 0.82 abaixo do limiar 0.88 (2º candidato: 5517)
+Q0323,revisar,5543,,0.321,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0324,revisar,5184,,0.7007,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0325,revisar,5539,,0.5082,confiança 0.51 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0326,revisar,4708,,0.5731,titulo_duplicado_entre_disciplinas
+Q0327,publicar,5199,,0.9812,
+Q0328,revisar,4380,,0.6934,confiança 0.69 abaixo do limiar 0.88 (2º candidato: 4374)
+Q0329,revisar,5543,,0.6086,confiança 0.61 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0330,publicar,5498,,0.9719,
+Q0331,publicar,5476,,0.9973,
+Q0332,revisar,5539,,0.8265,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0333,publicar,5175,,0.9294,
+Q0334,publicar,4380,,0.9212,
+Q0335,revisar,5218,,0.834,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0336,revisar,5157,,0.8754,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0337,revisar,4684,,0.8192,titulo_duplicado_entre_disciplinas
+Q0338,revisar,5543,,0.7313,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 5590)
+Q0339,revisar,5572,,0.4159,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0340,publicar,5071,,0.9765,
+Q0341,revisar,5157,,0.7638,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0342,revisar,5543,,0.8046,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5490)
+Q0343,revisar,5191,,0.3887,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0344,revisar,4688,,0.1681,titulo_duplicado_entre_disciplinas
+Q0345,publicar,5102,,0.926,
+Q0346,revisar,5530,,0.4214,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0347,revisar,5199,,0.351,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0348,revisar,5087,,0.8077,confiança 0.81 abaixo do limiar 0.88 (2º candidato: 6719)
+Q0349,revisar,5175,,0.852,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0350,revisar,4702,,0.5218,titulo_duplicado_entre_disciplinas
+Q0351,publicar,5116,,0.9992,
+Q0352,revisar,5512,,0.7689,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0353,revisar,5530,,0.7216,confiança 0.72 abaixo do limiar 0.88 (2º candidato: 5185)
+Q0354,publicar,5218,,0.9672,
+Q0355,revisar,5157,,0.1931,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0356,publicar,5066,,0.9968,
+Q0357,revisar,5134,,0.5868,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5138)
+Q0358,revisar,5125,,0.2074,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5102)
+Q0359,revisar,5517,,0.1221,confiança 0.12 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0360,revisar,4389,,0.7257,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 4377)
+Q0361,publicar,5211,,0.98,
+Q0362,revisar,5543,,0.8029,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5517)
+Q0363,publicar,5087,,0.9838,
+Q0364,revisar,5211,,0.4437,confiança 0.44 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0365,revisar,5191,,0.4909,confiança 0.49 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0366,revisar,5199,,0.6093,confiança 0.61 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0367,publicar,5530,,0.985,
+Q0368,revisar,5498,,0.8676,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0369,revisar,6723,,0.6997,titulo_duplicado_entre_disciplinas
+Q0370,revisar,5517,,0.7965,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0371,revisar,5466,,0.7302,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0372,revisar,5543,,0.6497,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 4700)
+Q0373,revisar,5180,,0.5873,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0374,revisar,5147,,0.52,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0375,revisar,5218,,0.6245,confiança 0.62 abaixo do limiar 0.88 (2º candidato: 5211)
+Q0376,revisar,5218,,0.8549,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5211)
+Q0377,publicar,5476,,0.9678,
+Q0378,publicar,5116,,0.9147,
+Q0379,revisar,6724,,0.2137,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0380,revisar,5572,,0.4756,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 5487)
+Q0381,revisar,5498,,0.6815,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5512)
+Q0382,revisar,5218,,0.6591,confiança 0.66 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0383,revisar,6723,,0.3002,titulo_duplicado_entre_disciplinas
+Q0384,revisar,5560,,0.8506,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 6736)
+Q0385,revisar,5543,,0.6101,confiança 0.61 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0386,revisar,5071,,0.0363,conflito entre disciplina_origem (Criminologia) e tema previsto (Penal)
+Q0387,publicar,5590,,0.9483,
+Q0388,publicar,5530,,0.9796,
+Q0389,publicar,5218,,0.9485,
+Q0390,revisar,4374,,0.4817,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 4385)
+Q0391,revisar,5498,,0.6339,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0392,revisar,5199,,0.5692,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0393,revisar,5543,,0.0759,disciplina_origem fora da taxonomia (Direito Penal Militar) — sugerir fora
+Q0394,revisar,5480,,0.395,confiança 0.40 abaixo do limiar 0.88 (2º candidato: 5524)
+Q0395,publicar,5476,,0.9167,
+Q0396,revisar,5087,,0.8323,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 6718)
+Q0397,revisar,5170,,0.3556,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 5155)
+Q0398,publicar,5175,,0.9977,
+Q0399,publicar,5087,,0.9832,
+Q0400,revisar,5211,,0.5961,confiança 0.60 abaixo do limiar 0.88 (2º candidato: 5191)
+Q0401,revisar,5199,,0.5599,confiança 0.56 abaixo do limiar 0.88 (2º candidato: 5191)
+Q0402,revisar,4684,,0.7946,titulo_duplicado_entre_disciplinas
+Q0403,revisar,5199,,0.1434,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0404,publicar,5116,,0.9971,
+Q0405,revisar,5560,,0.3081,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0406,publicar,5087,,0.9874,
+Q0407,revisar,5572,,0.6359,confiança 0.64 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0408,publicar,5490,,0.9498,
+Q0409,publicar,5211,,0.9933,
+Q0410,publicar,5211,,0.9886,
+Q0411,revisar,5087,,0.8277,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0412,revisar,5087,,0.6331,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 6718)
+Q0413,publicar,5087,,0.9609,
+Q0414,publicar,4695,,0.8955,
+Q0415,publicar,4695,,0.9532,
+Q0416,revisar,5066,,0.0714,disciplina_origem fora da taxonomia (Direito Penal Militar) — sugerir fora
+Q0417,revisar,5185,,0.2602,conflito entre disciplina_origem (Criminologia) e tema previsto (Penal)
+Q0418,revisar,5539,,0.2126,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5128)
+Q0419,publicar,4385,,0.9959,
+Q0420,revisar,5539,,0.1919,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 4704)
+Q0421,revisar,5498,,0.5376,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0422,revisar,5087,,0.391,confiança 0.39 abaixo do limiar 0.88 (2º candidato: 5120)
+Q0423,publicar,4695,,0.8878,
+Q0424,revisar,5063,,0.2706,disciplina_origem fora da taxonomia (Direito Processual Penal Militar) — sugerir fora
+Q0425,revisar,5572,,0.7655,confiança 0.77 abaixo do limiar 0.88 (2º candidato: 6738)
+Q0426,publicar,5175,,0.969,
+Q0427,revisar,5572,,0.2771,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0428,revisar,5466,,0.8314,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5063)
+Q0429,publicar,5149,,0.9403,
+Q0430,revisar,6724,,0.1779,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0431,revisar,5466,,0.8395,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0432,revisar,5466,,0.7521,confiança 0.75 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0433,publicar,5071,,0.9934,
+Q0434,revisar,5498,,0.6417,confiança 0.64 abaixo do limiar 0.88 (2º candidato: 5517)
+Q0435,revisar,4377,,0.4475,confiança 0.45 abaixo do limiar 0.88 (2º candidato: 4380)
+Q0436,revisar,6724,,0.415,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0437,revisar,5191,,0.2986,confiança 0.30 abaixo do limiar 0.88 (2º candidato: 5180)
+Q0438,revisar,5087,,0.355,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5116)
+Q0439,publicar,5087,,0.9107,
+Q0440,publicar,5498,,0.9755,
+Q0441,revisar,5476,,0.2902,confiança 0.29 abaixo do limiar 0.88 (2º candidato: 5539)
+Q0442,revisar,5063,,0.5907,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0443,publicar,5211,,0.9863,
+Q0444,revisar,5543,,0.8807,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 6735)
+Q0445,revisar,6725,,0.6891,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0446,revisar,5517,,0.6433,confiança 0.64 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0447,publicar,5185,,0.9873,
+Q0448,revisar,5572,,0.6624,confiança 0.66 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0449,publicar,5228,,0.9934,
+Q0450,publicar,5560,,0.9024,
+Q0451,revisar,5498,,0.6797,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0452,publicar,5498,,0.9986,
+Q0453,revisar,6724,,0.4894,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0454,revisar,5180,,0.4377,confiança 0.44 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0455,revisar,5530,,0.4825,confiança 0.48 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0456,revisar,5180,,0.6976,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0457,revisar,5476,,0.7812,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0458,publicar,5218,,0.9187,
+Q0459,revisar,4695,,0.7269,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0460,publicar,5144,,0.966,
+Q0461,revisar,5560,,0.4712,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 6736)
+Q0462,revisar,5228,,0.1946,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5071)
+Q0463,publicar,5087,,0.9663,
+Q0464,publicar,4689,,0.9887,
+Q0465,revisar,5498,,0.5852,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0466,publicar,5218,,0.9907,
+Q0467,revisar,5490,,0.3625,disciplina_origem fora da taxonomia (Direito Processual Penal Militar) — sugerir fora
+Q0468,revisar,5087,,0.1463,confiança 0.15 abaixo do limiar 0.88 (2º candidato: 5128)
+Q0469,revisar,4374,,0.8325,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 4377)
+Q0470,revisar,5199,,0.3084,confiança 0.31 abaixo do limiar 0.88 (2º candidato: 5185)
+Q0471,revisar,5191,,0.4082,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5175)
+Q0472,publicar,5116,,0.8955,
+Q0473,revisar,5498,,0.7849,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0474,revisar,4377,,0.2176,confiança 0.22 abaixo do limiar 0.88 (2º candidato: 5580)
+Q0475,publicar,5175,,0.9896,
+Q0476,publicar,5524,,0.9197,
+Q0477,revisar,5466,,0.4246,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0478,revisar,5480,,0.4861,confiança 0.49 abaixo do limiar 0.88 (2º candidato: 6732)
+Q0479,revisar,5490,,0.1876,disciplina_origem fora da taxonomia (Direito Processual Penal Militar) — sugerir fora
+Q0480,publicar,5199,,0.9218,
+Q0481,revisar,5170,,0.7395,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0482,publicar,5505,,0.9419,
+Q0483,publicar,5175,,0.9993,
+Q0484,revisar,6723,,0.2368,titulo_duplicado_entre_disciplinas
+Q0485,revisar,5180,,0.1674,confiança 0.17 abaixo do limiar 0.88 (2º candidato: 5505)
+Q0486,revisar,5560,,0.3177,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 5480)
+Q0487,revisar,5079,,0.5286,confiança 0.53 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0488,publicar,5087,,0.9987,
+Q0489,revisar,5185,,0.872,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5191)
+Q0490,revisar,5211,,0.8685,confiança 0.87 abaixo do limiar 0.88 (2º candidato: 5170)
+Q0491,publicar,5157,,0.9282,
+Q0492,revisar,5125,,0.3939,confiança 0.39 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0493,revisar,5498,,0.4714,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0494,revisar,5498,,0.685,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5584)
+Q0495,revisar,5530,,0.4025,confiança 0.40 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0496,revisar,5191,,0.3182,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 5228)
+Q0497,revisar,5560,,0.5524,confiança 0.55 abaixo do limiar 0.88 (2º candidato: 5476)
+Q0498,revisar,5128,,0.3652,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0499,publicar,5218,,0.9457,
+Q0500,revisar,4695,,0.7433,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5116)
+Q0501,revisar,6724,,0.2052,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0502,revisar,5087,,0.7206,confiança 0.72 abaixo do limiar 0.88 (2º candidato: 6719)
+Q0503,publicar,4377,,0.9072,
+Q0504,revisar,5218,,0.5066,confiança 0.51 abaixo do limiar 0.88 (2º candidato: 5175)
+Q0505,publicar,5087,,0.9934,
+Q0506,publicar,5180,,0.8904,
+Q0507,revisar,5211,,0.855,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0508,revisar,4700,,0.8362,conflito entre disciplina_origem (Processo Penal) e tema previsto (Direito Penal - Legislação Especial)
+Q0509,revisar,5580,,0.7025,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0510,publicar,5590,,0.9344,
+Q0511,revisar,5466,,0.4704,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0512,revisar,5480,,0.8633,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 6733)
+Q0513,revisar,5148,,0.1688,confiança 0.17 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0514,revisar,5583,,0.2135,confiança 0.21 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0515,revisar,4704,,0.0704,conflito entre disciplina_origem (Processo Penal) e tema previsto (Direito Penal - Legislação Especial)
+Q0516,revisar,4690,,0.4478,confiança 0.45 abaixo do limiar 0.88 (2º candidato: 4689)
+Q0517,revisar,5466,,0.8604,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5120)
+Q0518,publicar,5087,,0.8868,
+Q0519,revisar,5590,,0.4092,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5476)
+Q0520,revisar,5087,,0.6939,confiança 0.69 abaixo do limiar 0.88 (2º candidato: 4693)
+Q0521,revisar,4368,,0.273,confiança 0.27 abaixo do limiar 0.88 (2º candidato: 4374)
+Q0522,revisar,5524,,0.464,confiança 0.46 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0523,revisar,5466,,0.3439,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0524,revisar,5185,,0.6203,confiança 0.62 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0525,revisar,5199,,0.4348,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5211)
+Q0526,revisar,4385,,0.8488,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 4368)
+Q0527,revisar,5199,,0.2929,disciplina_origem fora da taxonomia (Direito Penal Militar) — sugerir fora
+Q0528,revisar,5180,,0.787,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 5134)
+Q0529,revisar,5087,,0.4376,confiança 0.44 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0530,revisar,5543,,0.5439,confiança 0.54 abaixo do limiar 0.88 (2º candidato: 5490)
+Q0531,revisar,5466,,0.4896,confiança 0.49 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0532,revisar,5149,,0.138,confiança 0.14 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0533,revisar,5128,,0.6235,confiança 0.62 abaixo do limiar 0.88 (2º candidato: 5134)
+Q0534,publicar,4377,,0.9425,
+Q0535,revisar,6724,,0.2992,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0536,revisar,5543,,0.602,confiança 0.60 abaixo do limiar 0.88 (2º candidato: 5590)
+Q0537,publicar,5480,,0.9799,
+Q0538,revisar,5228,,0.6998,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 5211)
+Q0539,revisar,4695,,0.6743,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0540,revisar,5218,,0.7,confiança 0.70 abaixo do limiar 0.88 (2º candidato: 5071)
+Q0541,publicar,5087,,0.9064,
+Q0542,revisar,5517,,0.8795,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5584)
+Q0543,revisar,5560,,0.4349,confiança 0.43 abaixo do limiar 0.88 (2º candidato: 5487)
+Q0544,revisar,5480,,0.1923,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5560)
+Q0545,revisar,4368,,0.3639,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 4380)
+Q0546,revisar,5087,,0.6208,confiança 0.62 abaixo do limiar 0.88 (2º candidato: 6718)
+Q0547,revisar,5185,,0.5912,confiança 0.59 abaixo do limiar 0.88 (2º candidato: 5191)
+Q0548,revisar,5560,,0.7904,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 5512)
+Q0549,publicar,4703,,0.8911,
+Q0550,publicar,5157,,0.937,
+Q0551,publicar,5466,,0.9524,
+Q0552,revisar,5509,,0.8251,confiança 0.83 abaixo do limiar 0.88 (2º candidato: 5580)
+Q0553,publicar,5530,,0.9335,
+Q0554,publicar,5128,,0.9118,
+Q0555,revisar,5199,,0.7353,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0556,publicar,4385,,0.9112,
+Q0557,revisar,5498,,0.8394,confiança 0.84 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0558,revisar,5512,,0.6733,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 5580)
+Q0559,publicar,5087,,0.9651,
+Q0560,revisar,5517,,0.1738,confiança 0.17 abaixo do limiar 0.88 (2º candidato: 5584)
+Q0561,publicar,5116,,0.9929,
+Q0562,revisar,5087,,0.2401,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0563,publicar,4385,,0.9681,
+Q0564,publicar,4385,,0.9856,
+Q0565,revisar,5498,,0.7945,confiança 0.79 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0566,revisar,5087,,0.8073,confiança 0.81 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0567,revisar,5199,,0.6945,confiança 0.69 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0568,publicar,5180,,0.9119,
+Q0569,revisar,4377,,0.1907,confiança 0.19 abaixo do limiar 0.88 (2º candidato: 5572)
+Q0570,publicar,5560,,0.8865,
+Q0571,revisar,5480,,0.6317,confiança 0.63 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0572,publicar,4697,,0.982,
+Q0573,revisar,5157,,0.2188,confiança 0.22 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0574,revisar,5079,,0.1288,confiança 0.13 abaixo do limiar 0.88 (2º candidato: 5175)
+Q0575,revisar,5490,,0.6389,confiança 0.64 abaixo do limiar 0.88 (2º candidato: 5476)
+Q0576,revisar,5087,,0.4248,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0577,revisar,5539,,0.2188,confiança 0.22 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0578,revisar,6723,,0.9451,titulo_duplicado_entre_disciplinas
+Q0579,revisar,5543,,0.2253,confiança 0.23 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0580,revisar,5087,,0.3511,confiança 0.35 abaixo do limiar 0.88 (2º candidato: 5185)
+Q0581,revisar,5466,,0.5729,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0582,revisar,5128,,0.275,confiança 0.27 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0583,revisar,5185,,0.5794,confiança 0.58 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0584,publicar,5185,,0.897,
+Q0585,revisar,5175,,0.858,confiança 0.86 abaixo do limiar 0.88 (2º candidato: 5218)
+Q0586,publicar,5517,,0.9023,
+Q0587,publicar,5185,,0.9833,
+Q0588,publicar,4385,,0.9973,
+Q0589,revisar,5572,,0.4164,confiança 0.42 abaixo do limiar 0.88 (2º candidato: 5517)
+Q0590,publicar,5228,,0.9962,
+Q0591,revisar,5560,,0.8779,confiança 0.88 abaixo do limiar 0.88 (2º candidato: 5512)
+Q0592,revisar,5087,,0.7102,confiança 0.71 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0593,revisar,5199,,0.5316,confiança 0.53 abaixo do limiar 0.88 (2º candidato: 5157)
+Q0594,revisar,5191,,0.336,confiança 0.34 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0595,publicar,5498,,0.9844,
+Q0596,revisar,5218,,0.2797,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 5170)
+Q0597,revisar,5530,,0.5042,confiança 0.50 abaixo do limiar 0.88 (2º candidato: 5584)
+Q0598,publicar,4385,,0.8869,
+Q0599,revisar,5102,,0.1556,disciplina_origem fora da taxonomia (Direito Processual Penal Militar) — sugerir fora
+Q0600,revisar,5185,,0.5226,confiança 0.52 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0601,publicar,5539,,0.8859,
+Q0602,revisar,5466,,0.2239,confiança 0.22 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0603,revisar,5087,,0.6216,confiança 0.62 abaixo do limiar 0.88 (2º candidato: 6718)
+Q0604,revisar,5087,,0.7072,confiança 0.71 abaixo do limiar 0.88 (2º candidato: 6718)
+Q0605,revisar,5487,,0.3574,confiança 0.36 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0606,revisar,5087,,0.4654,confiança 0.47 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0607,revisar,4374,,0.651,confiança 0.65 abaixo do limiar 0.88 (2º candidato: 4368)
+Q0608,revisar,5180,,0.7428,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5170)
+Q0609,revisar,4695,,0.4376,confiança 0.44 abaixo do limiar 0.88 (2º candidato: 5199)
+Q0610,revisar,5498,,0.8114,confiança 0.81 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0611,publicar,5116,,0.9973,
+Q0612,revisar,5120,,0.3191,confiança 0.32 abaixo do limiar 0.88 (2º candidato: 5063)
+Q0613,publicar,4689,,0.9721,
+Q0614,revisar,5087,,0.4608,confiança 0.46 abaixo do limiar 0.88 (2º candidato: 5111)
+Q0615,revisar,5466,,0.2525,confiança 0.25 abaixo do limiar 0.88 (2º candidato: 5191)
+Q0616,revisar,5180,,0.1951,confiança 0.20 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0617,revisar,5498,,0.6829,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5530)
+Q0618,publicar,5218,,0.9897,
+Q0619,revisar,5530,,0.7834,confiança 0.78 abaixo do limiar 0.88 (2º candidato: 5539)
+Q0620,publicar,5147,,0.908,
+Q0621,revisar,5543,,0.4987,conflito entre disciplina_origem (Direito Penal) e tema previsto (Processo Penal)
+Q0622,revisar,5134,,0.3902,confiança 0.39 abaixo do limiar 0.88 (2º candidato: 5180)
+Q0623,revisar,5543,,0.4089,confiança 0.41 abaixo do limiar 0.88 (2º candidato: 5590)
+Q0624,revisar,6724,,0.3767,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0625,revisar,5087,,0.7575,confiança 0.76 abaixo do limiar 0.88 (2º candidato: 5079)
+Q0626,revisar,5572,,0.1016,confiança 0.10 abaixo do limiar 0.88 (2º candidato: 5466)
+Q0627,revisar,5144,,0.7455,confiança 0.75 abaixo do limiar 0.88 (2º candidato: 5125)
+Q0628,revisar,5498,,0.6169,confiança 0.62 abaixo do limiar 0.88 (2º candidato: 5543)
+Q0629,revisar,4371,,0.3767,confiança 0.38 abaixo do limiar 0.88 (2º candidato: 4385)
+Q0630,publicar,5079,,0.9456,
+Q0631,revisar,5087,,0.7339,confiança 0.73 abaixo do limiar 0.88 (2º candidato: 5066)
+Q0632,publicar,5087,,0.9807,
+Q0633,publicar,5087,,0.9296,
+Q0634,publicar,5487,,0.9865,
+Q0635,revisar,5211,,0.6688,confiança 0.67 abaixo do limiar 0.88 (2º candidato: 5191)
+Q0636,revisar,4695,,0.8453,confiança 0.85 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0637,publicar,5087,,0.9939,
+Q0638,revisar,6718,,0.7406,confiança 0.74 abaixo do limiar 0.88 (2º candidato: 5087)
+Q0639,publicar,4707,,0.9468,
+Q0640,revisar,5228,,0.5718,confiança 0.57 abaixo do limiar 0.88 (2º candidato: 5211)
+Q0641,revisar,5087,,0.7267,enunciado contém imagem (<img>)
+Q0642,revisar,6724,,0.5852,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0643,revisar,4385,,0.4459,confiança 0.45 abaixo do limiar 0.88 (2º candidato: 4374)
+Q0644,publicar,5087,,0.8997,
+Q0645,publicar,5218,,0.952,
+Q0646,publicar,4374,,0.9855,
+Q0647,publicar,5487,,0.9751,
+Q0648,revisar,5543,,0.6825,confiança 0.68 abaixo do limiar 0.88 (2º candidato: 5584)
+Q0649,revisar,5539,,0.2447,disciplina_origem fora da taxonomia (Direito Penal Militar) — sugerir fora
+Q0650,revisar,5199,,0.0803,disciplina_origem fora da taxonomia (Direito Penal Militar) — sugerir fora
+Q0651,revisar,5539,,0.2296,confiança 0.23 abaixo do limiar 0.88 (2º candidato: 6724)
+Q0652,revisar,5530,,0.7965,confiança 0.80 abaixo do limiar 0.88 (2º candidato: 5539)
+Q0653,revisar,5517,,0.2805,confiança 0.28 abaixo do limiar 0.88 (2º candidato: 5498)
+Q0654,revisar,5480,,0.2051,disciplina_origem fora da taxonomia (Direito Processual Penal Militar) — sugerir fora
+Q0655,publicar,4385,,0.9622,
+Q0656,revisar,5128,,0.32,conflito entre disciplina_origem (Processo Penal) e tema previsto (Penal)
+Q0657,revisar,6716,,0.2494,titulo_duplicado_entre_disciplinas
+Q0658,revisar,4380,,0.3811,confiança 0.38 abaixo do limiar 0.88 (2º candidato: 4389)
+Q0659,revisar,4702,,0.2672,titulo_duplicado_entre_disciplinas

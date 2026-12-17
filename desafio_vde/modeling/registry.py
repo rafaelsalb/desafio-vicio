@@ -9,7 +9,13 @@ from collections.abc import Callable, Sequence
 import typer
 
 from desafio_vde.modeling.base import Model
-from desafio_vde.modeling.models import E8RrfE1a, E12Reranker, E17DupTitleReranker, TfidfBaseline
+from desafio_vde.modeling.models import (
+    E8RrfE1a,
+    E12Reranker,
+    E17DupTitleReranker,
+    E34NullLexReranker,
+    TfidfBaseline,
+)
 
 # Names decided by Rafael on 16/12/2026 (in English, like the rest of the code). Each key is the
 # class's ``name``, so the same name shows up in the registry, the reports and ``--model``.
@@ -18,10 +24,11 @@ MODELS: dict[str, Callable[[], Model]] = {
     "e8-rrf-e1a": E8RrfE1a,
     "e12-reranker": E12Reranker,
     "e17-dup-title": E17DupTitleReranker,
+    "e34-null-lex": E34NullLexReranker,
 }
-# Production model (Spec 004, Stage 2: E12 + unconfirmed duplicate-title guardrail, recommended by
-# Antigravity/Gemini and approved by Rafael on 16/12/2026).
-DEFAULT_MODEL: str = E17DupTitleReranker.name
+# Production model (Spec 012: 6-feature lexical listwise softmax + scalar null logit s0 over
+# reviewed E27 terms + E17 duplicate-title guardrail, approved by Rafael on 17/12/2026).
+DEFAULT_MODEL: str = E34NullLexReranker.name
 # Rafael's decision of 16/12/2026: new models compete with the clean E12 reference.
 DEFAULT_REFERENCE: str = E12Reranker.name
 

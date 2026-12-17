@@ -52,6 +52,38 @@ def grouped_loo(model: Model, data: CaseData, ids: Sequence[str] | None = None) 
     return concat([take(model.fit(data, ids.drop(qid)).predict(data), [qid]) for qid in ids])
 
 
+def groupkfold_by_l1(
+    model: Model,
+    data: CaseData,
+    ids: Sequence[str] | None = None,
+    *,
+    n_splits: int = INNER_FOLDS,
+) -> Predictions:
+    """Out-of-sample predictions grouped by level-1 central theme (100% unseen L1 per fold).
+
+    Out-of-taxonomy rows share group ``-1``. Used as a zero-shot parity diagnostic (Spec 010).
+    """
+    ids = data.truth.index if ids is None else pd.Index(ids)
+    groups = []
+    for _, row in data.truth.loc[ids].iterrows():
+        if row["fora_da_taxonomia"]:
+            groups.append(-1)
+        else:
+            tid = int(row["tema_central_id"])
+            while data.topics.loc[tid, "nivel"] > 1:
+                tid = data.parents[tid]
+            groups.append(tid)
+    model = copy.copy(model)
+    if not model.uses_labels:
+        return take(model.fit(data, ids[:0]).predict(data), ids)
+    gkf = GroupKFold(n_splits=n_splits)
+    parts = [
+        take(model.fit(data, ids[fit_idx]).predict(data), ids[val_idx])
+        for fit_idx, val_idx in gkf.split(np.zeros(len(ids)), groups=np.array(groups))
+    ]
+    return take(concat(parts), ids)
+
+
 def calibrate_threshold(
     loo: Predictions,
     data: CaseData,

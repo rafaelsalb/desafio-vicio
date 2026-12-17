@@ -2,8 +2,9 @@
 
 Usage: ``make publicacao`` (or ``uv run python -m desafio_vde.modeling.predict``). Since Spec 003
 (Stage 3, approved by Rafael on 16/12/2026), ``--model NAME`` runs any registered model: the
-default ``e12-reranker`` writes ``publicacao.csv`` at the repository root, any other model writes
-``reports/publicacao-<NAME>.csv`` unless ``--output-path`` is given.
+default ``e34-null-lex`` (``DEFAULT_MODEL``) with ``PUBLICATION_TARGET = 0.96`` (Spec 012) writes
+``publicacao.csv`` at the repository root, any other model writes ``reports/publicacao-<NAME>.csv``
+unless ``--output-path`` is given.
 """
 
 from pathlib import Path
@@ -17,13 +18,14 @@ import typer
 from desafio_vde.cache import DEFAULT_CACHE_DIR
 from desafio_vde.config import PROJ_ROOT, REPORTS_DIR
 from desafio_vde.modeling.base import CaseData, Model, Predictions
-from desafio_vde.modeling.models import E12Reranker
 from desafio_vde.modeling.registry import DEFAULT_MODEL, check_registered, get_model
-from desafio_vde.modeling.train import TARGET_PRECISION
 from desafio_vde.modeling.validation import calibrate_threshold, grouped_loo
 
 app = typer.Typer()
 
+# Production internal calibration target (Spec 009 Req. 6 / Spec 012), distinct from the case
+# evaluation threshold TARGET_PRECISION = 0.95 in train.py.
+PUBLICATION_TARGET: float = 0.96
 COLUMNS = ["decisao", "tema_central_id", "extras_ids", "confianca", "motivo"]
 DECISIONS = {"publicar", "revisar", "fora"}
 
@@ -66,7 +68,7 @@ def decide(predictions: Predictions, threshold: float) -> pd.DataFrame:
 
 
 def classify_with(
-    model: Model, data: CaseData, *, target: float = TARGET_PRECISION
+    model: Model, data: CaseData, *, target: float = PUBLICATION_TARGET
 ) -> tuple[pd.DataFrame, float]:
     """Decisions for every question and the threshold used.
 
@@ -81,11 +83,12 @@ def classify(questions: pd.DataFrame, topics: pd.DataFrame, truth: pd.DataFrame)
     """One row per question, indexed by ``id``, with the ``COLUMNS``.
 
     ``tema_central_id`` is a nullable integer and ``extras_ids`` a list of ints, as in
-    ``load_folha_verdade()``. Runs the approved pipeline (Spec 001, Stage 5) through the model
-    interface of Spec 003: ``E12Reranker`` over the ``E8 RRF + E1a`` top-15 pool, the
-    LOO-calibrated 95% threshold, ``revisar`` guardrails and zero automatic ``fora``.
+    ``load_folha_verdade()``. Runs ``DEFAULT_MODEL`` (``e34-null-lex``) at ``PUBLICATION_TARGET``
+    (``0.96``), with ``revisar`` guardrails and zero automatic ``fora``.
     """
-    publicacao, _ = classify_with(E12Reranker(), CaseData(questions, topics, truth))
+    publicacao, _ = classify_with(
+        get_model(DEFAULT_MODEL), CaseData(questions, topics, truth), target=PUBLICATION_TARGET
+    )
     return publicacao
 
 
@@ -141,11 +144,12 @@ def run_predict(
     model_name: str = DEFAULT_MODEL,
     output_path: Path | None = None,
     *,
+    target: float = PUBLICATION_TARGET,
     cache: bool = True,
 ) -> tuple[Path, float]:
     """Writes the decisions of ``model_name`` for every question; returns the path and threshold."""
     data = CaseData.load(cache_dir=DEFAULT_CACHE_DIR if cache else None)
-    publicacao, threshold = classify_with(get_model(model_name), data)
+    publicacao, threshold = classify_with(get_model(model_name), data, target=target)
     validate_publicacao(publicacao, data.questions, data.topics)
     path = default_output(model_name) if output_path is None else output_path
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -160,14 +164,20 @@ def main(
         Path | None,
         typer.Option(help=f"Default: publicacao.csv for {DEFAULT_MODEL}, reports/ otherwise."),
     ] = None,
+    target: Annotated[
+        float,
+        typer.Option(help="Internal precision target for threshold calibration."),
+    ] = PUBLICATION_TARGET,
     cache: Annotated[
         bool,
         typer.Option("--cache/--no-cache", help="Use disk cache for score matrices."),
     ] = True,
 ) -> None:
     check_registered([model])
-    path, threshold = run_predict(model, output_path, cache=cache)
-    logger.success(f"{model} (threshold {threshold:.4f}): decisions written to {path}")
+    path, threshold = run_predict(model, output_path, target=target, cache=cache)
+    logger.success(
+        f"{model} (target {target:.0%}, threshold {threshold:.4f}): decisions written to {path}"
+    )
 
 
 if __name__ == "__main__":

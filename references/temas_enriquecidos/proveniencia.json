@@ -15,7 +15,7 @@
     "temas.csv": "9c6e98a6cd568816671c0fa14e2449b152cee10e20cb1327b3b097c1c5ce4cbc",
     "normas.csv": "58cfece29b4b3356868c6db6aedb97c50edcb33df4e4fc06d462226fdd2fcb8a",
     "faixas_artigos.csv": "0b456421107de65cee126dc633d4d61bdf8a655ef5da1ec93dd6dcbdde943f3b",
-    "fichas.jsonl": "f7837b6100c71a4ed1edb672a58bc3f37bf74dbf5fbd75096c6ac257687266e3",
+    "fichas.jsonl": "2a2941185f20a410c8c36eed649c3d2c08911fbfb78c22f482b90e283731bb83",
     "respostas/4366.json": "3941341b02c113e768f6ef37e2695d499c3c7b324d66ced44e49f6a70fcfe7ef",
     "respostas/4367.json": "e6c255be6ad3634bf1129d7a669c925b76da89e1ab37576adfd7d56739bdf0a0",
     "respostas/4368.json": "a3226412f8d0b2937484a50a18a175a9e94908d9a51cd62bc7ad83bc4a366b29",
@@ -147,5 +147,11 @@
   "fracao_janela_5h": 0.3611,
   "segundos_ultima_execucao": 3068.6,
   "segundos_somados_chamadas": 26613.3,
-  "remontado_em_utc": "2026-12-17T18:35:19+00:00"
+  "remontado_em_utc": "2026-12-17T18:35:19+00:00",
+  "revisao_humana": {
+    "responsavel": "Rafael Albuquerque",
+    "data": "2026-12-17",
+    "fichas_revisadas": 371,
+    "escopo": "termos_distintivos expostos; todas as 371 fichas marcadas como lida"
+  }
 }
