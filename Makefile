@@ -75,6 +75,12 @@ normas: requirements
 	$(PYTHON_INTERPRETER) scripts/update_normas.py
 
 
+## Build versioned embedding matrices in references/embeddings/ (CPU, isolated group)
+.PHONY: embeddings
+embeddings:
+	uv run --frozen --isolated --group embeddings python scripts/build_embeddings.py
+
+
 #################################################################################
 # Self Documenting Commands                                                     #
 #################################################################################

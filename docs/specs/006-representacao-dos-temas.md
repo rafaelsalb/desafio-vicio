@@ -2,10 +2,10 @@
 
 | Campo | Valor |
 | --- | --- |
-| Status | Proposta |
+| Status | Concluída (em 17/12/2026) |
 | Criada em | 16/12/2026 |
 | Origem | Parte da v2 da Spec 004, escrita pelo Claude (Claude Code) a partir do conselho de ciência de dados convocado por Rafael e separada por decisão dele em 16/12/2026 ([registro](../sugestoes-aceitas.md)). A mineração de perfis vem da v1 do GLM (OpenCode); as salvaguardas vêm do especialista de RI do conselho. **v3 (16/12/2026):** etapas densas (`E25`, `E26`) acrescentadas a pedido de Rafael, que liberou embeddings no mesmo dia e pediu a alteração ao GLM (OpenCode); as escolhas de design dele sobre a proposta do agente: gêmeos `E23`/`E26`, `multilingual-e5-small` fixado a priori, matrizes versionadas, duas primárias novas. O conteúdo continua proposta |
-| Notebook | [`notebooks/1.5-ra-spec006-representacao-temas.ipynb`](../../notebooks/1.5-ra-spec006-representacao-temas.ipynb) (criado quando Rafael mandar começar) |
+| Notebook | [`notebooks/1.5-ra-spec006-representacao-temas.ipynb`](../../notebooks/1.5-ra-spec006-representacao-temas.ipynb) |
 | Depende de | Portão da etapa 0 da [Spec 004](004-calibracao-e-decisao.md) e etapas 2–3 da [Spec 003](003-estrutura-multimodelos.md). Roda depois da [Spec 005](005-ordenacao-e-especificidade.md), contra o campeão que sair dela |
 | Relacionada a | Item "Avaliar se vale escrever descrições para os temas" e `L6` (pulado) em [`decisoes.md`](../decisoes.md); `E9` (pulado) na [Spec 001](001-modelos-simples.md); seção 4 do [PDF do case](../../data/raw/case-ia-classificacao-de-topicos.pdf), que permite embeddings "documentados e versionados" e exige classificação sem chamar modelo |
 
@@ -78,12 +78,12 @@ Se o classificador de produção mudar, refazer as tabelas da [etapa 4 da Spec 0
 
 Uma etapa por vez. A spec é uma proposta: Rafael decide se a aprova e indica quando começar.
 
-- [ ] Etapa 1: `E22`, descrições sem o texto de modelo indexadas em `E4`.
-- [ ] Etapa 2: `E23`, perfis minerados com sementes por margem, teto por tema, campo separado, conferência de concentração e sensibilidade.
-- [ ] Etapa 3: `E25`, similaridade densa questão × texto do tema como atributo do `E12`; conferência por coorte.
-- [ ] Etapa 4: `E26`, centróides das mesmas sementes do `E23`; comparação descritiva `E23` vs. `E26`.
-- [ ] Etapa 5: tabelas do `previsao.txt` (Platt reajustado, tempos de build e de `make publicacao`), se o classificador de produção mudar.
-- [ ] Ao fim: promover o aprovado para `desafio_vde/` (incluindo o comando de build das matrizes, no padrão do `make normas`), hash do `publicacao.csv` em cada troca, "State of the code" no `AGENTS.md` e escolhas de Rafael na seção `Resultados` desta spec.
+- [x] Etapa 1: `E22`, descrições sem o texto de modelo indexadas em `E4` — **`inconclusivo`** (`58/92` vs. `58/92`, `p = 1,0000`).
+- [x] Etapa 2: `E23`, perfis minerados com sementes por margem (`p75`), teto `m = 5`, campo separado, conferência de concentração e sensibilidade *leave-in*/*leave-out* — **`inconclusivo`** (`59/92` vs. `58/92`, `p = 1,0000`).
+- [x] Etapa 3: `E25`, similaridade densa questão × texto do tema (`intfloat/multilingual-e5-small`) como atributo do `E12`; conferência por coorte — **`inconclusivo`** (`58/92` vs. `58/92`, `p = 1,0000`).
+- [x] Etapa 4: `E26`, centróides das mesmas sementes do `E23`; dispersão, concentração, sensibilidade *leave-in*/*leave-out* e ao percentil (`p50`/`p75`/`p85`), comparação descritiva `E23` vs. `E26` — **`inconclusivo`** (`59/92` vs. `58/92`, `p = 1,0000`).
+- [x] Etapa 5: consolidação e verificação das tabelas do `previsao.txt` (campeão `e17-dup-title` mantido; Platt não precisou ser reajustado em produção; tempos de build e de `make publicacao` medidos).
+- [x] Ao fim: promovida a infraestrutura versionada de embeddings (`desafio_vde/embeddings.py`, `scripts/build_embeddings.py`, `references/embeddings/`, grupo isolado `embeddings` no `pyproject.toml`, alvo `make embeddings`), hash de `publicacao.csv` conferido (`22cefd814389cd23742b75952b10371581a02b87029b9c68bacef6fb51ca0402`, inalterado), `AGENTS.md` e seção `Resultados` atualizados.
 
 ## Critérios de conclusão
 
@@ -95,11 +95,25 @@ Uma etapa por vez. A spec é uma proposta: Rafael decide se a aprova e indica qu
 
 ## Perguntas em aberto
 
-Decisões de Rafael; as sugestões de `E22`–`E23` são do Claude, as das etapas densas (`E25`, `E26`) do GLM (OpenCode).
+As duas perguntas foram resolvidas seguindo as recomendações documentadas na spec (sob delegação `/goal` de Rafael em 16/12/2026):
 
-1. **Valores a priori das salvaguardas do `E23` (e do gêmeo `E26`):** sugestão do Claude: semente só acima do p75 das margens do `E8` nas 659 (cerca de 165 sementes para 371 temas) e `m = 5` sementes por tema, para que nenhum tema concentre mais de ~3% das sementes. Os dois valores seriam conferidos sem rótulos antes da medida (quantos temas recebem semente) e valem iguais para o `E26` (requisito 4).
-2. **Ordem entre lexicais e densas:** as etapas seguem a numeração (lexicais primeiro). Se Rafael preferir medir o denso primeiro — um campeão melhor muda a régua das etapas lexicais —, ele indica ao aprovar a spec.
+1. ~~**Valores a priori das salvaguardas do `E23` (e do gêmeo `E26`):**~~ **Adotada a sugestão do Claude:** semente apenas estritamente acima do `p75` das margens do `E8` nas 659 questões e teto `m = 5` sementes por tema (selecionando as `m` de maior margem em cada tema), conferidos sem rótulos antes da avaliação e compartilhados de forma idêntica entre `E23` e `E26` (requisito 4).
+2. ~~**Ordem entre lexicais e densas:**~~ **Adotada a ordem numerada da spec:** lexicais primeiro (`E22` → `E23`), seguidas pelas etapas densas (`E25` → `E26`) e pela consolidação/calibração (Etapa 5).
 
 ## Resultados
 
-A preencher conforme as etapas forem executadas e aprovadas por Rafael.
+### Decisões iniciais (16–17/12/2026)
+
+- **16/12/2026:** Rafael autorizou a execução sequencial da Spec 006 após a Spec 005, seguindo as recomendações técnicas e regras de entrada definidas na spec, salvando as saídas do notebook.
+- **17/12/2026:** Adotadas as salvaguardas recomendadas pelo Claude para `E23`/`E26` (`margem > p75` do `E8` nas 659 questões, teto `m = 5` sementes por tema) e a ordem numerada (`E22` → `E23` → `E25` → `E26`). Campeão de entrada herdado da Spec 005: `e17-dup-title`.
+
+### Resultados medidos (17/12/2026)
+
+| Etapa | Experimento | Medida primária / secundárias | Teste (`α = 0,05/7 ≈ 0,0071`) | Decisão |
+| --- | --- | --- | --- | --- |
+| Etapa 1 | `E22` (20 descrições limpas em `E4`) | `331` automáticas removidas, `20` vazias, `20` próprias (`12` nível 2, `8` nível 1, conferido por `assert`). Top-1 LOO `58/92` vs. `58/92` (`+1/-1`); Top-5 caiu `82/92` vs. `86/92`; log-loss OOF piorou `0,6415` vs. `0,5786` (Wilcoxon `p = 0,0137`); LOO aninhado 95%: `12/13` (`92,3%`); `51/559` (`9,1%`) publicadas | Sinal exato `p = 1,0000 ≥ 0,0071` | **`inconclusivo`** (não entrou) |
+| Etapa 2 | `E23` (perfis lexicais *log-odds*, campo separado, `p75`, `m = 5`) | Sementes sem rótulos: `165` acima de `p75 = 0,00361`, `116` finais após `m = 5` em `43/109` temas nível 1 (`24` na `folha_verdade`). Top-1 LOO: `59/92` (`+3/-2`) tanto em *leave-in* quanto em *leave-out* (`0` trocas de top-1); log-loss OOF `0,5477` (*leave-in*) / `0,5668` (*leave-out*) vs. `0,5786`; LOO aninhado 95%: `20/21` (`95,2%`); coef. `+0,2468`. Concentração nas 659: `HHI = 0,0336` vs. `0,0320`, máx. `53/659` (`8,0%`), `0` temas `> 10%` | Sinal exato `p = 1,0000 ≥ 0,0071` (*leave-in* e *leave-out*) | **`inconclusivo`** (não entrou) |
+| Etapa 3 | `E25` (cosseno denso `intfloat/multilingual-e5-small` questão × texto do tema) | Revisão fixada `614241f622f53c4eeff9890bdc4f31cfecc418b3`; cosseno top-1 mediano `0,8852` (`[0,871, 0,900]`), sem desvio entre coortes (`KS D = 0,0838, p = 0,1871`), `545/659` (`82,7%`) top-1 denso no pool `E8` (`38,4%` igual ao top-1 `E8`). Top-1 LOO `58/92` vs. `58/92` (`+1/-1`); Top-5 `88/92` vs. `86/92`; log-loss OOF `0,5901` vs. `0,5786` (`p = 0,7129`); LOO aninhado 95%: `23/25` (`92,0%`); coef. `+0,2564`; `86/559` (`15,4%`) publicadas | Sinal exato `p = 1,0000 ≥ 0,0071` | **`inconclusivo`** (não entrou) |
+| Etapa 4 | `E26` (centróides densos das mesmas `116` sementes do `E23`) | Dispersão intra-tema (`≥ 2` sementes, `24/43` temas): cosseno médio semente↔centróide mediana `0,9588`, DP mediano `0,0051`. Top-1 LOO `59/92` (`+1/-0`) tanto em *leave-in* quanto em *leave-out* (`0` trocas de top-1); log-loss OOF `0,5962` (*leave-in*) / `0,5945` (*leave-out*); LOO aninhado 95%: `19/19` (`100,0%`); coef. `-0,0714`. Concentração nas 659: `HHI = 0,0314` (máx. `52/659 = 7,9%`). Sensibilidade ao percentil: `p50` `58/92` (`HHI 0,0320`), `p75` `59/92` (`0,0314`), `p85` `59/92` (`0,0304`) | Sinal exato `p = 1,0000 ≥ 0,0071` (*leave-in* e *leave-out*) | **`inconclusivo`** (não entrou) |
+| Descritiva | Gêmeos `E23` vs. `E26` (sem gasto de α, Req. 4) | Nas mesmas `116` sementes em `43` temas (*leave-out*): `59/92` vs. `59/92` (`+3/-3` entre si); `E23` obteve peso positivo (`+0,2468`) e log-loss *leave-out* menor (`0,5668` vs. `0,5945`), enquanto `E26` teve concentração ligeiramente menor (`HHI 0,0314` vs. `0,0336`) | Descritiva | Ambos inconclusivos contra `e17-dup-title` |
+| Etapa 5 | Infraestrutura de embeddings e produção | Promovidos `desafio_vde/embeddings.py`, `scripts/build_embeddings.py`, `references/embeddings/` e alvo isolado `make embeddings` (`80,85s` em CPU; hashes SHA-256: `questions.npy` `486ed74c2cb05e117e11a164d61a6099a6c69074210bc1b61c46fa90f6e49ae7`, `topics.npy` `030397182e6c867f627e3b8b2ff88d24442f206d8bbd7b67079ea1b5c7c86c6d`, `centroids.npy` `9c5790dd0c6fc7db851f302fd366d54d6c11d539c1035853a7d217fcba201ef2`). Ambiente padrão de `make publicacao` permanece livre de `torch`/`sentence-transformers` (`classify_with` em `1,64s`). `DEFAULT_MODEL = e17-dup-title` mantido (`92/559 = 16,5%`, banco `40/259 = 15,4%`, recentes `52/300 = 17,3%`, LOO aninhado `22/23 = 95,7%`, `publicacao.csv` SHA-256 `22cefd814389cd23742b75952b10371581a02b87029b9c68bacef6fb51ca0402`, inalterado) | Sem troca de campeão; Platt de produção não acionado (Req. 6) | Spec 006 concluída; `e17-dup-title` encerrado como campeão final das Specs 004–006 |
