@@ -17,7 +17,7 @@ make publicacao
 
 O comando `make publicacao` executa `uv run --frozen python -m desafio_vde.modeling.predict`, lê exclusivamente `data/raw/` e o artefato estático revisado `references/temas_enriquecidos/fichas.jsonl`, e regenera [`publicacao.csv`](publicacao.csv) na raiz **sem chamar nenhum modelo de linguagem** (e sem embeddings neurais).
 
-- **Tempo de execução em CPU comum:** **`~4,2 s`** sem cache (`--no-cache`) e **`~1,3 s`** com cache em disco.
+- **Tempo de execução em CPU comum:** **`~4,2 s`** sem cache (`--no-cache`) e **`~1,3 s`** com cache em disco, medidos só no `predict`. Num clone limpo, `uv sync` mais a primeira execução de `make publicacao` levaram cerca de **1 min** no total (medido em 2026-12-17).
 - **Comparar todos os modelos registrados (LOO e LOO aninhado, incluindo alvo `96%`):** `make comparar` (`~33 s`, gera [`reports/comparacao-modelos.md`](reports/comparacao-modelos.md) e `.csv`).
 - **Verificação de código:** `make lint`.
 

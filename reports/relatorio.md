@@ -38,6 +38,15 @@ O sistema em produção (`e34-null-lex`, `make publicacao`, **`~1,3 s`** com cac
 - **Custo e tempo:** `4,2 s` sem cache (`1,3 s` com cache) para `659` questões em 1 vCPU (`~2–6 ms/questão`). Para `50.000/semana`: **`~2–5 min` de CPU/semana** (`< US$ 0,05/semana`, zero GPU/LLM em inferência; build das `371` fichas custou `~US$ 14,45`). Na Spec 013, os índices lexicais e o `ScoreCache` de `z_bm25_ficha` foram congelados em `fit()` (`combined_frozen`), garantindo paridade unitária (*streaming*) de `4,4 × 10⁻¹⁶` contra o lote.
 - **Feedback e cadência:** correções de `revisar` gravam `(questao_id, tema_central_id, extras_ids, fora, coorte, data)`; audita-se **`1–2%`** (`~150–250/sem`) das publicadas novas (Sim/Não) para medir precisão sem viés; revisões de termos atualizam `fichas.jsonl`. **Semanalmente (`< 5 s`):** recalibrar `τ` e os `6` pesos em janela deslizante. **Trimestralmente (`N > 500–1.000`):** reavaliar *embeddings*, descida L2 (`E24` ajustado por `√n_filhos`) e filtro de `fora`.
 
+### O que faria com mais tempo
+
+1. **Rótulos da coorte recente (`Q0360–Q0659`):** pediria à equipe `50–100` questões recentes rotuladas. É o maior risco da previsão: a precisão `0,95` assume que `P(tema | texto)` não mudou, e isso não pude testar.
+2. **Mais exemplos de `fora`:** só `8` das `100` rotuladas são `fora`, e o erro mais grave vem delas (`Q0043`, `p = 0,972` em *Teoria da Pena*). Com mais exemplos, um filtro próprio de `fora` seria viável.
+3. **Mais rótulos em geral e um teste limpo:** com `100` rótulos o intervalo de precisão é largo (`0,85–1,00`) e o alvo interno de `96%` foi escolhido nos mesmos dados. Um conjunto novo, aberto uma única vez, daria uma medida sem viés.
+4. **Corrigir a árvore com o professor:** `9` pares de temas duplicados, `331` descrições genéricas, erros de grafia e o destino de Direito Militar. Isso reduz os erros de duplicados sem mexer no modelo.
+5. **Peso do `comando`:** a citação incidental de lei (`Q0202`) engana o sistema; ponderar o `comando`, quando existir, atacaria esse erro.
+6. **Mais modelos de *embeddings*:** só testei um (`multilingual-e5-small`), e ele vazou `fora` (`AUROC OOD = 0,645`). Com mais rótulos (`N > 500`), testaria outros modelos, inclusive multilíngues maiores e específicos para português, e reavaliaria se algum supera o sistema lexical.
+
 <div style="page-break-before: always;"></div>
 
 ## e) Memo para o professor (especialista em Direito)
