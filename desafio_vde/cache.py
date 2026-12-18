@@ -19,8 +19,8 @@ import numpy as np
 
 from desafio_vde.config import INTERIM_DATA_DIR, RAW_DATA_DIR
 
-# Fixed a priori in Spec 003 (Stage 4): bump when scoring or text cleaning changes.
-CACHE_SCHEMA_VERSION: int = 1
+# Fixed a priori in Spec 003 (Stage 4), bumped to v2 in Spec 013 (z_bm25_ficha caching).
+CACHE_SCHEMA_VERSION: int = 2
 KEY_HEX_LENGTH: int = 16
 RAW_LABEL_FREE_FILES: tuple[str, ...] = ("questoes.jsonl", "temas.csv")
 CACHE_SUBDIR: str = "score_matrices"

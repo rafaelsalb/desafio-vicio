@@ -17,8 +17,8 @@ make publicacao
 
 O comando `make publicacao` executa `uv run --frozen python -m desafio_vde.modeling.predict`, lê exclusivamente `data/raw/` e o artefato estático revisado `references/temas_enriquecidos/fichas.jsonl`, e regenera [`publicacao.csv`](publicacao.csv) na raiz **sem chamar nenhum modelo de linguagem** (e sem embeddings neurais).
 
-- **Tempo de execução em CPU comum:** **`~1,4 s`** sem cache (`--no-cache`) e **`~1,3 s`** com cache em disco.
-- **Comparar todos os modelos registrados (LOO e LOO aninhado):** `make comparar` (`~38 s`, gera [`reports/comparacao-modelos.md`](reports/comparacao-modelos.md) e `.csv`).
+- **Tempo de execução em CPU comum:** **`~4,2 s`** sem cache (`--no-cache`) e **`~1,3 s`** com cache em disco.
+- **Comparar todos os modelos registrados (LOO e LOO aninhado, incluindo alvo `96%`):** `make comparar` (`~33 s`, gera [`reports/comparacao-modelos.md`](reports/comparacao-modelos.md) e `.csv`).
 - **Verificação de código:** `make lint`.
 
 ## Entregáveis do Case
@@ -35,6 +35,7 @@ O comando `make publicacao` executa `uv run --frozen python -m desafio_vde.model
 | Artefato | Origem e proveniência | Uso em `make publicacao` |
 | --- | --- | --- |
 | `references/temas_enriquecidos/fichas.jsonl` | Gerado em build isolado (Spec 007, `opencode-go/glm-5.3#default` vendo **apenas** `temas.csv` + registro `E19`, sem acesso a questões ou rótulos), filtrado por `filtro_citacoes.json`, com revisão humana dos `termos_distintivos` expostos registrada por Rafael Albuquerque em `2026-12-17` (`revisao = "lida"` nas 371 fichas; SHA-256 em `proveniencia.json`). | **Sim** (lê exclusivamente o campo `termos_distintivos` para o `z_bm25_ficha`) |
+| `references/auditoria/micro_auditoria_recentes.csv` | Folha pré-registrada (`149` questões recentes de `Q0360–Q0659`, Spec 014) para validação humana pós-entrega pelo especialista em Direito (`89` `publicar` + `60` `revisar`). | Não (artefato de auditoria pós-entrega) |
 | `references/normas/normas.csv`, `codigos_planalto.csv`, `faixas_artigos.csv` | Registro de normas do Senado Federal (`update_normas.py`) e textos compilados do Planalto (`build_faixas.py`, `make faixas`). | Não usado diretamente na inferência (usado no filtro e validação de build) |
 | `references/embeddings/*.npy` | Codificação CPU com `intfloat/multilingual-e5-small` (`make embeddings`, `make embeddings-fichas`). | Não usado em produção (`e34-null-lex+e5` reprovou na Spec 011 por vazar `fora` e falhar na estabilidade de coorte) |
 
@@ -55,7 +56,7 @@ O comando `make publicacao` executa `uv run --frozen python -m desafio_vde.model
 ├── reports/relatorio.md   <- Entregável 4: relatório (até 4 páginas) + memo de 1 página ao professor
 ├── data/raw/              <- Anexos imutáveis do case (`RAW_DATA_DIR`)
 ├── references/            <- Artefatos versionados (fichas revisadas, normas, embeddings)
-├── docs/specs/            <- Especificações 001–012 com planos, aprovações e resultados
-├── notebooks/             <- Notebooks de exploração, validação e promoção (`0.01` a `2.1`)
+├── docs/specs/            <- Especificações 001–014 com planos, aprovações e resultados
+├── notebooks/             <- Notebooks de exploração, validação e protótipos (`0.01` a `2.3`)
 └── desafio_vde/           <- Pacote Python (`features.py`, `retrieval.py`, `hierarchy.py`, `modeling/`)
 ```

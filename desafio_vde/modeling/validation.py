@@ -61,13 +61,16 @@ def groupkfold_by_l1(
 ) -> Predictions:
     """Out-of-sample predictions grouped by level-1 central theme (100% unseen L1 per fold).
 
-    Out-of-taxonomy rows share group ``-1``. Used as a zero-shot parity diagnostic (Spec 010).
+    Out-of-taxonomy rows get distinct negative group IDs (``-1, -2, ...``) so ``GroupKFold``
+    distributes them evenly across validation and training folds (Spec 013).
     """
     ids = data.truth.index if ids is None else pd.Index(ids)
     groups = []
+    fora_group = 0
     for _, row in data.truth.loc[ids].iterrows():
         if row["fora_da_taxonomia"]:
-            groups.append(-1)
+            fora_group -= 1
+            groups.append(fora_group)
         else:
             tid = int(row["tema_central_id"])
             while data.topics.loc[tid, "nivel"] > 1:

@@ -10,7 +10,8 @@ added ``cached_tfidf`` and ``cached_bm25`` so the three models share cached scor
 
 from collections.abc import Callable, Sequence
 import copy
-from dataclasses import replace
+from dataclasses import dataclass, replace
+import hashlib
 import json
 from pathlib import Path
 from typing import Literal
@@ -38,7 +39,11 @@ from desafio_vde.modeling.train import (
 from desafio_vde.retrieval import (
     BM25_DEFAULT,
     RRF_K,
+    FrozenBM25Index,
+    FrozenTfidfIndex,
     bm25_scores,
+    fit_bm25_index,
+    fit_tfidf_index,
     rrf_scores,
     subtree_paths,
     tfidf_scores,
@@ -414,13 +419,68 @@ def _load_ficha_docs(data: CaseData, cards_path: Path) -> list[str]:
     ]
 
 
+def cached_bm25_ficha(
+    data: CaseData,
+    cards_path: Path,
+    *,
+    k1: float = BM25_DEFAULT[0],
+    b: float = BM25_DEFAULT[1],
+    analyzer: str = "word",
+    ngram_range: tuple[int, int] = (1, 1),
+    idf_corpus: str = "combined",
+) -> np.ndarray:
+    """Per-question standardized BM25+ over ``fichas.jsonl``, stored in ``data.score_cache``."""
+    params = {
+        "analyzer": analyzer,
+        "ngram_range": list(ngram_range),
+        "k1": float(k1),
+        "b": float(b),
+        "idf_corpus": idf_corpus,
+        "text_cleaning": CACHE_TEXT_CLEANING,
+        "cards_sha256": hashlib.sha256(cards_path.read_bytes()).hexdigest(),
+    }
+    return data.score_cache.get_or_compute(
+        "z_bm25_ficha",
+        params,
+        lambda: standardize(
+            bm25_scores(
+                data.texts,
+                _load_ficha_docs(data, cards_path),
+                k1=k1,
+                b=b,
+                analyzer=analyzer,
+                ngram_range=ngram_range,
+                idf_corpus=idf_corpus,
+            )
+        ),
+    )
+
+
+@dataclass(frozen=True)
+class _FrozenE34Lexical:
+    """Frozen inductive scorers fitted on the reference corpus for streaming inference."""
+
+    bm25_w12: FrozenBM25Index
+    bm25_ch: FrozenBM25Index
+    tfidf_e4: FrozenTfidfIndex
+    bm25_ficha: FrozenBM25Index
+
+
+def _concat_ficha_feature(pool: RerankerPool, z_ficha: np.ndarray) -> np.ndarray:
+    """Append ``z_bm25_ficha`` to ``pool.X_pairs`` for the top-15 level-1 candidates."""
+    pos = np.searchsorted(pool.l1_cols, pool.top15_cand_col)
+    rows = np.arange(pool.X_pairs.shape[0])[:, None]
+    return np.concatenate([pool.X_pairs, z_ficha[rows, pos][..., None]], axis=-1)
+
+
 class E34NullLexReranker:
     """Listwise softmax over the top-15 pool + 1 scalar null logit ``s0`` (Spec 012).
 
     Purely lexical (zero embeddings): combines E12's 5 generic features with ``z_bm25_ficha``
     (BM25+ word (1,1) over reviewed ``termos_distintivos`` in ``fichas.jsonl``) and includes an
     absorbing null/OOD logit ``s0`` in the softmax denominator, plus E17 duplicate-title
-    guardrails.
+    guardrails. Caches ``z_bm25_ficha`` in ``ScoreCache`` and freezes the lexical IDF indices at
+    ``fit`` time so streaming inference matches batch inference (Spec 013).
     """
 
     name = "e34-null-lex"
@@ -434,6 +494,8 @@ class E34NullLexReranker:
         self._base = E12Reranker(C=C)
         self._twins = PerDataCache()
         self._pairs_cache = PerDataCache()
+        self._frozen_cache = PerDataCache()
+        self._fit_data: CaseData | None = None
         self._fitted: tuple[StandardScaler, np.ndarray, float] | None = None
 
     def _pairs(self, data: CaseData) -> np.ndarray:
@@ -441,22 +503,53 @@ class E34NullLexReranker:
 
         def compute() -> np.ndarray:
             pool = self._base.pool(data)
-            k1, b = BM25_DEFAULT
-            z_ficha = standardize(
-                bm25_scores(
-                    data.texts,
-                    _load_ficha_docs(data, self.cards_path),
-                    k1=k1,
-                    b=b,
-                    analyzer="word",
-                    ngram_range=(1, 1),
-                )
-            )
-            pos = np.searchsorted(pool.l1_cols, pool.top15_cand_col)
-            rows = np.arange(len(data.questions))[:, None]
-            return np.concatenate([pool.X_pairs, z_ficha[rows, pos][..., None]], axis=-1)
+            z_ficha = cached_bm25_ficha(data, self.cards_path)
+            return _concat_ficha_feature(pool, z_ficha)
 
         return self._pairs_cache.get(data, compute)
+
+    def _frozen_lexical(self, ref_data: CaseData) -> _FrozenE34Lexical:
+        """Build/reuse frozen inductive scorers from ``ref_data`` (Spec 013)."""
+
+        def build() -> _FrozenE34Lexical:
+            k1, b = BM25_DEFAULT
+            subtree_docs = subtree_paths(ref_data.candidates)
+            ficha_docs = _load_ficha_docs(ref_data, self.cards_path)
+            return _FrozenE34Lexical(
+                bm25_w12=fit_bm25_index(
+                    subtree_docs, ref_data.texts, k1=k1, b=b, analyzer="word", ngram_range=(1, 2)
+                ),
+                bm25_ch=fit_bm25_index(
+                    subtree_docs,
+                    ref_data.texts,
+                    k1=k1,
+                    b=b,
+                    analyzer="char_wb",
+                    ngram_range=(3, 5),
+                ),
+                tfidf_e4=fit_tfidf_index(subtree_docs, ref_data.texts),
+                bm25_ficha=fit_bm25_index(
+                    ficha_docs, ref_data.texts, k1=k1, b=b, analyzer="word", ngram_range=(1, 1)
+                ),
+            )
+
+        return self._frozen_cache.get(ref_data, build)
+
+    def _inductive_pool_and_pairs(self, data: CaseData) -> tuple[RerankerPool, np.ndarray]:
+        """Score unseen ``CaseData`` (e.g. single-question streaming) using frozen IDF indices."""
+        assert self._fit_data is not None
+        frozen = self._frozen_lexical(self._fit_data)
+        pool = build_reranker_pool(
+            data.questions,
+            data.topics,
+            score_matrices=(
+                frozen.bm25_w12.score(data.texts),
+                frozen.bm25_ch.score(data.texts),
+                frozen.tfidf_e4.score(data.texts),
+            ),
+        )
+        z_ficha = standardize(frozen.bm25_ficha.score(data.texts))
+        return pool, _concat_ficha_feature(pool, z_ficha)
 
     @property
     def coefficients(self) -> dict[str, float]:
@@ -470,6 +563,7 @@ class E34NullLexReranker:
 
     def fit(self, data: CaseData, train_ids: Sequence[str]) -> "E34NullLexReranker":
         """Fit listwise weights and absorbing null logit ``s0`` on ``train_ids``."""
+        self._fit_data = data
         n_feat = len(self.feature_names)
         X_all = self._pairs(data)
         rows = data.questions.index.get_indexer(train_ids)
@@ -506,14 +600,17 @@ class E34NullLexReranker:
             raise RuntimeError(f"{self.name}: fit before predict")
         scaler, w, s0 = self._fitted
         n_feat = len(self.feature_names)
-        X_all = self._pairs(data)
+        if data is self._fit_data:
+            pool = self._base.pool(data)
+            X_all = self._pairs(data)
+        else:
+            pool, X_all = self._inductive_pool_and_pairs(data)
         Z = scaler.transform(X_all.reshape(-1, n_feat)).reshape(X_all.shape)
         s_ext = np.concatenate([Z @ w, np.full((len(Z), 1), s0)], axis=1)
         s_ext = s_ext - s_ext.max(axis=1, keepdims=True)
         exp_s = np.exp(s_ext)
         p_cand = exp_s[:, :TOP_K_RERANK] / exp_s.sum(axis=1, keepdims=True)
 
-        pool = self._base.pool(data)
         order = np.argsort(-p_cand, axis=1, kind="stable")
         ids = pool.candidate_ids[np.take_along_axis(pool.top15_cand_col, order, axis=1)]
         ranked = np.take_along_axis(p_cand, order, axis=1)

@@ -2,7 +2,7 @@
 
 ## a) O sistema e o que foi testado e descartado
 
-O sistema em produção (`e34-null-lex`, `make publicacao`, **`~1,4 s`** em CPU sem cache e sem LLM na inferência) decide em quatro camadas determinísticas:
+O sistema em produção (`e34-null-lex`, `make publicacao`, **`~1,3 s`** com cache em disco e **`~4,2 s`** sem cache em CPU, zero LLM na inferência) decide em quatro camadas determinísticas:
 
 1. **Higiene (`desafio_vde/features.py`):** parser HTML que descarta `<style>`, `<script>` e `<xml>` (`~2,1 KB` de CSS em `Q0099`), corrige `\n`/`\t`/`\r` literais (`106` questões com palavras coladas como `npublico`) e artefatos de PDF/OCR, e exclui `2` nós inativos (restam `375` ativos: `4` L0, `109` L1, `262` L2), revelando **`9` pares** de títulos duplicados entre disciplinas (*Estatuto/Estaturo do Idoso*). `alternativas` mantêm peso `1,0` e `comando` é concatenado sem peso próprio (cai de `71,9%` no banco para `0,0%` nas recentes).
 2. **Recuperação híbrida + recuo ao nível 1 (`E4 + E8 RRF + E1a`):** cada tema L1 é indexado por seu caminho mais os títulos dos filhos (`E4`). `BM25+ word (1,2)`, `BM25+ char_wb (3,5)` (`k1=1,2; b=0,75`, IDF conjunto) e `TF-IDF char_wb (3,5)` são fundidos via RRF (`k=60`) e agregados por máximo ao nível 1 (`E1a`). Em todos os `24.104` pares questão × subtema, L2 nunca acerta quando L1 erra, enquanto L1 zera erros entre irmãos. O pool top-15 L1 atinge **`89/92 (96,7%)`** de revocação.
@@ -23,7 +23,7 @@ O sistema em produção (`e34-null-lex`, `make publicacao`, **`~1,4 s`** em CPU 
 ## b) Como os 100 rótulos foram usados e o que mostraram
 
 - **Protocolo:** os `100` rótulos (`92` válidos em `61/371` temas + `8` `fora`) passaram por **LOO aninhado (`100` dobras)** com limiar interno via `GroupKFold(5)` nas `99` de treino e por **`GroupKFold(5)` por tema L1** (`100%` temas inéditos na validação).
-- **Zero memorização de IDs:** em `GroupKFold`-by-L1, manteve **`74/92` top-1** e **`30/31 (96,8%)`** no alvo `96%`, idêntico ao LOO por questão (`30/31`, `0` erro de tema, `1` `fora`), confirmando paridade para os `>83%` de temas inéditos.
+- **Zero memorização de IDs:** em `GroupKFold`-by-L1 (com estratificação das `8` `fora` na Spec 013), manteve **`74/92` top-1** e **`32/33 (97,0%)`** no alvo `96%` (`30/31 = 96,8%` antes da estratificação), consistente com o LOO por questão (`30/31`, `0` erro de tema, `1` `fora`), confirmando paridade para os `>83%` de temas inéditos.
 - **Alvo `0,96`:** em `95%`, o corte vai até a posição `34` (`Q0202`) e cai para `31/34 = 91,2%`; em `96%`, estabiliza em `0,8828` (**`30/31 = 96,8%`**, **`150/559 = 26,8%`** vs. `92/559 = 16,5%` do `e17-dup-title`), reduzindo o risco beta-binomial `<95%` de `50,1%` para **`37,0%`**. *(Limitação: seleção de `6` atributos e alvo `96%` ocorreu após ver as métricas nesses `100` rótulos.)*
 - **Convenção da equipe:** `39/92` têm `extras_ids` (`54` extras, `28` em L1 distinto); `53/92` têm tema central em L1 (validando publicar no nível 1); `8/8` `fora` têm `disciplina_origem` da árvore (lacuna de tópico, não de disciplina).
 
@@ -35,7 +35,7 @@ O sistema em produção (`e34-null-lex`, `make publicacao`, **`~1,4 s`** em CPU 
 
 ## d) Produção: 50 mil questões/semana, correção e retreinamento
 
-- **Custo e tempo:** `1,44 s` para `659` questões em 1 vCPU sem cache (`~2,2 ms/questão`). Para `50.000/semana`: **`~2 min` de CPU/semana** (`< US$ 0,05/semana`, zero GPU/LLM em inferência; build das `371` fichas custou `~US$ 14,45`). Em streaming, o IDF é congelado no corpus de referência (paridade validada na Spec 010: `58/92`, `95,2%`, `93/559` vs. `92/559`).
+- **Custo e tempo:** `4,2 s` sem cache (`1,3 s` com cache) para `659` questões em 1 vCPU (`~2–6 ms/questão`). Para `50.000/semana`: **`~2–5 min` de CPU/semana** (`< US$ 0,05/semana`, zero GPU/LLM em inferência; build das `371` fichas custou `~US$ 14,45`). Na Spec 013, os índices lexicais e o `ScoreCache` de `z_bm25_ficha` foram congelados em `fit()` (`combined_frozen`), garantindo paridade unitária (*streaming*) de `4,4 × 10⁻¹⁶` contra o lote.
 - **Feedback e cadência:** correções de `revisar` gravam `(questao_id, tema_central_id, extras_ids, fora, coorte, data)`; audita-se **`1–2%`** (`~150–250/sem`) das publicadas novas (Sim/Não) para medir precisão sem viés; revisões de termos atualizam `fichas.jsonl`. **Semanalmente (`< 5 s`):** recalibrar `τ` e os `6` pesos em janela deslizante. **Trimestralmente (`N > 500–1.000`):** reavaliar *embeddings*, descida L2 (`E24` ajustado por `√n_filhos`) e filtro de `fora`.
 
 <div style="page-break-before: always;"></div>
@@ -61,5 +61,5 @@ O sistema em produção (`e34-null-lex`, `make publicacao`, **`~1,4 s`** em CPU 
 
 Duas ações rápidas destravam o próximo salto de cobertura (de `~27%` para `>40–50%` mantendo `≥95%` de acerto):
 
-1. **Conferência rápida (~20 min) das publicações recentes:** validar apenas as **`89`** questões de concursos novos (`Q0360–Q0659`) já publicadas respondendo só **"Sim / Não / Fora da árvore"** — isso mede nossa precisão real nas provas novas, hoje sem gabarito.
+1. **Conferência rápida (~20 min) das publicações recentes:** validar as **`89`** questões de concursos novos (`Q0360–Q0659`) já publicadas (e opcionalmente `60` de `revisar`, já pré-exportadas em `references/auditoria/micro_auditoria_recentes.csv`) respondendo só **"Correto / Errado / Fora"** — isso mede nossa precisão real nas provas novas, hoje sem gabarito.
 2. **Marcar `fora` ao corrigir a fila `revisar`:** especialmente nos casos de conflito de disciplina e títulos duplicados; cada correção sua entra diretamente na recalibração semanal.

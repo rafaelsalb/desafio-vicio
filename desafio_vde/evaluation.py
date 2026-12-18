@@ -21,10 +21,10 @@ from desafio_vde.modeling.train import MIN_TRAIN_PUB, select_threshold_for_targe
 
 REFERENCE_NAME = "Linha de base: TF-IDF texto × caminho"
 
-# Fixed a priori in Spec 001 (Stage 6), not tuned on the labels: precision targets around the
-# 95% publication target, fixed coverage points of the risk-coverage curve, and the level of
-# every interval (as in previsao.txt).
-PRECISION_TARGETS: tuple[float, ...] = (0.85, 0.90, 0.95)
+# Fixed a priori in Spec 001 (Stage 6) and extended with 0.96 in Spec 013 (production target):
+# precision targets around the 95%/96% publication targets, fixed coverage points of the
+# risk-coverage curve, and the level of every interval (as in previsao.txt).
+PRECISION_TARGETS: tuple[float, ...] = (0.85, 0.90, 0.95, 0.96)
 COVERAGE_GRID: tuple[float, ...] = (0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.80, 1.00)
 CI_LEVEL: float = 0.95
 
